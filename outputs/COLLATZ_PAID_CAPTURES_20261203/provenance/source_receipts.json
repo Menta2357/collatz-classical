@@ -47,5 +47,12 @@
     "local_source_sha256": "8d993943b52f6b32ef763e90dfcc5e7ada08e93734bcac344c115a8b724991e8",
     "logical_module": "Front4bValuationTwoWitness",
     "status": "PASS"
+  },
+  {
+    "local_object_sha256": "c471f42d8ec22e819741f6e586230a1fc5f4b0d1b4f2a4e6bd1f4609ccc377a6",
+    "local_receipt_sha256": "7043bbabed56299d416cb6bca449de841eaf52d0786f4fd2eee3e683970535f2",
+    "local_source_sha256": "72dc2557285f4ab6bbbb7f08087ad6242f87d7568153083270785eac010c8fc4",
+    "logical_module": "CogenticModerate57Family",
+    "status": "PASS"
   }
 ]

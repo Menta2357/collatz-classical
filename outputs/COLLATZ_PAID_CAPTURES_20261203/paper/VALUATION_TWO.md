@@ -31,3 +31,9 @@ In that case the Lean Cogentic consumer applies to the actual suffix and gives $
 ## The remaining low exits
 
 At the high cut $R\ge2N+1$, the next valuation $e=1$ gives $T_e\equiv2\bmod9$ and exact ternary reserve $\nu_3(T_e+1)=1$. For $e=2$, $T_e\equiv1\bmod9$ and the reserve is zero. In either case the minimal one-return source is the already visited $R$, above $N$. When $e=2$, the new state is below $R$ and enters the A2 window precisely when $3R<8N+3$. This window does not follow from the high-cut hypothesis. These computations locate the low exits that still need a later capture or an admissible decreasing rank.
+
+## After a maximal bank of twos
+
+At an admitted high cut $R\equiv10\bmod81$, suppose the initial bank of twos ends with a valuation 1. Its exact word is $(2^m,1)$ for $m\ge1$, with $R=1+2\cdot4^m q$, $q$ odd, and $\nu_3(q)=2$. The states after the twos and the first one are $X=1+2\cdot3^m q$ and $Y=2+3^{m+1}q$. If $Y$ is still at least $2N+1$, then $X>N$. A second 1 repairs the two-ones phase at the next state, but its source is the already visited $X$, above $N$.
+
+Let $b$ be the physical valuation after that first 1 and let $U$ be the resulting endpoint. For $b\ge2$ we have $U\le(27R+29)/32$. For $b=1$ and $m\ge3$ we have $U\le(243R+653)/256$. Both bounds imply the latter contraction. Repeated readmission satisfying either condition would enter the A2 window since the affine bound has fixed point $653/13<2N+1$ for $N\ge32$. The book from $V$ is $(m+6,2m+b+7,896\cdot4^m+9\cdot3^{m+2})$ and composes with the original history. When $b=1$ and $m=1,2$ the contraction may fail, and repeated readmission is an additional obligation.

@@ -117,6 +117,7 @@ Built Front4bU3Switch
 Built Front4bRuptureThree
 Built Front4bR78
 Built Front4bValuationTwoWitness
+Built CogenticModerate57Family
 'CollatzCharacterBridge.BSecondTwoCapture.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.BSecondTwoCapture.paidMeeting' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.BSecondTwoCapture.seed' does not depend on any axioms
@@ -129,6 +130,13 @@ Built Front4bValuationTwoWitness
 'CollatzCharacterBridge.CogenticDoubleReserve.primary_reserve' depends on axioms: [propext, Quot.sound]
 'CollatzCharacterBridge.CogenticDoubleReserve.source' does not depend on any axioms
 'CollatzCharacterBridge.CogenticDoubleReserve.source_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticModerate57Family.bank' does not depend on any axioms
+'CollatzCharacterBridge.CogenticModerate57Family.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticModerate57Family.primary' does not depend on any axioms
+'CollatzCharacterBridge.CogenticModerate57Family.rupture' does not depend on any axioms
+'CollatzCharacterBridge.CogenticModerate57Family.seed' does not depend on any axioms
+'CollatzCharacterBridge.CogenticModerate57Family.source' does not depend on any axioms
+'CollatzCharacterBridge.CogenticModerate57Family.terminal' does not depend on any axioms
 'CollatzCharacterBridge.CogenticTruncation.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.CogenticTruncation.paid_with_history' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.CogenticTruncation.physical_bound' depends on axioms: [propext, Quot.sound]
@@ -147,4 +155,4 @@ Built Front4bValuationTwoWitness
 'CollatzCharacterBridge.Q67T55Capture.seed' does not depend on any axioms
 'CollatzCharacterBridge.Q67T55Capture.source' does not depend on any axioms
 'CollatzCharacterBridge.Q67T55Capture.terminal' does not depend on any axioms
-PASS: 118 project modules, 30 audited declarations.
+PASS: 119 project modules, 37 audited declarations.

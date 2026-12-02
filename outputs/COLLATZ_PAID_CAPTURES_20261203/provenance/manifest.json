@@ -367,6 +367,15 @@
     },
     {
       "imports": [
+        "A2CertifiedLanding",
+        "A2SecondSwitchWordCompiler"
+      ],
+      "module": "CogenticModerate57Family",
+      "path": "lean/CogenticModerate57Family.lean",
+      "sha256": "72dc2557285f4ab6bbbb7f08087ad6242f87d7568153083270785eac010c8fc4"
+    },
+    {
+      "imports": [
         "A2SecondSwitchWordCompiler"
       ],
       "module": "CogenticTruncation",
@@ -1021,6 +1030,7 @@
     "CogenticTruncation",
     "Front4bValuationTwo",
     "CogenticDoubleReserve",
-    "Front4bValuationTwoWitness"
+    "Front4bValuationTwoWitness",
+    "CogenticModerate57Family"
   ]
 }

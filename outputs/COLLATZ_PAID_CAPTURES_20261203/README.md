@@ -34,7 +34,7 @@ The secondary Cogentic construction yields a distinct mixed source for the high-
 - Front4b witness. One physical seed reaches the shared state at return 80. The secondary source takes two returns, and Lean proves that every physical one-return source is above the same initial seed. [Lean](lean/Front4bValuationTwoWitness.lean)
 - General double reserve. The secondary source follows a run of ones and then (2,1,2). The certificate supplies the exact auxiliary book, price, and a physical adapter for the high-valuation family. [Lean](lean/CogenticDoubleReserve.lean)
 - B, finite prime support. Paper obstruction to an infinite sequence of distinct cuts with bounded macro lengths and a fixed finite set of cofactor primes. [Calculation](paper/B_PRIME_SUPPORT.md)
-- Moderate recarga. The physical valuations 5 and 7 after a run of ones give the secondary source under an explicit price. [Paper](paper/MODERATE_57.md)
+- Moderate secondary reserve. Lean verifies a full affine family with valuations 5 and 7 after sixteen ones, a paid secondary source, and a primary source above the original seed. The general interval implication is proved on paper. [Lean family](lean/CogenticModerate57Family.lean) · [General calculation](paper/MODERATE_57.md)
 - Adaptive coverage exclusion. An independent proof exhausts the 16 pairs below the four cutoffs under the budget of at most J+3 odd source returns. It classifies all 37 retained shadow states using exact integer arithmetic. [Proof and verifier](paper/COVERAGE_NEGATIVE/RESULTADO.md)
 
 ## Reproduction and scope

@@ -41,6 +41,17 @@
     "Quot.sound",
     "propext"
   ],
+  "CollatzCharacterBridge.CogenticModerate57Family.bank": [],
+  "CollatzCharacterBridge.CogenticModerate57Family.capture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticModerate57Family.primary": [],
+  "CollatzCharacterBridge.CogenticModerate57Family.rupture": [],
+  "CollatzCharacterBridge.CogenticModerate57Family.seed": [],
+  "CollatzCharacterBridge.CogenticModerate57Family.source": [],
+  "CollatzCharacterBridge.CogenticModerate57Family.terminal": [],
   "CollatzCharacterBridge.CogenticTruncation.paid": [
     "Classical.choice",
     "Quot.sound",
