@@ -1,0 +1,65 @@
+{
+  "CollatzCharacterBridge.BSecondTwoCapture.capture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.BSecondTwoCapture.paidMeeting": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.BSecondTwoCapture.seed": [],
+  "CollatzCharacterBridge.BSecondTwoCapture.source": [],
+  "CollatzCharacterBridge.BSecondTwoCapture.terminal": [],
+  "CollatzCharacterBridge.CogenticTruncation.paid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticTruncation.paid_with_history": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticTruncation.physical_bound": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticTruncation.price_iff": [
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticTruncation.truncate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bR78.captureAtFive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bR78.exitFiveSource": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bR78.realizedProgression": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Q67T55Capture.capture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Q67T55Capture.converges_under_IH": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Q67T55Capture.seed": [],
+  "CollatzCharacterBridge.Q67T55Capture.source": [],
+  "CollatzCharacterBridge.Q67T55Capture.terminal": []
+}

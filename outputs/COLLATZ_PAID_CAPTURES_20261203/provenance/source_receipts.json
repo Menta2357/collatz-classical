@@ -1,0 +1,30 @@
+[
+  {
+    "local_object_sha256": "05753ef08e815f685e06cede9f5695b91bb938cb62d90f4b6677a7a458dd45c1",
+    "local_receipt_sha256": "d15665cde8d4a2b16b2e22d7d5a8384d5cb54db5e68c2099a28a2fc424e6b9f8",
+    "local_source_sha256": "a32d67e2501c8445ff7a2bb369283332ef6a77007204bf01bdc1d9271a090f84",
+    "logical_module": "Q67T55Capture",
+    "status": "PASS_LEAN_MAIN_AND_SEPARATE_IMPORT"
+  },
+  {
+    "local_object_sha256": "17f818642ba379e169cb223371b03ce483925d1096c0fd9a5a48c7a218219a7e",
+    "local_receipt_sha256": "b6c518cd2942ad6b067a0286061e72e0e25236f28e71a9cf8397e9fdbc0abfb4",
+    "local_source_sha256": "bf9bf4b689d535dc4104b303dae300c18745405b0c43b8da94308bc1c818b079",
+    "logical_module": "Front4bR78",
+    "status": "PASS"
+  },
+  {
+    "local_object_sha256": "351dd10848b11b0fb9ac1ccdd7bcc3132fb4e39f97b4541ddc6c76f86b743aa8",
+    "local_receipt_sha256": "c6c4c78987b61174de7eb5d08f3efc8cb9a3fcf05daee1232f363afa81d44b4d",
+    "local_source_sha256": "cb26b1cb5e593498355abe0a3bd495560d4abc87ce79982462c2492f562c4fcf",
+    "logical_module": "BSecondTwoCapture",
+    "status": "PASS_LEAN_MAIN_AND_SEPARATE_IMPORT"
+  },
+  {
+    "local_object_sha256": "a91503d56b9b96f7f8c5046bef7ecb51990fa8e324bc9c3a191270c799935859",
+    "local_receipt_sha256": "15ce77526eafcc070c34236eb6917900cf6553221c5d6561a9d6f316e3a5480e",
+    "local_source_sha256": "61bad0099433b322942931bf6c9e97e64e01614aeff674d68042a96845d5fdb9",
+    "logical_module": "CogenticTruncation",
+    "status": "PASS_LEAN_MAIN_AND_SEPARATE_IMPORT"
+  }
+]

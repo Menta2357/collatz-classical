@@ -1,0 +1,996 @@
+{
+  "modules": [
+    {
+      "imports": [
+        "A2WeakEntry"
+      ],
+      "module": "A2BoundedReducer",
+      "path": "lean/A2BoundedReducer.lean",
+      "sha256": "bebbac37d2b9aa77c702ffbfa9fdcbd6c294c7f450085da561c57b1d4086f97f"
+    },
+    {
+      "imports": [
+        "A2TwentySevenTerminal",
+        "A2SecondOne"
+      ],
+      "module": "A2C2Continuation",
+      "path": "lean/A2C2Continuation.lean",
+      "sha256": "ce2939f99a27d1b511342799a2067cebbade7ed7d4797985f0cd631bc4bcdfeb"
+    },
+    {
+      "imports": [
+        "A2BoundedReducer"
+      ],
+      "module": "A2CertifiedLanding",
+      "path": "lean/A2CertifiedLanding.lean",
+      "sha256": "1c316aaf5020b4553ad950c8df1f258987023084e46d2ab60f9ed927be213213"
+    },
+    {
+      "imports": [
+        "A2CertifiedLanding"
+      ],
+      "module": "A2CertifiedLandingTrace",
+      "path": "lean/A2CertifiedLandingTrace.lean",
+      "sha256": "97dfb00998e218ca5df9ba70b86c9e9740ad0d1c227e4558c6a7fa53ef186f86"
+    },
+    {
+      "imports": [
+        "A2FirstCrossingFusion",
+        "A2CertifiedLandingTrace"
+      ],
+      "module": "A2FirstCrossingChronology",
+      "path": "lean/A2FirstCrossingChronology.lean",
+      "sha256": "9f0099bba1b6062bfb28ac9c53aaac40c3898f76dd2af355609df381aaa71dc0"
+    },
+    {
+      "imports": [
+        "A2MixedProgressCut",
+        "A2ThreeWeakCommonLongRate",
+        "A2PhysicalPrefix",
+        "A2CertifiedLanding"
+      ],
+      "module": "A2FirstCrossingFusion",
+      "path": "lean/A2FirstCrossingFusion.lean",
+      "sha256": "27eb2f42507653353706dc25216530097a8529189864ff9dd3386146006ae88c"
+    },
+    {
+      "imports": [
+        "A2HalfAdaptive"
+      ],
+      "module": "A2FiveTwo",
+      "path": "lean/A2FiveTwo.lean",
+      "sha256": "4b3b5071c06a2f44c14a7beacafafd409ff2acfb2a7b37cd975da45b28177e2d"
+    },
+    {
+      "imports": [
+        "A2HalfAdaptive",
+        "A2FiveTwo"
+      ],
+      "module": "A2FiveTwoBridge",
+      "path": "lean/A2FiveTwoBridge.lean",
+      "sha256": "2dfd1a484493c176ed8f31c63aaf9b8de037e44419358c7d48188154b11d7ad0"
+    },
+    {
+      "imports": [
+        "A2H18Q8603",
+        "A2FirstCrossingChronology"
+      ],
+      "module": "A2H18Q123291Readmission",
+      "path": "lean/A2H18Q123291Readmission.lean",
+      "sha256": "0e4c20d6a24847044d60d3efa2cda20740f7d1cc497d8eab556021fe5af3b7f4"
+    },
+    {
+      "imports": [
+        "A2H18T93Fusion",
+        "A2SecondSwitchWordCompiler"
+      ],
+      "module": "A2H18Q411T96",
+      "path": "lean/A2H18Q411T96.lean",
+      "sha256": "cbfcca29ea31a6198e16ca302a3edc189a1c6c072f559de9acb8a7469ebd3777"
+    },
+    {
+      "imports": [
+        "A2H18Q123291Readmission"
+      ],
+      "module": "A2H18Q4841883",
+      "path": "lean/A2H18Q4841883.lean",
+      "sha256": "34e61b2b19971f55732fd5bb32b4bccd2a489511db4b01d914c89fa311e3220c"
+    },
+    {
+      "imports": [
+        "A2H18Q4841883"
+      ],
+      "module": "A2H18Q4841883Residuals",
+      "path": "lean/A2H18Q4841883Residuals.lean",
+      "sha256": "e58293d0dde2b9b25a1dcbe602a3d37d3a831eb1db5d33a3b1375828a68b2fd1"
+    },
+    {
+      "imports": [
+        "A2Q411F1Adaptive"
+      ],
+      "module": "A2H18Q8603",
+      "path": "lean/A2H18Q8603.lean",
+      "sha256": "a8bfd6610c905d1c949642b1202569907422cc11b8d7da334f98c5c91b9c34b7"
+    },
+    {
+      "imports": [
+        "A2MixedExitHeight",
+        "A2SecondOne"
+      ],
+      "module": "A2H18T93Fusion",
+      "path": "lean/A2H18T93Fusion.lean",
+      "sha256": "a8f4b797af8e8748cd19b8b1fa0700cbaa68c4d9ae01c2cffcb523fd3de416bc"
+    },
+    {
+      "imports": [
+        "A2MixedExitHeight",
+        "A2SecondSwitchWordCompiler"
+      ],
+      "module": "A2H18WeakT94",
+      "path": "lean/A2H18WeakT94.lean",
+      "sha256": "1ab4d735133aa495169049c021ac4d98f47926a09aa69313f574981c3709db9b"
+    },
+    {
+      "imports": [
+        "P5CompensationMeetings"
+      ],
+      "module": "A2HalfAdaptive",
+      "path": "lean/A2HalfAdaptive.lean",
+      "sha256": "19343963262dbc7d8875546c3144247b6ee2a318e8fb1c8e9d521432546d058f"
+    },
+    {
+      "imports": [
+        "ParametricCapture"
+      ],
+      "module": "A2Header",
+      "path": "lean/A2Header.lean",
+      "sha256": "e7337f12cafb1828182cdfb76e5467d69133e071362ba54b7a879e3b6fad0d73"
+    },
+    {
+      "imports": [
+        "A2LongDoseStrictReentry",
+        "A2HalfAdaptive",
+        "A2SecondOne"
+      ],
+      "module": "A2LongDosePhysicalWordBridge",
+      "path": "lean/A2LongDosePhysicalWordBridge.lean",
+      "sha256": "f4a8a37e2ce50dda73333d7f36ccabb82dfc965defae5d5bf00b9c438cdc3632"
+    },
+    {
+      "imports": [
+        "A2BoundedReducer"
+      ],
+      "module": "A2LongDoseStrictReentry",
+      "path": "lean/A2LongDoseStrictReentry.lean",
+      "sha256": "330873a03dadf3e6f3955bcdb2503c2fd5ab24bd8cace852390e8ed9cf01e8dc"
+    },
+    {
+      "imports": [
+        "A2MixedResidualExit"
+      ],
+      "module": "A2MixedExitHeight",
+      "path": "lean/A2MixedExitHeight.lean",
+      "sha256": "1f8fd635189e8902b49398d028c6ef68a26088ca14d2509a0e3c15a120d970b9"
+    },
+    {
+      "imports": [
+        "P5R3S5"
+      ],
+      "module": "A2MixedPairRecharge",
+      "path": "lean/A2MixedPairRecharge.lean",
+      "sha256": "f4500601a4c983d5769baae79af1f78531b725b49a5c63c3cfb205168196be84"
+    },
+    {
+      "imports": [
+        "A2C2Continuation"
+      ],
+      "module": "A2MixedProgressCut",
+      "path": "lean/A2MixedProgressCut.lean",
+      "sha256": "c5714f80231bf487464f3fa03663a949a67044f8c917aaf98c88bc8b6ce39009"
+    },
+    {
+      "imports": [
+        "A2FirstCrossingChronology",
+        "A2MixedWordSeparation"
+      ],
+      "module": "A2MixedResidualExit",
+      "path": "lean/A2MixedResidualExit.lean",
+      "sha256": "635715156267920810a34a94cdc17465d7f4f69fee3796631b091954912224c1"
+    },
+    {
+      "imports": [
+        "A2NormalizedPair"
+      ],
+      "module": "A2MixedWordSeparation",
+      "path": "lean/A2MixedWordSeparation.lean",
+      "sha256": "eda04840f3e971b5543dedef9548ea7bf5e166676c4825889617dda6ff26f376"
+    },
+    {
+      "imports": [
+        "A2MixedPairRecharge"
+      ],
+      "module": "A2NormalizedPair",
+      "path": "lean/A2NormalizedPair.lean",
+      "sha256": "cd2bd0ed31ca11e52f90a95ec42b3c56b12e75879744df0e7ab5244eab839f8e"
+    },
+    {
+      "imports": [
+        "A2HalfAdaptive"
+      ],
+      "module": "A2PairFiveHigh",
+      "path": "lean/A2PairFiveHigh.lean",
+      "sha256": "b6618ed9fe727cededa7b259a327d6e3bac77247f8428e60caeb69384a1e9537"
+    },
+    {
+      "imports": [
+        "StagedCylinder"
+      ],
+      "module": "A2PhysicalPrefix",
+      "path": "lean/A2PhysicalPrefix.lean",
+      "sha256": "03e433b3db80669d0cf58834bddbf80304174a42e159a778e96124d4e161e412"
+    },
+    {
+      "imports": [
+        "A2H18Q411T96",
+        "A2H18WeakT94"
+      ],
+      "module": "A2Q411F1Adaptive",
+      "path": "lean/A2Q411F1Adaptive.lean",
+      "sha256": "fea678090c00d7983acf325dfdd79634730ed4dba498f9e41ef141f64e783cd8"
+    },
+    {
+      "imports": [
+        "StagedCylinder",
+        "TwosCompression"
+      ],
+      "module": "A2SecondOne",
+      "path": "lean/A2SecondOne.lean",
+      "sha256": "3e453976a44a682c90f81266ef24824d6c81adbfda2e31bb36dc97831984dbdc"
+    },
+    {
+      "imports": [
+        "A2NormalizedPair"
+      ],
+      "module": "A2SecondSwitchExit",
+      "path": "lean/A2SecondSwitchExit.lean",
+      "sha256": "dfd87bc5494da94701e8a542c289a47ba0a0ddafc2f8e1883cfb7a4198c1d5ed"
+    },
+    {
+      "imports": [
+        "P5R3S5"
+      ],
+      "module": "A2SecondSwitchWordCompiler",
+      "path": "lean/A2SecondSwitchWordCompiler.lean",
+      "sha256": "6b7fd4d933ac1648b49816659d5b8add182501865283472436a60658c4c7c81c"
+    },
+    {
+      "imports": [
+        "TerrasClock",
+        "A2FirstCrossingFusion"
+      ],
+      "module": "A2ShortcutClock",
+      "path": "lean/A2ShortcutClock.lean",
+      "sha256": "b7f25cfa24ee808266f86883feff1550510cc84b28ea0de7f44dff2e3057fe42"
+    },
+    {
+      "imports": [
+        "A2LongDosePhysicalWordBridge"
+      ],
+      "module": "A2ThreeWeakCommonLongRate",
+      "path": "lean/A2ThreeWeakCommonLongRate.lean",
+      "sha256": "8ae4ab7ea59201a180ac0efea0f4797229e9b33bceb5d4a3f0ba95754fc44eb8"
+    },
+    {
+      "imports": [
+        "A2BoundedReducer"
+      ],
+      "module": "A2TwentySevenTerminal",
+      "path": "lean/A2TwentySevenTerminal.lean",
+      "sha256": "259a82f62a84747adc4a16fa5d0838a952e592b2e7b2d149acfe8e755f5135ef"
+    },
+    {
+      "imports": [
+        "P5J131Residual",
+        "A2FirstCrossingChronology"
+      ],
+      "module": "A2U392",
+      "path": "lean/A2U392.lean",
+      "sha256": "1004730443be279af6f04d7816be0519dcb07eb1d48dda76d7eb0341d44654d8"
+    },
+    {
+      "imports": [
+        "A2HalfAdaptive"
+      ],
+      "module": "A2WeakBreakReserve",
+      "path": "lean/A2WeakBreakReserve.lean",
+      "sha256": "ad7a26720ab67dcd7b597cc73421b72df2548c752312e683d1c28259e2f55758"
+    },
+    {
+      "imports": [
+        "QuarterTwoSix",
+        "A2HalfAdaptive"
+      ],
+      "module": "A2WeakEight",
+      "path": "lean/A2WeakEight.lean",
+      "sha256": "9ab851906498e953d04e6cc25156251178f2b7a227852b78092f57cc29637828"
+    },
+    {
+      "imports": [
+        "A2HalfAdaptive"
+      ],
+      "module": "A2WeakEntry",
+      "path": "lean/A2WeakEntry.lean",
+      "sha256": "80e1bb201ae29321c6c067202ce6ad2ac27820cb308bbf88a2c1f6fb49ddceb5"
+    },
+    {
+      "imports": [
+        "OddMap"
+      ],
+      "module": "Arrival",
+      "path": "lean/Arrival.lean",
+      "sha256": "2fad3379eb6b400507772cc35be3932d28569e750634f29c9273601bed5f5895"
+    },
+    {
+      "imports": [
+        "A2CertifiedLanding",
+        "A2SecondSwitchWordCompiler"
+      ],
+      "module": "BSecondTwoCapture",
+      "path": "lean/BSecondTwoCapture.lean",
+      "sha256": "cb26b1cb5e593498355abe0a3bd495560d4abc87ce79982462c2492f562c4fcf"
+    },
+    {
+      "imports": [
+        "A2Header",
+        "FixedSourceRun"
+      ],
+      "module": "CRTPhysicalBridge",
+      "path": "lean/CRTPhysicalBridge.lean",
+      "sha256": "9b10c569f8bafc1751c26a080ed4d9504ddad3f34cc667ee64e02a4e5593d132"
+    },
+    {
+      "imports": [
+        "A2SecondSwitchWordCompiler"
+      ],
+      "module": "CRTWordSegment",
+      "path": "lean/CRTWordSegment.lean",
+      "sha256": "267cdaa2adcc4ebb94245d9fed8ecb7c9d2af0bed9b86ee40048ed67f8c86d9c"
+    },
+    {
+      "imports": [
+        "A2SecondSwitchWordCompiler"
+      ],
+      "module": "CogenticTruncation",
+      "path": "lean/CogenticTruncation.lean",
+      "sha256": "61bad0099433b322942931bf6c9e97e64e01614aeff674d68042a96845d5fdb9"
+    },
+    {
+      "imports": [
+        "A2Header"
+      ],
+      "module": "DyadicCylinder",
+      "path": "lean/DyadicCylinder.lean",
+      "sha256": "56138a1d47db21a47cf7554d91fae5560acfc94b6d1e53a0b1dd5d6c56b19937"
+    },
+    {
+      "imports": [
+        "OddMap"
+      ],
+      "module": "FixedSourceRun",
+      "path": "lean/FixedSourceRun.lean",
+      "sha256": "1fc5ce0cc7d0e64cf576a7f5ca6d0751e0a64133d96f1198b2e124130bad6d7d"
+    },
+    {
+      "imports": [
+        "Front4bAM2ARun",
+        "P5D1Structure"
+      ],
+      "module": "Front4bAM2A4B",
+      "path": "lean/Front4bAM2A4B.lean",
+      "sha256": "7ceb6baaca700da032cfe690cbda8bc7b0a4716c4ce519d8e40513acdd94c339"
+    },
+    {
+      "imports": [
+        "Front4bAM2A4B",
+        "A2SecondSwitchExit"
+      ],
+      "module": "Front4bAM2A4BAOne",
+      "path": "lean/Front4bAM2A4BAOne.lean",
+      "sha256": "3f3d79081cd6df1c8d21c7c36c4deac8654272e5bc7db4bfca210bb42b9495c9"
+    },
+    {
+      "imports": [
+        "Front4bAM2A4BAOne",
+        "A2H18Q4841883Residuals",
+        "A2FiveTwoBridge"
+      ],
+      "module": "Front4bAM2A4BAOneCapture",
+      "path": "lean/Front4bAM2A4BAOneCapture.lean",
+      "sha256": "f200128f577e71e1d72619db38573976dcba293b3c8dded90945644493fae576"
+    },
+    {
+      "imports": [
+        "A2PairFiveHigh",
+        "Front4bAM2RowZero"
+      ],
+      "module": "Front4bAM2ARun",
+      "path": "lean/Front4bAM2ARun.lean",
+      "sha256": "e7950c05fa6c83147d28c122cff94b432a90a7173084e3cb4fabda3cd962c9b2"
+    },
+    {
+      "imports": [
+        "Front4bMarkedShadow",
+        "A2SecondOne",
+        "A2CertifiedLanding"
+      ],
+      "module": "Front4bAM2RowZero",
+      "path": "lean/Front4bAM2RowZero.lean",
+      "sha256": "96fbe72423bea5439d656c5df1590acb7f3ccc33adfe0806d3593c272518a368"
+    },
+    {
+      "imports": [
+        "Front4bB8B112Reentry",
+        "Front4bB112Twos"
+      ],
+      "module": "Front4bB112Overflow",
+      "path": "lean/Front4bB112Overflow.lean",
+      "sha256": "8f510273b8ea2d557cc0857cacaf6eeba443d4f8b49352d407c0e8901c7770a0"
+    },
+    {
+      "imports": [
+        "Front4bB8Integration"
+      ],
+      "module": "Front4bB112Twos",
+      "path": "lean/Front4bB112Twos.lean",
+      "sha256": "2c064d745e6bee98d290e76d3c54ee83a8d39b9413304c89c9daa643f9f23e5d"
+    },
+    {
+      "imports": [
+        "Front4bB8B112Three"
+      ],
+      "module": "Front4bB8B112Reentry",
+      "path": "lean/Front4bB8B112Reentry.lean",
+      "sha256": "6d1bed3b888e10ea183ab84ff85494d0cc7ae7988321089f4cecda3599b21130"
+    },
+    {
+      "imports": [
+        "Front4bB8Integration"
+      ],
+      "module": "Front4bB8B112Three",
+      "path": "lean/Front4bB8B112Three.lean",
+      "sha256": "01743d8035a832f834669828cd7a1ef9f4d57704dda69517a4283785d0af9c48"
+    },
+    {
+      "imports": [
+        "Front4bAM2A4BAOneCapture",
+        "A2LongDosePhysicalWordBridge"
+      ],
+      "module": "Front4bB8Debt",
+      "path": "lean/Front4bB8Debt.lean",
+      "sha256": "2e73b3aba7cb9428df971d3fc72088c76c115f2187baa5debfa4e33bbd349e6d"
+    },
+    {
+      "imports": [
+        "Front4bB8Weak",
+        "Front4bB8Debt"
+      ],
+      "module": "Front4bB8Integration",
+      "path": "lean/Front4bB8Integration.lean",
+      "sha256": "70fbe710ecd4f3f86fb2dcfa74be0fe1fe4cc37de2ffd503f5479ca740c0cc67"
+    },
+    {
+      "imports": [
+        "Front4bAM2A4BAOneCapture",
+        "Front4bOneTwoRenewal"
+      ],
+      "module": "Front4bB8Weak",
+      "path": "lean/Front4bB8Weak.lean",
+      "sha256": "ffc3063fbba16982ac324024c6b4f4a3ec4ebfc8e1e956cd3a5d7001a0eea334"
+    },
+    {
+      "imports": [
+        "Front4bBReentry"
+      ],
+      "module": "Front4bBClosure",
+      "path": "lean/Front4bBClosure.lean",
+      "sha256": "f45d63b1f245fa48f1bda537927790b25151be57154e3be1f2aacbde90d196a9"
+    },
+    {
+      "imports": [
+        "Front4bB8Weak",
+        "Front4bNR65Transfer",
+        "Front4bQ81",
+        "A2SecondSwitchWordCompiler"
+      ],
+      "module": "Front4bBReentry",
+      "path": "lean/Front4bBReentry.lean",
+      "sha256": "ec4afdb2d2c7fb97af11287faed5d8438355eeccd65ffb3e9a15db6d00d4c056"
+    },
+    {
+      "imports": [
+        "Front4bBClosure"
+      ],
+      "module": "Front4bBreakTwo",
+      "path": "lean/Front4bBreakTwo.lean",
+      "sha256": "64abf7df60eb58a516dfc6cb5937bc39e2c7e549085c90168b0c0209710582c9"
+    },
+    {
+      "imports": [
+        "Front4bBreakTwo",
+        "A2WeakEight"
+      ],
+      "module": "Front4bBreakTwoRoutes",
+      "path": "lean/Front4bBreakTwoRoutes.lean",
+      "sha256": "8a4efb7964a41673fb41f892c2204d014b6f56f27534efe6144997e8ca131ab5"
+    },
+    {
+      "imports": [
+        "Front4bRowEven",
+        "A2HalfAdaptive",
+        "A2SecondSwitchWordCompiler"
+      ],
+      "module": "Front4bE1",
+      "path": "lean/Front4bE1.lean",
+      "sha256": "b725c10e1793ae760295364501639039fa407678903c6e0a9bd26c424210bb39"
+    },
+    {
+      "imports": [
+        "Front4bGuardRun",
+        "Front4bE1",
+        "A2FirstCrossingFusion",
+        "A2SecondOne"
+      ],
+      "module": "Front4bExitFour",
+      "path": "lean/Front4bExitFour.lean",
+      "sha256": "d51c82559e2a85f2c5ae3843f88f476df4d7108ffde2c3d2f195a5829e544f92"
+    },
+    {
+      "imports": [
+        "Front4bWeakReentry"
+      ],
+      "module": "Front4bFixedWeakRepeat",
+      "path": "lean/Front4bFixedWeakRepeat.lean",
+      "sha256": "4de125057b60efa662a73c05d44346eb7450c273da6b21ff31302f355663cd2d"
+    },
+    {
+      "imports": [
+        "Front4bQuarterTail",
+        "Front4bE1"
+      ],
+      "module": "Front4bGuardRun",
+      "path": "lean/Front4bGuardRun.lean",
+      "sha256": "34ea4c06db96c38f88e87ef5e286ccaccca6b666a4aba1ef033302c262ba99b7"
+    },
+    {
+      "imports": [
+        "Front4bRechargeReturn"
+      ],
+      "module": "Front4bMarkedInverse",
+      "path": "lean/Front4bMarkedInverse.lean",
+      "sha256": "8502917df2f8d21f48d5d9be53b4c3da996229649550fd66f22bdf47bf3fd8ef"
+    },
+    {
+      "imports": [
+        "Front4bMarkedInverse",
+        "A2SecondSwitchWordCompiler"
+      ],
+      "module": "Front4bMarkedShadow",
+      "path": "lean/Front4bMarkedShadow.lean",
+      "sha256": "c88165e434d17c09bcda0064224c5ef086becfd446126f87b92ac5aa1205274e"
+    },
+    {
+      "imports": [
+        "Front4bAM2ARun"
+      ],
+      "module": "Front4bNR65Calendar",
+      "path": "lean/Front4bNR65Calendar.lean",
+      "sha256": "137eded85c08c6e746ba08ddd5d60fdc26e0bf20c2a6fc9567ea1a7be66ee9a9"
+    },
+    {
+      "imports": [
+        "Front4bVariable131",
+        "A2CertifiedLanding",
+        "A2SecondSwitchWordCompiler"
+      ],
+      "module": "Front4bNR65ExitWords",
+      "path": "lean/Front4bNR65ExitWords.lean",
+      "sha256": "29fe18a723638cb156d6cfd355563eb41df2a5463648a350eee3f03fd04069b3"
+    },
+    {
+      "imports": [
+        "Std"
+      ],
+      "module": "Front4bNR65R1Entry",
+      "path": "lean/Front4bNR65R1Entry.lean",
+      "sha256": "ae572a489b02d4964a250cb7c88156d9b022dd89e0e179b0c75d00f88bf518cd"
+    },
+    {
+      "imports": [
+        "A2CertifiedLanding",
+        "A2SecondSwitchWordCompiler"
+      ],
+      "module": "Front4bNR65Terminal",
+      "path": "lean/Front4bNR65Terminal.lean",
+      "sha256": "14b7313f0e1f02a0d8ae7269dee0f158273f175a14f277ac8ca80ac53c256463"
+    },
+    {
+      "imports": [
+        "Front4bNR65Calendar",
+        "Front4bNR65Terminal",
+        "Front4bNR65R1Entry"
+      ],
+      "module": "Front4bNR65Transfer",
+      "path": "lean/Front4bNR65Transfer.lean",
+      "sha256": "5da00b8e1effad0df367a12dc35408d6720b9b39b3af02f4d4c52ee7768c3c0b"
+    },
+    {
+      "imports": [
+        "Front4bExitFour"
+      ],
+      "module": "Front4bOneTwoRenewal",
+      "path": "lean/Front4bOneTwoRenewal.lean",
+      "sha256": "82f950ae864d3197902b95e5dcbbbcb541765e5dd6ce38fa719e5743daeb540a"
+    },
+    {
+      "imports": [
+        "Front4bB8B112Reentry"
+      ],
+      "module": "Front4bOverflowBudget",
+      "path": "lean/Front4bOverflowBudget.lean",
+      "sha256": "4dfbb4b70cdca288b424b3231a3fe9174d1ce81f9c9c3c8ca8b9440cdc42e5f4"
+    },
+    {
+      "imports": [
+        "A2WeakBreakReserve",
+        "A2CertifiedLanding"
+      ],
+      "module": "Front4bPairExit",
+      "path": "lean/Front4bPairExit.lean",
+      "sha256": "0789f611b89526a6bcc9e4b0c3ab328c942dbac5631f6c1c2778acd85b8dd51b"
+    },
+    {
+      "imports": [
+        "Front4bFixedWeakRepeat"
+      ],
+      "module": "Front4bPeriodicWeakRepeat",
+      "path": "lean/Front4bPeriodicWeakRepeat.lean",
+      "sha256": "6b8f6a7dc7b4617cfa8ae913d2d9f0b4ff3a6106cff902dca3664b94c6d10c7d"
+    },
+    {
+      "imports": [
+        "Q81High"
+      ],
+      "module": "Front4bQ81",
+      "path": "lean/Front4bQ81.lean",
+      "sha256": "fd91c3761a62156c17918dcdfffb5cf8c461edf9405001996925f92b32dbc14f"
+    },
+    {
+      "imports": [
+        "QuarterTwoSix",
+        "P5CompensationMeetings",
+        "A2CertifiedLanding"
+      ],
+      "module": "Front4bQuarterTail",
+      "path": "lean/Front4bQuarterTail.lean",
+      "sha256": "09a1b66c7fa79d769d9c7f5a98f0eb94fb0ecb223098d423115e9a1aa2ca9230"
+    },
+    {
+      "imports": [
+        "Front4bRuptureThree"
+      ],
+      "module": "Front4bR78",
+      "path": "lean/Front4bR78.lean",
+      "sha256": "bf9bf4b689d535dc4104b303dae300c18745405b0c43b8da94308bc1c818b079"
+    },
+    {
+      "imports": [
+        "Front4bPeriodicWeakRepeat"
+      ],
+      "module": "Front4bRechargeReturn",
+      "path": "lean/Front4bRechargeReturn.lean",
+      "sha256": "b6b4eb521dd4b39da2f04c18f4e003c1f803ca67f7f2429b1da3dee9f22ffb4d"
+    },
+    {
+      "imports": [
+        "Front4bS29Landing"
+      ],
+      "module": "Front4bRowEven",
+      "path": "lean/Front4bRowEven.lean",
+      "sha256": "28bb44cab396ade00a1edba72d039e382ce74b1b9434928c4afa329ac49f78f1"
+    },
+    {
+      "imports": [
+        "Front4bU3Switch"
+      ],
+      "module": "Front4bRuptureThree",
+      "path": "lean/Front4bRuptureThree.lean",
+      "sha256": "f87cd280b91c04f3cb405cc91a4c3b139b6b92dd619dfedb06c55dd07fcff5fd"
+    },
+    {
+      "imports": [
+        "Front4bT61S3",
+        "A2FirstCrossingFusion"
+      ],
+      "module": "Front4bS29Landing",
+      "path": "lean/Front4bS29Landing.lean",
+      "sha256": "22ac3911f7cb3b0c7bace23949bfc8277823e2882873d4a4ba6933c27ce3d62c"
+    },
+    {
+      "imports": [
+        "Front4bBreakTwoRoutes"
+      ],
+      "module": "Front4bShortBank",
+      "path": "lean/Front4bShortBank.lean",
+      "sha256": "6ea152b4b2f7af839fff96aa77f7aaa77d06221bf9d41aace22c0518a9f4e3c3"
+    },
+    {
+      "imports": [
+        "Front4bShortExit",
+        "Front4bNR65ExitWords"
+      ],
+      "module": "Front4bShortBankU3",
+      "path": "lean/Front4bShortBankU3.lean",
+      "sha256": "dfad793dca119f228962197acc3b910f4b70ef20ccfa1d6d24244383aab9b5a6"
+    },
+    {
+      "imports": [
+        "Front4bShortBank",
+        "Front4bB8Debt"
+      ],
+      "module": "Front4bShortExit",
+      "path": "lean/Front4bShortExit.lean",
+      "sha256": "052f38140a009551644ca4595a30841786a825571790b4b36aebce43196cf06a"
+    },
+    {
+      "imports": [
+        "A2U392",
+        "Front4bPairExit"
+      ],
+      "module": "Front4bT61S3",
+      "path": "lean/Front4bT61S3.lean",
+      "sha256": "4bf66e4ec7bc36a36222a6fb75c0228f0a225a329232103d771c8d7ba1529671"
+    },
+    {
+      "imports": [
+        "Front4bShortBankU3"
+      ],
+      "module": "Front4bU3Switch",
+      "path": "lean/Front4bU3Switch.lean",
+      "sha256": "5d17a3d6df4a9dd987e6f83627438e969a9efbc7bf3931d33ba9b4ac449291e3"
+    },
+    {
+      "imports": [
+        "Front4bW46W3TailOnes",
+        "Front4bRechargeReturn"
+      ],
+      "module": "Front4bVariable131",
+      "path": "lean/Front4bVariable131.lean",
+      "sha256": "3f69a5e197b19a9605d85e6febbb1db5a41523a018d07ee8deae29ae23a38293"
+    },
+    {
+      "imports": [
+        "Front4bB112Overflow",
+        "Front4bOverflowBudget"
+      ],
+      "module": "Front4bW46W3",
+      "path": "lean/Front4bW46W3.lean",
+      "sha256": "195eb1d82127d8d107be6187c493ae48194f8852c5ae7b75c6509c614b48e18f"
+    },
+    {
+      "imports": [
+        "Front4bW46W3"
+      ],
+      "module": "Front4bW46W3TailHigh",
+      "path": "lean/Front4bW46W3TailHigh.lean",
+      "sha256": "61c068961a5f16248806a06da106187992d50fbdea1ee922e0e15757f3263ad8"
+    },
+    {
+      "imports": [
+        "Front4bW46W3TailHigh"
+      ],
+      "module": "Front4bW46W3TailOnes",
+      "path": "lean/Front4bW46W3TailOnes.lean",
+      "sha256": "470f0e70e6f263e02486c5073b9845266239dc6aa94a3989d952b9165f944f13"
+    },
+    {
+      "imports": [
+        "Front4bGuardRun",
+        "A2LongDosePhysicalWordBridge"
+      ],
+      "module": "Front4bWeakBudget",
+      "path": "lean/Front4bWeakBudget.lean",
+      "sha256": "0cad967199fddb7f685cc1f3b9fd91bcc7cdc59cf77bc0e7a36cd27854cc7b1b"
+    },
+    {
+      "imports": [
+        "Front4bWeakBudget"
+      ],
+      "module": "Front4bWeakCofactor",
+      "path": "lean/Front4bWeakCofactor.lean",
+      "sha256": "b4ad637841abb3046a87065110fc059fc28ffb54b5437fe6f38ccbf9380f709c"
+    },
+    {
+      "imports": [
+        "A2ShortcutClock"
+      ],
+      "module": "Front4bWeakRank",
+      "path": "lean/Front4bWeakRank.lean",
+      "sha256": "85f8b4d27703dfc80230d5442685e92b2864d027df523ca80883fbfb6f8240af"
+    },
+    {
+      "imports": [
+        "Front4bWeakCofactor",
+        "Front4bWeakRank"
+      ],
+      "module": "Front4bWeakReentry",
+      "path": "lean/Front4bWeakReentry.lean",
+      "sha256": "468dca9c37cfb541ecbe39789a2368429bed119c1dac6c542e99f16153fef986"
+    },
+    {
+      "imports": [
+        "Std"
+      ],
+      "module": "OddMap",
+      "path": "lean/OddMap.lean",
+      "sha256": "496c3c168e65f4fd73ca8300406bf4be80ad75dfeb47a8ef4ea8f4c7eecc69e5"
+    },
+    {
+      "imports": [
+        "P5R3S5"
+      ],
+      "module": "P5CompensationMeetings",
+      "path": "lean/P5CompensationMeetings.lean",
+      "sha256": "a72129d9b123e79744d653b0505d3dced9672f95d6be61abf7834af7ac80287e"
+    },
+    {
+      "imports": [
+        "P5R3S5"
+      ],
+      "module": "P5D1Structure",
+      "path": "lean/P5D1Structure.lean",
+      "sha256": "47464fd96680f49c85fffd921f6854902642266cc1b558f4210652bf5adf56bc"
+    },
+    {
+      "imports": [
+        "P5RZeroA2",
+        "CRTWordSegment",
+        "A2FirstCrossingChronology"
+      ],
+      "module": "P5J131Chronology",
+      "path": "lean/P5J131Chronology.lean",
+      "sha256": "91d7a527ee112431ce65f39aeecbd7703f0724f9ce72143ac8b324de7301f735"
+    },
+    {
+      "imports": [
+        "P5J131Chronology",
+        "P5RZeroJ131"
+      ],
+      "module": "P5J131EarlyCapture",
+      "path": "lean/P5J131EarlyCapture.lean",
+      "sha256": "7591945571c9ff16ee0ac439b40af1dec5bfb1bb10bf0e7de0be00147992aeca"
+    },
+    {
+      "imports": [
+        "P5J131EarlyCapture"
+      ],
+      "module": "P5J131Residual",
+      "path": "lean/P5J131Residual.lean",
+      "sha256": "7c2db7f66bac9edd01ef1f2d3ff2854aec553c238be1d26accf4491a0769b8fd"
+    },
+    {
+      "imports": [
+        "P5R3S5"
+      ],
+      "module": "P5OddExit",
+      "path": "lean/P5OddExit.lean",
+      "sha256": "2f4d05a70fc840eca14f2207eacef1791ed88c451171461b22f6762a943f78ab"
+    },
+    {
+      "imports": [
+        "StagedCylinder",
+        "Arrival"
+      ],
+      "module": "P5R3S5",
+      "path": "lean/P5R3S5.lean",
+      "sha256": "555fe38400f1585fe38e4394474ca9c5dea5b8f91bcb54b587f096f2638b3756"
+    },
+    {
+      "imports": [
+        "A2CertifiedLandingTrace"
+      ],
+      "module": "P5ROddThreeReadmission",
+      "path": "lean/P5ROddThreeReadmission.lean",
+      "sha256": "de211f3c1e2e00e74abd3991e765af525e0cc770c553d299542dc8a1dbe1c514"
+    },
+    {
+      "imports": [
+        "P5ROddThreeReadmission",
+        "P5RenewalRun"
+      ],
+      "module": "P5RZeroA2",
+      "path": "lean/P5RZeroA2.lean",
+      "sha256": "6d6d6198077ef51a8c574f9d0f0d66c66d97b44ca565a98c22ef37b0394ec9da"
+    },
+    {
+      "imports": [
+        "P5RZeroA2"
+      ],
+      "module": "P5RZeroJ131",
+      "path": "lean/P5RZeroJ131.lean",
+      "sha256": "d25b2ee13e6fb5c1cb4267772a1afd6e6b8517d4050909c6128b394e78b8b84a"
+    },
+    {
+      "imports": [
+        "P5OddExit"
+      ],
+      "module": "P5RenewalRun",
+      "path": "lean/P5RenewalRun.lean",
+      "sha256": "08c0bf251f60155f3b56d87309da319d5f73df614c73566ac42d6a171fd97bd8"
+    },
+    {
+      "imports": [
+        "OddMap"
+      ],
+      "module": "ParametricCapture",
+      "path": "lean/ParametricCapture.lean",
+      "sha256": "2ede4b2b0c83abc0a2b4bcd6291ee1ffef3f8b05ef601c34bafd17795580baff"
+    },
+    {
+      "imports": [
+        "A2SecondOne",
+        "A2SecondSwitchWordCompiler"
+      ],
+      "module": "Q67T55Capture",
+      "path": "lean/Q67T55Capture.lean",
+      "sha256": "a32d67e2501c8445ff7a2bb369283332ef6a77007204bf01bdc1d9271a090f84"
+    },
+    {
+      "imports": [
+        "A2SecondSwitchWordCompiler"
+      ],
+      "module": "Q81High",
+      "path": "lean/Q81High.lean",
+      "sha256": "8eeaaccacccff5ffd6747b8008c7f33b67ab23773b1a9a3daaa3498338ea9c88"
+    },
+    {
+      "imports": [
+        "P5R3S5"
+      ],
+      "module": "QuarterTwoSix",
+      "path": "lean/QuarterTwoSix.lean",
+      "sha256": "f61d99706ece463eda64a5251588bdbc41b93db56e69827b97f3edc4e1d71297"
+    },
+    {
+      "imports": [
+        "DyadicCylinder",
+        "CRTPhysicalBridge"
+      ],
+      "module": "StagedCylinder",
+      "path": "lean/StagedCylinder.lean",
+      "sha256": "0598def27fb85ecb506105f16700e4567eb4123707ee8c5fbafce187cf3f7126"
+    },
+    {
+      "imports": [
+        "Std"
+      ],
+      "module": "TerrasClock",
+      "path": "lean/TerrasClock.lean",
+      "sha256": "ca487074c1ca709164295907d7a8bd110283a47014a67f8c351f2b42de6690d2"
+    },
+    {
+      "imports": [
+        "FixedSourceRun",
+        "Arrival"
+      ],
+      "module": "TwosCompression",
+      "path": "lean/TwosCompression.lean",
+      "sha256": "d713b629b11b099c942efbed9336a4d4ec460e108845ed962131ef3414279a82"
+    }
+  ],
+  "roots": [
+    "Q67T55Capture",
+    "Front4bR78",
+    "BSecondTwoCapture",
+    "CogenticTruncation"
+  ]
+}
