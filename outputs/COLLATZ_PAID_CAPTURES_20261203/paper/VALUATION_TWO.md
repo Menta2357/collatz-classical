@@ -27,3 +27,7 @@ There is also a two-return source at $T$ in a different valuation class. Let $Q$
 $$9\mid T+1\quad\Longleftrightarrow\quad 2^e\equiv5\bmod9
 \quad\Longleftrightarrow\quad e\equiv5\bmod6.$$
 In that case the Lean Cogentic consumer applies to the actual suffix and gives $w=\lfloor Q/2^e\rfloor$ with two valuation-one returns to $T$. The exact price is $Q<2^eN$. The new phase test and the price are conditional on the real continuation and do not close this branch by themselves.
+
+## The remaining low exits
+
+At the high cut $R\ge2N+1$, the next valuation $e=1$ gives $T_e\equiv2\bmod9$ and exact ternary reserve $\nu_3(T_e+1)=1$. For $e=2$, $T_e\equiv1\bmod9$ and the reserve is zero. In either case the minimal one-return source is the already visited $R$, above $N$. When $e=2$, the new state is below $R$ and enters the A2 window precisely when $3R<8N+3$. This window does not follow from the high-cut hypothesis. These computations locate the low exits that still need a later capture or an admissible decreasing rank.

@@ -12,68 +12,70 @@ Built CRTPhysicalBridge
 Built StagedCylinder
 Built A2PhysicalPrefix
 Built P5R3S5
-Built A2SecondSwitchWordCompiler
 Built A2SecondOne
+Built A2SecondSwitchWordCompiler
 Built A2MixedPairRecharge
-Built CRTWordSegment
-Built CogenticTruncation
 Built P5CompensationMeetings
+Built CRTWordSegment
 Built A2NormalizedPair
 Built A2HalfAdaptive
+Built CogenticTruncation
 Built A2MixedWordSeparation
-Built A2PairFiveHigh
 Built A2FiveTwo
+Built A2PairFiveHigh
 Built A2FiveTwoBridge
-Built A2WeakBreakReserve
 Built A2WeakEntry
+Built A2WeakBreakReserve
 Built A2BoundedReducer
-Built A2CertifiedLanding
-Built A2CertifiedLandingTrace
+Built P5OddExit
 Built A2SecondSwitchExit
+Built A2CertifiedLanding
 Built A2LongDoseStrictReentry
+Built A2CertifiedLandingTrace
+Built BSecondTwoCapture
 Built A2LongDosePhysicalWordBridge
 Built A2TwentySevenTerminal
+Built CogenticDoubleReserve
 Built A2ThreeWeakCommonLongRate
-Built BSecondTwoCapture
-Built Front4bNR65Terminal
 Built Front4bPairExit
-Built P5OddExit
+Built Front4bNR65Terminal
+Built Front4bValuationTwo
 Built P5ROddThreeReadmission
-Built A2C2Continuation
-Built A2MixedProgressCut
-Built A2FirstCrossingFusion
+Built Q67T55Capture
 Built P5RenewalRun
+Built A2C2Continuation
+Built P5RZeroA2
+Built A2MixedProgressCut
+Built P5RZeroJ131
+Built Q81High
+Built A2FirstCrossingFusion
 Built A2FirstCrossingChronology
-Built A2ShortcutClock
+Built Front4bQ81
 Built A2MixedResidualExit
+Built A2ShortcutClock
 Built A2MixedExitHeight
+Built QuarterTwoSix
 Built Front4bWeakRank
 Built A2H18T93Fusion
 Built A2H18WeakT94
 Built A2H18Q411T96
-Built P5RZeroA2
-Built P5J131Chronology
-Built P5RZeroJ131
-Built P5J131EarlyCapture
 Built A2Q411F1Adaptive
-Built P5J131Residual
-Built P5D1Structure
-Built A2U392
-Built A2H18Q8603
-Built Front4bT61S3
-Built Q67T55Capture
-Built A2H18Q123291Readmission
-Built Front4bS29Landing
-Built A2H18Q4841883
-Built Q81High
-Built Front4bRowEven
-Built Front4bQ81
-Built A2H18Q4841883Residuals
-Built QuarterTwoSix
-Built Front4bE1
 Built Front4bQuarterTail
-Built Front4bGuardRun
+Built P5J131Chronology
+Built P5D1Structure
+Built P5J131EarlyCapture
 Built A2WeakEight
+Built P5J131Residual
+Built A2H18Q8603
+Built A2U392
+Built A2H18Q123291Readmission
+Built Front4bT61S3
+Built Front4bS29Landing
+Built Front4bRowEven
+Built A2H18Q4841883
+Built A2H18Q4841883Residuals
+Built Front4bE1
+Built Front4bGuardRun
 Built Front4bWeakBudget
 Built Front4bWeakCofactor
 Built Front4bWeakReentry
@@ -85,9 +87,9 @@ Built Front4bExitFour
 Built Front4bMarkedShadow
 Built Front4bAM2RowZero
 Built Front4bAM2ARun
-Built Front4bOneTwoRenewal
 Built Front4bAM2A4B
 Built Front4bNR65Calendar
+Built Front4bOneTwoRenewal
 Built Front4bNR65Transfer
 Built Front4bAM2A4BAOne
 Built Front4bAM2A4BAOneCapture
@@ -95,8 +97,8 @@ Built Front4bB8Weak
 Built Front4bB8Debt
 Built Front4bB8Integration
 Built Front4bB8B112Three
-Built Front4bB8B112Reentry
 Built Front4bBReentry
+Built Front4bB8B112Reentry
 Built Front4bBClosure
 Built Front4bB112Twos
 Built Front4bOverflowBudget
@@ -107,18 +109,26 @@ Built Front4bW46W3
 Built Front4bW46W3TailHigh
 Built Front4bW46W3TailOnes
 Built Front4bVariable131
-Built Front4bNR65ExitWords
 Built Front4bShortBank
+Built Front4bNR65ExitWords
 Built Front4bShortExit
 Built Front4bShortBankU3
 Built Front4bU3Switch
 Built Front4bRuptureThree
 Built Front4bR78
+Built Front4bValuationTwoWitness
 'CollatzCharacterBridge.BSecondTwoCapture.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.BSecondTwoCapture.paidMeeting' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.BSecondTwoCapture.seed' does not depend on any axioms
 'CollatzCharacterBridge.BSecondTwoCapture.source' does not depend on any axioms
 'CollatzCharacterBridge.BSecondTwoCapture.terminal' does not depend on any axioms
+'CollatzCharacterBridge.CogenticDoubleReserve.paid_after_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticDoubleReserve.paid_capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticDoubleReserve.phase_high' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.CogenticDoubleReserve.price_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticDoubleReserve.primary_reserve' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.CogenticDoubleReserve.source' does not depend on any axioms
+'CollatzCharacterBridge.CogenticDoubleReserve.source_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.CogenticTruncation.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.CogenticTruncation.paid_with_history' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.CogenticTruncation.physical_bound' depends on axioms: [propext, Quot.sound]
@@ -127,9 +137,14 @@ Built Front4bR78
 'CollatzCharacterBridge.Front4bR78.captureAtFive' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.Front4bR78.exitFiveSource' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.Front4bR78.realizedProgression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bValuationTwo.captureOneOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bValuationTwo.captureTwoOnes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bValuationTwo.valuationTwoHistory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bValuationTwo.valuationTwoLanding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bValuationTwoWitness.discriminatingWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.Q67T55Capture.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.Q67T55Capture.converges_under_IH' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.Q67T55Capture.seed' does not depend on any axioms
 'CollatzCharacterBridge.Q67T55Capture.source' does not depend on any axioms
 'CollatzCharacterBridge.Q67T55Capture.terminal' does not depend on any axioms
-PASS: 115 project modules, 18 audited declarations.
+PASS: 118 project modules, 30 audited declarations.

@@ -28,6 +28,15 @@ The adjacent continuation \((1,1,2,2)\) has \(R\equiv10\bmod81\), which closes t
 
 The secondary Cogentic construction yields a distinct mixed source for the high-valuation family under a double ternary reserve. Its exact price and physical book are verified on paper. [Double reserve calculation](paper/DOUBLE_RESERVE.md)
 
+## Continuation certificates
+
+- Front4b after the second 2. At the real next valuation e congruent to 5 modulo 6, the Cogentic source pays exactly under the stated price condition. This unit also gives the one-return source on odd e and the conditional A2 landing. [Lean](lean/Front4bValuationTwo.lean)
+- Front4b witness. One physical seed reaches the shared state at return 80. The secondary source takes two returns, and Lean proves that every physical one-return source is above the same initial seed. [Lean](lean/Front4bValuationTwoWitness.lean)
+- General double reserve. The secondary source follows a run of ones and then (2,1,2). The certificate supplies the exact auxiliary book, price, and a physical adapter for the high-valuation family. [Lean](lean/CogenticDoubleReserve.lean)
+- B, finite prime support. Paper obstruction to an infinite sequence of distinct cuts with bounded macro lengths and a fixed finite set of cofactor primes. [Calculation](paper/B_PRIME_SUPPORT.md)
+- Moderate recarga. The physical valuations 5 and 7 after a run of ones give the secondary source under an explicit price. [Paper](paper/MODERATE_57.md)
+- Adaptive coverage exclusion. An independent proof exhausts the 16 pairs below the four cutoffs under the budget of at most J+3 odd source returns. It classifies all 37 retained shadow states using exact integer arithmetic. [Proof and verifier](paper/COVERAGE_NEGATIVE/RESULTADO.md)
+
 ## Reproduction and scope
 
 With Python 3 and the Lean 4.21.0 toolchain installed through elan, run `python3 -B scripts/verify.py`. [Clean rebuild log](provenance/clean_rebuild.log) The verifier checks the source hashes, rebuilds the exact import closure with one thread in a clean temporary directory, and imports the rebuilt modules to audit the declared axiom sets. [Source manifest](provenance/manifest.json) · [Local certificate fingerprints](provenance/source_receipts.json) · [Expected axiom sets](provenance/axioms_expected.json)

@@ -12,6 +12,35 @@
   "CollatzCharacterBridge.BSecondTwoCapture.seed": [],
   "CollatzCharacterBridge.BSecondTwoCapture.source": [],
   "CollatzCharacterBridge.BSecondTwoCapture.terminal": [],
+  "CollatzCharacterBridge.CogenticDoubleReserve.paid_after_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticDoubleReserve.paid_capture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticDoubleReserve.phase_high": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticDoubleReserve.price_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticDoubleReserve.primary_reserve": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticDoubleReserve.source": [],
+  "CollatzCharacterBridge.CogenticDoubleReserve.source_physical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
   "CollatzCharacterBridge.CogenticTruncation.paid": [
     "Classical.choice",
     "Quot.sound",
@@ -45,6 +74,31 @@
     "propext"
   ],
   "CollatzCharacterBridge.Front4bR78.realizedProgression": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bValuationTwo.captureOneOdd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bValuationTwo.captureTwoOnes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bValuationTwo.valuationTwoHistory": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bValuationTwo.valuationTwoLanding": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bValuationTwoWitness.discriminatingWitness": [
     "Classical.choice",
     "Quot.sound",
     "propext"

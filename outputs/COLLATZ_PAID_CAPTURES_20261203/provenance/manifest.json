@@ -358,6 +358,15 @@
     },
     {
       "imports": [
+        "A2CertifiedLanding",
+        "A2SecondSwitchWordCompiler"
+      ],
+      "module": "CogenticDoubleReserve",
+      "path": "lean/CogenticDoubleReserve.lean",
+      "sha256": "4d565b4d172791a5b79e1260a2ac93dabeff892ae0fcd472ce0d565d4d9c1b50"
+    },
+    {
+      "imports": [
         "A2SecondSwitchWordCompiler"
       ],
       "module": "CogenticTruncation",
@@ -760,6 +769,24 @@
     },
     {
       "imports": [
+        "CogenticTruncation",
+        "A2CertifiedLanding"
+      ],
+      "module": "Front4bValuationTwo",
+      "path": "lean/Front4bValuationTwo.lean",
+      "sha256": "50c6b36729c726ab0a77f71e416c9053c7c995cff3336654e5fa161923df3ad7"
+    },
+    {
+      "imports": [
+        "Front4bValuationTwo",
+        "Front4bRuptureThree"
+      ],
+      "module": "Front4bValuationTwoWitness",
+      "path": "lean/Front4bValuationTwoWitness.lean",
+      "sha256": "8d993943b52f6b32ef763e90dfcc5e7ada08e93734bcac344c115a8b724991e8"
+    },
+    {
+      "imports": [
         "Front4bW46W3TailOnes",
         "Front4bRechargeReturn"
       ],
@@ -991,6 +1018,9 @@
     "Q67T55Capture",
     "Front4bR78",
     "BSecondTwoCapture",
-    "CogenticTruncation"
+    "CogenticTruncation",
+    "Front4bValuationTwo",
+    "CogenticDoubleReserve",
+    "Front4bValuationTwoWitness"
   ]
 }

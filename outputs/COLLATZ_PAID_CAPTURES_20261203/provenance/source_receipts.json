@@ -26,5 +26,26 @@
     "local_source_sha256": "61bad0099433b322942931bf6c9e97e64e01614aeff674d68042a96845d5fdb9",
     "logical_module": "CogenticTruncation",
     "status": "PASS_LEAN_MAIN_AND_SEPARATE_IMPORT"
+  },
+  {
+    "local_object_sha256": "2212b155d3d3f1cae1a65546ef5369ffde60d161258fe1b76deec203a8ecaed7",
+    "local_receipt_sha256": "02cb84068632213eee589f42f28224c37dc6fd111ce36e6f804dcb296aa2a9e9",
+    "local_source_sha256": "50c6b36729c726ab0a77f71e416c9053c7c995cff3336654e5fa161923df3ad7",
+    "logical_module": "Front4bValuationTwo",
+    "status": "PASS"
+  },
+  {
+    "local_object_sha256": "32f6fecf747828baa4cf8551dfda92256fe4b574f4e90dc4157fce1c255cd6f0",
+    "local_receipt_sha256": "8d21b6b6082b3d6d8b92533d40c1a512c85a4bb77dd1ede3ffc6de93766c248b",
+    "local_source_sha256": "4d565b4d172791a5b79e1260a2ac93dabeff892ae0fcd472ce0d565d4d9c1b50",
+    "logical_module": "CogenticDoubleReserve",
+    "status": "PASS_LEAN_MAIN_AND_SEPARATE_IMPORT"
+  },
+  {
+    "local_object_sha256": "445666f0d53cf3e749fbe8b2fdfb420583a095fecadcd3db7a975de3a1fbae24",
+    "local_receipt_sha256": "448e47f508b4055e204d2b0472e76b84e011c965f58d1135e46bbc51f093df55",
+    "local_source_sha256": "8d993943b52f6b32ef763e90dfcc5e7ada08e93734bcac344c115a8b724991e8",
+    "logical_module": "Front4bValuationTwoWitness",
+    "status": "PASS"
   }
 ]
