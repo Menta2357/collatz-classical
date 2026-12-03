@@ -1,0 +1,321 @@
+{
+  "CollatzCharacterBridge.BFirstNewPrime.cofactorRenewal": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.BFirstNewPrime.covered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.BFirstNewPrime.descentEven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.BFirstNewPrime.descentThree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.BFirstNewPrime.firstPair": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.BSecondTwoCapture.capture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.BSecondTwoCapture.paidMeeting": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.BSecondTwoCapture.seed": [],
+  "CollatzCharacterBridge.BSecondTwoCapture.source": [],
+  "CollatzCharacterBridge.BSecondTwoCapture.terminal": [],
+  "CollatzCharacterBridge.CogenticDoubleReserve.paid_after_phase": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticDoubleReserve.paid_capture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticDoubleReserve.phase_high": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticDoubleReserve.price_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticDoubleReserve.primary_reserve": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticDoubleReserve.source": [],
+  "CollatzCharacterBridge.CogenticDoubleReserve.source_physical": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticModerate57.capture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticModerate57.interval_capture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticModerate57.reserve_after_ones": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticModerate57.sources": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticModerate57Family.bank": [],
+  "CollatzCharacterBridge.CogenticModerate57Family.capture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticModerate57Family.primary": [],
+  "CollatzCharacterBridge.CogenticModerate57Family.rupture": [],
+  "CollatzCharacterBridge.CogenticModerate57Family.seed": [],
+  "CollatzCharacterBridge.CogenticModerate57Family.source": [],
+  "CollatzCharacterBridge.CogenticModerate57Family.terminal": [],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.ExactReserve": [],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.FixedProfile": [],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.event_books": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.event_heights": [
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.events": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.exact_profile": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.first": [],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.no_strict_decrease": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.outside_predecessors": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.second": [],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.seed": [],
+  "CollatzCharacterBridge.CogenticTruncation.paid": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticTruncation.paid_with_history": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticTruncation.physical_bound": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticTruncation.price_iff": [
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticTruncation.truncate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterExpansiveThree.commonHistory": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterExpansiveThree.lowHistory": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterExpansiveThree.sixHistory": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoFive.bankEnd": [],
+  "CollatzCharacterBridge.Front4bAfterTwoFive.capture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoFive.landing": [],
+  "CollatzCharacterBridge.Front4bAfterTwoFive.seed": [],
+  "CollatzCharacterBridge.Front4bAfterTwoFive.terminal": [],
+  "CollatzCharacterBridge.Front4bAfterTwoFive.weakEnd": [],
+  "CollatzCharacterBridge.Front4bAfterTwoStrong.afterTwo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoStrong.four_afterTwo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoStrong.land_after_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoStrong.three_then_twoTwos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoTails.afterOne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoTails.afterThree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoTails.afterThreeTwo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoTails.afterTwo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bB8Reentry233.endpoint": [],
+  "CollatzCharacterBridge.Front4bB8Reentry233.physical_suffix": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bB8Reentry233.reentry_below_pivot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bB8Reentry233.reentry_or_descended": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bB8ThreeWindow.consume_after_233": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bB8ThreeWindow.consume_six_history": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bContractingBank.affine_bound": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bContractingBank.contracting_history": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bContractingBank.lands_when_banks_continue": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bContractingBank.strict_above": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bExpansiveExitSeven.capture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bR78.captureAtFive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bR78.exitFiveSource": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bR78.realizedProgression": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bValuationTwo.captureOneOdd": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bValuationTwo.captureTwoOnes": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bValuationTwo.valuationTwoHistory": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bValuationTwo.valuationTwoLanding": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bValuationTwoWitness.discriminatingWitness": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bWideETwo.history": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bWideETwo.residue512": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Q67T55Capture.capture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Q67T55Capture.converges_under_IH": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Q67T55Capture.seed": [],
+  "CollatzCharacterBridge.Q67T55Capture.source": [],
+  "CollatzCharacterBridge.Q67T55Capture.terminal": []
+}

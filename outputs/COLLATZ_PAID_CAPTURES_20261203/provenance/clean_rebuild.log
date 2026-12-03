@@ -1,0 +1,220 @@
+Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)
+Built Front4bNR65R1Entry
+Built TerrasClock
+Built OddMap
+Built Arrival
+Built ParametricCapture
+Built FixedSourceRun
+Built TwosCompression
+Built A2Header
+Built DyadicCylinder
+Built CRTPhysicalBridge
+Built StagedCylinder
+Built A2PhysicalPrefix
+Built P5R3S5
+Built A2SecondOne
+Built A2SecondSwitchWordCompiler
+Built A2MixedPairRecharge
+Built P5CompensationMeetings
+Built CRTWordSegment
+Built A2NormalizedPair
+Built A2HalfAdaptive
+Built CogenticTruncation
+Built A2MixedWordSeparation
+Built A2FiveTwo
+Built A2PairFiveHigh
+Built A2FiveTwoBridge
+Built A2WeakEntry
+Built A2WeakBreakReserve
+Built A2BoundedReducer
+Built P5OddExit
+Built A2SecondSwitchExit
+Built A2CertifiedLanding
+Built A2LongDoseStrictReentry
+Built A2CertifiedLandingTrace
+Built BSecondTwoCapture
+Built A2LongDosePhysicalWordBridge
+Built A2TwentySevenTerminal
+Built CogenticDoubleReserve
+Built A2ThreeWeakCommonLongRate
+Built Front4bPairExit
+Built Front4bNR65Terminal
+Built Front4bValuationTwo
+Built P5ROddThreeReadmission
+Built Q67T55Capture
+Built P5RenewalRun
+Built A2C2Continuation
+Built P5RZeroA2
+Built A2MixedProgressCut
+Built P5RZeroJ131
+Built Q81High
+Built A2FirstCrossingFusion
+Built A2FirstCrossingChronology
+Built Front4bQ81
+Built A2MixedResidualExit
+Built A2ShortcutClock
+Built A2MixedExitHeight
+Built QuarterTwoSix
+Built Front4bWeakRank
+Built A2H18T93Fusion
+Built A2H18WeakT94
+Built A2H18Q411T96
+Built A2Q411F1Adaptive
+Built Front4bQuarterTail
+Built P5J131Chronology
+Built P5D1Structure
+Built P5J131EarlyCapture
+Built A2WeakEight
+Built P5J131Residual
+Built A2H18Q8603
+Built A2U392
+Built A2H18Q123291Readmission
+Built Front4bT61S3
+Built Front4bS29Landing
+Built Front4bRowEven
+Built A2H18Q4841883
+Built A2H18Q4841883Residuals
+Built Front4bE1
+Built Front4bGuardRun
+Built Front4bWeakBudget
+Built Front4bWeakCofactor
+Built Front4bWeakReentry
+Built Front4bFixedWeakRepeat
+Built Front4bPeriodicWeakRepeat
+Built Front4bRechargeReturn
+Built Front4bMarkedInverse
+Built Front4bExitFour
+Built Front4bMarkedShadow
+Built Front4bAM2RowZero
+Built Front4bAM2ARun
+Built Front4bAM2A4B
+Built Front4bNR65Calendar
+Built Front4bOneTwoRenewal
+Built Front4bNR65Transfer
+Built Front4bAM2A4BAOne
+Built Front4bAM2A4BAOneCapture
+Built Front4bB8Weak
+Built Front4bB8Debt
+Built Front4bB8Integration
+Built Front4bB8B112Three
+Built Front4bBReentry
+Built Front4bB8B112Reentry
+Built Front4bBClosure
+Built Front4bB112Twos
+Built Front4bOverflowBudget
+Built Front4bBreakTwo
+Built Front4bBreakTwoRoutes
+Built Front4bB112Overflow
+Built Front4bW46W3
+Built Front4bW46W3TailHigh
+Built Front4bW46W3TailOnes
+Built Front4bVariable131
+Built Front4bShortBank
+Built Front4bNR65ExitWords
+Built Front4bShortExit
+Built Front4bShortBankU3
+Built Front4bU3Switch
+Built Front4bRuptureThree
+Built Front4bR78
+Built Front4bValuationTwoWitness
+Built CogenticModerate57Family
+Built BFirstNewPrime
+Built CogenticModerate57
+Built CogenticProfileRecurrence
+Built Front4bContractingBank
+Built Front4bExpansiveExitSeven
+Built Front4bAfterExpansiveThree
+Built Front4bAfterTwoStrong
+Built Front4bB8Reentry233
+Built Front4bAfterTwoFive
+Built Front4bB8ThreeWindow
+Built Front4bWideETwo
+Built Front4bAfterTwoTails
+'CollatzCharacterBridge.BFirstNewPrime.cofactorRenewal' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.BFirstNewPrime.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.BFirstNewPrime.descentEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.BFirstNewPrime.descentThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.BFirstNewPrime.firstPair' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.BSecondTwoCapture.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.BSecondTwoCapture.paidMeeting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.BSecondTwoCapture.seed' does not depend on any axioms
+'CollatzCharacterBridge.BSecondTwoCapture.source' does not depend on any axioms
+'CollatzCharacterBridge.BSecondTwoCapture.terminal' does not depend on any axioms
+'CollatzCharacterBridge.CogenticDoubleReserve.paid_after_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticDoubleReserve.paid_capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticDoubleReserve.phase_high' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.CogenticDoubleReserve.price_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticDoubleReserve.primary_reserve' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.CogenticDoubleReserve.source' does not depend on any axioms
+'CollatzCharacterBridge.CogenticDoubleReserve.source_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticModerate57.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticModerate57.interval_capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticModerate57.reserve_after_ones' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.CogenticModerate57.sources' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticModerate57Family.bank' does not depend on any axioms
+'CollatzCharacterBridge.CogenticModerate57Family.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticModerate57Family.primary' does not depend on any axioms
+'CollatzCharacterBridge.CogenticModerate57Family.rupture' does not depend on any axioms
+'CollatzCharacterBridge.CogenticModerate57Family.seed' does not depend on any axioms
+'CollatzCharacterBridge.CogenticModerate57Family.source' does not depend on any axioms
+'CollatzCharacterBridge.CogenticModerate57Family.terminal' does not depend on any axioms
+'CollatzCharacterBridge.CogenticProfileRecurrence.ExactReserve' does not depend on any axioms
+'CollatzCharacterBridge.CogenticProfileRecurrence.FixedProfile' does not depend on any axioms
+'CollatzCharacterBridge.CogenticProfileRecurrence.event_books' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.CogenticProfileRecurrence.event_heights' depends on axioms: [propext]
+'CollatzCharacterBridge.CogenticProfileRecurrence.events' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.CogenticProfileRecurrence.exact_profile' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.CogenticProfileRecurrence.first' does not depend on any axioms
+'CollatzCharacterBridge.CogenticProfileRecurrence.no_strict_decrease' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.CogenticProfileRecurrence.outside_predecessors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticProfileRecurrence.second' does not depend on any axioms
+'CollatzCharacterBridge.CogenticProfileRecurrence.seed' does not depend on any axioms
+'CollatzCharacterBridge.CogenticTruncation.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticTruncation.paid_with_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticTruncation.physical_bound' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.CogenticTruncation.price_iff' depends on axioms: [propext]
+'CollatzCharacterBridge.CogenticTruncation.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bAfterExpansiveThree.commonHistory' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.Front4bAfterExpansiveThree.lowHistory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bAfterExpansiveThree.sixHistory' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.Front4bAfterTwoFive.bankEnd' does not depend on any axioms
+'CollatzCharacterBridge.Front4bAfterTwoFive.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bAfterTwoFive.landing' does not depend on any axioms
+'CollatzCharacterBridge.Front4bAfterTwoFive.seed' does not depend on any axioms
+'CollatzCharacterBridge.Front4bAfterTwoFive.terminal' does not depend on any axioms
+'CollatzCharacterBridge.Front4bAfterTwoFive.weakEnd' does not depend on any axioms
+'CollatzCharacterBridge.Front4bAfterTwoStrong.afterTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bAfterTwoStrong.four_afterTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bAfterTwoStrong.land_after_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bAfterTwoStrong.three_then_twoTwos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bAfterTwoTails.afterOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bAfterTwoTails.afterThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bAfterTwoTails.afterThreeTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bAfterTwoTails.afterTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bB8Reentry233.endpoint' does not depend on any axioms
+'CollatzCharacterBridge.Front4bB8Reentry233.physical_suffix' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.Front4bB8Reentry233.reentry_below_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bB8Reentry233.reentry_or_descended' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bB8ThreeWindow.consume_after_233' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bB8ThreeWindow.consume_six_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bContractingBank.affine_bound' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.Front4bContractingBank.contracting_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bContractingBank.lands_when_banks_continue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bContractingBank.strict_above' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.Front4bExpansiveExitSeven.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bR78.captureAtFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bR78.exitFiveSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bR78.realizedProgression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bValuationTwo.captureOneOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bValuationTwo.captureTwoOnes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bValuationTwo.valuationTwoHistory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bValuationTwo.valuationTwoLanding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bValuationTwoWitness.discriminatingWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bWideETwo.history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bWideETwo.residue512' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.Q67T55Capture.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Q67T55Capture.converges_under_IH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Q67T55Capture.seed' does not depend on any axioms
+'CollatzCharacterBridge.Q67T55Capture.source' does not depend on any axioms
+'CollatzCharacterBridge.Q67T55Capture.terminal' does not depend on any axioms
+PASS: 131 project modules, 87 audited declarations.
