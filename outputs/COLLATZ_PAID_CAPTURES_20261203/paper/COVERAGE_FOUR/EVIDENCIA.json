@@ -1,0 +1,110 @@
+{
+  "status": "PASS_NEGATIVE_SECTOR_UP_TO_J_PLUS_SEVEN",
+  "scope": "p in {4,5,6,7}, p+1 <= p_next < cutoff, auxiliary odd returns M <= J+7",
+  "parent_sha256": {
+    "RESULTADO.md": "b47b94e7f5df6c7c17e532a5be5da682684433528d0c99e72245a8c2901f58fd",
+    "verify_negative.py": "4c39c7d5fbd5d2f8522bc6b3162b8ce6898bfe31c7331b9814b897f6957fd4c9",
+    "EVIDENCIA.json": "1354c9d1549a7a336b946763ca85755765f787060bf23dd27a5dd229d85908f8"
+  },
+  "parent_replayed_byte_for_byte": true,
+  "suffix_rows": 16,
+  "parity_words": 7200,
+  "retained_words": 216,
+  "distinct_shadows": 37,
+  "max_removed_odd_steps": 4,
+  "max_start_coefficient_in_H": "256/9",
+  "nonperiodic_lower_ratio_at_q721_floor": 493953145749,
+  "exceptional_factors_lower_product": "75906940928000000000000000000000000000000/79451051569206042471196530487479303194127",
+  "periodic_phases": [
+    {
+      "b": 17,
+      "r": 3,
+      "first_access_a_steps_odd_steps": [
+        [
+          17,
+          0,
+          0
+        ],
+        [
+          21,
+          5,
+          3
+        ],
+        [
+          23,
+          2,
+          1
+        ],
+        [
+          25,
+          10,
+          6
+        ],
+        [
+          31,
+          4,
+          2
+        ]
+      ],
+      "minimum_compatible_a": 31,
+      "scale_lower_bound": 17,
+      "lower_price_coefficient_in_H": "589/20",
+      "price_margin_at_H81": "1029/20"
+    },
+    {
+      "b": 37,
+      "r": 2,
+      "first_access_a_steps_odd_steps": [
+        [
+          17,
+          2,
+          2
+        ],
+        [
+          21,
+          7,
+          5
+        ],
+        [
+          23,
+          4,
+          3
+        ]
+      ],
+      "minimum_compatible_a": 23,
+      "scale_lower_bound": 52,
+      "lower_price_coefficient_in_H": "5681/185",
+      "price_margin_at_H81": "29851/185"
+    },
+    {
+      "b": 41,
+      "r": 2,
+      "first_access_a_steps_odd_steps": [
+        [
+          17,
+          5,
+          4
+        ],
+        [
+          21,
+          10,
+          7
+        ],
+        [
+          23,
+          7,
+          5
+        ],
+        [
+          25,
+          4,
+          3
+        ]
+      ],
+      "minimum_compatible_a": 25,
+      "scale_lower_bound": 52,
+      "lower_price_coefficient_in_H": "1235/41",
+      "price_margin_at_H81": "4587/41"
+    }
+  ]
+}

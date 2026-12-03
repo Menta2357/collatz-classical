@@ -34,8 +34,16 @@ The secondary Cogentic construction yields a distinct mixed source for the high-
 - Front4b witness. One physical seed reaches the shared state at return 80. The secondary source takes two returns, and Lean proves that every physical one-return source is above the same initial seed. [Lean](lean/Front4bValuationTwoWitness.lean)
 - General double reserve. The secondary source follows a run of ones and then (2,1,2). The certificate supplies the exact auxiliary book, price, and a physical adapter for the high-valuation family. [Lean](lean/CogenticDoubleReserve.lean)
 - B, finite prime support. Paper obstruction to an infinite sequence of distinct cuts with bounded macro lengths and a fixed finite set of cofactor primes. [Calculation](paper/B_PRIME_SUPPORT.md)
-- Moderate secondary reserve. Lean verifies a full affine family with valuations 5 and 7 after sixteen ones, a paid secondary source, and a primary source above the original seed. The general interval implication is proved on paper. [Lean family](lean/CogenticModerate57Family.lean) · [General calculation](paper/MODERATE_57.md)
+- Moderate secondary reserve. Lean proves the general interval implication for the physical word of sixteen ones followed by 5 and 7, and verifies a full affine family with a paid secondary source and the primary source above the original seed. [General Lean consumer](lean/CogenticModerate57.lean) · [Lean family](lean/CogenticModerate57Family.lean)
 - Adaptive coverage exclusion. An independent proof exhausts the 16 pairs below the four cutoffs under the budget of at most J+3 odd source returns. It classifies all 37 retained shadow states using exact integer arithmetic. [Proof and verifier](paper/COVERAGE_NEGATIVE/RESULTADO.md)
+- Adaptive coverage, sharp return ceiling. The 16 negative pairs admit no smaller source up to J+9 odd returns with arbitrary binary clock. One funded source in the case (4,5) reaches the same terminal in J+10, making the uniform ceiling sharp. [Proof and verifier](paper/COVERAGE_SIX/RESULTADO.md)
+
+## Priority certificates
+
+- Front4b contracting banks. A bank with at least three twos or a last valuation of at least two lowers the high checkpoint. With explicit closure under physical readmission, strong induction reaches the A2 window with the original book. [Lean](lean/Front4bContractingBank.lean)
+- Front4b after three expansions. The family with the word (2,1,1) repeated three times and a final 7 pays through a two-return source even above the A2 window. An alternative first exit after two longer expansions lowers the state while staying above that window. [Lean family](lean/Front4bExpansiveExitSeven.lean) · [Paper classification](paper/FRONT4B_EXPANSIVE_BANKS.md)
+- Cogentic first readmissions. Two physical reentries preserve eight exact binary and ternary valuations while the second height and the historical shortfall increase. The formal certificate proves the reentry adjacencies, heights and profiles for all parameters. The full chronology and short-source exclusion are proved on paper. [Lean](lean/CogenticProfileRecurrence.lean) · [Paper](paper/COGENTIC_EIGHT_RESERVES.md)
+- B first new prime. Lean checks the coprime cofactor renewal and descent for three of the four parameter classes modulo four. The remaining class is t congruent to 1 modulo 4. [Lean](lean/BFirstNewPrime.lean)
 
 ## Reproduction and scope
 

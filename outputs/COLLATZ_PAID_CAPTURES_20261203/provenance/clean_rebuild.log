@@ -118,6 +118,16 @@ Built Front4bRuptureThree
 Built Front4bR78
 Built Front4bValuationTwoWitness
 Built CogenticModerate57Family
+Built BFirstNewPrime
+Built CogenticModerate57
+Built CogenticProfileRecurrence
+Built Front4bContractingBank
+Built Front4bExpansiveExitSeven
+'CollatzCharacterBridge.BFirstNewPrime.cofactorRenewal' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.BFirstNewPrime.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.BFirstNewPrime.descentEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.BFirstNewPrime.descentThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.BFirstNewPrime.firstPair' depends on axioms: [propext, Quot.sound]
 'CollatzCharacterBridge.BSecondTwoCapture.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.BSecondTwoCapture.paidMeeting' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.BSecondTwoCapture.seed' does not depend on any axioms
@@ -130,6 +140,10 @@ Built CogenticModerate57Family
 'CollatzCharacterBridge.CogenticDoubleReserve.primary_reserve' depends on axioms: [propext, Quot.sound]
 'CollatzCharacterBridge.CogenticDoubleReserve.source' does not depend on any axioms
 'CollatzCharacterBridge.CogenticDoubleReserve.source_physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticModerate57.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticModerate57.interval_capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticModerate57.reserve_after_ones' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.CogenticModerate57.sources' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.CogenticModerate57Family.bank' does not depend on any axioms
 'CollatzCharacterBridge.CogenticModerate57Family.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.CogenticModerate57Family.primary' does not depend on any axioms
@@ -137,11 +151,27 @@ Built CogenticModerate57Family
 'CollatzCharacterBridge.CogenticModerate57Family.seed' does not depend on any axioms
 'CollatzCharacterBridge.CogenticModerate57Family.source' does not depend on any axioms
 'CollatzCharacterBridge.CogenticModerate57Family.terminal' does not depend on any axioms
+'CollatzCharacterBridge.CogenticProfileRecurrence.ExactReserve' does not depend on any axioms
+'CollatzCharacterBridge.CogenticProfileRecurrence.FixedProfile' does not depend on any axioms
+'CollatzCharacterBridge.CogenticProfileRecurrence.event_books' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.CogenticProfileRecurrence.event_heights' depends on axioms: [propext]
+'CollatzCharacterBridge.CogenticProfileRecurrence.events' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.CogenticProfileRecurrence.exact_profile' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.CogenticProfileRecurrence.first' does not depend on any axioms
+'CollatzCharacterBridge.CogenticProfileRecurrence.no_strict_decrease' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.CogenticProfileRecurrence.outside_predecessors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.CogenticProfileRecurrence.second' does not depend on any axioms
+'CollatzCharacterBridge.CogenticProfileRecurrence.seed' does not depend on any axioms
 'CollatzCharacterBridge.CogenticTruncation.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.CogenticTruncation.paid_with_history' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.CogenticTruncation.physical_bound' depends on axioms: [propext, Quot.sound]
 'CollatzCharacterBridge.CogenticTruncation.price_iff' depends on axioms: [propext]
 'CollatzCharacterBridge.CogenticTruncation.truncate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bContractingBank.affine_bound' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.Front4bContractingBank.contracting_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bContractingBank.lands_when_banks_continue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzCharacterBridge.Front4bContractingBank.strict_above' depends on axioms: [propext, Quot.sound]
+'CollatzCharacterBridge.Front4bExpansiveExitSeven.capture' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.Front4bR78.captureAtFive' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.Front4bR78.exitFiveSource' depends on axioms: [propext, Classical.choice, Quot.sound]
 'CollatzCharacterBridge.Front4bR78.realizedProgression' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -155,4 +185,4 @@ Built CogenticModerate57Family
 'CollatzCharacterBridge.Q67T55Capture.seed' does not depend on any axioms
 'CollatzCharacterBridge.Q67T55Capture.source' does not depend on any axioms
 'CollatzCharacterBridge.Q67T55Capture.terminal' does not depend on any axioms
-PASS: 119 project modules, 37 audited declarations.
+PASS: 124 project modules, 62 audited declarations.

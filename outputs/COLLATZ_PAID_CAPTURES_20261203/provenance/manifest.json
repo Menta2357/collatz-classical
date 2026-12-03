@@ -335,6 +335,15 @@
         "A2CertifiedLanding",
         "A2SecondSwitchWordCompiler"
       ],
+      "module": "BFirstNewPrime",
+      "path": "lean/BFirstNewPrime.lean",
+      "sha256": "883db5da189738e3cb85c6185d29702e30dca666fa7a275c63e7b92ab8e0af77"
+    },
+    {
+      "imports": [
+        "A2CertifiedLanding",
+        "A2SecondSwitchWordCompiler"
+      ],
       "module": "BSecondTwoCapture",
       "path": "lean/BSecondTwoCapture.lean",
       "sha256": "cb26b1cb5e593498355abe0a3bd495560d4abc87ce79982462c2492f562c4fcf"
@@ -370,9 +379,26 @@
         "A2CertifiedLanding",
         "A2SecondSwitchWordCompiler"
       ],
+      "module": "CogenticModerate57",
+      "path": "lean/CogenticModerate57.lean",
+      "sha256": "e81afe44ead35bda72ade981d182ed2399e4a60b111d2ab46f4d9137028321ac"
+    },
+    {
+      "imports": [
+        "A2CertifiedLanding",
+        "A2SecondSwitchWordCompiler"
+      ],
       "module": "CogenticModerate57Family",
       "path": "lean/CogenticModerate57Family.lean",
       "sha256": "72dc2557285f4ab6bbbb7f08087ad6242f87d7568153083270785eac010c8fc4"
+    },
+    {
+      "imports": [
+        "A2SecondSwitchWordCompiler"
+      ],
+      "module": "CogenticProfileRecurrence",
+      "path": "lean/CogenticProfileRecurrence.lean",
+      "sha256": "d51ef8095e32e5787a88ecb4a25370d805c0549f7e7543be92160a339b58abac"
     },
     {
       "imports": [
@@ -543,6 +569,15 @@
     },
     {
       "imports": [
+        "A2CertifiedLanding",
+        "A2SecondOne"
+      ],
+      "module": "Front4bContractingBank",
+      "path": "lean/Front4bContractingBank.lean",
+      "sha256": "797d57df5e8c738bb70ba4ac15516bc07ddb2c2ab520f1d91ead9b6bbedd12fd"
+    },
+    {
+      "imports": [
         "Front4bRowEven",
         "A2HalfAdaptive",
         "A2SecondSwitchWordCompiler"
@@ -561,6 +596,14 @@
       "module": "Front4bExitFour",
       "path": "lean/Front4bExitFour.lean",
       "sha256": "d51c82559e2a85f2c5ae3843f88f476df4d7108ffde2c3d2f195a5829e544f92"
+    },
+    {
+      "imports": [
+        "Front4bRuptureThree"
+      ],
+      "module": "Front4bExpansiveExitSeven",
+      "path": "lean/Front4bExpansiveExitSeven.lean",
+      "sha256": "6395d44e42b6004ac1c7f8dc4d9297f49b00ea91bf2844b3f3de70f2e5dd4a2e"
     },
     {
       "imports": [
@@ -1031,6 +1074,11 @@
     "Front4bValuationTwo",
     "CogenticDoubleReserve",
     "Front4bValuationTwoWitness",
-    "CogenticModerate57Family"
+    "CogenticModerate57Family",
+    "Front4bContractingBank",
+    "Front4bExpansiveExitSeven",
+    "CogenticModerate57",
+    "CogenticProfileRecurrence",
+    "BFirstNewPrime"
   ]
 }

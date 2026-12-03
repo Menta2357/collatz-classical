@@ -54,5 +54,40 @@
     "local_source_sha256": "72dc2557285f4ab6bbbb7f08087ad6242f87d7568153083270785eac010c8fc4",
     "logical_module": "CogenticModerate57Family",
     "status": "PASS"
+  },
+  {
+    "local_object_sha256": "e21537b85738979ad0cdfbdcf431cd81e6e71d5d59eaac88087806b96ead3f04",
+    "local_receipt_sha256": "b4119cb83b389e98d52abf9bde05066ef1a0f069c3a49b5bfa4982ce492f71d0",
+    "local_source_sha256": "797d57df5e8c738bb70ba4ac15516bc07ddb2c2ab520f1d91ead9b6bbedd12fd",
+    "logical_module": "Front4bContractingBank",
+    "status": "PASS_LEAN_MAIN_AND_SEPARATE_IMPORT"
+  },
+  {
+    "local_object_sha256": "2f4d0cedf062be06b0f8a1c76400221588c454ce59e8443fe45a7b4b1a9298f7",
+    "local_receipt_sha256": "eb24185e4f0981e059a2e186c44b30ae43de52b29904a86fcbe41cf29a3bb05e",
+    "local_source_sha256": "6395d44e42b6004ac1c7f8dc4d9297f49b00ea91bf2844b3f3de70f2e5dd4a2e",
+    "logical_module": "Front4bExpansiveExitSeven",
+    "status": "PASS_LEAN_4_21_MAIN_AND_SEPARATE_IMPORT"
+  },
+  {
+    "local_object_sha256": "b1800d0b06b76e67166b658887c0377d85522ed460dfb030a4ca78c564acf7d1",
+    "local_receipt_sha256": "3434161d1f54b5f7f833de78922c4c4c862f60326cc4a9336c91b4c2cf3f9ed4",
+    "local_source_sha256": "e81afe44ead35bda72ade981d182ed2399e4a60b111d2ab46f4d9137028321ac",
+    "logical_module": "CogenticModerate57",
+    "status": "PASS_LEAN_MAIN_AND_SEPARATE_IMPORT"
+  },
+  {
+    "local_object_sha256": "74da9c4f892433cd9916e44f894b3ccfd899600951dcfc35da17419406952b36",
+    "local_receipt_sha256": "72260e7777c23f25e15c42e346de81421f1e33e64cddc46da083fb6cd1e30054",
+    "local_source_sha256": "d51ef8095e32e5787a88ecb4a25370d805c0549f7e7543be92160a339b58abac",
+    "logical_module": "CogenticProfileRecurrence",
+    "status": "PASS_LEAN_MAIN_AND_SEPARATE_IMPORT"
+  },
+  {
+    "local_object_sha256": "f5cf905631124b251d643f0787f5fd576b5c3081c9343234ba41c6e6256b9f39",
+    "local_receipt_sha256": "7699c4105ec7c74300086133116986ce765b4bd2773debb5544b0d45a5723eb0",
+    "local_source_sha256": "883db5da189738e3cb85c6185d29702e30dca666fa7a275c63e7b92ab8e0af77",
+    "logical_module": "BFirstNewPrime",
+    "status": "PASS_LEAN_MAIN_AND_SEPARATE_IMPORT"
   }
 ]

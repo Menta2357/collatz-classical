@@ -1,4 +1,27 @@
 {
+  "CollatzCharacterBridge.BFirstNewPrime.cofactorRenewal": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.BFirstNewPrime.covered": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.BFirstNewPrime.descentEven": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.BFirstNewPrime.descentThree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.BFirstNewPrime.firstPair": [
+    "Quot.sound",
+    "propext"
+  ],
   "CollatzCharacterBridge.BSecondTwoCapture.capture": [
     "Classical.choice",
     "Quot.sound",
@@ -41,6 +64,25 @@
     "Quot.sound",
     "propext"
   ],
+  "CollatzCharacterBridge.CogenticModerate57.capture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticModerate57.interval_capture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticModerate57.reserve_after_ones": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticModerate57.sources": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
   "CollatzCharacterBridge.CogenticModerate57Family.bank": [],
   "CollatzCharacterBridge.CogenticModerate57Family.capture": [
     "Classical.choice",
@@ -52,6 +94,35 @@
   "CollatzCharacterBridge.CogenticModerate57Family.seed": [],
   "CollatzCharacterBridge.CogenticModerate57Family.source": [],
   "CollatzCharacterBridge.CogenticModerate57Family.terminal": [],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.ExactReserve": [],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.FixedProfile": [],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.event_books": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.event_heights": [
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.events": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.exact_profile": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.first": [],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.no_strict_decrease": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.outside_predecessors": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.second": [],
+  "CollatzCharacterBridge.CogenticProfileRecurrence.seed": [],
   "CollatzCharacterBridge.CogenticTruncation.paid": [
     "Classical.choice",
     "Quot.sound",
@@ -70,6 +141,29 @@
     "propext"
   ],
   "CollatzCharacterBridge.CogenticTruncation.truncate": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bContractingBank.affine_bound": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bContractingBank.contracting_history": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bContractingBank.lands_when_banks_continue": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bContractingBank.strict_above": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bExpansiveExitSeven.capture": [
     "Classical.choice",
     "Quot.sound",
     "propext"
