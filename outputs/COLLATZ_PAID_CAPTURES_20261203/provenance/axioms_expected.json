@@ -145,6 +145,94 @@
     "Quot.sound",
     "propext"
   ],
+  "CollatzCharacterBridge.Front4bAfterExpansiveThree.commonHistory": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterExpansiveThree.lowHistory": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterExpansiveThree.sixHistory": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoFive.bankEnd": [],
+  "CollatzCharacterBridge.Front4bAfterTwoFive.capture": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoFive.landing": [],
+  "CollatzCharacterBridge.Front4bAfterTwoFive.seed": [],
+  "CollatzCharacterBridge.Front4bAfterTwoFive.terminal": [],
+  "CollatzCharacterBridge.Front4bAfterTwoFive.weakEnd": [],
+  "CollatzCharacterBridge.Front4bAfterTwoStrong.afterTwo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoStrong.four_afterTwo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoStrong.land_after_even": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoStrong.three_then_twoTwos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoTails.afterOne": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoTails.afterThree": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoTails.afterThreeTwo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bAfterTwoTails.afterTwo": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bB8Reentry233.endpoint": [],
+  "CollatzCharacterBridge.Front4bB8Reentry233.physical_suffix": [
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bB8Reentry233.reentry_below_pivot": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bB8Reentry233.reentry_or_descended": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bB8ThreeWindow.consume_after_233": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bB8ThreeWindow.consume_six_history": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
   "CollatzCharacterBridge.Front4bContractingBank.affine_bound": [
     "Quot.sound",
     "propext"
@@ -205,6 +293,15 @@
   ],
   "CollatzCharacterBridge.Front4bValuationTwoWitness.discriminatingWitness": [
     "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bWideETwo.history": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "CollatzCharacterBridge.Front4bWideETwo.residue512": [
     "Quot.sound",
     "propext"
   ],

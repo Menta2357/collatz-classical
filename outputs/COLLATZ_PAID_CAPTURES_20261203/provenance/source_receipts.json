@@ -89,5 +89,54 @@
     "local_source_sha256": "883db5da189738e3cb85c6185d29702e30dca666fa7a275c63e7b92ab8e0af77",
     "logical_module": "BFirstNewPrime",
     "status": "PASS_LEAN_MAIN_AND_SEPARATE_IMPORT"
+  },
+  {
+    "local_object_sha256": "fa61296dd55aa17e542c0cc0da06cec0bb1242d3c123acf84d1e116f9e41fa91",
+    "local_receipt_sha256": "325474572d8eee4968b835f2f4a624a12eac0ea955c86dd52b5d92907ed4367c",
+    "local_source_sha256": "0044a20207b00dd549ac74b549ca7cab039a88337c1188b3d654dae489287e87",
+    "logical_module": "Front4bAfterExpansiveThree",
+    "status": "PASS_LEAN_4_21_MAIN_AND_SEPARATE_IMPORT"
+  },
+  {
+    "local_object_sha256": "541986a0f6541d9491555e8c83ba060e53da480d499cad49c18bc1a53ffa0052",
+    "local_receipt_sha256": "64c728d6c07f8a1e0cbc854ee4f2e123ce311ee84884b8249e2b9363bbeb9bb4",
+    "local_source_sha256": "805a29e0164d58b82785bb6243f7541371d03d9b2521a287da961e3fa5f8bac9",
+    "logical_module": "Front4bB8Reentry233",
+    "status": "PASS_LEAN_MAIN_AND_SEPARATE_IMPORT"
+  },
+  {
+    "local_object_sha256": "d31f79382814c8b8b71517d3471fba5fde8a8acbfa467e814efab0bfb8a38dff",
+    "local_receipt_sha256": "abeaa414d91f9b4e9c1ddd8ffe280938874944cea540a1d559ed54af3916ce68",
+    "local_source_sha256": "f8da0a6eb89f9bd9e4310371313e300970b9c826f6bd8b114ad5156897d02dfe",
+    "logical_module": "Front4bB8ThreeWindow",
+    "status": "PASS_LEAN_MAIN_AND_SEPARATE_IMPORT"
+  },
+  {
+    "local_object_sha256": "365bd111a347c0510a0ad652913a8a06585f08521d3a60614dc68ca113277dfd",
+    "local_receipt_sha256": "7bc36016d963a469ed9c8bbe44acdc3ddf2ac94aec3bec812dfd18806a714b3b",
+    "local_source_sha256": "461d422887737107f75a5c02c3790fdbe3de1adfd4adc714cc58d802e3113bb2",
+    "logical_module": "Front4bAfterTwoStrong",
+    "status": "PASS_LEAN_MAIN_AND_SEPARATE_IMPORT"
+  },
+  {
+    "local_object_sha256": "435a63552297e62be1c7578aa58b7df735d39cd52ce32c9ac249a724e5d5cec0",
+    "local_receipt_sha256": "81dace3c6a7fd6ace978f06c956ab4832b3068c475864a867d581ae66dfc0dfb",
+    "local_source_sha256": "b6656d4fbce71991d00a7eeb654255007d83bc28b39d11f5b20d3c8d7dd308b5",
+    "logical_module": "Front4bWideETwo",
+    "status": "PASS_LEAN_4_21_MAIN_AND_SEPARATE_IMPORT"
+  },
+  {
+    "local_object_sha256": "30c90f58c1b9976a8037e4b29fe195410a48c687fa7fe05a53a89cd9b5654c87",
+    "local_receipt_sha256": "b9c2eb2fc95253b095214c1c1314dca69713d0c4e6f499c30f4516f626c13b5c",
+    "local_source_sha256": "bf0e275d42be042f8f9559cafafc051e722edd59916feb82839d0d818c27d8ed",
+    "logical_module": "Front4bAfterTwoFive",
+    "status": "PASS_LEAN_MAIN_AND_SEPARATE_IMPORT"
+  },
+  {
+    "local_object_sha256": "0c71ea26253d39f0ffb224ffe5bd233134257df75057f6644aaff9fcc44ad7ac",
+    "local_receipt_sha256": "49ada838df60ad3497528b621cc5a684be63e89b54c5010cb69b95a9fe7930be",
+    "local_source_sha256": "1bce8e6c5b55cf31c4f7393d957adbd539b416d2146ea35bb5f55549a7880c4e",
+    "logical_module": "Front4bAfterTwoTails",
+    "status": "PASS_LEAN_MAIN_AND_SEPARATE_IMPORT"
   }
 ]

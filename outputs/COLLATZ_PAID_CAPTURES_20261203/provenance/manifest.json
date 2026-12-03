@@ -473,6 +473,41 @@
     },
     {
       "imports": [
+        "Front4bRuptureThree"
+      ],
+      "module": "Front4bAfterExpansiveThree",
+      "path": "lean/Front4bAfterExpansiveThree.lean",
+      "sha256": "0044a20207b00dd549ac74b549ca7cab039a88337c1188b3d654dae489287e87"
+    },
+    {
+      "imports": [
+        "Front4bAfterTwoStrong",
+        "Front4bAfterExpansiveThree"
+      ],
+      "module": "Front4bAfterTwoFive",
+      "path": "lean/Front4bAfterTwoFive.lean",
+      "sha256": "bf0e275d42be042f8f9559cafafc051e722edd59916feb82839d0d818c27d8ed"
+    },
+    {
+      "imports": [
+        "Front4bR78",
+        "Front4bB8Debt"
+      ],
+      "module": "Front4bAfterTwoStrong",
+      "path": "lean/Front4bAfterTwoStrong.lean",
+      "sha256": "461d422887737107f75a5c02c3790fdbe3de1adfd4adc714cc58d802e3113bb2"
+    },
+    {
+      "imports": [
+        "Front4bAfterTwoStrong",
+        "Front4bB8Weak"
+      ],
+      "module": "Front4bAfterTwoTails",
+      "path": "lean/Front4bAfterTwoTails.lean",
+      "sha256": "1bce8e6c5b55cf31c4f7393d957adbd539b416d2146ea35bb5f55549a7880c4e"
+    },
+    {
+      "imports": [
         "Front4bB8B112Reentry",
         "Front4bB112Twos"
       ],
@@ -521,6 +556,24 @@
       "module": "Front4bB8Integration",
       "path": "lean/Front4bB8Integration.lean",
       "sha256": "70fbe710ecd4f3f86fb2dcfa74be0fe1fe4cc37de2ffd503f5479ca740c0cc67"
+    },
+    {
+      "imports": [
+        "Front4bB8Debt",
+        "A2SecondSwitchWordCompiler"
+      ],
+      "module": "Front4bB8Reentry233",
+      "path": "lean/Front4bB8Reentry233.lean",
+      "sha256": "805a29e0164d58b82785bb6243f7541371d03d9b2521a287da961e3fa5f8bac9"
+    },
+    {
+      "imports": [
+        "Front4bB8Reentry233",
+        "Front4bAfterExpansiveThree"
+      ],
+      "module": "Front4bB8ThreeWindow",
+      "path": "lean/Front4bB8ThreeWindow.lean",
+      "sha256": "f8da0a6eb89f9bd9e4310371313e300970b9c826f6bd8b114ad5156897d02dfe"
     },
     {
       "imports": [
@@ -907,6 +960,14 @@
     },
     {
       "imports": [
+        "Front4bAfterExpansiveThree"
+      ],
+      "module": "Front4bWideETwo",
+      "path": "lean/Front4bWideETwo.lean",
+      "sha256": "b6656d4fbce71991d00a7eeb654255007d83bc28b39d11f5b20d3c8d7dd308b5"
+    },
+    {
+      "imports": [
         "Std"
       ],
       "module": "OddMap",
@@ -1079,6 +1140,13 @@
     "Front4bExpansiveExitSeven",
     "CogenticModerate57",
     "CogenticProfileRecurrence",
-    "BFirstNewPrime"
+    "BFirstNewPrime",
+    "Front4bAfterExpansiveThree",
+    "Front4bB8Reentry233",
+    "Front4bB8ThreeWindow",
+    "Front4bAfterTwoStrong",
+    "Front4bWideETwo",
+    "Front4bAfterTwoFive",
+    "Front4bAfterTwoTails"
   ]
 }

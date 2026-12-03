@@ -45,6 +45,10 @@ The secondary Cogentic construction yields a distinct mixed source for the high-
 - Cogentic first readmissions. Two physical reentries preserve eight exact binary and ternary valuations while the second height and the historical shortfall increase. The formal certificate proves the reentry adjacencies, heights and profiles for all parameters. The full chronology and short-source exclusion are proved on paper. [Lean](lean/CogenticProfileRecurrence.lean) · [Paper](paper/COGENTIC_EIGHT_RESERVES.md)
 - B first new prime. Lean checks the coprime cofactor renewal and descent for three of the four parameter classes modulo four. The remaining class is t congruent to 1 modulo 4. [Lean](lean/BFirstNewPrime.lean)
 
+## Front4b readmissions after the high valuation-three exit
+
+A shared physical history supports separate Lean-certified affine families. An earlier valuation-six rupture reaches A2. A valuation-two rupture can remain above eight times the original seed, then reach B8 through the exact continuation (2,3,3). On the entire wider valuation-two cylinder the cut Z satisfies 23N < Z < 24N, with its same absolute ledger. A subsequent valuation five can pay through R78 above the A2 window. Valuation four enters an even-phase recursion that reaches A2 or B8 with a later clock, and the same consumer handles (3,2,2). Together with the certified short tails and the B8 entry via (2,3,3), the guards cover 57 of the 256 residue classes of the affine parameter. [Exact budgets and classification](paper/FRONT4B_AFTER_EXPANSIVE_THREE.md)
+
 ## Reproduction and scope
 
 With Python 3 and the Lean 4.21.0 toolchain installed through elan, run `python3 -B scripts/verify.py`. [Clean rebuild log](provenance/clean_rebuild.log) The verifier checks the source hashes, rebuilds the exact import closure with one thread in a clean temporary directory, and imports the rebuilt modules to audit the declared axiom sets. [Source manifest](provenance/manifest.json) · [Local certificate fingerprints](provenance/source_receipts.json) · [Expected axiom sets](provenance/axioms_expected.json)
