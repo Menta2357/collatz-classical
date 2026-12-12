@@ -1,0 +1,83 @@
+parent directories: 105
+CollatzResidualBase0Full70.aX (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (a j)) 5 (terminal0 j) 1 4 "EEOEE"
+CollatzResidualBase0Full70.aY (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (a j)) 5 (terminal6 j) 3 46 "EOOEO"
+CollatzResidualBase0Full70.u1X (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (u1 j)) 10 (terminal0 j) 1 8 "EEEOEEEEEE"
+CollatzResidualBase0Full70.u1Y (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (u1 j)) 10 (terminal1 j) 5 4322 "EOEEEEOOOO"
+CollatzResidualBase0Full70.u2X (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (u2 j)) 11 (terminal1 j) 7 27112 "EEEOEOOOOOO"
+CollatzResidualBase0Full70.u2Y (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (u2 j)) 11 (terminal2 j) 3 1138 "EOEEEOEEEEO"
+CollatzResidualBase0Full70.u3X (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (u3 j)) 13 (terminal2 j) 5 28096 "EEEEEEOOEEOOO"
+CollatzResidualBase0Full70.u3Y (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (u3 j)) 13 (terminal3 j) 6 3470 "EOEOEOOOEOEEE"
+CollatzResidualBase0Full70.u4X (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (u4 j)) 9 (terminal3 j) 4 146 "EOOOEOEEE"
+CollatzResidualBase0Full70.u4Y (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (u4 j)) 9 (terminal4 j) 2 640 "EEEEEEEOO"
+CollatzResidualBase0Full70.u5X (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (u5 j)) 12 (terminal4 j) 8 19682 "EOOOOEOEOEOO"
+CollatzResidualBase0Full70.u5Y (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (u5 j)) 12 (terminal5 j) 2 2096 "EEEEOEEEEEEO"
+CollatzResidualBase0Full70.u6X (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (u6 j)) 6 (terminal5 j) 3 98 "EOEEOO"
+CollatzResidualBase0Full70.u6Y (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (u6 j)) 6 (terminal6 j) 2 20 "EEOOEE"
+CollatzResidualBase0Full70.u1_admitted (j : Nat) : VecinosResiduals.LowRank (u1 j) ∧ VecinosResiduals.Eligible0 (u1 j)
+CollatzResidualBase0Full70.u2_admitted (j : Nat) : VecinosResiduals.LowRank (u2 j) ∧ VecinosResiduals.Eligible0 (u2 j)
+CollatzResidualBase0Full70.u3_admitted (j : Nat) : VecinosResiduals.LowRank (u3 j) ∧ VecinosResiduals.Eligible0 (u3 j)
+CollatzResidualBase0Full70.u4_admitted (j : Nat) : VecinosResiduals.LowRank (u4 j) ∧ VecinosResiduals.Eligible0 (u4 j)
+CollatzResidualBase0Full70.u5_admitted (j : Nat) : VecinosResiduals.LowRank (u5 j) ∧ VecinosResiduals.Eligible0 (u5 j)
+CollatzResidualBase0Full70.u6_admitted (j : Nat) : VecinosResiduals.LowRank (u6 j) ∧ VecinosResiduals.Eligible0 (u6 j)
+CollatzResidualBase0Full70.transferFamily (rem : Remaining0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (a j)
+CollatzResidualBase0Full70.phase6_split {i : Nat} (eligible : VecinosResiduals.Eligible0 i) (phase : i % 32 = 6) :
+  (∃ j, i = 6 + 96 * j) ∨ ∃ j, i = 70 + 96 * j
+CollatzResidualBase0Full70.restoreSix84 (rem : Remaining0) : CollatzResidualBase0Six84.Remaining0
+CollatzResidualBase0Full70.restoreOutside70 (rem : Remaining0) : Base0SeventyThree.Outside70
+CollatzResidualBase0Full70.remaining_iff : CollatzResidualBase0Three70.Remaining0 ↔ Remaining0
+CollatzResidualBase0Full70.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔ Remaining0
+CollatzResidualBase0Full70.convergence_iff_exterior :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    ∀ (i : Nat),
+      VecinosResiduals.LowRank i →
+        VecinosResiduals.Eligible0 i →
+          ¬CollatzResidualBase0W768Complete.Removed i →
+            i % 32 ≠ 15 →
+              ¬Base0Direct27.Direct i →
+                ¬CollatzResidualBase0Inversion95.Nexo i →
+                  ¬CollatzResidualBase0Inversion95.Monks i →
+                    (¬∃ j, i = 6 + 96 * j) →
+                      i % 128 ≠ 84 → i % 32 ≠ 6 → CollatzCharacterBridge.CoberturaInverted.Transfer i
+'CollatzResidualBase0Full70.aX' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.aY' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u1X' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u1Y' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u2X' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u2Y' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u3X' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u3Y' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u4X' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u4Y' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u5X' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u5Y' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u6X' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u6Y' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u1_admitted' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u2_admitted' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u3_admitted' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u4_admitted' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u5_admitted' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.u6_admitted' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Full70.phase6_split' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Full70.restoreSix84' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Full70.restoreOutside70' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Full70.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Full70.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Full70.convergence_iff_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,228 @@
+{
+  "Base0SeventyThree": {
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "original_receipt_sha256": "29e281aa2cac941b18718855af41de6beb63fe601dc3ea20257829072a96d23c",
+    "lean": "4.21.0",
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "axioms": {
+      "Base0SeventyThree.fresh70": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0SeventyThree.phase15_dependencies": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0SeventyThree.family633": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0SeventyThree.family7": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0SeventyThree.family64": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "sha256": {
+      "Base0SeventyThree.lean": "6be28483bc18cb22f1bb393df83ca0d01578a5115ba70fe1890b29561d492f29",
+      "Base0SeventyThree.olean": "0be077e00ee7dc5158d26825be3db10544dcea59316d8d145cb25246a8601407",
+      "AuditBase0SeventyThree.lean": "ce94c28589f81915aff0d823febd95d1db0d73835590527cb5d204f566063ec2",
+      "AuditBase0SeventyThree.txt": "4864e7b8c7714ef67eb9191a48477fc48cbc5363cc7d780d548f5194e5695c6e"
+    }
+  },
+  "CollatzResidualBase0Three70": {
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "original_receipt_sha256": "4841399e14ee0ee4ffe1db0f6eb8898e7012e2e4960c5cacf7b50f2abf7e5e4f",
+    "lean": "4.21.0",
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "axioms": {
+      "CollatzResidualBase0Three70.families_disjoint": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Three70.restore": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Three70.remaining_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Three70.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Three70.convergence_iff_outside70": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0SeventyThree.fresh70": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0SeventyThree.phase15_dependencies": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "sha256": {
+      "CollatzResidualBase0Three70.lean": "b74ef88fd54fc327f5ebdc5b0db9f5769ef273cb5ad5ba2fd9bf6bc9e0f20693",
+      "CollatzResidualBase0Three70.olean": "18d508e7f5984bc3ffd84388655c95efc509f923350a947d9d1ce433325a33b9",
+      "AuditCollatzResidualBase0Three70.lean": "0d9225e6f921253e9bf869cb5d51b89ad25341417055c176fee375e486ab0f44",
+      "AuditCollatzResidualBase0Three70.txt": "ec2005da9c670c130bce62ebb99d3f71727d0e1696c9aec688f114a4e63779a2"
+    }
+  },
+  "CollatzResidualBase0Full70": {
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "original_receipt_sha256": "4919c47d825630d42a1b29bbdd78823c4e45397f6193321885e8e71f57911930",
+    "lean": "4.21.0",
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "axioms": {
+      "CollatzResidualBase0Full70.aX": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.aY": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u1X": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u1Y": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u2X": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u2Y": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u3X": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u3Y": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u4X": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u4Y": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u5X": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u5Y": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u6X": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u6Y": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u1_admitted": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u2_admitted": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u3_admitted": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u4_admitted": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u5_admitted": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.u6_admitted": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.transferFamily": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.phase6_split": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.restoreSix84": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.restoreOutside70": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.remaining_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Full70.convergence_iff_exterior": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "sha256": {
+      "CollatzResidualBase0Full70.lean": "dd9a6461651dbec2961047feb46027dd31514413f99b58a044c4279d3aec7ec9",
+      "CollatzResidualBase0Full70.olean": "93b0a8b5e47b3c6bf6672e5cadb565888f7f81f4a102a4f42073b55eb4b1bc26",
+      "AuditCollatzResidualBase0Full70.lean": "40d46732df19e339181f987383d27cd4a89c48bb116fd4b5de406592977aa752",
+      "AuditCollatzResidualBase0Full70.txt": "7afe312d5ed6f05479cdad37a55d7bc9f19a75f04f48233a82056f8e998e523b"
+    }
+  }
+}
