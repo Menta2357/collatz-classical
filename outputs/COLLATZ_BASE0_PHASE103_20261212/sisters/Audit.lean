@@ -1,0 +1,10 @@
+import CollatzResidualBase0SisterPhases
+#print axioms Base0SisterPhases.H10S1.transfer
+#print axioms Base0SisterPhases.H11S1.transfer
+#print axioms Base0SisterPhases.H11S3.transfer
+#print axioms Base0SisterPhases.H12S1.transfer
+#print axioms Base0SisterPhases.H12S3.transfer
+#print axioms CollatzResidualBase0SisterPhases.six_exact
+#print axioms CollatzResidualBase0SisterPhases.high_iff
+#print axioms CollatzResidualBase0SisterPhases.convergence_iff_remaining
+#check CollatzResidualBase0SisterPhases.convergence_iff_remaining

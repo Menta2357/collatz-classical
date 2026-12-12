@@ -19,7 +19,7 @@ for folder in (root, prior):
         p = folder / filename
         if folder not in p.resolve().parents or hashlib.sha256(p.read_bytes()).hexdigest() != sha:
             raise SystemExit(f"Integrity failure {filename}")
-for f in ("verificar.py", "check_phase.py"):
+for f in ("verificar.py", "check_phase.py", "sisters/verificar.py"):
     subprocess.run([sys.executable, "-I", "-B", str(root / f)], cwd=root, check=True)
 
 # Reuse the published dependency planner and axioms check without editing the archive.
@@ -27,8 +27,9 @@ with tempfile.TemporaryDirectory() as tmp:
     temp = Path(tmp)
     shutil.copytree(prior / "lean", temp / "lean")
     (temp / "audit").mkdir()
-    for p in root.glob("*.lean"):
-        shutil.copyfile(p, temp / ("audit" if p.name.startswith("Audit") else "lean") / p.name)
+    for p in [*root.glob("*.lean"), *(root/"sisters").glob("*.lean")]:
+        name = "AuditSisters.lean" if p.name == "Audit.lean" and p.parent.name == "sisters" else p.name
+        shutil.copyfile(p, temp / ("audit" if name.startswith("Audit") else "lean") / name)
     shutil.copyfile(prior / "verify.py", temp / "verify.py")
     runner = runpy.run_path(str(temp / "verify.py"), run_name="phase_dependencies")
     plan = runner["ordered"]({n for a in runner["audits"] for n in runner["imports"](a)})
