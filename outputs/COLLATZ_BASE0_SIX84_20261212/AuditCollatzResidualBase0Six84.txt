@@ -1,0 +1,28 @@
+parent directories: 102
+CollatzResidualBase0Six84.nexo_in_phase84 {i : Nat} (covered : CollatzResidualBase0Inversion95.Nexo i) : i % 128 = 84
+CollatzResidualBase0Six84.monks_in_phase84 {i : Nat} (covered : CollatzResidualBase0Inversion95.Monks i) : i % 128 = 84
+CollatzResidualBase0Six84.six_disjoint_phase84 (j : Nat) : (6 + 96 * j) % 128 ≠ 84
+CollatzResidualBase0Six84.restoreOutside6 (rem : Remaining0) : Base0Exterior6.Outside6
+CollatzResidualBase0Six84.restore (rem : Remaining0) : CollatzResidualBase0Inversion95.Remaining0
+CollatzResidualBase0Six84.remaining_iff : CollatzResidualBase0Inversion95.Remaining0 ↔ Remaining0
+CollatzResidualBase0Six84.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔ Remaining0
+CollatzResidualBase0Six84.convergence_iff_exterior :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    ∀ (i : Nat),
+      VecinosResiduals.LowRank i →
+        VecinosResiduals.Eligible0 i →
+          ¬CollatzResidualBase0W768Complete.Removed i →
+            i % 32 ≠ 15 →
+              ¬Base0Direct27.Direct i →
+                ¬CollatzResidualBase0Inversion95.Nexo i →
+                  ¬CollatzResidualBase0Inversion95.Monks i →
+                    (¬∃ j, i = 6 + 96 * j) → i % 128 ≠ 84 → CollatzCharacterBridge.CoberturaInverted.Transfer i
+'CollatzResidualBase0Six84.nexo_in_phase84' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Six84.monks_in_phase84' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Six84.six_disjoint_phase84' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Six84.restoreOutside6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Six84.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Six84.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Six84.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Six84.convergence_iff_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]

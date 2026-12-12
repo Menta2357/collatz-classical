@@ -1,0 +1,134 @@
+{
+  "Base0Exterior6": {
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "original_receipt_sha256": "ae54ae86d6d2486ee7f477f831658c6d14a3b6282fe0edd73bde583f9009a3e2",
+    "lean": "4.21.0",
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "axioms": {
+      "Base0Exterior6.fresh": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Exterior6.transfer": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Exterior6.transfer_class": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "sha256": {
+      "Base0Exterior6.lean": "2487162580cad2b9ec046d524ded065579779de2375a8520cfd06c83a57b365d",
+      "Base0Exterior6.olean": "e539a1988e322ce76a7dcdf516617cb20575ff15937bbbd525e3c6217e947094",
+      "AuditBase0Exterior6.lean": "27892e25aa906ab230650304f082e0893aee55bba621a631ae8aa12bdc9cb762",
+      "AuditBase0Exterior6.txt": "232e93a52dd0057807415da64c0cd0b845167a39931797fedaf0a5d420ad9363"
+    }
+  },
+  "Base0Phase84": {
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "original_receipt_sha256": "700b287ea7f7a59c98cfc47527de9148b5792d14f5182e240767783e71733f41",
+    "lean": "4.21.0",
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "axioms": {
+      "Base0Phase84.regular": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Phase84.exceptional": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Phase84.transfer": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Phase84.transferOfPhase": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Phase84.fresh3924": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "sha256": {
+      "Base0Phase84.lean": "11ccdce01966194a70556cd68bae68486f592ae5304c3adb55d30e9390674998",
+      "Base0Phase84.olean": "d4710a9ce21629f31b56cd131d2095799f1385b7a98e1e4df67b7829c102300b",
+      "AuditBase0Phase84.lean": "5a31fcd6d2f7c569053799fc1b48a86413a744ee153781f6138944d9da5c8625",
+      "AuditBase0Phase84.txt": "f1b0c7890422d8e0e3dccdbfe4e519936acb6a2c424480d83315c9c1c3f80c94"
+    }
+  },
+  "CollatzResidualBase0Six84": {
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "original_receipt_sha256": "cd1bd29bdf3c50d723665998cb9912aa15f33308b19b09bd0155dbf3bf800053",
+    "lean": "4.21.0",
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "axioms": {
+      "CollatzResidualBase0Six84.nexo_in_phase84": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Six84.monks_in_phase84": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Six84.six_disjoint_phase84": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Six84.restoreOutside6": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Six84.restore": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Six84.remaining_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Six84.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Six84.convergence_iff_exterior": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "sha256": {
+      "CollatzResidualBase0Six84.lean": "8574ce292795e8f58c25a5dc262eae34f18c15b8caa80edca050399f01916a1b",
+      "CollatzResidualBase0Six84.olean": "1779ba3bc43cec5127e5b6727a97e1962b9b59084b967ac5542c61cdfb103608",
+      "AuditCollatzResidualBase0Six84.lean": "2b1be76a3cdc16ab47d827baa24da85d080dc50e46c262ee8a4af612afbe9db9",
+      "AuditCollatzResidualBase0Six84.txt": "7f71fa1eb1e0df5ac59d583ef16a8ef3e03173ac235ca899eb49d958997bd4ac"
+    }
+  }
+}
