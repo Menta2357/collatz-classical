@@ -1,0 +1,21 @@
+CollatzResidualBase0Inversion95.disjoint (i : Nat) : Nexo i → ¬Monks i
+CollatzResidualBase0Inversion95.six_outside (j : Nat) : ¬Nexo (6 + 96 * j) ∧ ¬Monks (6 + 96 * j)
+CollatzResidualBase0Inversion95.example3924 :
+  VecinosResiduals.LowRank 3924 ∧ VecinosResiduals.Eligible0 3924 ∧ ¬Nexo 3924 ∧ ¬Monks 3924
+CollatzResidualBase0Inversion95.remaining_iff : CollatzResidualBase0Direct27.Remaining0 ↔ Remaining0
+CollatzResidualBase0Inversion95.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔ Remaining0
+CollatzResidualBase0Inversion95.convergence_iff_exterior :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    ∀ (i : Nat),
+      VecinosResiduals.LowRank i →
+        VecinosResiduals.Eligible0 i →
+          ¬CollatzResidualBase0W768Complete.Removed i →
+            i % 32 ≠ 15 →
+              ¬Base0Direct27.Direct i → ¬Nexo i → ¬Monks i → CollatzCharacterBridge.CoberturaInverted.Transfer i
+'CollatzResidualBase0Inversion95.disjoint' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Inversion95.six_outside' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Inversion95.example3924' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Inversion95.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Inversion95.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Inversion95.convergence_iff_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]

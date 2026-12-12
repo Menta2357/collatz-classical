@@ -1,0 +1,44 @@
+Base0Inversion95Even.origin (t : Nat) :
+  Base0Inversion95Even.a t = 3924 + 2097152 * Base0Inversion95Even.r t ∧
+    Base0Inversion95Even.b t = 4191 + 2239488 * Base0Inversion95Even.r t ∧
+      Base0Inversion95Even.b t % 1024 = 95 ∧ Base0Inversion95Even.r t % 2 = 0
+'Base0Inversion95Even.origin' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Inversion95Even.xAtInversion (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Inversion95Even.a t)) 11
+    (CollatzCharacterBridge.CoberturaInverted.Y (Base0Inversion95Even.b t)) 9 38854 "EOOOOOOOOEO"
+'Base0Inversion95Even.xAtInversion' depends on axioms: [propext, Quot.sound]
+Base0Inversion95Even.yAtInversion (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Inversion95Even.a t)) 11
+    (CollatzCharacterBridge.CoberturaInverted.X (Base0Inversion95Even.b t)) 5 3376 "EEEEOOOOOEE"
+'Base0Inversion95Even.yAtInversion' depends on axioms: [propext, Quot.sound]
+Base0Inversion95Even.xAtMeet (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Inversion95Even.a t)) 25
+    (Base0Inversion95Even.meet t) 15 48671446 "EOOOOOOOOEOOEOOEEOOEEEEEO"
+'Base0Inversion95Even.xAtMeet' depends on axioms: [propext, Quot.sound]
+Base0Inversion95Even.yAtMeet (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Inversion95Even.a t)) 25
+    (Base0Inversion95Even.meet t) 13 45482800 "EEEEOOOOOEEOOOOOEOEEEOOEE"
+'Base0Inversion95Even.yAtMeet' depends on axioms: [propext, Quot.sound]
+Base0Inversion95Even.transfer (t : Nat) : CollatzCharacterBridge.CoberturaInverted.Transfer (20975444 + 33554432 * t)
+'Base0Inversion95Even.transfer' depends on axioms: [propext, Quot.sound]
+Base0Inversion95Even.reverseAtInversion (t : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Converges
+      (CollatzCharacterBridge.CoberturaInverted.Y (Base0Inversion95Even.b t)) →
+    CollatzCharacterBridge.CoberturaInverted.Converges
+      (CollatzCharacterBridge.CoberturaInverted.X (Base0Inversion95Even.b t))
+'Base0Inversion95Even.reverseAtInversion' depends on axioms: [propext, Quot.sound]
+Base0Inversion95Even.notDirect (t : Nat) : ¬Base0Direct27.Direct (Base0Inversion95Even.a t)
+'Base0Inversion95Even.notDirect' depends on axioms: [propext, Quot.sound]
+Base0Inversion95Even.eligibleIff (t : Nat) : VecinosResiduals.Eligible0 (Base0Inversion95Even.a t) ↔ t % 3 ≠ 0
+'Base0Inversion95Even.eligibleIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Inversion95Even.fresh (t : Nat) (admission : t % 3 ≠ 0) :
+  VecinosResiduals.LowRank (Base0Inversion95Even.a t) ∧
+    VecinosResiduals.Eligible0 (Base0Inversion95Even.a t) ∧
+      ¬CollatzResidualBase0W768Complete.Removed (Base0Inversion95Even.a t) ∧
+        Base0Inversion95Even.a t % 32 ≠ 15 ∧ ¬Base0Direct27.Direct (Base0Inversion95Even.a t)
+'Base0Inversion95Even.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Inversion95Even.freshWitness :
+  VecinosResiduals.LowRank 54529876 ∧
+    VecinosResiduals.Eligible0 54529876 ∧
+      ¬CollatzResidualBase0W768Complete.Removed 54529876 ∧ 54529876 % 32 ≠ 15 ∧ ¬Base0Direct27.Direct 54529876
+'Base0Inversion95Even.freshWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
