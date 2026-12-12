@@ -1,0 +1,23 @@
+Base0Rank1_128.Outside0 : Prop
+Base0Rank1_128.transfer96_192 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (96 + 192 * j)
+Base0Rank1_128.transfer432_864 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (432 + 864 * j)
+Base0Rank1_128.transfer192mod384 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (192 + 384 * j)
+Base0Rank1_128.transfer0 : CollatzCharacterBridge.CoberturaInverted.Transfer 0
+Base0Rank1_128.highX (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (128 * t)) 2
+    (CollatzCharacterBridge.CoberturaInverted.X (96 * t)) 1 2 "EO"
+Base0Rank1_128.highYb (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (96 * t)) 5 (243 * t + 2) 1 4 "EEOEE"
+Base0Rank1_128.highYa (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (128 * t)) 7 (243 * t + 2) 2 76 "EEOEEEO"
+Base0Rank1_128.transfer128 (rem : Base0Rank1_128.Outside0) (t : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (128 * t)
+Base0Rank1_128.transferDiv96 (rem : Base0Rank1_128.Outside0) (i : Nat) (multiple : 96 ∣ i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'Base0Rank1_128.transfer96_192' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1_128.transfer192mod384' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1_128.transfer128' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1_128.transferDiv96' depends on axioms: [propext, Classical.choice, Quot.sound]

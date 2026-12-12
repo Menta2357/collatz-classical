@@ -1,0 +1,24 @@
+def Base0Rank2Phase18.Ready : Prop :=
+Base0Rank2Partial.Outside01 ∧
+  (∀ (j : Nat), CollatzCharacterBridge.CoberturaInverted.Transfer (34 + 96 * j)) ∧
+    ∀ (j : Nat), CollatzCharacterBridge.CoberturaInverted.Transfer (298 + 768 * j)
+Base0Rank2Phase18.transfer18 (rem : Base0Rank2Phase18.Ready) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (18 + 384 * j)
+'Base0Rank2Phase18.transfer18' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Rank2Phase18.transfer114 (rem : Base0Rank2Phase18.Ready) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (114 + 384 * j)
+'Base0Rank2Phase18.transfer114' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Rank2Phase18.transfer210 (rem : Base0Rank2Phase18.Ready) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (210 + 384 * j)
+'Base0Rank2Phase18.transfer210' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Rank2Phase18.transfer306 (rem : Base0Rank2Phase18.Ready) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (306 + 384 * j)
+'Base0Rank2Phase18.transfer306' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Rank2Phase18.transfer18mod96 (rem : Base0Rank2Phase18.Ready) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (18 + 96 * j)
+'Base0Rank2Phase18.transfer18mod96' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Rank2Phase18.fromPrior (rem : Base0Rank2Partial.Outside01)
+  (wide : ∀ (j : Nat), CollatzCharacterBridge.CoberturaInverted.Transfer (34 + 96 * j))
+  (step : ∀ (j : Nat), CollatzCharacterBridge.CoberturaInverted.Transfer (298 + 768 * j)) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (18 + 96 * j)
+'Base0Rank2Phase18.fromPrior' depends on axioms: [propext, Classical.choice, Quot.sound]

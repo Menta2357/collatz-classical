@@ -1,0 +1,49 @@
+CollatzResidualBase0Rank02.restore (rem : Remaining0) : CollatzResidualBase0Full70.Remaining0
+CollatzResidualBase0Rank02.remaining_iff : CollatzResidualBase0Full70.Remaining0 ↔ Remaining0
+CollatzResidualBase0Rank02.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔ Remaining0
+CollatzResidualBase0Rank02.convergence_iff_exterior :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    ∀ (i : Nat),
+      VecinosResiduals.LowRank i →
+        VecinosResiduals.Eligible0 i →
+          ¬CollatzResidualBase0W768Complete.Removed i →
+            i % 32 ≠ 15 →
+              ¬Base0Direct27.Direct i →
+                ¬CollatzResidualBase0Inversion95.Nexo i →
+                  ¬CollatzResidualBase0Inversion95.Monks i →
+                    (¬∃ j, i = 6 + 96 * j) →
+                      i % 128 ≠ 84 → i % 32 ≠ 6 → i % 8 ≠ 6 → CollatzCharacterBridge.CoberturaInverted.Transfer i
+CollatzResidualBase0Rank02.phase_iff_not_dvd (i : Nat) : i % 8 ≠ 6 ↔ ¬8 ∣ i + 2
+CollatzResidualBase0Rank02.rank_iff_guard (i : Nat) : Rank02 i ↔ VecinosResiduals.LowRank i ∧ i % 8 ≠ 6
+CollatzResidualBase0Rank02.rank_iff (i : Nat) (low : VecinosResiduals.LowRank i) : i % 8 ≠ 6 ↔ Rank02 i
+CollatzResidualBase0Rank02.convergence_iff_ranks :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    ∀ (i : Nat),
+      Rank02 i →
+        VecinosResiduals.Eligible0 i →
+          ¬CollatzResidualBase0W768Complete.Removed i →
+            i % 32 ≠ 15 →
+              ¬Base0Direct27.Direct i →
+                ¬CollatzResidualBase0Inversion95.Nexo i →
+                  ¬CollatzResidualBase0Inversion95.Monks i →
+                    (¬∃ j, i = 6 + 96 * j) →
+                      i % 128 ≠ 84 → i % 32 ≠ 6 → CollatzCharacterBridge.CoberturaInverted.Transfer i
+CollatzResidualBase0Rank02.fresh22 :
+  VecinosResiduals.LowRank 22 ∧
+    VecinosResiduals.Eligible0 22 ∧
+      ¬CollatzResidualBase0W768Complete.Removed 22 ∧
+        22 % 32 ≠ 15 ∧
+          ¬Base0Direct27.Direct 22 ∧
+            ¬CollatzResidualBase0Inversion95.Nexo 22 ∧
+              ¬CollatzResidualBase0Inversion95.Monks 22 ∧
+                (¬∃ j, 22 = 6 + 96 * j) ∧ 22 % 128 ≠ 84 ∧ 22 % 32 ≠ 6 ∧ ¬Rank02 22
+'CollatzResidualBase0Rank02.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank02.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank02.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank02.convergence_iff_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank02.phase_iff_not_dvd' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank02.rank_iff_guard' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank02.rank_iff' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank02.convergence_iff_ranks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank02.fresh22' depends on axioms: [propext, Quot.sound]
