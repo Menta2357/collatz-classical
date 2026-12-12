@@ -1,0 +1,29 @@
+W768 completo · 2026-12-12 · Lean 4.21.0
+Main exit 0; independent import exit 0; -j1 -s65536 -DwarningAsError=true -DElab.async=false.
+Parent objects reused, not recompiled. Exact affine check: PASS, 31 fixed books and mixed k=8.
+Audit: 23 printed declarations; only propext, Quot.sound, Classical.choice; no sorryAx.
+
+CollatzResidualBase0W768Complete.transfer
+  (rem : CollatzResidualBase0W768Complete.Remaining0) (t : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (CollatzResidualBase0W768.u t)
+CollatzResidualBase0W768Complete.mixed
+  (rem : CollatzResidualBase0W768Complete.Remaining0) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (CollatzResidualBase0W768.u 1775333)
+CollatzResidualBase0W768Complete.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0W768Complete.Remaining0 ∧ CollatzResidualP2H0.Remaining65
+
+Own SHA256:
+5a4e6f8637527692ef05f8e34193c53ee5feb0acfea040605ffb9bf08c34a72c  CollatzResidualBase0W768Complete.lean
+9318afc1f402a998f1d68496d4d59c43d7cf1c6e289fc64f4b58acfbeb92c94b  CollatzResidualBase0W768Complete.olean
+2d3164588dea6ce1067b4bb7f443fd82d429f9dd0f66e3db260a82176b5536f0  AuditW768Complete.lean
+4d808a2eb90c1a9dd2963ba5265cc5260bf7a9a623a685ad08b85e5fde62c0ac  AuditW768Complete.olean
+02126086e4a38e7840c4d88bb03fad28a4e2d0d586d0a1313e886a49431bdfad  check.py
+
+Frozen parent object SHA256, matching their receipts:
+e7465437a3e3e1f8173a4a08953e83f8843c5777b75577d80f0ea8140e63310a  CollatzResidualBase0T68.olean
+045d631ab57b845379abdbca9f29e6cabb180c878763a5f7b76401c0fc1ffb33  CollatzResidualBase0T56.olean
+eb2bf2380c6423036c4cd5c02d86d50c6b67faa443db4460e34803839d407df7  CollatzResidualBase0T11.olean
+0bf7ee7ed75349cd35656b753249c2e1a69e0655ae18f6792482b3086b1fb2c4  CollatzResidualBase0W768.olean
+
+Scope: conditional transfer over every t in W768; no proof of Remaining0 or Remaining65.
