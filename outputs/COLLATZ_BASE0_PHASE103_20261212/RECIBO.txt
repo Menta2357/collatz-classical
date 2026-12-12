@@ -1,0 +1,53 @@
+Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)
+Base0Phase103 and CollatzResidualBase0Phase103 compiled -j1 -s65536 -DwarningAsError=true -DElab.async=false. Exit 0.
+Independent import exit 0. AuditPhase103.lean. Dependency objects reused.
+'Base0Phase103.historical' depends on axioms: [propext, Quot.sound]
+'Base0Phase103.phase_iff' depends on axioms: [propext, Quot.sound]
+'Base0Phase103.origin' depends on axioms: [propext, Quot.sound]
+'Base0Phase103.fromAux' depends on axioms: [propext, Quot.sound]
+'Base0Phase103.toPivot' depends on axioms: [propext, Quot.sound]
+'Base0Phase103.right' depends on axioms: [propext, Quot.sound]
+'Base0Phase103.returnX' depends on axioms: [propext, Quot.sound]
+'Base0Phase103.returnY' depends on axioms: [propext, Quot.sound]
+'Base0Phase103.eligible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Phase103.eligibleReturn' depends on axioms: [propext, Quot.sound]
+'Base0Phase103.two_links' depends on axioms: [propext, Quot.sound]
+'Base0Phase103.underIH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Phase103.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Phase103.phase_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Phase103.all_reserve15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Phase103.neighbour_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Phase103.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Phase103.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Phase103.two_links (z : Nat) (hi : CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Phase103.i z))
+  (ha : CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Regional574.a (Base0Phase103.t z))) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Regional574.w (Base0Phase103.t z))
+Base0Phase103.phase_iff (x : Nat) : Base0Phase103.Phase x ↔ ∃ z, x = Base0Phase103.t z
+Base0Phase103.underIH (z : Nat) (ih : Base0Orders10To12.LocalIH (Base0Phase103.t z)) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Regional574.w (Base0Phase103.t z))
+CollatzResidualBase0Phase103.neighbour_closed (base : Base0Reserve15Witness.Outside) (j : Nat) :
+  let r := CollatzResidualBase0Phase103.neighbour j;
+  let x := 104451692 + 2 ^ 28 * r;
+  Base0Reserve15Whole.orig r = Base0Regional574.w x ∧
+    Base0Phase103.Phase x ∧
+      (Base0Reserve15Whole.piv r + 1 = 2 ^ 15 * Base0Reserve15Whole.e r ∧ Base0Reserve15Whole.e r % 2 = 1) ∧
+        ¬CollatzResidualBase0Reserve15Witness.Added (Base0Regional574.w x) ∧
+          CollatzResidualBase0Phase103.Added (Base0Regional574.w x) ∧
+            CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Regional574.w x)
+CollatzResidualBase0Phase103.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0Phase103.Remaining0 ∧ CollatzResidualP2H0.Remaining65
+origX 25 13 128486974 OK
+left 20 12 7237079 OK
+auxX 2 1 2 OK
+right 22 13 275300744 OK
+qX 12 11 176123 OK
+origY 13 4 5080 OK
+Full affine phase and exact-reserve specialization OK
+722e90f768bb64256200d0f7328cde8753bd6eccdf665232e2418e2fa3ceee64  Base0Phase103.olean
+919931683c0da2ffd4421ebd7094418e5894795f1121311dd44e1c252aeecc0a  CollatzResidualBase0Phase103.olean
+a9c7e4db1ac118dc73076dc84717bcface007b7f4f7ad390ea141f6d6dae78dc  AuditPhase103.lean
+b6bb181a8cbdabf6a46496526eb2fba347b6c5949c4829ab01c42123fc86b54d  Base0Phase103.lean
+05fd104758af2030a062147484596863bc705284c84b695bae12b135e8033b54  CollatzResidualBase0Phase103.lean
+5404e2b3c517ea68a02b8952da406169921fc64fe3b16f07135611340e0e508b  libros.json
+953445caac5654657c4b02353a713a1adbf06deff771b062d6209dd9c3c960f8  check_phase.py
