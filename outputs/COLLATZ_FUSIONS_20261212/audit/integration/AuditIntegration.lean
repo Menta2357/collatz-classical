@@ -1,0 +1,5 @@
+import CollatzResidualBase0Reserve15Witness
+#check Base0Reserve15Witness.transfer
+#check CollatzResidualBase0Reserve15Witness.convergence_iff_remaining
+#print axioms Base0Reserve15Witness.transfer
+#print axioms CollatzResidualBase0Reserve15Witness.convergence_iff_remaining

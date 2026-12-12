@@ -1,0 +1,127 @@
+{
+  "k2": {
+    "import_status": "PASS",
+    "parent_builds": 0,
+    "lean": "Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)",
+    "exit": {
+      "K2CostWindow": 0,
+      "K2R25Clocks": 0,
+      "Audit": 0
+    },
+    "receipt_sha256": "ab7619c701153456761689e1fb9cb7b8cdc28802a0cec3d27c6c8820861d52d7",
+    "source": {
+      "K2CostWindow.lean": "23a9d6f78d367144ce70cc1ba435343720048a602a39024d008d552a9979c7fe",
+      "K2R25Clocks.lean": "1157b6e840d8aae15d3beeaae800485525eb532991204f34440acba0abf478be",
+      "Audit.lean": "efaca707ae5927a65c2709a4ad55a03360372efbde803f3121cc6ecbbc5d03ec"
+    }
+  },
+  "q81": {
+    "status": "certified",
+    "build_exit_codes": [
+      0,
+      0,
+      0
+    ],
+    "scope": "k = 323585 + 2^19*h, h : Nat; fourth Q81 R5 family",
+    "independent_import_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "lean": "4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee",
+    "receipt_sha256": "590e276986311d72d9de2cc1733bea313eace5cde26655fc0e22b149e115e05f",
+    "source": {
+      "Q81R5PairDeficient.lean": "ead53a44b1ee67b2b1c7ab4559a6d726ff4a44d14ec483b67dd33583af541404",
+      "Q81R5PartitionPair.lean": "59fbc8ac4dcae441183e4d616a4d59853a8aae47816f4fd986be774ac9682966",
+      "Audit.lean": "2251332054dd8c92b81854b912efd809b7a376718b1b0536e76d2535610bb148"
+    }
+  },
+  "d2": {
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT_BRIDGEM_REMOVED",
+    "parent_rebuilds": 0,
+    "axioms": {
+      "CollatzCharacterBridge.CoberturaD2RestOneTable.checkCode_sound": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzCharacterBridge.CoberturaD2RestOneTable.catalogue_covered": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzCharacterBridge.CoberturaD2RestOneTable.catalogue_paid": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzCharacterBridge.CoberturaD2RestOneTable.residue_excludes_minimal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzCharacterBridge.CoberturaD2RestOneTable.power_control": []
+    },
+    "static_contract": {
+      "bridgeM_absent": true,
+      "restOne_preserved": true,
+      "smaller_preserved": true
+    },
+    "receipt_sha256": "85dae3cac956ad36fcc8651d8a558c21f4d28269b15aa6e7fed327e0e75d72bb",
+    "source": {
+      "CoberturaD2RestOneTable.lean": "6a7f6898746fc22d4e66ee24c5adb6d4b2775c73cfe8b7c658d58d1e446f29c8",
+      "AuditCoberturaD2RestOneTable.lean": "9f87d699a7ff8ae3b38c05694374975ed2a51005261c7758040e5772088f8d95"
+    }
+  },
+  "AuditTerras92EnvelopeClass.receipt": {
+    "status": "PASS",
+    "axioms": [
+      "'Terras92EnvelopeClass.firstDescentAtPaidClock' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Terras92EnvelopeClass.firstDescentAt251158' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Terras92EnvelopeClass.paid251158' depends on axioms: [propext]",
+      "'Terras92EnvelopeClass.witnessOddCount' does not depend on any axioms",
+      "'Terras92EnvelopeClass.witnessOddRuns' does not depend on any axioms",
+      "'Terras92EnvelopeClass.witnessEndpointExact' does not depend on any axioms"
+    ],
+    "receipt_sha256": "2eeb611996bede2801adc01a033a37a6ff37380b63a6ef3c11104dc1774f2bde",
+    "source": {
+      "AuditTerras92EnvelopeClass.lean": "1ff833e9ef26419aaa00c463c52620fe339fd76753c0815a005ad079233f885d"
+    }
+  },
+  "Terras92Clock249157.receipt": {
+    "status": "PASS",
+    "axioms": [
+      "'Terras92Clock249157.strictEnvelope' depends on axioms: [propext]",
+      "'Terras92Clock249157.noNondecrease' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Terras92Clock249157.firstDescentAtBoundaryClock' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "receipt_sha256": "8429b344a003539a1ef0a9830845007ae62f7fbe431a86a11c383a2bdfc14ef9",
+    "source": {
+      "Terras92Clock249157.lean": "dba046afac24e2d894c2875c6c18837ef4d0213f401893b87221a95a03e19e14"
+    }
+  },
+  "Terras92EnvelopeClass.receipt": {
+    "status": "PASS",
+    "axioms": [
+      "'Terras92EnvelopeClass.firstDescentAtPaidClock' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Terras92EnvelopeClass.firstDescentAt251158' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Terras92EnvelopeClass.witnessOddRuns' does not depend on any axioms",
+      "'Terras92EnvelopeClass.witnessEndpointExact' does not depend on any axioms"
+    ],
+    "receipt_sha256": "4f0c44e5ccf923aed018537cac1042c8eb85c6627a6336b832a5cdec02ad9793",
+    "source": {
+      "Terras92EnvelopeClass.lean": "e59fb603a765a09b74474391b56e5e8bc498f7df11cd508b362468156c59bc47"
+    }
+  },
+  "AuditTerras92Clock249157.receipt": {
+    "status": "PASS",
+    "axioms": [
+      "'Terras92Clock249157.strictEnvelope' depends on axioms: [propext]",
+      "'Terras92Clock249157.noNondecrease' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Terras92Clock249157.firstDescentAtBoundaryClock' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "receipt_sha256": "a0724bde9cb49157ec4ece60c0341c2545ccc3c9f613f2d552ebc22d890d03fc",
+    "source": {
+      "AuditTerras92Clock249157.lean": "1622e9dcad05ab26a4e090758ae94f7ee1bb7c6d96ea756c25499aa92a56fd99"
+    }
+  }
+}

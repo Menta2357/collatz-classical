@@ -1,0 +1,17 @@
+Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)
+Base0Reserve15Witness.transfer (base : Base0Reserve15Witness.Outside) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Reserve15Witness.orig j)
+Base0Reserve15Witness.historical (j : Nat) :
+  Base0Reserve15Witness.orig j = 63484 + 73728 * Base0Reserve15Witness.t j ∧
+    Base0Reserve15Witness.t j % 1024 = 620 ∧
+      3 ^ 15 * Base0Reserve15Witness.t j + 6561 * 1884 + 1024 = 2 ^ 27 * Base0Reserve15Witness.e j ∧
+        Base0Reserve15Witness.piv j + 1 = 2 ^ 15 * Base0Reserve15Witness.e j ∧ Base0Reserve15Witness.e j % 2 = 1
+'Base0Reserve15Witness.transfer' depends on axioms: [propext, Quot.sound]
+'Base0Reserve15Witness.iY' depends on axioms: [propext, Quot.sound]
+'Base0Reserve15Witness.pivY' depends on axioms: [propext, Quot.sound]
+Independent import exit 0
+0ffb5d6c5c99a81c4152e663ace068c36226aeca927f5ed3c772f1a636c678a1  Base0Reserve15Witness.lean
+3c36dc931d79d19d764b4ac01ed7c17f6e6b0f64998e2b6a724247544ebb00e9  Base0Reserve15Witness.olean
+96b11fd958bf7fa2af7f723f79d0081f5358a0266758da180079bd7c52066355  AuditWitness.lean
+63d259e049b6ed1704f239a1cce8a63be6c86765084b7927d478a597187e2ccb  ARITMETICA.log
+0bdb20e6256bac665366763ae27da6ae80aea4f39df228a157e5bbec483ebb6d  ALCANCE.md
