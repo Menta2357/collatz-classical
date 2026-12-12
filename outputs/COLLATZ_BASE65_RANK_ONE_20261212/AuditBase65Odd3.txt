@@ -1,0 +1,17 @@
+Base65Odd3.originalX (j : Nat) : Base0Variable620.Path (X (a j)) 2 (meetingX j) 1 2 "EO"
+Base65Odd3.sourceUX (j : Nat) : Base0Variable620.Path (X (u j)) 9 (meetingX j) 3 196 "EEOEEOOEE"
+Base65Odd3.sourceVX (j : Nat) : Base0Variable620.Path (X (v j)) 9 (Y (u j)) 3 520 "EEEOEEOEO"
+Base65Odd3.sourceVY (j : Nat) : Base0Variable620.Path (Y (v j)) 16 (Y (a j)) 3 34322 "EOEEEEEEEOEEEEEO"
+Base65Odd3.sourceU (j : Nat) : VecinosResiduals.LowRank (u j) ∧ VecinosResiduals.Eligible0 (u j) ∧ u j % 32 = 6
+Base65Odd3.sourceV (j : Nat) : VecinosResiduals.LowRank (v j) ∧ VecinosResiduals.Eligible0 (v j) ∧ v j % 32 = 2
+transferFamily : CollatzResidualBase0W768Complete.Remaining0 → ∀ (j : Nat), Transfer (1280 + 1296 * j)
+'Base65Odd3.originalX' depends on axioms: [propext, Quot.sound]
+'Base65Odd3.sourceUX' depends on axioms: [propext, Quot.sound]
+'Base65Odd3.sourceVX' depends on axioms: [propext, Quot.sound]
+'Base65Odd3.sourceVY' depends on axioms: [propext, Quot.sound]
+'Base65Odd3.sourceU' depends on axioms: [propext, Quot.sound]
+'Base65Odd3.sourceV' depends on axioms: [propext, Quot.sound]
+'Base65Odd3.transferFamily' depends on axioms: [propext, Quot.sound]
+real 67.58
+user 0.83
+sys 4.58

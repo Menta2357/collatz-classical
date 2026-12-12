@@ -1,0 +1,28 @@
+parent directories: 85
+Base65Odd1.originalX (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (a j)) 2 (first j) 1 2 "EO"
+Base65Odd1.firstX (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (u j)) 11 (first j) 3 298 "EOEOEEEEOEE"
+Base65Odd1.firstY (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (u j)) 10 (middle j) 4 716 "EEOEEOOOEE"
+Base65Odd1.secondX (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (v j)) 4 (middle j) 3 23 "OOEO"
+Base65Odd1.secondY (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (v j)) 7 (last j) 1 1 "OEEEEEE"
+Base65Odd1.originalY (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (a j)) 4 (last j) 2 20 "EEOO"
+Base65Odd1.firstSource (rem : CollatzResidualBase0W768Complete.Remaining0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (u j)
+Base65Odd1.secondSource (rem : CollatzResidualBase0W768Complete.Remaining0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (v j)
+Base65Odd1.transferFamily (rem : CollatzResidualBase0W768Complete.Remaining0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (632 + 1296 * j)
+'Base65Odd1.originalX' depends on axioms: [propext, Quot.sound]
+'Base65Odd1.firstX' depends on axioms: [propext, Quot.sound]
+'Base65Odd1.firstY' depends on axioms: [propext, Quot.sound]
+'Base65Odd1.secondX' depends on axioms: [propext, Quot.sound]
+'Base65Odd1.secondY' depends on axioms: [propext, Quot.sound]
+'Base65Odd1.originalY' depends on axioms: [propext, Quot.sound]
+'Base65Odd1.firstSource' depends on axioms: [propext, Quot.sound]
+'Base65Odd1.secondSource' depends on axioms: [propext, Quot.sound]
+'Base65Odd1.transferFamily' depends on axioms: [propext, Quot.sound]
