@@ -1,0 +1,4 @@
+parent directories: 81
+Base65SelectorTwo.transfer (rem : CollatzResidualBase0W768Complete.Remaining0) (a : Nat) (phase : a % 81 = 65)
+  (two : a % 4 = 2) : CollatzCharacterBridge.CoberturaInverted.Transfer a
+'Base65SelectorTwo.transfer' depends on axioms: [propext, Quot.sound]

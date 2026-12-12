@@ -1,0 +1,6 @@
+Base65SelectorOdd.transfer : CollatzResidualBase0W768Complete.Remaining0 →
+  ∀ (a : Nat), a % 81 = 65 → a % 2 = 1 → Transfer a
+'Base65SelectorOdd.transfer' depends on axioms: [propext, Quot.sound]
+real 19.01
+user 0.66
+sys 1.79

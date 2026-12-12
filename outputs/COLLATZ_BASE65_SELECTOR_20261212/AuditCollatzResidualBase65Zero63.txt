@@ -1,0 +1,27 @@
+parent directories: 90
+CollatzResidualBase65Zero63.transferFamily (rem : CollatzResidualBase0W768Complete.Remaining0) (j : Nat)
+  (guard : ¬4096 ∣ 63 + 64 * j + 1) : CollatzCharacterBridge.CoberturaInverted.Transfer (63 + 64 * j)
+CollatzResidualBase65Zero63.transfer_of_guard (rem : CollatzResidualBase0W768Complete.Remaining0) {i : Nat}
+  (phase : Base65ZeroAdmission.Guard i) (reserve : ¬4096 ∣ i + 1) : CollatzCharacterBridge.CoberturaInverted.Transfer i
+CollatzResidualBase65Zero63.producer_facts (t : Nat) :
+  DescensoPosterior.originalIndex t = 215039 + 10616832 * t ∧
+    Base65ZeroAdmission.Guard (DescensoPosterior.originalIndex t) ∧
+      (DescensoPosterior.originalIndex t + 1) % 4096 = 2048
+CollatzResidualBase65Zero63.transferProducer (rem : CollatzResidualBase0W768Complete.Remaining0) (t : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (DescensoPosterior.originalIndex t)
+CollatzResidualBase65Zero63.fresh_iff (i : Nat) :
+  Fresh i ↔ Base65ZeroAdmission.Guard i ∧ VecinosResiduals.Eligible65 i ∧ Base65ZeroAdmission.OddClear i
+CollatzResidualBase65Zero63.witness_fresh (r : Nat) : Fresh (DescensoPosterior.originalIndex (64 + 128 * r))
+CollatzResidualBase65Zero63.remaining_iff (rem : CollatzResidualBase0W768Complete.Remaining0) :
+  CollatzResidualBase65RankOne.Remaining65 ↔ Remaining65
+CollatzResidualBase65Zero63.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0W768Complete.Remaining0 ∧ Remaining65
+'CollatzResidualBase65Zero63.transferFamily' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65Zero63.transfer_of_guard' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65Zero63.producer_facts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase65Zero63.transferProducer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase65Zero63.fresh_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase65Zero63.witness_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase65Zero63.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase65Zero63.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
