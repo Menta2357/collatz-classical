@@ -1,0 +1,34 @@
+parent directories: 83
+CollatzResidualBase65_956.leftX (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (a j)) 2 (A j) 1 2 "EO"
+CollatzResidualBase65_956.rightX (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (v j)) 4 (A j) 2 5 "OOEE"
+CollatzResidualBase65_956.leftY (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (a j)) 4 (B j) 1 8 "EEEO"
+CollatzResidualBase65_956.rightY (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (v j)) 6 (B j) 2 11 "OEEOEE"
+CollatzResidualBase65_956.source (rem : CollatzResidualBase0W768Complete.Remaining0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (v j)
+CollatzResidualBase65_956.transferFamily (rem : CollatzResidualBase0W768Complete.Remaining0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (a j)
+CollatzResidualBase65_956.row151_iff (j : Nat) : (∃ m, a j = D2Row151LowResidual.index m) ↔ j % 128 = 23
+CollatzResidualBase65_956.fresh_iff (j : Nat) :
+  CollatzResidualK2Early.Former (a j) ∧ ¬CollatzResidualK2Early.Early (a j) ↔ j % 128 ≠ 23
+CollatzResidualBase65_956.freshPhase_iff (s : Nat) :
+  FreshPhase s ↔ ∃ j, s = 2 + 4 * j ∧ CollatzResidualK2Early.Former (a j) ∧ ¬CollatzResidualK2Early.Early (a j)
+CollatzResidualBase65_956.freshPhase_count :
+  (List.filter (fun s => s % 4 == 2 && s != 94) (List.range 512)).length = 127
+CollatzResidualBase65_956.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0W768Complete.Remaining0 ∧ Remaining65
+'CollatzResidualBase65_956.leftX' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65_956.rightX' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65_956.leftY' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65_956.rightY' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65_956.source' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65_956.transferFamily' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65_956.row151_iff' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65_956.fresh_iff' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65_956.freshPhase_iff' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65_956.freshPhase_count' does not depend on any axioms
+'CollatzResidualBase65_956.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
