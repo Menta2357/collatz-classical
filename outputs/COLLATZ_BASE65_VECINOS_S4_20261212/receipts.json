@@ -1,0 +1,63 @@
+{
+  "K2VecinosS4": {
+    "axioms": {
+      "K2VecinosS4.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "K2VecinosS4.entryX": [
+        "propext",
+        "Quot.sound"
+      ],
+      "K2VecinosS4.fresh_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "K2VecinosS4.leftY": [
+        "propext",
+        "Quot.sound"
+      ],
+      "K2VecinosS4.rightY": [
+        "propext",
+        "Quot.sound"
+      ],
+      "K2VecinosS4.row379_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "K2VecinosS4.source": [
+        "propext",
+        "Quot.sound"
+      ],
+      "K2VecinosS4.transferFamily": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "family": "a = 308 + 1296*m, s = 4*m",
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "lean_version": "4.21.0",
+    "original_receipt_sha256": "017b679db6a73734192308e9f5725fbbd46de05be259ec5174eccc4d54ff3aa3",
+    "parent_receipt": "c2a27cfe4dec807f68141605e66b70fe61ad9a424fa9ca313629f48dc77ece6a",
+    "parents_recompiled": 0,
+    "pinned_parent_files_verified": 286,
+    "predecessor": "CollatzResidualBase65_956.convergence_iff_remaining",
+    "premise": "CollatzResidualBase0W768Complete.Remaining0",
+    "row379_overlap": "m % 2048 = 77",
+    "sha256": {
+      "Audit.lean": "0c02486ff130d57819f07688d81cdf3cefcd962b8e55d4987390ecadeb2a6ff8",
+      "Audit.olean": "3e2096a39a677834d8a890b691d30f4a43ea467d4bdcd6847e8d18ba00e8453d",
+      "K2VecinosS4.lean": "a4c52ec654602cd1de1924d170a94adb1b0da75bf7f5a6cd11c37081ab5fca8e",
+      "K2VecinosS4.olean": "3e7479d1e7d7470e5cb98a0095895bf0f6be08375941d59156ef5493bde9a78f",
+      "audit.txt": "ae36779a079469583f5f341f997f59b09654f7147b8fabb900fae188dd1c5c28"
+    },
+    "signature": "K2VecinosS4.convergence_iff_remaining : (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔ CollatzResidualBase0W768Complete.Remaining0 ∧ Remaining65",
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT"
+  }
+}
