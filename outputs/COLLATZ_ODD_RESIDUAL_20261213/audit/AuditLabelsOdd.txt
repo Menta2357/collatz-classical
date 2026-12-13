@@ -1,0 +1,35 @@
+LabelsOdd.Collatz : Prop
+LabelsOdd.ExteriorOddY : Prop
+LabelsOdd.HybridOdd : Prop
+LabelsOdd.phase13_book (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (13 + 32 * q)) 4
+    (CollatzCharacterBridge.CoberturaInverted.Y (7 + 18 * q)) 2 5 "OOEE"
+LabelsOdd.phase23_book (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (1 + 2 * q)) 1
+    (CollatzCharacterBridge.CoberturaInverted.X (23 + 27 * q)) 1 1 "O"
+LabelsOdd.phase12_book (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (3 + 8 * q)) 3
+    (CollatzCharacterBridge.CoberturaInverted.X (12 + 27 * q)) 1 1 "OEE"
+LabelsOdd.phase23_source (q : Nat) : CollatzCharacterBridge.CoberturaInverted.Y (1 + 2 * q) = 2 * (23 + 27 * q) + 1
+LabelsOdd.phase12_source (q : Nat) : CollatzCharacterBridge.CoberturaInverted.Y (3 + 8 * q) = 8 * (12 + 27 * q) + 5
+LabelsOdd.allOddY_of_hybrid (hyb : LabelsOdd.HybridOdd) (a : Nat) :
+  a % 2 = 1 → CollatzCharacterBridge.CoberturaInverted.Converges (CollatzCharacterBridge.CoberturaInverted.Y a)
+LabelsOdd.powerWitness (u : Nat) (unit : u % 3 ≠ 0) : ∃ e, 1 ≤ e ∧ e ≤ 54 ∧ 2 ^ e * u % 81 = 61
+LabelsOdd.convergeUnit_of_oddY
+  (allY :
+    ∀ (a : Nat),
+      a % 2 = 1 → CollatzCharacterBridge.CoberturaInverted.Converges (CollatzCharacterBridge.CoberturaInverted.Y a))
+  (u : Nat) (_positive : 0 < u) (unit : u % 3 ≠ 0) : CollatzCharacterBridge.CoberturaInverted.Converges u
+LabelsOdd.allPositive_of_oddY
+  (allY :
+    ∀ (a : Nat),
+      a % 2 = 1 → CollatzCharacterBridge.CoberturaInverted.Converges (CollatzCharacterBridge.CoberturaInverted.Y a)) :
+  LabelsOdd.Collatz
+LabelsOdd.collatz_iff_hybrid : LabelsOdd.Collatz ↔ LabelsOdd.HybridOdd
+LabelsOdd.collatz_iff_exterior : LabelsOdd.Collatz ↔ LabelsOdd.ExteriorOddY
+'LabelsOdd.phase13_book' depends on axioms: [propext, Quot.sound]
+'LabelsOdd.phase23_book' depends on axioms: [propext, Quot.sound]
+'LabelsOdd.phase12_book' depends on axioms: [propext, Quot.sound]
+'LabelsOdd.powerWitness' depends on axioms: [propext, Quot.sound]
+'LabelsOdd.collatz_iff_hybrid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelsOdd.collatz_iff_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
