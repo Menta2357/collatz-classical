@@ -1,0 +1,68 @@
+Base0K1L15Odds.Good (q n d t h δ : Nat) : Prop
+Base0K1L15Odds.Removed (i : Nat) : Prop
+Base0K1L15Odds.Remaining0 : Prop
+Base0K1L15Odds.controlGood : Base0K1L15Odds.Good 44090830836537 0 122612822265 331428430569 1 362416988827335
+Base0K1L15Odds.firstCutAuxTransfer (rem : Base0K1L15Odds.Remaining0) (j : Nat) (nonzero : j % 3 ≠ 0) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1FirstCut.b j)
+Base0K1L15Odds.firstCutTransfer (rem : Base0K1L15Odds.Remaining0) (j : Nat) (nonzero : j % 3 ≠ 0) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1FirstCut.a j)
+Base0K1L15Odds.bHighPhase {t h δ : Nat} (large : 2 ≤ h) (entry : Base0K1L15.e t + 1 = 2 ^ h * δ)
+  (phase : Base0K1L15.R h δ % 4 = 1) : Base0K1L15.b h δ % 9 = 6
+Base0K1L15Odds.bLowPhase {t δ : Nat} (oddT : t % 2 = 1) (entry : Base0K1L15.e t + 1 = 2 ^ 1 * δ)
+  (phase : Base0K1L15.R 1 δ % 4 = 1) : Base0K1L15.b 1 δ % 81 = 63
+Base0K1L15Odds.firstCutNonzero {t h δ j : Nat} (oddT : t % 2 = 1) (large : 1 ≤ h)
+  (entry : Base0K1L15.e t + 1 = 2 ^ h * δ) (phase : Base0K1L15.R h δ % 4 = 1)
+  (hit : Base0K1L15.b h δ = Base0K1FirstCut.a j) : j % 3 ≠ 0
+Base0K1L15Odds.bEligibleNoNeighbor {h δ : Nat} (three : Base0K1L15.b h δ % 3 = 0) (no127 : Base0K1L15.b h δ % 128 ≠ 127)
+  (noNeighbor : ¬Fusion701Pruned.NeighborGuard (Base0K1L15.b h δ)) : VecinosResiduals.Eligible0 (Base0K1L15.b h δ)
+Base0K1L15Odds.outsideNoFirst (rem : Base0K1L15Odds.Remaining0) {h δ : Nat} (three : Base0K1L15.b h δ % 3 = 0)
+  (odd : Base0K1L15.b h δ % 4 = 1) (no13 : Base0K1L15.b h δ % 32 ≠ 13) (no15 : Base0K1L15.b h δ % 32 ≠ 15)
+  (no103 : Base0K1L15.b h δ % 128 ≠ 103) (no127 : Base0K1L15.b h δ % 128 ≠ 127)
+  (direct : ¬Base0Direct27.Direct (Base0K1L15.b h δ)) (neighbor : ¬Fusion701Pruned.NeighborGuard (Base0K1L15.b h δ))
+  (noFirst : ¬∃ j, Base0K1L15.b h δ = Base0K1FirstCut.a j) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1L15.b h δ)
+Base0K1L15Odds.sourceTransfer (rem : Base0K1L15Odds.Remaining0) {t h δ : Nat} (oddT : t % 2 = 1) (large : 1 ≤ h)
+  (entry : Base0K1L15.e t + 1 = 2 ^ h * δ) (rphase : Base0K1L15.R h δ % 4 = 1) (odd : Base0K1L15.b h δ % 4 = 1)
+  (no13 : Base0K1L15.b h δ % 32 ≠ 13) (no15 : Base0K1L15.b h δ % 32 ≠ 15) (no103 : Base0K1L15.b h δ % 128 ≠ 103)
+  (no127 : Base0K1L15.b h δ % 128 ≠ 127) : CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1L15.b h δ)
+Base0K1L15Odds.transferFamily (rem : Base0K1L15Odds.Remaining0) {q n d t h δ : Nat}
+  (good : Base0K1L15Odds.Good q n d t h δ) : CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1L15Odds.a q)
+Base0K1L15Odds.uniqueReserve {q n d t m v s : Nat} (left : Base0K1L15.Reserve q n d t)
+  (right : Base0K1L15.Reserve q m v s) : n = m ∧ d = v ∧ t = s
+Base0K1L15Odds.noOldL15 {q n d t h δ : Nat} (good : Base0K1L15Odds.Good q n d t h δ) :
+  ¬Base0K1L15.Removed (Base0K1L15Odds.a q)
+Base0K1L15Odds.fresh {q n d t h δ : Nat} (good : Base0K1L15Odds.Good q n d t h δ) :
+  Base0K1L15Odds.a q % 2 = 1 ∧
+    VecinosResiduals.Eligible0 (Base0K1L15Odds.a q) ∧
+      Base0K1L15Odds.a q % 32 ≠ 15 ∧
+        ¬Base0Direct27.Direct (Base0K1L15Odds.a q) ∧
+          ¬CollatzResidualBase0Rank0Cylinder45.Excluded (Base0K1L15Odds.a q) ∧
+            Base0K1L15Odds.a q % 128 ≠ 103 ∧
+              ¬Base0K1FirstCut.Retired (Base0K1L15Odds.a q) ∧
+                ¬Base0K1Q0.Removed (Base0K1L15Odds.a q) ∧
+                  ¬Base0K1Q3.Removed (Base0K1L15Odds.a q) ∧
+                    ¬Base0K1Q6.Removed (Base0K1L15Odds.a q) ∧
+                      ¬Base0K1Direct17.Removed (Base0K1L15Odds.a q) ∧
+                        ¬Base0K1L15.Removed (Base0K1L15Odds.a q) ∧ Base0K1L15Odds.Removed (Base0K1L15Odds.a q)
+Base0K1L15Odds.controlAux :
+  Base0K1L15.b 1 362416988827335 = 90604247206833 ∧ Base0K1FirstCut.a 26216506714 = 90604247206833 ∧ 26216506714 % 3 = 1
+Base0K1L15Odds.controlFresh : Base0K1L15Odds.Removed 152377911371075121 ∧ ¬Base0K1L15.Removed 152377911371075121
+Base0K1L15Odds.controlTransfer (rem : Base0K1L15Odds.Remaining0) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer 152377911371075121
+Base0K1L15Odds.restore (rem : Base0K1L15Odds.Remaining0) : CollatzResidualBase0Rank0K1L15.Remaining0
+'Base0K1L15Odds.controlGood' does not depend on any axioms
+'Base0K1L15Odds.firstCutAuxTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15Odds.firstCutTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15Odds.bHighPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15Odds.bLowPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15Odds.firstCutNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15Odds.bEligibleNoNeighbor' depends on axioms: [propext, Quot.sound]
+'Base0K1L15Odds.outsideNoFirst' depends on axioms: [propext, Quot.sound]
+'Base0K1L15Odds.sourceTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15Odds.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15Odds.uniqueReserve' depends on axioms: [propext, Quot.sound]
+'Base0K1L15Odds.noOldL15' depends on axioms: [propext, Quot.sound]
+'Base0K1L15Odds.fresh' depends on axioms: [propext, Quot.sound]
+'Base0K1L15Odds.controlFresh' depends on axioms: [propext, Quot.sound]
+'Base0K1L15Odds.controlTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15Odds.restore' depends on axioms: [propext, Classical.choice, Quot.sound]

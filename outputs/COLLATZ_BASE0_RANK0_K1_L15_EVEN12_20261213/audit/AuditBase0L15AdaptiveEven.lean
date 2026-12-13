@@ -1,0 +1,7 @@
+import Base0L15AdaptiveEven
+#print axioms Base0L15AdaptiveEven.transferFamily
+#print axioms Base0L15AdaptiveEven.join
+#print axioms Base0L15AdaptiveEven.shortDescent
+#check Base0L15AdaptiveEven.expandingControl
+#check Base0L15AdaptiveEven.directControl
+#check Base0L15AdaptiveEven.reverseThenDirectControl

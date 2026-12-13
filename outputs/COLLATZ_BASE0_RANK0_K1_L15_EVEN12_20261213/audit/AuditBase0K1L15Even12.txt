@@ -1,0 +1,6 @@
+'Base0K1L15Even12.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15Even12.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15Even12.fresh' depends on axioms: [propext, Quot.sound]
+'Base0K1L15Even12.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0K1L15Even12.controlGood : Base0K1L15Even12.Good 8219263980345 0 22857068793 61783770225 1 67560552741171
+Base0K1L15Even12.controlIndex : Base0K1L15Even12.a 8219263980345 = 28405776316075569
