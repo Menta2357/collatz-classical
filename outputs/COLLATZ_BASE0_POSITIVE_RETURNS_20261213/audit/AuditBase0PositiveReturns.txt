@@ -1,0 +1,22 @@
+Base0PositiveReturns.row23L (j : Nat) :
+  Base0Variable620.Path (Base0Anchor45.L (Base0PositiveReturns.source23 j)) 23
+    (Base0Anchor45.L (Base0PositiveReturns.target23 j)) 7 12892792 "EEEOOEEOEEOEEEEEEEOEEOO"
+Base0PositiveReturns.row23S (j : Nat) :
+  Base0Variable620.Path (Base0Anchor45.S (Base0PositiveReturns.source23 j)) 23
+    (Base0Anchor45.S (Base0PositiveReturns.target23 j)) 7 3058180 "EEOEEOOEEEOEEEEEEOOEOEE"
+Base0PositiveReturns.row24L (j : Nat) :
+  Base0Variable620.Path (Base0Anchor45.L (Base0PositiveReturns.source24 j)) 24
+    (Base0Anchor45.L (Base0PositiveReturns.target24 j)) 9 31174352 "EEEEOEOEEOEEEEOOOOEEEEOO"
+Base0PositiveReturns.row24S (j : Nat) :
+  Base0Variable620.Path (Base0Anchor45.S (Base0PositiveReturns.source24 j)) 24
+    (Base0Anchor45.S (Base0PositiveReturns.target24 j)) 9 6177596 "EEOOEOOOEEEOEEEEEEOOEOEE"
+Base0PositiveReturns.row23I_equiv (j : Nat) :
+  Base0Anchor45.I (Base0PositiveReturns.source23 j) ↔ Base0Anchor45.I (Base0PositiveReturns.target23 j)
+Base0PositiveReturns.row24I_equiv (j : Nat) :
+  Base0Anchor45.I (Base0PositiveReturns.source24 j) ↔ Base0Anchor45.I (Base0PositiveReturns.target24 j)
+Base0PositiveReturns.row23Descent (j : Nat) : Base0PositiveReturns.target23 j < Base0PositiveReturns.source23 j
+Base0PositiveReturns.row24Descent (j : Nat) : Base0PositiveReturns.target24 j < Base0PositiveReturns.source24 j
+'Base0PositiveReturns.row23I_equiv' depends on axioms: [propext, Quot.sound]
+'Base0PositiveReturns.row24I_equiv' depends on axioms: [propext, Quot.sound]
+'Base0PositiveReturns.row23Descent' depends on axioms: [propext, Quot.sound]
+'Base0PositiveReturns.row24Descent' depends on axioms: [propext, Quot.sound]
