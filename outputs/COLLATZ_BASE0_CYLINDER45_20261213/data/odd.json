@@ -1,0 +1,65 @@
+{
+  "origin": 7113,
+  "step": "281474976710656",
+  "target": 250,
+  "targetStep": "9895604649984",
+  "targetGuard": {
+    "t": 250,
+    "D": 2048
+  },
+  "p": 2,
+  "q": 8,
+  "shift": "-17",
+  "L": [
+    {
+      "terminal": [
+        "5204",
+        "205891132094649"
+      ],
+      "book": [
+        "EEOEOOOEEEEEOEOEEEEEEEEOOEEOEEEEOOEEEOEOOEEOOOEE",
+        48,
+        17,
+        "292107527174036"
+      ]
+    },
+    {
+      "terminal": [
+        "5204",
+        "205891132094649"
+      ],
+      "book": [
+        "OOOEOEEEEEEOOEEEEEEEOEOEEEEEEOOOEOEEOOEO",
+        40,
+        15,
+        "2654987668115"
+      ]
+    }
+  ],
+  "S": [
+    {
+      "terminal": [
+        "344",
+        "13556617751088"
+      ],
+      "book": [
+        "EEEEEEOEEOOOEEOEEEOEEEEOOOEOEEEEOEEEOEOOOOEE",
+        44,
+        16,
+        "24947905077440"
+      ]
+    },
+    {
+      "terminal": [
+        "344",
+        "13556617751088"
+      ],
+      "book": [
+        "OOEEOEEEEOEEEOOOOEEEEOOEEEEOEEEEOOEO",
+        36,
+        14,
+        "103681375589"
+      ]
+    }
+  ]
+}
