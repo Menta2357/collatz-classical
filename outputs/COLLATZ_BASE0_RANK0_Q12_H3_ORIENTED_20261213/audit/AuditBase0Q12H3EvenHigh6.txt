@@ -1,0 +1,11 @@
+Base0Q12H3EvenHigh6.u_transfer (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Exterior6.u j)
+Base0Q12H3EvenHigh6.L_transfer (clean : Base0Q12H3Even.CleanOdd) (j : Nat) (phase : j % 3 ≠ 0) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Exterior6.L j)
+Base0Q12H3EvenHigh6.t_transfer (clean : Base0Q12H3Even.CleanOdd) (j : Nat) (phase : j % 3 ≠ 2) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Exterior6.t j)
+Base0Q12H3EvenHigh6.v_transfer (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Exterior6.v j)
+Base0Q12H3EvenHigh6.transfer6 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Exterior6.a j)
+'Base0Q12H3EvenHigh6.transfer6' depends on axioms: [propext, Classical.choice, Quot.sound]

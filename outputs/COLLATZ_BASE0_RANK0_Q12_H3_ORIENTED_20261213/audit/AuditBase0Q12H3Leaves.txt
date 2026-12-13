@@ -1,0 +1,4 @@
+Base0Q12H3Leaves.OutsideQ : Prop
+Base0Q12H3Leaves.CleanOdd : Prop
+Base0Q12H3Leaves.underOutside (rem : Base0Q12H3Leaves.OutsideQ) : Base0Q12H3Leaves.CleanOdd
+'Base0Q12H3Leaves.underOutside' depends on axioms: [propext, Classical.choice, Quot.sound]

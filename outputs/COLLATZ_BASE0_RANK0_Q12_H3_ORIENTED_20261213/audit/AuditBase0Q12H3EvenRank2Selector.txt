@@ -1,0 +1,3 @@
+Base0Q12H3EvenRank2Selector.transferRank2 (clean : Base0Q12H3Even.CleanOdd) (i : Nat) :
+  i % 8 = 2 → i % 3 = 0 → CollatzCharacterBridge.CoberturaInverted.Transfer i
+'Base0Q12H3EvenRank2Selector.transferRank2' depends on axioms: [propext, Classical.choice, Quot.sound]

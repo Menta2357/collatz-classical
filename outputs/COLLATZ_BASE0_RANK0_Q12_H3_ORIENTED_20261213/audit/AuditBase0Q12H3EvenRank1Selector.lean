@@ -1,0 +1,6 @@
+import Base0Q12H3EvenRank1Selector
+
+#check Base0Q12H3EvenRank1Selector.NoBad12
+#check Base0Q12H3EvenRank1Selector.NoBad88
+#check Base0Q12H3EvenRank1Selector.transferMult4
+#print axioms Base0Q12H3EvenRank1Selector.transferMult4

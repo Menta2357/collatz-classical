@@ -1,0 +1,3 @@
+Base0Q12H3EvenBase96.transfer96_192 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (96 + 192 * j)
+'Base0Q12H3EvenBase96.transfer96_192' depends on axioms: [propext, Quot.sound]

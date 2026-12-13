@@ -1,0 +1,9 @@
+Base0Q12H3EvenHigh.transfer30_96 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (30 + 96 * j)
+Base0Q12H3EvenHigh.transfer78_96 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (78 + 96 * j)
+Base0Q12H3EvenHigh.transfer54_96 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (54 + 96 * j)
+'Base0Q12H3EvenHigh.transfer30_96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenHigh.transfer78_96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenHigh.transfer54_96' depends on axioms: [propext, Classical.choice, Quot.sound]
