@@ -1,0 +1,37 @@
+Base0K1Q0.Remaining0 : Prop
+Base0K1Q0.aX (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0K1Q0.a z)) 13 (290 + 60466176 * z) 5 6673
+    "OEEEEEOEOOOEE"
+Base0K1Q0.uX (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0K1Q0.u z)) 10 (290 + 60466176 * z) 5 1229
+    "OEOEOEEOEO"
+Base0K1Q0.aY (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0K1Q0.a z)) 23 (1853 + 387420489 * z) 11 681403
+    "OOOOOOEOEOEEOEEEOEOEEEE"
+Base0K1Q0.uY (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0K1Q0.u z)) 20 (1853 + 387420489 * z) 11
+    2365943 "OOEOEEEOOOEOEEOOOEEO"
+Base0K1Q0.price (z : Nat) : Base0K1Q0.u z < Base0K1Q0.a z
+Base0K1Q0.uNeighbor (z c : Nat) (entry : Base0K1Q0.u z = 4 * c + 1) : (81 * c + 25) % 32 = 14
+Base0K1Q0.uEligible (z : Nat) : VecinosResiduals.Eligible0 (Base0K1Q0.u z)
+Base0K1Q0.fresh (z : Nat) :
+  Base0K1Q0.a z % 2 = 1 ∧
+    VecinosResiduals.Eligible0 (Base0K1Q0.a z) ∧
+      Base0K1Q0.a z % 32 ≠ 15 ∧
+        ¬Base0Direct27.Direct (Base0K1Q0.a z) ∧
+          ¬CollatzResidualBase0Rank0Cylinder45.Excluded (Base0K1Q0.a z) ∧
+            Base0K1Q0.a z % 128 ≠ 103 ∧ ¬Base0K1FirstCut.Retired (Base0K1Q0.a z) ∧ Base0K1Q0.Removed (Base0K1Q0.a z)
+Base0K1Q0.source_transfer (rem : Base0K1Q0.Remaining0) (z : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1Q0.u z)
+Base0K1Q0.transferFamily (rem : Base0K1Q0.Remaining0) (z : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1Q0.a z)
+Base0K1Q0.restore (rem : Base0K1Q0.Remaining0) : CollatzResidualBase0Rank0K1.Remaining0
+Base0K1Q0.q3_outside : ¬Base0K1FirstCut.Retired (Base0K1FirstCut.a 3) ∧ ¬Base0K1Q0.Removed (Base0K1FirstCut.a 3)
+'Base0K1Q0.aX' depends on axioms: [propext, Quot.sound]
+'Base0K1Q0.uX' depends on axioms: [propext, Quot.sound]
+'Base0K1Q0.aY' depends on axioms: [propext, Quot.sound]
+'Base0K1Q0.uY' depends on axioms: [propext, Quot.sound]
+'Base0K1Q0.fresh' depends on axioms: [propext, Quot.sound]
+'Base0K1Q0.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1Q0.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1Q0.q3_outside' depends on axioms: [propext, Quot.sound]
