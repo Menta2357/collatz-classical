@@ -1,0 +1,39 @@
+{
+  "Base0Cuts34": {
+    "receipt_sha256": "672130a83d13e05f72be998dd93be86ca992e914bc155af709f0e2fd449b0aae",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS",
+    "checked_parent_pins": 348,
+    "original_parent_manifest_sha256": "72b1533103b7cc4b9716daaa62eb4660c1b0d4bd93e2c5d8f2008bd13d90cfad",
+    "original_audit_log_sha256": "3f2b8adc28d1c3f9a88b0b56e94348d66f7f2e9ca72a518cf208e44a415c443b",
+    "audited_object_sha256": "73538b8c4b4a5390ff060bd3af2d8df041f31db104f6991128964b99786954c5",
+    "published_files": {
+      "lean/Base0Cuts34.lean": "02f7c6ede599bc0b5df7b8fa4780eb645dcff6867c5ec1959129f304a27e3fdc",
+      "audit/AuditBase0Cuts34.lean": "0a0e73ef2479e3085ca7754366666458eabf601cd4947a4df57a7e36ac63c977",
+      "audit/AuditBase0Cuts34.txt": "b6dd5cab7150a4100d4aaa64db85dac3c4ebdc3907cd72d3227ff8e5ce876b35"
+    },
+    "axioms": {
+      "Base0Cuts34.cut3I": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Cuts34.cut4I": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Cuts34.cut3Transfer": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Cuts34.cut4Transfer": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  }
+}
