@@ -1,0 +1,88 @@
+Base0K1L15.Good (q n d t h δ : Nat) : Prop
+Base0K1L15.Removed (i : Nat) : Prop
+Base0K1L15.Remaining0 : Prop
+Base0K1L15.high_identity (t : Nat) : 2187 * Base0K1L15.M t + 1093 = 32768 * Base0K1L15.e t
+Base0K1L15.low15 (t : Nat) :
+  Base0Variable620.Path (Base0K1L15.M t) 15 (3 * Base0K1L15.e t + 2) 8 68815 "OEOEEOEOEOOOEEO"
+Base0K1L15.high15 (t : Nat) :
+  Base0Variable620.Path (2187 * Base0K1L15.M t + 1093) 15 (Base0K1L15.e t) 0 0 "EEEEEEEEEEEEEEE"
+Base0K1L15.reserveCuts {q n d t : Nat} (reserve : Base0K1L15.Reserve q n d t) :
+  TerrasClock.orbit (CollatzCharacterBridge.CoberturaInverted.X (Base0K1L15.a q)) (n + 26) =
+      2187 * Base0K1L15.M t + 1093 ∧
+    TerrasClock.orbit (CollatzCharacterBridge.CoberturaInverted.Y (Base0K1L15.a q)) (n + 26) = Base0K1L15.M t
+Base0K1L15.physicalRuns {t h δ : Nat} (entry : Base0K1L15.e t + 1 = 2 ^ h * δ) (odd : δ % 2 = 1) :
+  Base0Variable620.Path (Base0K1L15.e t) h (Base0K1L15.R h δ - 1) h (Base0Direct27.oddCost h)
+      (Base0Direct27.oddWord h) ∧
+    Base0Variable620.Path (3 * Base0K1L15.e t + 2) h (3 * Base0K1L15.R h δ - 1) h (Base0Direct27.oddCost h)
+      (Base0Direct27.oddWord h)
+Base0K1L15.runCuts {q n d t h δ : Nat} (reserve : Base0K1L15.Reserve q n d t) (entry : Base0K1L15.e t + 1 = 2 ^ h * δ)
+  (odd : δ % 2 = 1) :
+  TerrasClock.orbit (CollatzCharacterBridge.CoberturaInverted.X (Base0K1L15.a q)) (n + h + 41) = Base0K1L15.R h δ - 1 ∧
+    TerrasClock.orbit (CollatzCharacterBridge.CoberturaInverted.Y (Base0K1L15.a q)) (n + h + 41) =
+      3 * Base0K1L15.R h δ - 1
+Base0K1L15.directEO (k : Nat) : Base0Variable620.Path (2 + 4 * k) 2 (2 + 3 * k) 1 2 "EO"
+Base0K1L15.directEE (k : Nat) : Base0Variable620.Path (8 + 12 * k) 2 (2 + 3 * k) 0 0 "EE"
+Base0K1L15.returnEE (v : Nat) :
+  Base0Variable620.Path (8 + 12 * v) 2 (CollatzCharacterBridge.CoberturaInverted.X v) 0 0 "EE"
+Base0K1L15.returnEO (v : Nat) :
+  Base0Variable620.Path (26 + 36 * v) 2 (CollatzCharacterBridge.CoberturaInverted.Y v) 1 2 "EO"
+Base0K1L15.sameDirect {q n d t h δ : Nat} (reserve : Base0K1L15.Reserve q n d t)
+  (entry : Base0K1L15.e t + 1 = 2 ^ h * δ) (odd : δ % 2 = 1) (phase : Base0K1L15.R h δ % 4 = 3) :
+  TerrasClock.orbit (CollatzCharacterBridge.CoberturaInverted.X (Base0K1L15.a q)) (n + h + 43) =
+    TerrasClock.orbit (CollatzCharacterBridge.CoberturaInverted.Y (Base0K1L15.a q)) (n + h + 43)
+Base0K1L15.transferDirect {q n d t h δ : Nat} (reserve : Base0K1L15.Reserve q n d t)
+  (entry : Base0K1L15.e t + 1 = 2 ^ h * δ) (odd : δ % 2 = 1) (phase : Base0K1L15.R h δ % 4 = 3) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1L15.a q)
+Base0K1L15.bEquation {t h δ : Nat} (large : 1 ≤ h) (entry : Base0K1L15.e t + 1 = 2 ^ h * δ)
+  (phase : Base0K1L15.R h δ % 4 = 1) : Base0K1L15.R h δ = 12 * Base0K1L15.b h δ + 9 ∧ Base0K1L15.b h δ % 3 = 0
+Base0K1L15.bEligible {h δ : Nat} (three : Base0K1L15.b h δ % 3 = 0) (phase : Base0K1L15.b h δ % 4 = 3)
+  (no127 : Base0K1L15.b h δ % 128 ≠ 127) : VecinosResiduals.Eligible0 (Base0K1L15.b h δ)
+Base0K1L15.source_transfer (rem : Base0K1L15.Remaining0) {t h δ : Nat} (large : 1 ≤ h)
+  (entry : Base0K1L15.e t + 1 = 2 ^ h * δ) (rphase : Base0K1L15.R h δ % 4 = 1) (phase : Base0K1L15.b h δ % 4 = 3)
+  (no15 : Base0K1L15.b h δ % 32 ≠ 15) (no103 : Base0K1L15.b h δ % 128 ≠ 103) (no127 : Base0K1L15.b h δ % 128 ≠ 127) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1L15.b h δ)
+Base0K1L15.returnCuts {q n d t h δ : Nat} (reserve : Base0K1L15.Reserve q n d t) (large : 1 ≤ h)
+  (entry : Base0K1L15.e t + 1 = 2 ^ h * δ) (odd : δ % 2 = 1) (phase : Base0K1L15.R h δ % 4 = 1) :
+  TerrasClock.orbit (CollatzCharacterBridge.CoberturaInverted.X (Base0K1L15.a q)) (n + h + 43) =
+      CollatzCharacterBridge.CoberturaInverted.X (Base0K1L15.b h δ) ∧
+    TerrasClock.orbit (CollatzCharacterBridge.CoberturaInverted.Y (Base0K1L15.a q)) (n + h + 43) =
+      CollatzCharacterBridge.CoberturaInverted.Y (Base0K1L15.b h δ)
+Base0K1L15.transferReturn (rem : Base0K1L15.Remaining0) {q n d t h δ : Nat} (reserve : Base0K1L15.Reserve q n d t)
+  (large : 1 ≤ h) (entry : Base0K1L15.e t + 1 = 2 ^ h * δ) (odd : δ % 2 = 1) (rphase : Base0K1L15.R h δ % 4 = 1)
+  (phase : Base0K1L15.b h δ % 4 = 3) (no15 : Base0K1L15.b h δ % 32 ≠ 15) (no103 : Base0K1L15.b h δ % 128 ≠ 103)
+  (no127 : Base0K1L15.b h δ % 128 ≠ 127) : CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1L15.a q)
+Base0K1L15.uniqueOddPow (n m d v : Nat) : d % 2 = 1 → v % 2 = 1 → 2 ^ n * d = 2 ^ m * v → n = m
+Base0K1L15.reserveUniqueM {q n d t m v W : Nat} (reserve : Base0K1L15.Reserve q n d t)
+  (other : Base0K1Direct17.Good q m v W) : Base0K1L15.M t = W
+Base0K1L15.noDirect17 {q n d t : Nat} (reserve : Base0K1L15.Reserve q n d t) : ¬Base0K1Direct17.Removed (Base0K1L15.a q)
+Base0K1L15.transferFamily (rem : Base0K1L15.Remaining0) {q n d t h δ : Nat} (good : Base0K1L15.Good q n d t h δ) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1L15.a q)
+Base0K1L15.fresh {q n d t h δ : Nat} (good : Base0K1L15.Good q n d t h δ) :
+  Base0K1L15.a q % 2 = 1 ∧
+    VecinosResiduals.Eligible0 (Base0K1L15.a q) ∧
+      Base0K1L15.a q % 32 ≠ 15 ∧
+        ¬Base0Direct27.Direct (Base0K1L15.a q) ∧
+          ¬CollatzResidualBase0Rank0Cylinder45.Excluded (Base0K1L15.a q) ∧
+            Base0K1L15.a q % 128 ≠ 103 ∧
+              ¬Base0K1FirstCut.Retired (Base0K1L15.a q) ∧
+                ¬Base0K1Q0.Removed (Base0K1L15.a q) ∧
+                  ¬Base0K1Q3.Removed (Base0K1L15.a q) ∧
+                    ¬Base0K1Q6.Removed (Base0K1L15.a q) ∧
+                      ¬Base0K1Direct17.Removed (Base0K1L15.a q) ∧ Base0K1L15.Removed (Base0K1L15.a q)
+Base0K1L15.restore (rem : Base0K1L15.Remaining0) : CollatzResidualBase0Rank0K1Direct17.Remaining0
+'Base0K1L15.low15' depends on axioms: [propext, Quot.sound]
+'Base0K1L15.high15' depends on axioms: [propext, Quot.sound]
+'Base0K1L15.reserveCuts' depends on axioms: [propext, Quot.sound]
+'Base0K1L15.physicalRuns' depends on axioms: [propext, Quot.sound]
+'Base0K1L15.sameDirect' depends on axioms: [propext, Quot.sound]
+'Base0K1L15.transferDirect' depends on axioms: [propext, Quot.sound]
+'Base0K1L15.bEquation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15.bEligible' depends on axioms: [propext, Quot.sound]
+'Base0K1L15.source_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15.returnCuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15.transferReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15.uniqueOddPow' depends on axioms: [propext, Quot.sound]
+'Base0K1L15.noDirect17' depends on axioms: [propext, Quot.sound]
+'Base0K1L15.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15.fresh' depends on axioms: [propext, Quot.sound]
+'Base0K1L15.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
