@@ -1,0 +1,15 @@
+Base0A11855Complete.transferFamily (rem : Base0A11855.Remaining0) (t : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0A11855.a t)
+Base0A11855Complete.restore (rem : Base0A11855.Remaining0) : CollatzResidualBase0Rank0A11Cut205.Remaining0
+Base0A11855Fresh.fresh4951 :
+  CollatzResidualBase0Rank0A11Favorable.PriorAdmitted 4951 ∧
+    ¬CollatzResidualBase0Rank0A11Favorable.Removed 4951 ∧ 4951 % 2048 ≠ 443 ∧ 4951 % 256 ≠ 205 ∧ 4951 % 512 = 343
+Base0A11855Rank1.payDiv96 (rem : Base0A11855.Remaining0) (i : Nat) (multiple : 96 ∣ i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+Base0A11855Phase117.transfer9 (rem : Base0A11855.Remaining0) (n : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (9 + 54 * n)
+Base0A11855Outer.pay58 (rem : Base0A11855.Remaining0) (s : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Corte58Q12.a58 s)
+'Base0A11855Complete.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0A11855Complete.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0A11855Fresh.fresh4951' depends on axioms: [propext, Quot.sound]
