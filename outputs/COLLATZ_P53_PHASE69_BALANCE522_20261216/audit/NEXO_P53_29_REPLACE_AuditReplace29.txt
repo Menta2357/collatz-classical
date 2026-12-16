@@ -1,0 +1,3 @@
+'P53Replace29.replacement' depends on axioms: [propext, Quot.sound]
+'P53Replace29.splice' depends on axioms: [propext, Quot.sound]
+'P53Replace29.wf' depends on axioms: [propext, Quot.sound]

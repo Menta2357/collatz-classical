@@ -1,0 +1,295 @@
+{
+  "witness": {
+    "1": {
+      "X": {
+        "x": 5,
+        "word": "OEEE",
+        "k": 4,
+        "odd": 1,
+        "add": 1,
+        "end": 1,
+        "D": 2
+      },
+      "Y": {
+        "x": 47,
+        "word": "OOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE",
+        "k": 66,
+        "odd": 38,
+        "add": 10296945564207578281,
+        "end": 1,
+        "D": -10
+      },
+      "delta": 16
+    },
+    "3": {
+      "X": {
+        "x": 11,
+        "word": "OOEOEEOEEE",
+        "k": 10,
+        "odd": 4,
+        "add": 133,
+        "end": 1,
+        "D": 2
+      },
+      "Y": {
+        "x": 101,
+        "word": "OEEEOOEEOOEOEEOEEE",
+        "k": 18,
+        "odd": 7,
+        "add": 41257,
+        "end": 1,
+        "D": 4
+      },
+      "delta": 2
+    },
+    "5": {
+      "X": {
+        "x": 17,
+        "word": "OEOEEOEEE",
+        "k": 9,
+        "odd": 3,
+        "add": 53,
+        "end": 1,
+        "D": 3
+      },
+      "Y": {
+        "x": 155,
+        "word": "OOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE",
+        "k": 55,
+        "odd": 30,
+        "add": 4115671544293373,
+        "end": 1,
+        "D": -5
+      },
+      "delta": 12
+    },
+    "7": {
+      "X": {
+        "x": 23,
+        "word": "OOOEEEEOEEE",
+        "k": 11,
+        "odd": 4,
+        "add": 185,
+        "end": 1,
+        "D": 3
+      },
+      "Y": {
+        "x": 209,
+        "word": "OEOEEOOEOOEEEOOEEOOEOEEOEEE",
+        "k": 27,
+        "odd": 12,
+        "add": 23146559,
+        "end": 1,
+        "D": 3
+      },
+      "delta": 4
+    },
+    "9": {
+      "X": {
+        "x": 29,
+        "word": "OEEOOEOEEOEEE",
+        "k": 13,
+        "odd": 5,
+        "add": 1145,
+        "end": 1,
+        "D": 3
+      },
+      "Y": {
+        "x": 263,
+        "word": "OOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE",
+        "k": 51,
+        "odd": 27,
+        "add": 246267675133667,
+        "end": 1,
+        "D": -3
+      },
+      "delta": 10
+    },
+    "11": {
+      "X": {
+        "x": 35,
+        "word": "OOEEEEOEEE",
+        "k": 10,
+        "odd": 3,
+        "add": 79,
+        "end": 1,
+        "D": 4
+      },
+      "Y": {
+        "x": 317,
+        "word": "OEEOOOEEOEEEOOEEOOEOEEOEEE",
+        "k": 26,
+        "odd": 11,
+        "add": 10953265,
+        "end": 1,
+        "D": 4
+      },
+      "delta": 4
+    },
+    "13": {
+      "X": {
+        "x": 41,
+        "word": "OEOOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE",
+        "k": 69,
+        "odd": 40,
+        "add": 91831526537371570871,
+        "end": 1,
+        "D": -11
+      },
+      "Y": {
+        "x": 371,
+        "word": "OOEEOEOEEOOEOOEEEOOEEOOEOEEOEEE",
+        "k": 31,
+        "odd": 14,
+        "add": 373002149,
+        "end": 1,
+        "D": 3
+      },
+      "delta": -10
+    },
+    "73": {
+      "X": {
+        "x": 221,
+        "word": "OEEOOEEOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE",
+        "k": 73,
+        "odd": 41,
+        "add": 1384200766384546632329,
+        "end": 1,
+        "D": -9
+      },
+      "Y": {
+        "x": 1991,
+        "word": "OOOEOEOEOOEEEEEOEEEOEOOEEOOEOEEOEEE",
+        "k": 35,
+        "odd": 15,
+        "add": 5791064531,
+        "end": 1,
+        "D": 5
+      },
+      "delta": -10
+    },
+    "85": {
+      "X": {
+        "x": 257,
+        "word": "OEOEOEOEEOEOOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE",
+        "k": 78,
+        "odd": 44,
+        "add": 49145333042469206826127,
+        "end": 1,
+        "D": -10
+      },
+      "Y": {
+        "x": 2315,
+        "word": "OOEOEEOEOEEOOEEOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE",
+        "k": 70,
+        "odd": 37,
+        "add": 138184378579752408079,
+        "end": 1,
+        "D": -4
+      },
+      "delta": -2
+    },
+    "91": {
+      "X": {
+        "x": 275,
+        "word": "OOEEOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE",
+        "k": 59,
+        "odd": 32,
+        "add": 66880200369167213,
+        "end": 1,
+        "D": -5
+      },
+      "Y": {
+        "x": 2477,
+        "word": "OEEOEOEOOEOEEOEEOOEEOOOOEOEOOEOOOEOOOOEOEEOOOEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEEE",
+        "k": 86,
+        "odd": 47,
+        "add": 11510759288198531537346865,
+        "end": 1,
+        "D": -8
+      },
+      "delta": 7
+    }
+  },
+  "faces": [
+    {
+      "arm": "X",
+      "left": {
+        "x": 221,
+        "word": "OEEOOEE",
+        "k": 7,
+        "odd": 3,
+        "add": 49,
+        "end": 47,
+        "D": 1
+      },
+      "right": {
+        "x": 41,
+        "word": "OEO",
+        "k": 3,
+        "odd": 2,
+        "add": 7,
+        "end": 47,
+        "D": -1
+      },
+      "finalSlope": 663552
+    },
+    {
+      "arm": "Y",
+      "left": {
+        "x": 1991,
+        "word": "OOOEOEOEOOEEEEEOEEEO",
+        "k": 20,
+        "odd": 9,
+        "add": 657035,
+        "end": 38,
+        "D": 2
+      },
+      "right": {
+        "x": 371,
+        "word": "OOEEOEOEEOOEOOEE",
+        "k": 16,
+        "odd": 8,
+        "add": 56237,
+        "end": 38,
+        "D": 0
+      },
+      "finalSlope": 531441
+    }
+  ],
+  "extra": [
+    73,
+    1048576,
+    13,
+    196608
+  ],
+  "weight": [
+    2048,
+    73,
+    16386
+  ],
+  "count": 522,
+  "checks": 45,
+  "historical": [
+    {
+      "origin": 1345,
+      "step": 18874368,
+      "residue": 1345
+    },
+    {
+      "origin": 24223,
+      "step": 339738624,
+      "residue": 1695
+    },
+    {
+      "origin": 2269,
+      "step": 31850496,
+      "residue": 221
+    },
+    {
+      "origin": 93,
+      "step": 1327104,
+      "residue": 93
+    }
+  ]
+}

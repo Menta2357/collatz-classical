@@ -1,0 +1,217 @@
+def P53Local345.weights : List AutoRank.Sector :=
+[{ m := 32, r := 3, w := 17179869184 }, { m := 256, r := 199, w := 68719476736 },
+  { m := 2048, r := 341, w := 557918780 }, { m := 2048, r := 1075, w := 63472558907 },
+  { m := 2048, r := 7, w := 16547492 }, { m := 2048, r := 13, w := 15553 }, { m := 2048, r := 941, w := 3 },
+  { m := 2048, r := 21, w := 72311 }, { m := 2048, r := 25, w := 558428 }, { m := 2048, r := 1, w := 13961946 },
+  { m := 2048, r := 27, w := 563126 }, { m := 2048, r := 31, w := 279369 }, { m := 2048, r := 33, w := 709996 },
+  { m := 2048, r := 37, w := 49710 }]
+def P53Local345.Target : Nat → Prop :=
+fun i => i % 2048 = 33 ∨ i % 6144 = 37
+def P53Local345.IH : Nat → Prop :=
+fun a =>
+  ∀ (j : Nat),
+    P53Local345.Allowed j →
+      4096 * P53Local345.rank j < 729 * P53Local345.rank a → CollatzCharacterBridge.CoberturaInverted.Transfer j
+def P53Local345.Allowed : Nat → Prop :=
+fun j => P53Local322.Allowed j ∧ j % 2048 ≠ 33 ∧ j % 2048 ≠ 37
+def P53Local345.Live : Nat → Prop :=
+fun i => P53Weighted.Need i ∧ ¬(CollatzResidualBase0Rank0P53Phase1_27_31.Prior i ∨ P53Local322.Target i)
+def P53Local345.Use : Nat → Nat → Prop :=
+fun a j =>
+  AutoRank.Edge P53Local345.rows j a ∧ (P53Local345.Allowed j ∨ CollatzCharacterBridge.CoberturaInverted.Transfer j)
+inductive P53Local345.Route : Nat → Nat → Nat → Nat → Prop
+number of parameters: 2
+constructors:
+P53Local345.Route.finish : ∀ {a lim x : Nat},
+  P53Local345.Meet lim x (CollatzCharacterBridge.CoberturaInverted.Y a) → P53Local345.Route a lim x 0
+P53Local345.Route.step : ∀ {a lim x j n : Nat},
+  P53Local345.Meet lim x (CollatzCharacterBridge.CoberturaInverted.X j) →
+    P53Local345.Use a j →
+      P53Local345.Route a lim (CollatzCharacterBridge.CoberturaInverted.Y j) n → P53Local345.Route a lim x (n + 1)
+def P53Local345.Meet : Nat → Nat → Nat → Prop :=
+fun limit x y =>
+  ∃ k l z o p b e w v, k ≤ limit ∧ l ≤ limit ∧ Base0Variable620.Path x k z o b w ∧ Base0Variable620.Path y l z p e v
+def P53Local345.Hit : Nat → Nat → Nat → Prop :=
+fun lim x y => ∃ p q, p ≤ lim ∧ q ≤ lim ∧ TerrasClock.orbit x p = TerrasClock.orbit y q
+def Holdout37.Target : Nat → Prop :=
+fun i => i % 2048 = 33 ∨ i % 2048 = 37
+def Holdout37.Exterior : Prop :=
+∀ (j : Nat),
+  P53Weighted.Need j →
+    ¬(CollatzResidualBase0Rank0P53Phase1_27_31.Prior j ∨ P53Local322.Target j) →
+      ¬Holdout37.Target j → CollatzCharacterBridge.CoberturaInverted.Transfer j
+CollatzResidualBase0Rank0P53Phase1_27_31.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0Rank0P53Phase1_27_31.Remaining0
+Holdout37.fromExterior (ext : Holdout37.Exterior) (i : Nat) (t : Holdout37.Target i) (need : P53Weighted.Need i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+Holdout37.wf : WellFounded (AutoRank.Edge (P53Local345.rows ++ Holdout37.rows))
+P53Local345.size : P53Local345.rows.length = 345
+P53Local345.contraction {i j : Nat} (e : AutoRank.Edge P53Local345.rows j i) :
+  4096 * P53Local345.rank j < 729 * P53Local345.rank i
+P53Local345.strict {i j : Nat} (e : AutoRank.Edge P53Local345.rows j i) : P53Local345.rank j < P53Local345.rank i
+P53Local345.noCycle (i : Nat) : ¬Relation.TransGen (AutoRank.Edge P53Local345.rows) i i
+P53Local345.wf : WellFounded (AutoRank.Edge P53Local345.rows)
+P53Local345.admissible {j : Nat} (ok : P53Local345.Allowed j) :
+  P53Weighted.Need j ∧
+    ¬(CollatzResidualBase0Rank0P53Phase1_27_31.Prior j ∨ P53Local322.Target j) ∧ ¬P53Local345.Target j
+P53Local345.route33 (t : Nat) :
+  P53Local345.Route (33 + 2048 * t) 22 (CollatzCharacterBridge.CoberturaInverted.X (33 + 2048 * t)) 16
+P53Local345.route37 (t : Nat) :
+  P53Local345.Route (37 + 6144 * t) 13 (CollatzCharacterBridge.CoberturaInverted.X (37 + 6144 * t)) 7
+P53Local345.phase33 (i : Nat) (p : i % 2048 = 33) (ih : P53Local345.IH i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+P53Local345.branch37 (i : Nat) (p : i % 6144 = 37) (ih : P53Local345.IH i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+P53Local345.fromPointwise (ext : P53Local345.Exterior) (i : Nat) (t : P53Local345.Target i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+P53Local345.fresh33 (t : Nat) : P53Local345.Live (33 + 55296 * t)
+P53Local345.fresh37 (t : Nat) : P53Local345.Live (37 + 6144 * t)
+P53Local345.envelope (y k m : Nat) (km : k ≤ m) : 2 ^ m * (TerrasClock.orbit y k + 1) ≤ 3 ^ m * (y + 1)
+P53Local345.screenSound {a b t y : Nat} (hy : y % 27 = 20) (lt : y < a + b * t) {m v d : Nat}
+  (ok : P53Local345.screen a b m v d = true) (k : Nat) (km : k ≤ m) : TerrasClock.orbit y k ≠ v + d * t
+P53Local345.noSmallerLast (t j : Nat) (lt : j < P53Local345.seed t) :
+  ¬P53Local345.Hit 32 (CollatzCharacterBridge.CoberturaInverted.Y j)
+      (CollatzCharacterBridge.CoberturaInverted.Y (P53Local345.seed t))
+P53Local345.comparison37 (u : Nat) (hu : 0 < u) :
+  let a := 2 ^ 92 * 3 ^ 35 * u - 6107;
+  P53Local345.Live a ∧
+    a % 6144 = 37 ∧
+      ¬P53Local345.Hit 32 (CollatzCharacterBridge.CoberturaInverted.X a)
+            (CollatzCharacterBridge.CoberturaInverted.Y a) ∧
+        (∀ (j : Nat),
+            j < a →
+              ¬P53Local345.Hit 32 (CollatzCharacterBridge.CoberturaInverted.Y j)
+                  (CollatzCharacterBridge.CoberturaInverted.Y a)) ∧
+          P53Local345.Route a 13 (CollatzCharacterBridge.CoberturaInverted.X a) 7 ∧
+            (a < 72 * a + 57 ∧
+                4096 * P53Local345.rank (72 * a + 57) < 729 * P53Local345.rank a ∧
+                  P53Local345.Meet 13 (CollatzCharacterBridge.CoberturaInverted.Y (72 * a + 57))
+                    (CollatzCharacterBridge.CoberturaInverted.Y a)) ∧
+              (P53Local345.IH a → CollatzCharacterBridge.CoberturaInverted.Transfer a) ∧
+                (P53Local345.Exterior → CollatzCharacterBridge.CoberturaInverted.Transfer a)
+P53Local345.compareHoldout (u : Nat) (hu : 0 < u) :
+  let a := 2 ^ 92 * 3 ^ 35 * u - 22491;
+  P53Local345.Live a ∧
+    a % 6144 = 2085 ∧
+      ¬P53Local345.Hit 32 (CollatzCharacterBridge.CoberturaInverted.X a)
+            (CollatzCharacterBridge.CoberturaInverted.Y a) ∧
+        (∀ (j : Nat),
+            j < a →
+              ¬P53Local345.Hit 32 (CollatzCharacterBridge.CoberturaInverted.Y j)
+                  (CollatzCharacterBridge.CoberturaInverted.Y a)) ∧
+          (P53Local345.IH a → CollatzCharacterBridge.CoberturaInverted.Transfer a) ∧
+            (Holdout37.Exterior → CollatzCharacterBridge.CoberturaInverted.Transfer a)
+P53Local345.size349 : P53Local345.allRows.length = 349
+P53Local345.contraction349 {i j : Nat} (e : AutoRank.Edge P53Local345.allRows j i) :
+  4096 * P53Local345.rank j < 729 * P53Local345.rank i
+P53Local345.noCycle349 (i : Nat) : ¬Relation.TransGen (AutoRank.Edge P53Local345.allRows) i i
+P53Local345.full33and37 (ext : Holdout37.Exterior) (a : Nat) (hn : P53Weighted.Need a)
+  (target : a % 2048 = 33 ∨ a % 2048 = 37) : CollatzCharacterBridge.CoberturaInverted.Transfer a
+'P53Local345.size' depends on axioms: [propext]
+'P53Local345.priorChecked' depends on axioms: [propext]
+'P53Local345.newChecked' depends on axioms: [propext]
+'P53Local345.checked' depends on axioms: [propext]
+'P53Local345.contraction' depends on axioms: [propext, Quot.sound]
+'P53Local345.strict' depends on axioms: [propext, Quot.sound]
+'P53Local345.wf' depends on axioms: [propext, Quot.sound]
+'P53Local345.noCycle' depends on axioms: [propext, Quot.sound]
+'P53Local345.edgeNew' does not depend on any axioms
+'P53Local345.path0_00' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_01' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_02' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_03' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_04' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_05' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_06' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_07' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_08' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_09' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_10' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_11' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_12' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_13' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_14' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_15' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_16' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_17' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_18' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_19' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_20' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_21' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_22' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_23' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_24' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_25' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_26' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_27' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_28' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_29' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_30' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_31' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_32' depends on axioms: [propext, Quot.sound]
+'P53Local345.path0_33' depends on axioms: [propext, Quot.sound]
+'P53Local345.path1_00' depends on axioms: [propext, Quot.sound]
+'P53Local345.path1_01' depends on axioms: [propext, Quot.sound]
+'P53Local345.path1_02' depends on axioms: [propext, Quot.sound]
+'P53Local345.path1_03' depends on axioms: [propext, Quot.sound]
+'P53Local345.path1_04' depends on axioms: [propext, Quot.sound]
+'P53Local345.path1_05' depends on axioms: [propext, Quot.sound]
+'P53Local345.path1_06' depends on axioms: [propext, Quot.sound]
+'P53Local345.path1_07' depends on axioms: [propext, Quot.sound]
+'P53Local345.path1_08' depends on axioms: [propext, Quot.sound]
+'P53Local345.path1_09' depends on axioms: [propext, Quot.sound]
+'P53Local345.path1_10' depends on axioms: [propext, Quot.sound]
+'P53Local345.path1_11' depends on axioms: [propext, Quot.sound]
+'P53Local345.path1_12' depends on axioms: [propext, Quot.sound]
+'P53Local345.path1_13' depends on axioms: [propext, Quot.sound]
+'P53Local345.path1_14' depends on axioms: [propext, Quot.sound]
+'P53Local345.path1_15' depends on axioms: [propext, Quot.sound]
+'P53Local345.admissible' depends on axioms: [propext, Quot.sound]
+'P53Local345.pay' depends on axioms: [propext, Quot.sound]
+'P53Local345.move' depends on axioms: [propext, Quot.sound]
+'P53Local345.runRoute' depends on axioms: [propext, Quot.sound]
+'P53Local345.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P53Local345.route33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P53Local345.route37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P53Local345.phase33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P53Local345.branch37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P53Local345.localCalls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P53Local345.fromPointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P53Local345.strictCalls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P53Local345.forward' depends on axioms: [propext, Quot.sound]
+'P53Local345.envelope' depends on axioms: [propext, Quot.sound]
+'P53Local345.screenSound' depends on axioms: [propext, Quot.sound]
+'P53Local345.prefixChecked' does not depend on any axioms
+'P53Local345.separateChecked' does not depend on any axioms
+'P53Local345.rootsChecked' depends on axioms: [propext]
+'P53Local345.prefixOK' depends on axioms: [propext, Quot.sound]
+'P53Local345.apartXY' depends on axioms: [propext, Quot.sound]
+'P53Local345.apartYY' depends on axioms: [propext, Quot.sound]
+'P53Local345.fresh33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P53Local345.fresh37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P53Local345.seedForm' depends on axioms: [propext, Quot.sound]
+'P53Local345.seedClass' depends on axioms: [propext]
+'P53Local345.seedLive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P53Local345.noDirect' depends on axioms: [propext, Quot.sound]
+'P53Local345.noSmallerLast' depends on axioms: [propext, Quot.sound]
+'P53Local345.final37' depends on axioms: [propext, Quot.sound]
+'P53Local345.comparison37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P53Local345.secondPrefixChecked' does not depend on any axioms
+'P53Local345.secondSeparateChecked' does not depend on any axioms
+'P53Local345.secondRootsChecked' depends on axioms: [propext]
+'P53Local345.secondPrefixOK' depends on axioms: [propext, Quot.sound]
+'P53Local345.secondApartXY' depends on axioms: [propext, Quot.sound]
+'P53Local345.secondApartYY' depends on axioms: [propext, Quot.sound]
+'P53Local345.secondSeedForm' depends on axioms: [propext, Quot.sound]
+'P53Local345.secondSeedClass' depends on axioms: [propext]
+'P53Local345.secondSeedLive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P53Local345.secondNoDirect' depends on axioms: [propext, Quot.sound]
+'P53Local345.secondNoSmallerLast' depends on axioms: [propext, Quot.sound]
+'P53Local345.compareHoldout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P53Local345.size349' depends on axioms: [propext]
+'P53Local345.contraction349' depends on axioms: [propext, Quot.sound]
+'P53Local345.noCycle349' depends on axioms: [propext, Quot.sound]
+'P53Local345.full33and37' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P53Local345.rowsMatch' does not depend on any axioms
+'P53Local345.holdoutMatch' does not depend on any axioms

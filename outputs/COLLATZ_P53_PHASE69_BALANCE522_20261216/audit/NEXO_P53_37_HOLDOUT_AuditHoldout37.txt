@@ -1,0 +1,3 @@
+'Holdout37.holdout' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Holdout37.liveSplit' depends on axioms: [propext, Quot.sound]
+'Holdout37.wf' depends on axioms: [propext, Quot.sound]

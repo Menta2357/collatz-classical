@@ -1,0 +1,1 @@
+'SelectorCierre.collatz_iff_selector' depends on axioms: [propext, Classical.choice, Quot.sound]
