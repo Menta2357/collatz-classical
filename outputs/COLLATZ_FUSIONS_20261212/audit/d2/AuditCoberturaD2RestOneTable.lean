@@ -1,0 +1,7 @@
+import CoberturaD2RestOneTable
+
+#print axioms CollatzCharacterBridge.CoberturaD2RestOneTable.checkCode_sound
+#print axioms CollatzCharacterBridge.CoberturaD2RestOneTable.catalogue_covered
+#print axioms CollatzCharacterBridge.CoberturaD2RestOneTable.catalogue_paid
+#print axioms CollatzCharacterBridge.CoberturaD2RestOneTable.residue_excludes_minimal
+#print axioms CollatzCharacterBridge.CoberturaD2RestOneTable.power_control

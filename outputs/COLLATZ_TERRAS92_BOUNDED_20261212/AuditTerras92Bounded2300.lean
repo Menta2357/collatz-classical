@@ -1,0 +1,11 @@
+import Terras92Bounded2300
+
+#print axioms Terras92Bounded2300.checkCertificate
+#print axioms Terras92Bounded2300.paid100k
+#print axioms Terras92Bounded2300.clockOfFirst
+#print axioms Terras92Bounded2300.oddsAtLeast156
+#print axioms Terras92Bounded2300.clockAtLeast248
+#print axioms Terras92Bounded2300.noNondecrease100k
+#print axioms Terras92Bounded2300.firstDescentWithSmallControl
+#print axioms Terras92Bounded2300.firstDescentFromInputs
+#print axioms Terras92Bounded2300.firstDescentAtMost92FromWeaver

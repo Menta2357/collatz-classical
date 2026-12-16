@@ -1,0 +1,32 @@
+Base0K63117Neighbors.cycleBook (n c : Nat) :
+  Base0Direct27.Book (1 + 4 ^ n * c) (2 * n) (1 + 3 ^ n * c) n (Base0K63117Neighbors.cycleCost n)
+Base0K63117Neighbors.adjacentBooks (n v : Nat) :
+  Base0Direct27.Book (Base0K63117Neighbors.K n v) (2 * n + 3) (2 + Base0K63117Neighbors.T n v) (n + 2)
+      (3 * Base0K63117Neighbors.cycleCost (n + 1) + 2 ^ (2 * (n + 1))) ∧
+    Base0Direct27.Book (9 * Base0K63117Neighbors.K n v - 1) (2 * n + 3) (1 + Base0K63117Neighbors.T n v) n
+      (8 * Base0K63117Neighbors.cycleCost n)
+Base0K63117Neighbors.strictRank (n v : Nat) (hv : 0 < v) :
+  2 * (Base0K63117Neighbors.T n v + 2) < 3 * Base0K63117Neighbors.K n v
+Base0K63117Neighbors.adjacentMeet {t : Nat} (phase : t % 16 = 1) :
+  Base0Direct27.Book (2 + t) 4 (2 + 9 * (t / 16)) 2 5 ∧ Base0Direct27.Book (1 + t) 4 (2 + 9 * (t / 16)) 2 14
+Base0K63117Neighbors.meetFromK (n v : Nat) (phase : Base0K63117Neighbors.T n v % 16 = 1) :
+  let z := 2 + 9 * (Base0K63117Neighbors.T n v / 16);
+  Base0Direct27.Book (Base0K63117Neighbors.K n v) (2 * n + 7) z (n + 4)
+      (9 * (3 * Base0K63117Neighbors.cycleCost (n + 1) + 2 ^ (2 * (n + 1))) + 2 ^ (2 * n + 3) * 5) ∧
+    Base0Direct27.Book (9 * Base0K63117Neighbors.K n v - 1) (2 * n + 7) z (n + 2)
+      (9 * (8 * Base0K63117Neighbors.cycleCost n) + 2 ^ (2 * n + 3) * 14)
+Base0K63117Neighbors.adjacentFromA (j : Nat) :
+  Base0Direct27.Book (4 + 8 * j) 3 (2 + 3 * j) 1 4 ∧ Base0Direct27.Book (3 * (4 + 8 * j) - 4) 3 (1 + 3 * j) 0 0
+Base0K63117Neighbors.meetFromA (j : Nat) (phase : 3 * j % 16 = 1) :
+  let z := 2 + 9 * (3 * j / 16);
+  Base0Direct27.Book (4 + 8 * j) 7 z 3 76 ∧ Base0Direct27.Book (3 * (4 + 8 * j) - 4) 7 z 2 112
+Base0K63117Neighbors.meetKFirstReserve (j : Nat) :
+  Base0Direct27.Book (73 + 128 * j) 7 (47 + 81 * j) 4 103 ∧ Base0Direct27.Book (656 + 1152 * j) 7 (47 + 81 * j) 2 112
+Base0K63117Neighbors.meetAExit (j : Nat) :
+  Base0Direct27.Book (92 + 128 * j) 7 (20 + 27 * j) 3 76 ∧ Base0Direct27.Book (272 + 384 * j) 7 (20 + 27 * j) 2 112
+'Base0K63117Neighbors.adjacentBooks' depends on axioms: [propext, Quot.sound]
+'Base0K63117Neighbors.strictRank' depends on axioms: [propext, Quot.sound]
+'Base0K63117Neighbors.meetFromK' depends on axioms: [propext, Quot.sound]
+'Base0K63117Neighbors.meetFromA' depends on axioms: [propext, Quot.sound]
+'Base0K63117Neighbors.meetKFirstReserve' depends on axioms: [propext, Quot.sound]
+'Base0K63117Neighbors.meetAExit' depends on axioms: [propext, Quot.sound]

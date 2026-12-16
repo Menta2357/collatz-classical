@@ -1,0 +1,58 @@
+LabelsOddTwo.row35 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (1 + 8 * q)) 2
+    (CollatzCharacterBridge.CoberturaInverted.X (35 + 162 * q)) 2 5 "OO"
+LabelsOddTwo.row159 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (15 + 16 * q)) 3
+    (CollatzCharacterBridge.CoberturaInverted.X (159 + 162 * q)) 2 7 "OEO"
+LabelsOddTwo.row69 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (13 + 32 * q)) 4
+    (CollatzCharacterBridge.CoberturaInverted.X (69 + 162 * q)) 2 5 "OOEE"
+LabelsOddTwo.row59 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (11 + 32 * q)) 4
+    (CollatzCharacterBridge.CoberturaInverted.X (59 + 162 * q)) 2 11 "OEEO"
+LabelsOddTwo.row19 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (7 + 64 * q)) 5
+    (CollatzCharacterBridge.CoberturaInverted.X (19 + 162 * q)) 2 7 "OEOEE"
+LabelsOddTwo.row9 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (3 + 64 * q)) 5
+    (CollatzCharacterBridge.CoberturaInverted.X (9 + 162 * q)) 2 19 "OEEEO"
+LabelsOddTwo.row37 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (29 + 128 * q)) 6
+    (CollatzCharacterBridge.CoberturaInverted.X (37 + 162 * q)) 2 5 "OOEEEE"
+LabelsOddTwo.row75 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (59 + 128 * q)) 6
+    (CollatzCharacterBridge.CoberturaInverted.X (75 + 162 * q)) 2 11 "OEEOEE"
+LabelsOddTwo.row65 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (51 + 128 * q)) 6
+    (CollatzCharacterBridge.CoberturaInverted.X (65 + 162 * q)) 2 35 "OEEEEO"
+LabelsOddTwo.routeSource {a : Nat} (route : LabelsOddTwo.Route a) :
+  ∃ b,
+    b < a ∧
+      b % 2 = 1 ∧
+        (CollatzCharacterBridge.CoberturaInverted.Converges (CollatzCharacterBridge.CoberturaInverted.Y b) →
+          CollatzCharacterBridge.CoberturaInverted.Converges (CollatzCharacterBridge.CoberturaInverted.X a))
+LabelsOddTwo.routePrice {a : Nat} (route : LabelsOddTwo.Route a) :
+  ∃ b,
+    b < a ∧
+      b % 2 = 1 ∧
+        CollatzCharacterBridge.CoberturaInverted.Y b < CollatzCharacterBridge.CoberturaInverted.Y a ∧
+          (CollatzCharacterBridge.CoberturaInverted.Converges (CollatzCharacterBridge.CoberturaInverted.Y b) →
+            CollatzCharacterBridge.CoberturaInverted.Converges (CollatzCharacterBridge.CoberturaInverted.X a))
+LabelsOddTwo.allOddY_of_expanded (expanded : LabelsOddTwo.ExpandedOdd) (a : Nat) :
+  a % 2 = 1 → CollatzCharacterBridge.CoberturaInverted.Converges (CollatzCharacterBridge.CoberturaInverted.Y a)
+LabelsOddTwo.collatz_iff_expanded : LabelsOdd.Collatz ↔ LabelsOddTwo.ExpandedOdd
+LabelsOddTwo.zeroStep (b : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.X (9 * b + 6) = CollatzCharacterBridge.CoberturaInverted.Y b
+LabelsOddTwo.zeroSource {a : Nat} (odd : a % 2 = 1) (phase : a % 9 = 6) :
+  ∃ b, b < a ∧ b % 2 = 1 ∧ CollatzCharacterBridge.CoberturaInverted.X a = CollatzCharacterBridge.CoberturaInverted.Y b
+'LabelsOddTwo.row35' depends on axioms: [propext, Quot.sound]
+'LabelsOddTwo.row159' depends on axioms: [propext, Quot.sound]
+'LabelsOddTwo.row69' depends on axioms: [propext, Quot.sound]
+'LabelsOddTwo.row59' depends on axioms: [propext, Quot.sound]
+'LabelsOddTwo.row19' depends on axioms: [propext, Quot.sound]
+'LabelsOddTwo.row9' depends on axioms: [propext, Quot.sound]
+'LabelsOddTwo.row37' depends on axioms: [propext, Quot.sound]
+'LabelsOddTwo.row75' depends on axioms: [propext, Quot.sound]
+'LabelsOddTwo.row65' depends on axioms: [propext, Quot.sound]
+'LabelsOddTwo.collatz_iff_expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LabelsOddTwo.zeroSource' depends on axioms: [propext, Quot.sound]

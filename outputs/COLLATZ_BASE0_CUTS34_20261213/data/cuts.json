@@ -1,0 +1,88 @@
+[
+  {
+    "source_sha256": "dcde543bc3c21973f712445ec166e2390f3aa377be2f380a1b1b89849c9a2631",
+    "t": 3,
+    "h": 109,
+    "u": 2463,
+    "slope": "532291557638234438606071662750203904",
+    "terminals": [
+      [
+        "314",
+        "67585198634817523235520443624317923"
+      ],
+      [
+        "1",
+        "178032235349827354746712718573568"
+      ]
+    ],
+    "books": [
+      [
+        "EOEOOEOOOEEOOEOEEOEOOOOEOOEOOOEEOOEOOOEOOOOEOEOEEEEOOEEOEOEOEOEEOEOOOEOEEOEOOOOOEOEOEOEOOEEOEEEOEEEOOOEEOOEEO",
+        109,
+        60,
+        "1026074326369658204535761047618222"
+      ],
+      [
+        "OOOOOEEOEOEEOOEOEOOEEEOEOOOOOOEOEOOOOOOEOOEOEOOOEEOEEEOOOOEOOOOOEOOOEOOOEEOEOEEOOOEOOOOEEEEOOOOOEEEOEOEEEE",
+        106,
+        64,
+        "96349346404538278371584996360225"
+      ],
+      [
+        "EOOOEEEOEOOOOOOOEOEOEEOOEEOEEEEEEEEEOEEEOOOEOEEOEEE",
+        51,
+        22,
+        "398622719535362"
+      ],
+      [
+        "OEOOEEEEEEEOEEOEOOOEEOEOEEOOEOOEEEOOEEOOEOEEOEEE",
+        48,
+        20,
+        "49530591571735"
+      ]
+    ]
+  },
+  {
+    "source_sha256": "4dded7fc1ed622160c14a78df40f89c2470d26df847c44cab75f240c13f435dd",
+    "t": 4,
+    "h": 60,
+    "u": 435,
+    "slope": "126214320739011526656",
+    "terminals": [
+      [
+        "380",
+        "109418989131512359209"
+      ],
+      [
+        "1",
+        "237186584173035648"
+      ]
+    ],
+    "books": [
+      [
+        "OEEEOEEEOOOEEEOOOOOOOEEEEEEOEEEOOOOOOOEOOEOEEOEEOEOEOEOEEOEE",
+        60,
+        29,
+        "408341572285853153"
+      ],
+      [
+        "OOEOOOOOOEOOOOOOEOEEEOEOOEOOEEEOEEOEEOOEOEO",
+        43,
+        26,
+        "20296710813037"
+      ],
+      [
+        "OEOEEOEOEOEOOOOOOOEOEOEEOOEEOEEEEEEEEEOEEEOOOEOEEOEEE",
+        53,
+        23,
+        "1594647783439493"
+      ],
+      [
+        "OEEEEOOOOEEOEEEEOOEEEOEEEOOOEOEEOEEE",
+        36,
+        14,
+        "12447846451"
+      ]
+    ]
+  }
+]

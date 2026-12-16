@@ -1,0 +1,8 @@
+import Terras92EnvelopeClass
+
+#print axioms Terras92EnvelopeClass.firstDescentAtPaidClock
+#print axioms Terras92EnvelopeClass.firstDescentAt251158
+#print axioms Terras92EnvelopeClass.paid251158
+#print axioms Terras92EnvelopeClass.witnessOddCount
+#print axioms Terras92EnvelopeClass.witnessOddRuns
+#print axioms Terras92EnvelopeClass.witnessEndpointExact

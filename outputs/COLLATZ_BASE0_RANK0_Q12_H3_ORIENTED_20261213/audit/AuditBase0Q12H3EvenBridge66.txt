@@ -1,0 +1,33 @@
+Base0Q12H3Even.bigEq (z : Nat) : Base0Q12H3Even.big z = 2 * Base0Corte58Q12.aQ z
+Base0Q12H3Even.prices (z : Nat) :
+  0 < Base0Q12H3Even.b z ∧
+    Base0Q12H3Even.b z < Base0Q12H3Even.big z ∧ 0 < Base0Q12H3Even.d z ∧ Base0Q12H3Even.d z < Base0Q12H3Even.big z
+Base0Q12H3Even.bigX (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H3Even.big z)) 8
+    (9434 + 19698744770118549504 * z) 2 152 "EEEOEEEO"
+Base0Q12H3Even.bX (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H3Even.b z)) 3
+    (9434 + 19698744770118549504 * z) 1 1 "OEE"
+Base0Q12H3Even.bY (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H3Even.b z)) 24
+    (64550 + 134780624734481547264 * z) 14 33366665 "OOOOEOOEOOEEOOEEOEEEOOEO"
+Base0Q12H3Even.dX (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H3Even.d z)) 13
+    (64550 + 134780624734481547264 * z) 7 5431 "OOEOOEOEEOOEE"
+Base0Q12H3Even.dY (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H3Even.d z)) 9
+    (38252 + 79869999842655731712 * z) 2 259 "OEEEEEEEO"
+Base0Q12H3Even.bigY (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H3Even.big z)) 25
+    (38252 + 79869999842655731712 * z) 12 118564150 "EOEEEEOEOEEEOOOOEOEOOOOEE"
+Base0Q12H3Even.CleanOdd : Prop
+Base0Q12H3Even.bridgeWith (z : Nat) (payB : CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12H3Even.b z))
+  (payD : CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12H3Even.d z)) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12H3Even.big z)
+Base0Q12H3Even.bridgeClean (clean : Base0Q12H3Even.CleanOdd) (z : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12H3Even.big z)
+'Base0Q12H3Even.bigX' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3Even.bY' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3Even.bigY' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3Even.bridgeWith' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3Even.bridgeClean' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,9 @@
+Base0Q12H3EvenRecurrence.transfer192mod384 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (192 + 384 * j)
+Base0Q12H3EvenRecurrence.transfer128 (clean : Base0Q12H3Even.CleanOdd) (t : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (128 * t)
+Base0Q12H3EvenRecurrence.transferDiv96 (clean : Base0Q12H3Even.CleanOdd) (i : Nat) (multiple : 96 ∣ i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'Base0Q12H3EvenRecurrence.transfer192mod384' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenRecurrence.transfer128' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenRecurrence.transferDiv96' depends on axioms: [propext, Quot.sound]

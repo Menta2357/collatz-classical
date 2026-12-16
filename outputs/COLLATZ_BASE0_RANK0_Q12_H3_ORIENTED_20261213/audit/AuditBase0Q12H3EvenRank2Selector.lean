@@ -1,0 +1,4 @@
+import Base0Q12H3EvenRank2Selector
+
+#check Base0Q12H3EvenRank2Selector.transferRank2
+#print axioms Base0Q12H3EvenRank2Selector.transferRank2

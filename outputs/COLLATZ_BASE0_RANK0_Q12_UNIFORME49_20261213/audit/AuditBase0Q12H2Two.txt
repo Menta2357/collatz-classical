@@ -1,0 +1,61 @@
+Base0Q12H2Two.xu (m : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H2Two.u m)) 12 (Base0Q12H2Two.w m) 6 989
+    "OOEOOOEOEEEE"
+'Base0Q12H2Two.xu' depends on axioms: [propext, Quot.sound]
+Base0Q12H2Two.yu (m : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H2Two.u m)) 12 (3 * Base0Q12H2Two.w m + 2)
+    5 10673 "OEEEEOEEEOOO"
+'Base0Q12H2Two.yu' depends on axioms: [propext, Quot.sound]
+Base0Q12H2Two.xv (m : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H2Two.v m)) 12 (3 * Base0Q12H2Two.w m + 2)
+    6 7514 "EOOEOEEOEEOO"
+'Base0Q12H2Two.xv' depends on axioms: [propext, Quot.sound]
+Base0Q12H2Two.yv (m : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H2Two.v m)) 12 (9 * Base0Q12H2Two.w m + 2)
+    5 5672 "EEEOEOOEEOEO"
+'Base0Q12H2Two.yv' depends on axioms: [propext, Quot.sound]
+Base0Q12H2Two.payU (clean : Base0Q12H3Even.CleanOdd) (m : Nat) (ok : m % 3 ≠ 1) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12H2Two.u m)
+'Base0Q12H2Two.payU' depends on axioms: [propext, Quot.sound]
+Base0Q12H2Two.payV (clean : Base0Q12H3Even.CleanOdd) (m : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12H2Two.v m)
+'Base0Q12H2Two.payV' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Q12H2Two.bridge (clean : Base0Q12H3Even.CleanOdd) (m : Nat) (ok : m % 3 ≠ 1) :
+  CollatzCharacterBridge.CoberturaInverted.Converges (Base0Q12H2Two.w m) →
+    CollatzCharacterBridge.CoberturaInverted.Converges (9 * Base0Q12H2Two.w m + 2)
+'Base0Q12H2Two.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Q12H2Two.gEnd (s : Nat) :
+  Base0Direct27.Book (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H2Prefix.g (1 + 4 * s))) 8
+    (Base0Q12H2Two.w (Base0Q12H2Two.offset s)) 3 23
+'Base0Q12H2Two.gEnd' depends on axioms: [propext, Quot.sound]
+Base0Q12H2Two.aEnd (s : Nat) :
+  Base0Direct27.Book (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H2Prefix.a (1 + 4 * s))) 65
+    (9 * Base0Q12H2Two.w (Base0Q12H2Two.offset s) + 2) 40 85629166344503157601
+'Base0Q12H2Two.aEnd' depends on axioms: [propext, Quot.sound]
+Base0Q12H2Two.sourceOrder (s : Nat) :
+  Base0Q12H2Prefix.a (1 + 4 * s) < Base0Q12H2Two.u (Base0Q12H2Two.offset s) ∧
+    Base0Q12H2Two.u (Base0Q12H2Two.offset s) < Base0Q12H2Two.v (Base0Q12H2Two.offset s)
+'Base0Q12H2Two.sourceOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Q12H2Two.signedBooks {x : Nat} (ok : Base0Q12H2Two.Signed x) : Base65H0.Join x (9 * x + 2)
+'Base0Q12H2Two.signedBooks' depends on axioms: [propext, Quot.sound]
+Base0Q12H2Two.signedBridge {x : Nat} (ok : Base0Q12H2Two.Signed x) :
+  CollatzCharacterBridge.CoberturaInverted.Converges x → CollatzCharacterBridge.CoberturaInverted.Converges (9 * x + 2)
+'Base0Q12H2Two.signedBridge' depends on axioms: [propext, Quot.sound]
+Base0Q12H2Two.exit1 {x : Nat} (r : x % 128 = 59) : Base0Q12H2Two.Signed x
+'Base0Q12H2Two.exit1' depends on axioms: [propext, Quot.sound]
+Base0Q12H2Two.exit15 {x : Nat} (r : x % 1024 = 735) : Base0Q12H2Two.Signed x
+'Base0Q12H2Two.exit15' depends on axioms: [propext, Quot.sound]
+Base0Q12H2Two.signed1514 (j : Nat) : Base0Q12H2Two.Signed (Base0Q12H2Two.w (Base0Q12H2Two.offset (47 + 128 * j)))
+'Base0Q12H2Two.signed1514' depends on axioms: [propext, Quot.sound]
+Base0Q12H2Two.signed20330 (j : Nat) : Base0Q12H2Two.Signed (Base0Q12H2Two.w (Base0Q12H2Two.offset (635 + 1024 * j)))
+'Base0Q12H2Two.signed20330' depends on axioms: [propext, Quot.sound]
+Base0Q12H2Two.dispatch (clean : Base0Q12H3Even.CleanOdd) (s : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Converges (Base0Q12H2Two.w (Base0Q12H2Two.offset s)) →
+    CollatzCharacterBridge.CoberturaInverted.Converges (9 * Base0Q12H2Two.w (Base0Q12H2Two.offset s) + 2)
+'Base0Q12H2Two.dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Q12H2Two.transfer10 (rem : Base0Q12H3Leaves.OutsideQ) (s : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Corte58Q12.aQ (10 + 32 * s))
+'Base0Q12H2Two.transfer10' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Q12H2Two.transferFamily (rem : Base0Q12H3Leaves.OutsideQ) (z : Nat) (guard : z % 8 = 2) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Corte58Q12.aQ z)
+'Base0Q12H2Two.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]

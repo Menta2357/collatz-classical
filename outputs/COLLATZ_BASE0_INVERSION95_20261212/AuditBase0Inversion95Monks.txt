@@ -1,0 +1,57 @@
+Base0Inversion95Monks.origin (t : Nat) :
+  Base0Inversion95Monks.a t = 3924 + 2097152 * Base0Inversion95Monks.r t ∧
+    Base0Inversion95Monks.b t = 4191 + 2239488 * Base0Inversion95Monks.r t ∧
+      Base0Inversion95Monks.b t % 1024 = 95 ∧
+        Base0Inversion95Monks.L t = 8953 + 4782969 * Base0Inversion95Monks.r t ∧
+          Base0Inversion95Monks.L t = 2 * Base0Inversion95Monks.K t
+Base0Inversion95Monks.xAtInversion (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Inversion95Monks.a t)) 11
+    (CollatzCharacterBridge.CoberturaInverted.Y (Base0Inversion95Monks.b t)) 9 38854 "EOOOOOOOOEO"
+Base0Inversion95Monks.yAtInversion (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Inversion95Monks.a t)) 11
+    (CollatzCharacterBridge.CoberturaInverted.X (Base0Inversion95Monks.b t)) 5 3376 "EEEEOOOOOEE"
+Base0Inversion95Monks.xAtCut (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Inversion95Monks.a t)) 21
+    (3 * Base0Inversion95Monks.L t - 1) 14 10631410 "EOOOOOOOOEOOEOOEEOOEE"
+Base0Inversion95Monks.yAtCut (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Inversion95Monks.a t)) 21
+    (Base0Inversion95Monks.L t) 11 3888560 "EEEEOOOOOEEOOOOOEOEEE"
+Base0Inversion95Monks.xAtNeighbor (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Inversion95Monks.a t)) 22
+    (9 * Base0Inversion95Monks.K t - 1) 15 33991382 "EOOOOOOOOEOOEOOEEOOEEO"
+Base0Inversion95Monks.yAtNeighbor (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Inversion95Monks.a t)) 22
+    (Base0Inversion95Monks.K t) 11 3888560 "EEEEOOOOOEEOOOOOEOEEEE"
+Base0Inversion95Monks.neighborAdmission (t : Nat) : Base65H0.Guard (Base0Inversion95Monks.K t)
+Base0Inversion95Monks.neighborJoin (t : Nat) :
+  Base65H0.Join (Base0Inversion95Monks.K t) (9 * Base0Inversion95Monks.K t - 1)
+Base0Inversion95Monks.xAtMeet (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Inversion95Monks.a t)) 28
+    (Base0Inversion95Monks.meet t) 16 236191874 "EOOOOOOOOEOOEOOEEOOEEOEEEEEO"
+Base0Inversion95Monks.yAtMeet (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Inversion95Monks.a t)) 28
+    (Base0Inversion95Monks.meet t) 14 226625936 "EEEEOOOOOEEOOOOOEOEEEEOEOOEE"
+Base0Inversion95Monks.transfer (t : Nat) : CollatzCharacterBridge.CoberturaInverted.Transfer (136318804 + 268435456 * t)
+Base0Inversion95Monks.reverseAtInversion (t : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Converges
+      (CollatzCharacterBridge.CoberturaInverted.Y (Base0Inversion95Monks.b t)) →
+    CollatzCharacterBridge.CoberturaInverted.Converges
+      (CollatzCharacterBridge.CoberturaInverted.X (Base0Inversion95Monks.b t))
+Base0Inversion95Monks.eligibleIff (t : Nat) : VecinosResiduals.Eligible0 (Base0Inversion95Monks.a t) ↔ t % 3 ≠ 1
+Base0Inversion95Monks.disjointFromEven (t : Nat) : Base0Inversion95Monks.r t % 2 = 1
+Base0Inversion95Monks.fresh (t : Nat) (admission : t % 3 ≠ 1) :
+  VecinosResiduals.LowRank (Base0Inversion95Monks.a t) ∧
+    VecinosResiduals.Eligible0 (Base0Inversion95Monks.a t) ∧
+      ¬CollatzResidualBase0W768Complete.Removed (Base0Inversion95Monks.a t) ∧
+        Base0Inversion95Monks.a t % 32 ≠ 15 ∧ ¬Base0Direct27.Direct (Base0Inversion95Monks.a t)
+Base0Inversion95Monks.freshWitness :
+  VecinosResiduals.LowRank 136318804 ∧
+    VecinosResiduals.Eligible0 136318804 ∧
+      ¬CollatzResidualBase0W768Complete.Removed 136318804 ∧ 136318804 % 32 ≠ 15 ∧ ¬Base0Direct27.Direct 136318804
+'Base0Inversion95Monks.xAtMeet' depends on axioms: [propext, Quot.sound]
+'Base0Inversion95Monks.yAtMeet' depends on axioms: [propext, Quot.sound]
+'Base0Inversion95Monks.neighborJoin' depends on axioms: [propext, Quot.sound]
+'Base0Inversion95Monks.transfer' depends on axioms: [propext, Quot.sound]
+'Base0Inversion95Monks.reverseAtInversion' depends on axioms: [propext, Quot.sound]
+'Base0Inversion95Monks.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Inversion95Monks.freshWitness' depends on axioms: [propext, Classical.choice, Quot.sound]

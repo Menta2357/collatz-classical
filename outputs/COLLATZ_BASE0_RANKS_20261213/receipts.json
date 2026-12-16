@@ -1,0 +1,2203 @@
+{
+  "Base0RankStage1": {
+    "receipt_sha256": "7d928b950535e6fbb145a66908f40f89d18d3c9bd6fa001ae53ccec9a3e65cf7",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "checked_parent_pins": 338,
+    "original_parent_manifest_sha256": "df34554f1848d5d4afe7530fd18b1f08e3b8809b5b041a2d1f265a7c6f53fe27",
+    "original_audit_log_sha256": "4adb025de6050604450c6342472d7150424819567a91eb20c710bcd559550a6e",
+    "audited_object_sha256": "04ba81e095f6fccf5c76402b180ed381461d85d2f982874134c17e89d2c5e203",
+    "published_files": {
+      "lean/Base0RankStage1.lean": "ebe05f0b2b634759c71696e9efbe742f24ffb184281c0bae2a99fd00158a5d4d",
+      "audit/AuditBase0RankStage1.lean": "bd7a66cbf305387dbb9e2ca0ecbf4cd111c45a65c9c53e240090087557f568c8",
+      "audit/AuditBase0RankStage1.txt": "4adb025de6050604450c6342472d7150424819567a91eb20c710bcd559550a6e"
+    },
+    "axioms": {
+      "Base0RankStage1.r30L0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30R0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30L1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30R1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30L2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30R2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30L3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30R3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30L4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30R4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30L5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30R5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30L6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30R6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30L7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30R7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30L8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30R8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30L9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r30R9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r46L0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r46R0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r46L1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r46R1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r46L2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r46R2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r46L3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r46R3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r46L4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r46R4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r46L5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r46R5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r78L0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r78R0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r78L1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r78R1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r78L2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r78R2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r78L3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r78R3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r78L4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r78R4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94L0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94R0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94L1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94R1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94L2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94R2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94L3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94R3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94L4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94R4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94L5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94R5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94L6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94R6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94L7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94R7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94L8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.r94R8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.transfer30": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.transfer46": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.transfer78": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.transfer94": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.restore14": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0RankStage1.restore30": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "Base0RankStage2": {
+    "receipt_sha256": "9d63af0829f42fce41db7e49f44a1ddd164600ec16911eaba5505e76caac276a",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS",
+    "checked_parent_pins": 330,
+    "original_parent_manifest_sha256": "ff46e3bfadd6fd6362883bff769a8e8ea06562f6eac2610e1a50908c53fbf936",
+    "original_audit_log_sha256": "193fdd6f45ef7a46bcc47b239e27ed3f1981c3faaf4e27704ce640ca09d698b6",
+    "audited_object_sha256": "ff1a477ec75624bae3c264216365631c75654188ec5df6ee429fd8a2b48e4517",
+    "published_files": {
+      "lean/Base0RankStage2.lean": "09de5242772797200f2fab395bab7071c4982166403213701d3a1e827876bf60",
+      "audit/AuditBase0RankStage2.lean": "6a37011617dbfd083735c9f7cc88e1b2232af5098c98d1007093e24f6d9058f7",
+      "audit/AuditBase0RankStage2.txt": "19bda8b4651e7634622c7ba139be7e7623b9213b55806b83cdb0afe978eecadf"
+    },
+    "axioms": {
+      "Base0RankStage2.transfer22": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0RankStage2.transfer54": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0RankStage2.restore22": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "CollatzResidualBase0Rank02": {
+    "receipt_sha256": "b7e6b317037aa3fdd329a915c0ba5f037ddc2328cddc804cb3f2d96c7fbc5684",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "checked_parent_pins": 334,
+    "original_parent_manifest_sha256": "b44ef7b1b08cb0b93317f3879e11e099b2998cee23d96b8a32625d4516795f35",
+    "original_audit_log_sha256": "743e9617f301eafb8b02cdbee526ec2d5813891d283e16e3a1a073a1904356b5",
+    "audited_object_sha256": "3e6579ba404bb276c447117cc96640ed875e796aad876615b2bbb3343851da98",
+    "published_files": {
+      "lean/CollatzResidualBase0Rank02.lean": "c58eaa1f05cc4a569fffefefa32a7c9ccb33c641391ad352dd9ee2d8e618aac1",
+      "audit/AuditCollatzResidualBase0Rank02.lean": "6ed259da9c3458de5e407acd8c0bdc2e91165a47e10e18d9aec30a84b2c0e793",
+      "audit/AuditCollatzResidualBase0Rank02.txt": "d69e4fa819f463f7b837eb62693f2b8726144f6c96a33d0feb7a358822a995f6"
+    },
+    "axioms": {
+      "CollatzResidualBase0Rank02.restore": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank02.remaining_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank02.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank02.convergence_iff_exterior": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank02.phase_iff_not_dvd": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank02.rank_iff_guard": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank02.rank_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank02.convergence_iff_ranks": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank02.fresh22": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  },
+  "Base0Rank2Partial": {
+    "receipt_sha256": "7f6da513217be14f57b9818d779a492b63f361d4fc835f9eb261df40e05a86e2",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "checked_parent_pins": 344,
+    "original_parent_manifest_sha256": "10238cadf13188179d8eeffabe8d13e1aa51c21cd95b7180e458a57a646af038",
+    "original_audit_log_sha256": "54960226e75fc1b6ad145eb1d013dd6e7bb674b50eb7b29eda95e4e57dad51d5",
+    "audited_object_sha256": "bff109bb59bce317af6bdfce9e6beea3bbd2692618e2aa1e92f2846b5bbb7400",
+    "published_files": {
+      "lean/Base0Rank2Partial.lean": "ef35e798bdcac90ede2d3576328b48d18d29d6e6a0ca3ba7b459a4e47d1500cc",
+      "audit/AuditBase0Rank2Partial.lean": "4f217dfa99dbbc946b987add70354fd86a686133086c9f6eee0da7b1a100fc8a",
+      "audit/AuditBase0Rank2Partial.txt": "54960226e75fc1b6ad145eb1d013dd6e7bb674b50eb7b29eda95e4e57dad51d5"
+    },
+    "axioms": {
+      "Base0Rank2Partial.r66L0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66R0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66L1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66R1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66L2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66R2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66L3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66R3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66L4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66R4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66L5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66R5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66L6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66R6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66L7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66R7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66L8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66R8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66L9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r66R9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34L0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34R0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34L1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34R1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34L2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34R2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34L3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34R3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34L4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34R4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34L5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34R5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34L6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34R6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34L7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34R7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34L8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34R8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34L9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34R9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34L10": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34R10": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34L11": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34R11": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34L12": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34R12": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34L13": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r34R13": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58L0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58R0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58L1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58R1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58L2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58R2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58L3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58R3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58L4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58R4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58L5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58R5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58L6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58R6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58L7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58R7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58L8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58R8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58L9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58R9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58L10": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r58R10": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154L0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154R0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154L1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154R1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154L2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154R2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154L3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154R3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154L4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154R4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154L5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154R5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154L6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154R6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154L7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154R7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154L8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154R8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154L9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154R9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154L10": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154R10": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154L11": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r154R11": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L10": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R10": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L11": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R11": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L12": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R12": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L13": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R13": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L14": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R14": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L15": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R15": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L16": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R16": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250L17": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r250R17": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82L0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82R0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82L1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82R1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82L2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82R2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82L3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82R3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82L4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82R4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82L5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82R5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82L6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82R6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82L7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82R7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82L8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82R8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82L9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82R9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82L10": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82R10": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82L11": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82R11": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82L12": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r82R12": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r274L0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r274R0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r274L1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r274R1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r274L2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r274R2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r274L3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r274R3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r274L4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r274R4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r274L5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r274R5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r274L6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r274R6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r274L7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r274R7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394L0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394R0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394L1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394R1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394L2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394R2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394L3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394R3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394L4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394R4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394L5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394R5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394L6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394R6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394L7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394R7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394L8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r394R8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r178L0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r178R0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r178L1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r178R1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r178L2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r178R2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r178L3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r178R3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r178L4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r178R4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r178L5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r178R5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r178L6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r178R6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466L0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466R0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466L1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466R1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466L2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466R2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466L3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466R3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466L4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466R4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466L5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466R5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466L6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466R6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466L7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466R7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466L8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466R8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466L9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r466R9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754L0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754R0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754L1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754R1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754L2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754R2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754L3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754R3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754L4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754R4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754L5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754R5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754L6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754R6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754L7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754R7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754L8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r754R8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042L0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042R0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042L1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042R1": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042L2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042R2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042L3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042R3": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042L4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042R4": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042L5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042R5": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042L6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042R6": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042L7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042R7": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042L8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042R8": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042L9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.r1042R9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.transfer66": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.transfer34": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.transfer58": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.transfer154": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.transfer250": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.transfer82": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.transfer274": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.transfer394": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.transfer178": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.transfer466": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.transfer754": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.transfer1042": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.transfer58mod96": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Partial.transfer82mod96": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "CollatzResidualBase0Rank2Partial": {
+    "receipt_sha256": "b3b178ed496df7b75ced2d746f4186bb836e6ada23cebcb0ce0d5acd2fc06eeb",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "checked_parent_pins": 338,
+    "original_parent_manifest_sha256": "a83641142c6e80eb08e5b4cee9fec105c804dc8e4edaf7fb77b6a7909f9f7de9",
+    "original_audit_log_sha256": "013a39c5ed0bee2f3c4f87ab76eef228e4e3e9775b12e7126213de562f413847",
+    "audited_object_sha256": "909b47e9ec579a4257863707aca1f8054ce0d2b7724ea3c1ab73a1d2cd75467a",
+    "published_files": {
+      "lean/CollatzResidualBase0Rank2Partial.lean": "fe176cc32e78455d07fc2eb18cefbb3c78d7ce72e83debb3edfa75f278fb56cb",
+      "audit/AuditCollatzResidualBase0Rank2Partial.lean": "77d836a29f7b9e38736cb6db40c62044e514f574e031760ef32baad80753e645",
+      "audit/AuditCollatzResidualBase0Rank2Partial.txt": "811d2436400a87a4975e34cd3bf2c5b1ee7debddcd340d0a3a808ccc4aef289e"
+    },
+    "axioms": {
+      "CollatzResidualBase0Rank2Partial.families_disjoint": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank2Partial.excluded_phase": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank2Partial.outside01": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank2Partial.transferExcluded": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank2Partial.restore": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank2Partial.remaining_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank2Partial.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank2Partial.convergence_iff_exterior": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank2Partial.fresh58": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  },
+  "Base0Rank2Extension": {
+    "receipt_sha256": "f4e6dc48123d72b6a0d0fca77fa46979ef19bce812063877af61b6a458484b33",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "checked_parent_pins": 361,
+    "original_parent_manifest_sha256": "e81791dbf0c535fc092ebb80d78f3c216ca3bdaa2e253615601baf5af94021f4",
+    "original_audit_log_sha256": "432dceb2e792e5e4d439417df4f497394335eef8d80adb4a0a31cb685fdd9c9a",
+    "audited_object_sha256": "7b3dce67674a5e06d444ee489f985190c77177f69bdc116a9d19a422dd39497f",
+    "published_files": {
+      "lean/Base0Rank2Extension.lean": "6f779d0b29675e3eec50ea8320cd93dafcb01d62bc2745b898c8536b8f3d858a",
+      "audit/AuditBase0Rank2Extension.lean": "6a68a79be244235566996f05fe2d9b834486d04b287b423633d7a6fdba09857e",
+      "audit/AuditBase0Rank2Extension.txt": "432dceb2e792e5e4d439417df4f497394335eef8d80adb4a0a31cb685fdd9c9a"
+    },
+    "axioms": {
+      "Base0Rank2Extension.transfer34mod96": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer106": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer202": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer490": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer90": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer186": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer282": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer474": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer570": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer666": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer858": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer954": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer1050": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer378": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer762": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer1146": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer90mod96": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer10": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer586": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer298": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer1066": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer1834": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer138": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer234": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer330": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer298mod768": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer1450": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer10OfPhase": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Extension.transfer42OfPhase": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "Base0Rank2Phase18": {
+    "receipt_sha256": "0bbb98e3a328462a93efa1b0e53f9780f914ebfea5e344660f824c3d9105591e",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "checked_parent_pins": 338,
+    "original_parent_manifest_sha256": "a83641142c6e80eb08e5b4cee9fec105c804dc8e4edaf7fb77b6a7909f9f7de9",
+    "original_audit_log_sha256": "55b08d4c7bfdfc28e5ac86c92d74d6da45d483776f06529c2668987ed8c1b2ca",
+    "audited_object_sha256": "8ac35b22c4216213f9fc9db040afea8a2768fd9be47a7393e5ad260da1a4f987",
+    "published_files": {
+      "lean/Base0Rank2Phase18.lean": "cb2bb8cae72af5f56ed106cfe075742c40f235fa122f56b71a8b07c4c1f5ff17",
+      "audit/AuditBase0Rank2Phase18.lean": "e71f72eb0645e94c9163a7d69b0b85c30b9ccbf35e07d086e4e351872f41c8fd",
+      "audit/AuditBase0Rank2Phase18.txt": "55b08d4c7bfdfc28e5ac86c92d74d6da45d483776f06529c2668987ed8c1b2ca"
+    },
+    "axioms": {
+      "Base0Rank2Phase18.transfer18": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Phase18.transfer114": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Phase18.transfer210": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Phase18.transfer306": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Phase18.transfer18mod96": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Phase18.fromPrior": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "Base0Rank2Last": {
+    "receipt_sha256": "cb77beabdebdda53d3dee9ab00ef0987cf4f84dfa2a92a66d54fc86b767991a7",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "checked_parent_pins": 376,
+    "original_parent_manifest_sha256": "ea13148837694f28045adb27c571f61a9ff98cc51218e91728d1519035b0e33b",
+    "original_audit_log_sha256": "8e3ca346f1451aea7d11d52c995b676a74b673c356219df6579e084524a49e05",
+    "audited_object_sha256": "8315609a5b69db001c3c906786ae55c50184d76900500163b9c6fd04d7991b66",
+    "published_files": {
+      "lean/Base0Rank2Last.lean": "33854908ebe1b1ca54cd6d98240d4df8f265f4180b5d8863c227cafa870263a3",
+      "audit/AuditBase0Rank2Last.lean": "8121b1c787ff7b5ab802176b00c797aa78a4d897c7769ea2cb9168f8ee5affee",
+      "audit/AuditBase0Rank2Last.txt": "8e3ca346f1451aea7d11d52c995b676a74b673c356219df6579e084524a49e05"
+    },
+    "axioms": {
+      "Base0Rank2Last.transfer42": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer2218": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer3754": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer5290": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer426": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer810": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer1962": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer2346": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer3498": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer3882": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer682": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer426mod1536": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer810mod1536": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer1194": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer5802": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer6826": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer12970": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer8874": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer15018": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.transfer21162": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.return42": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank2Last.return298": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "CollatzResidualBase0Rank01Interface": {
+    "receipt_sha256": "3f7f88303840f014e15e77e6abc444339aa0e44e678e7315895158ca1d4fd869",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS_CONDITIONAL_INTERFACE_ONLY",
+    "checked_parent_pins": 340,
+    "original_parent_manifest_sha256": "414c4174e1d7a3018fbcb9c642ce1fd76231922181978ed86bde0f39542fb492",
+    "original_audit_log_sha256": "cce1480d6ad8a5678d73ae82c2614da7fb53a7008313145cc1b3cf346505a649",
+    "audited_object_sha256": "c1144b96514bace9905f459d72e793f62f488ef685492d74c58673fabb47737c",
+    "published_files": {
+      "lean/CollatzResidualBase0Rank01Interface.lean": "0ce348a8344631091c9f678825ba1b1e1c4a3ad5f609e44be4c0d34993d93fb4",
+      "audit/AuditCollatzResidualBase0Rank01Interface.lean": "f1bf1bb31e2c172e0e67da647ddd5aa89e2f4b1894bb485b99c3543fdd7eaae0",
+      "audit/AuditCollatzResidualBase0Rank01Interface.txt": "6249305bad300bc648503337641dc2e3f574b9edea24e19c07ad23b7abcf7a2c"
+    },
+    "axioms": {
+      "CollatzResidualBase0Rank01Interface.recursive_split": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank01Interface.entry": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank01Interface.transferRank2": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank01Interface.restore": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank01Interface.conditional_equivalence": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "CollatzResidualBase0Rank01": {
+    "receipt_sha256": "1c6c678b3deccc9cdcb51bb62346692cc703daf8b7068e77dfb9bba480de137c",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "checked_parent_pins": 348,
+    "original_parent_manifest_sha256": "4e7708e8a73b8a6b3f433f46c5db787f34e7af3bb5ed06374807ecc9d11e67a4",
+    "original_audit_log_sha256": "327f4b3c1af77bc0f5eef8804b6362f8e087b17dff5b95199cde2bcfa9ba8aa5",
+    "audited_object_sha256": "58923b88a3f0590432f73e2a52a008e41378c65107d42e3e74cbacb0819a6ea7",
+    "published_files": {
+      "lean/CollatzResidualBase0Rank01.lean": "9517a9c4ec9b6feccc9fcbb66d16a25401b52dae7f0ab5dc3606db810d79e7e0",
+      "audit/AuditCollatzResidualBase0Rank01.lean": "16b24e2d36f2f805231f94ea801aa8759e268232418f0cda6b2c1e85ca2c70ea",
+      "audit/AuditCollatzResidualBase0Rank01.txt": "c2f98ca8a75fe309b350f1395aca8a428d06fadeaf14cfa2e32627b66a26f5fb"
+    },
+    "axioms": {
+      "CollatzResidualBase0Rank01.nonrecursive": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank01.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank01.convergence_iff_exterior": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank01.rank_iff_guard": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank01.convergence_iff_ranks": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "Base0Rank1_128": {
+    "receipt_sha256": "b3e265b8c413bf397e73b8f351490df31f940f38f389205efa0a96c86c675a35",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS",
+    "checked_parent_pins": 336,
+    "original_parent_manifest_sha256": "3f8287ca8c53e52875bdf4ad4b784a8d30cc742d5152053472f5da19c48ee63c",
+    "original_audit_log_sha256": "514d7b14e4ce095d09710aa4a2c4bb95420bf210295af0d747f3525df9d966ce",
+    "audited_object_sha256": "cd37866b6f6fc0c26450750f4d61aa558665ea2e91a445608635a6d2d2e7d3a3",
+    "published_files": {
+      "lean/Base0Rank1_128.lean": "e1bbb8b096a38406ddcf8feacb990ed6cd29eb3111fa5a273c6aa230b2d7558c",
+      "audit/AuditBase0Rank1_128.lean": "41c2a30d4f697a8f64137e00ee9f699e1bb69e82696f802e848d10e3917318c2",
+      "audit/AuditBase0Rank1_128.txt": "99f25a89513d335b78e7fc0e58bcea318ac510c901e2db75bfc7a54c396f84e2"
+    },
+    "axioms": {
+      "Base0Rank1_128.transfer96_192": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1_128.transfer192mod384": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1_128.transfer128": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1_128.transferDiv96": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "Base0Rank1Complete": {
+    "receipt_sha256": "28d0c34efbbe8a14f0026a34953a99ef6f3206c5d494bf02264a1801cc0c5f05",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS",
+    "checked_parent_pins": 338,
+    "original_parent_manifest_sha256": "64fecd51083c50feb29d470c793efd742b8de0c99fddf3c83ddd2f3b247b3331",
+    "original_audit_log_sha256": "51400f29b4ba06885afc46ac2333e0e90668fb16a0fd92eb1f0a3ef1b66c06b0",
+    "audited_object_sha256": "2be02d679b48dca0e84fd1590dbeaf652a206229f20c5f09c0a7f70c5d2214c7",
+    "published_files": {
+      "lean/Base0Rank1Complete.lean": "83c38233ac6dab209aaae5e7bb5306763975636b2d764c6bc21fe352f370fade",
+      "audit/AuditBase0Rank1Complete.lean": "ad27e59b4d5d9f29f8f1d6cfdccceb0479020f58a2fd3dc9d196af7e1d7b5f87",
+      "audit/AuditBase0Rank1Complete.txt": "0ab5049a47a152a99bf7caaa9978dee4788e2032250bc5b81ed2f60a992ff58c"
+    },
+    "axioms": {
+      "Base0Rank1Complete.transfer76_96": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer16_96": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer28_96": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer48_96": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer60_96": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer160_384": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer352_384": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer4_288": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer196_288": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer36_288": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer228_288": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer100_192": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer36_192": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer388_1728": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer964_1728": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer1540_1728": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer132_1728": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer708_1728": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer1284_1728": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer64_1152": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer448_1152": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Rank1Complete.transfer832_1152": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "CollatzResidualBase0Rank0": {
+    "receipt_sha256": "03b8798fddab8a75d7d1da4cc25cfc318353e39141ee6ab34e63923d9a1116ca",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "checked_parent_pins": 354,
+    "original_parent_manifest_sha256": "d03fc7d62150a85e733f550e7ceb18ab1b10990e266bd5578eaf64bce4f21084",
+    "original_audit_log_sha256": "16ff8ee5b60758e1ac204f77e1f927f5b92e87db8f0bacce599908ec0d9f4143",
+    "audited_object_sha256": "b6a197ac93575623f95a8338df04e7ec849e59a46a4e3518db194dd6fa389fb7",
+    "published_files": {
+      "lean/CollatzResidualBase0Rank0.lean": "e48b2ae4e46dea3d954e3bc24b84d8c4e770b8ce7e4dd2946492c803c98746cf",
+      "audit/AuditCollatzResidualBase0Rank0.lean": "fafca26e3db96cc95d149af55717b05912ba3b2b5ce29d4612b6f141745543ec",
+      "audit/AuditCollatzResidualBase0Rank0.txt": "6b5faff8c11d56286502caa03f1426bc0ecbb65e2c7029387ccdf403e96a031a"
+    },
+    "axioms": {
+      "CollatzResidualBase0Rank0.transferRank1": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0.restore": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0.remaining_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0.convergence_iff_exterior": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0.convergence_iff_odd": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0.fresh24": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  }
+}

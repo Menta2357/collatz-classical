@@ -1,0 +1,23 @@
+import Base0Q12H3EvenStage1
+
+#check Base0Q12H3EvenStage1.transfer12_96
+#check Base0Q12H3EvenStage1.transfer24_96
+#check Base0Q12H3EvenStage1.transfer40_96
+#check Base0Q12H3EvenStage1.transfer52_96
+#check Base0Q12H3EvenStage1.transfer76_96
+#check Base0Q12H3EvenStage1.transfer84_96
+#check Base0Q12H3EvenStage1.transfer88_96
+#check Base0Q12H3EvenStage1.row12Collision
+#check Base0Q12H3EvenStage1.row88Collision
+#check Base0Q12H3EvenStage1.transfer12_guard
+#check Base0Q12H3EvenStage1.transfer88_guard
+
+#print axioms Base0Q12H3EvenStage1.transfer12_96
+#print axioms Base0Q12H3EvenStage1.transfer24_96
+#print axioms Base0Q12H3EvenStage1.transfer40_96
+#print axioms Base0Q12H3EvenStage1.transfer52_96
+#print axioms Base0Q12H3EvenStage1.transfer76_96
+#print axioms Base0Q12H3EvenStage1.transfer84_96
+#print axioms Base0Q12H3EvenStage1.transfer88_96
+#print axioms Base0Q12H3EvenStage1.row12Collision
+#print axioms Base0Q12H3EvenStage1.row88Collision

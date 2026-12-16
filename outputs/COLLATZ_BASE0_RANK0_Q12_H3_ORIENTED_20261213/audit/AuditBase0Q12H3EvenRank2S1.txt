@@ -1,0 +1,39 @@
+Base0Q12H3EvenRank2S1.transfer34_96 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (34 + 96 * j)
+Base0Q12H3EvenRank2S1.transfer106_768 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (106 + 768 * j)
+Base0Q12H3EvenRank2S1.transfer202_768 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (202 + 768 * j)
+Base0Q12H3EvenRank2S1.transfer490_768 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (490 + 768 * j)
+Base0Q12H3EvenRank2S1.transfer90_1152 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (90 + 1152 * j)
+Base0Q12H3EvenRank2S1.transfer186_1152 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (186 + 1152 * j)
+Base0Q12H3EvenRank2S1.transfer282_1152 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (282 + 1152 * j)
+Base0Q12H3EvenRank2S1.transfer474_1152 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (474 + 1152 * j)
+Base0Q12H3EvenRank2S1.transfer570_1152 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (570 + 1152 * j)
+Base0Q12H3EvenRank2S1.transfer666_1152 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (666 + 1152 * j)
+Base0Q12H3EvenRank2S1.transfer858_1152 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (858 + 1152 * j)
+Base0Q12H3EvenRank2S1.transfer954_1152 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (954 + 1152 * j)
+Base0Q12H3EvenRank2S1.transfer1050_1152 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (1050 + 1152 * j)
+'Base0Q12H3EvenRank2S1.transfer34_96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenRank2S1.transfer106_768' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenRank2S1.transfer202_768' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenRank2S1.transfer490_768' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenRank2S1.transfer90_1152' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenRank2S1.transfer186_1152' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenRank2S1.transfer282_1152' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenRank2S1.transfer474_1152' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenRank2S1.transfer570_1152' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenRank2S1.transfer666_1152' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenRank2S1.transfer858_1152' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenRank2S1.transfer954_1152' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenRank2S1.transfer1050_1152' depends on axioms: [propext, Classical.choice, Quot.sound]

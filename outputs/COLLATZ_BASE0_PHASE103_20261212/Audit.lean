@@ -1,0 +1,10 @@
+import CollatzResidualBase0Reserve15Whole
+#print axioms Base0Reserve15Whole.historical
+#print axioms Base0Reserve15Whole.auxOK
+#print axioms Base0Reserve15Whole.qOK
+#print axioms Base0Reserve15Whole.aux_smaller
+#print axioms Base0Reserve15Whole.transfer
+#print axioms CollatzResidualBase0Reserve15Whole.witness_subsumed
+#print axioms CollatzResidualBase0Reserve15Whole.strict_over_witness
+#print axioms CollatzResidualBase0Reserve15Whole.convergence_iff_remaining
+#check CollatzResidualBase0Reserve15Whole.convergence_iff_remaining

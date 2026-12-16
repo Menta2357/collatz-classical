@@ -1,0 +1,29 @@
+import CollatzResidualBase0W768Complete
+
+#print axioms CollatzResidualBase0W768Complete.removed_all
+#print axioms CollatzResidualBase0W768Complete.prior_preserved
+#print axioms CollatzResidualBase0W768Complete.support32
+#print axioms CollatzResidualBase0W768Complete.outside
+#print axioms CollatzResidualBase0W768Complete.jLeftX
+#print axioms CollatzResidualBase0W768Complete.jRightX
+#print axioms CollatzResidualBase0W768Complete.jLeftY
+#print axioms CollatzResidualBase0W768Complete.jRightY
+#print axioms CollatzResidualBase0W768Complete.badJ
+#print axioms CollatzResidualBase0W768Complete.transferJ
+#print axioms CollatzResidualBase0W768Complete.k1
+#print axioms CollatzResidualBase0W768Complete.k2
+#print axioms CollatzResidualBase0W768Complete.k3
+#print axioms CollatzResidualBase0W768Complete.k4
+#print axioms CollatzResidualBase0W768Complete.k5
+#print axioms CollatzResidualBase0W768Complete.k6
+#print axioms CollatzResidualBase0W768Complete.k7
+#print axioms CollatzResidualBase0W768Complete.transferC
+#print axioms CollatzResidualBase0W768Complete.transfer
+#print axioms CollatzResidualBase0W768Complete.mixed
+#print axioms CollatzResidualBase0W768Complete.mixed_facts
+#print axioms CollatzResidualBase0W768Complete.remaining_iff
+#print axioms CollatzResidualBase0W768Complete.convergence_iff_remaining
+
+#check CollatzResidualBase0W768Complete.transfer
+#check CollatzResidualBase0W768Complete.mixed
+#check CollatzResidualBase0W768Complete.convergence_iff_remaining

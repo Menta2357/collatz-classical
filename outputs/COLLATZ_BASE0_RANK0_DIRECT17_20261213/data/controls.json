@@ -1,0 +1,62 @@
+{
+  "prefix_x": "OEEEEEO",
+  "prefix_y": "OOOOOOEEOEEOOEEOEEOEEEEEE",
+  "height": 18,
+  "control_columns": [
+    "residue",
+    "q",
+    "a",
+    "terminal",
+    "high_word",
+    "low_word",
+    "high_odds",
+    "high_add",
+    "low_add"
+  ],
+  "controls": [
+    [
+      3985,
+      127545594681,
+      440797575220785,
+      1572595349843,
+      "EEEEEEEEEEEEEEEEO",
+      "OEOEEOEOEOOOEEOEE",
+      1,
+      65536,
+      68815
+    ],
+    [
+      23689,
+      62001206073,
+      214276168191537,
+      6880090820831,
+      "EEEOEEEEEEEEEOEEO",
+      "OEOOOEOOOOOEOEEEE",
+      3,
+      90184,
+      119695
+    ],
+    [
+      84687,
+      153035428665,
+      528890441469489,
+      16981889784059,
+      "EOEEEEEEEEEEOEEEO",
+      "OOOOEEOOOOEOEEOEE",
+      3,
+      77842,
+      107353
+    ],
+    [
+      28191,
+      188796064569,
+      652479199153713,
+      20950141990907,
+      "EOEEOEEEEEEEEEEEO",
+      "OOOOOEOEOEOOEEOEE",
+      3,
+      65602,
+      95113
+    ]
+  ]
+}

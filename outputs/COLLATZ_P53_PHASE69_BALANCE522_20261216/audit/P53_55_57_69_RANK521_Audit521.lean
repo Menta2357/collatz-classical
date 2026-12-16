@@ -1,0 +1,1212 @@
+import P53Phase521
+namespace P53Local521
+set_option maxHeartbeats 30000000
+set_option maxRecDepth 8192
+theorem rowsMatch : rows = [
+  ⟨3123,6144,1349605,2654208⟩,
+  ⟨3123,6144,168699,331776⟩,
+  ⟨3123,6144,224929,442368⟩,
+  ⟨3123,6144,24991,49152⟩,
+  ⟨1075,18432,137737,2359296⟩,
+  ⟨1075,18432,77473,1327104⟩,
+  ⟨1075,18432,8607,147456⟩,
+  ⟨7219,18432,924169,2359296⟩,
+  ⟨7219,18432,519841,1327104⟩,
+  ⟨7219,18432,57759,147456⟩,
+  ⟨13363,55296,1710601,7077888⟩,
+  ⟨13363,55296,962209,3981312⟩,
+  ⟨13363,55296,106911,442368⟩,
+  ⟨31795,55296,4069897,7077888⟩,
+  ⟨31795,55296,2289313,3981312⟩,
+  ⟨31795,55296,254367,442368⟩,
+  ⟨50227,55296,1428697,1572864⟩,
+  ⟨50227,55296,1017109,1119744⟩,
+  ⟨50227,55296,1607283,1769472⟩,
+  ⟨5171,18432,1765387,6291456⟩,
+  ⟨5171,18432,3530713,12582912⟩,
+  ⟨5171,18432,837853,2985984⟩,
+  ⟨5171,18432,34909,124416⟩,
+  ⟨5171,18432,62059,221184⟩,
+  ⟨5171,18432,23269,82944⟩,
+  ⟨5171,18432,1765051,6291456⟩,
+  ⟨5171,18432,496417,1769472⟩,
+  ⟨5171,18432,220627,786432⟩,
+  ⟨17459,18432,11919367,12582912⟩,
+  ⟨17459,18432,4469745,4718592⟩,
+  ⟨17459,18432,10056927,10616832⟩,
+  ⟨17459,18432,2828509,2985984⟩,
+  ⟨17459,18432,117853,124416⟩,
+  ⟨17459,18432,186235,196608⟩,
+  ⟨29747,55296,19831,36864⟩,
+  ⟨29747,55296,317307,589824⟩,
+  ⟨48179,55296,32119,36864⟩,
+  ⟨48179,55296,513915,589824⟩,
+  ⟨11315,165888,40233,589824⟩,
+  ⟨11315,165888,214579,3145728⟩,
+  ⟨66611,165888,44407,110592⟩,
+  ⟨66611,165888,710523,1769472⟩,
+  ⟨121907,165888,81271,110592⟩,
+  ⟨121907,165888,1300347,1769472⟩,
+  ⟨8533,24576,51207,147456⟩,
+  ⟨8533,24576,129619,373248⟩,
+  ⟨8533,24576,1843467,5308416⟩,
+  ⟨8533,24576,4369675,12582912⟩,
+  ⟨8533,24576,38401,110592⟩,
+  ⟨8533,24576,3276949,9437184⟩,
+  ⟨8533,24576,4915453,14155776⟩,
+  ⟨8533,24576,656133,1889568⟩,
+  ⟨8533,24576,1638483,4718592⟩,
+  ⟨20821,24576,124935,147456⟩,
+  ⟨20821,24576,316243,373248⟩,
+  ⟨20821,24576,499737,589824⟩,
+  ⟨20821,24576,79059,93312⟩,
+  ⟨341,12288,769,27648⟩,
+  ⟨341,12288,65685,2359296⟩,
+  ⟨4437,12288,9985,27648⟩,
+  ⟨4437,12288,852117,2359296⟩,
+  ⟨6485,8192,8209,10368⟩,
+  ⟨6485,8192,131355,165888⟩,
+  ⟨6485,8192,1401127,1769472⟩,
+  ⟨6485,8192,58377,73728⟩,
+  ⟨6485,8192,311347,393216⟩,
+  ⟨10581,16384,35719,55296⟩,
+  ⟨10581,16384,1285909,1990656⟩,
+  ⟨10581,16384,241107,373248⟩,
+  ⟨10581,16384,47623,73728⟩,
+  ⟨10581,16384,380989,589824⟩,
+  ⟨18773,196608,21121,221184⟩,
+  ⟨18773,196608,112641,1179648⟩,
+  ⟨18773,196608,2027551,21233664⟩,
+  ⟨18773,196608,2703399,28311552⟩,
+  ⟨18773,196608,1351653,14155776⟩,
+  ⟨18773,196608,47517,497664⟩,
+  ⟨18773,196608,37543,393216⟩,
+  ⟨84309,196608,1011763,2359296⟩,
+  ⟨84309,196608,21584347,50331648⟩,
+  ⟨84309,196608,8094163,18874368⟩,
+  ⟨149845,196608,168577,221184⟩,
+  ⟨149845,196608,38360497,50331648⟩,
+  ⟨149845,196608,61446099,80621568⟩,
+  ⟨149845,196608,1706835,2239488⟩,
+  ⟨149845,196608,19180243,25165824⟩,
+  ⟨51541,196608,57985,221184⟩,
+  ⟨51541,196608,824665,3145728⟩,
+  ⟨51541,196608,7421991,28311552⟩,
+  ⟨51541,196608,4831,18432⟩,
+  ⟨51541,196608,38653,147456⟩,
+  ⟨51541,196608,12883,49152⟩,
+  ⟨117077,196608,131713,221184⟩,
+  ⟨117077,196608,5619729,9437184⟩,
+  ⟨117077,196608,2667175,4478976⟩,
+  ⟨117077,196608,8429541,14155776⟩,
+  ⟨117077,196608,296349,497664⟩,
+  ⟨117077,196608,234151,393216⟩,
+  ⟨182613,589824,205441,663552⟩,
+  ⟨182613,589824,8765457,28311552⟩,
+  ⟨182613,589824,4160167,13436928⟩,
+  ⟨182613,589824,17119,55296⟩,
+  ⟨182613,589824,136957,442368⟩,
+  ⟨182613,589824,45651,147456⟩,
+  ⟨379221,589824,426625,663552⟩,
+  ⟨379221,589824,18202641,28311552⟩,
+  ⟨379221,589824,8639143,13436928⟩,
+  ⟨379221,589824,35551,55296⟩,
+  ⟨379221,589824,284413,442368⟩,
+  ⟨379221,589824,94803,147456⟩,
+  ⟨575829,589824,1535545,1572864⟩,
+  ⟨3,192,7,384⟩,
+  ⟨3,192,61,3072⟩,
+  ⟨67,576,92689,786432⟩,
+  ⟨67,576,104275,884736⟩,
+  ⟨67,576,4887,41472⟩,
+  ⟨67,576,26067,221184⟩,
+  ⟨67,576,1447,12288⟩,
+  ⟨67,576,11581,98304⟩,
+  ⟨259,576,519,1152⟩,
+  ⟨259,576,9355,20736⟩,
+  ⟨259,576,7185241,15925248⟩,
+  ⟨259,576,168403,373248⟩,
+  ⟨259,576,88699,196608⟩,
+  ⟨259,576,1419193,3145728⟩,
+  ⟨451,576,38557,49152⟩,
+  ⟨451,576,173509,221184⟩,
+  ⟨451,576,1388077,1769472⟩,
+  ⟨451,576,12492699,15925248⟩,
+  ⟨451,576,1421391517,1811939328⟩,
+  ⟨451,576,57566356465,73383542784⟩,
+  ⟨451,576,921061703451,1174136684544⟩,
+  ⟨451,576,129524302047,165112971264⟩,
+  ⟨451,576,690796277587,880602513408⟩,
+  ⟨451,576,172699069395,220150628352⟩,
+  ⟨451,576,4797196371,6115295232⟩,
+  ⟨451,576,4264174545,5435817984⟩,
+  ⟨451,576,115132712733,146767085568⟩,
+  ⟨451,576,51170094547,65229815808⟩,
+  ⟨451,576,115665,147456⟩,
+  ⟨451,576,3122973,3981312⟩,
+  ⟨451,576,1387987,1769472⟩,
+  ⟨99,576,51121,294912⟩,
+  ⟨99,576,460095,2654208⟩,
+  ⟨99,576,817945,4718592⟩,
+  ⟨99,576,655095,3779136⟩,
+  ⟨99,576,1635891,9437184⟩,
+  ⟨99,576,6211321,35831808⟩,
+  ⟨99,576,1035219,5971968⟩,
+  ⟨99,576,28755,165888⟩,
+  ⟨99,576,17035,98304⟩,
+  ⟨99,576,57495,331776⟩,
+  ⟨99,576,306643,1769472⟩,
+  ⟨163,576,13981,49152⟩,
+  ⟨163,576,566257,1990656⟩,
+  ⟨163,576,9060123,31850496⟩,
+  ⟨163,576,1274079,4478976⟩,
+  ⟨163,576,6795091,23887872⟩,
+  ⟨163,576,318519,1119744⟩,
+  ⟨163,576,1698771,5971968⟩,
+  ⟨163,576,47187,165888⟩,
+  ⟨163,576,41937,147456⟩,
+  ⟨163,576,1132317,3981312⟩,
+  ⟨163,576,503251,1769472⟩,
+  ⟨291,576,28017,55296⟩,
+  ⟨291,576,398473,786432⟩,
+  ⟨291,576,796939,1572864⟩,
+  ⟨291,576,149413,294912⟩,
+  ⟨291,576,1792953,3538944⟩,
+  ⟨291,576,99607,196608⟩,
+  ⟨291,576,896469,1769472⟩,
+  ⟨291,576,2017053,3981312⟩,
+  ⟨291,576,896467,1769472⟩,
+  ⟨355,576,1897,3072⟩,
+  ⟨355,576,15181,24576⟩,
+  ⟨355,576,409905,663552⟩,
+  ⟨355,576,5829769,9437184⟩,
+  ⟨355,576,2914873,4718592⟩,
+  ⟨355,576,2459421,3981312⟩,
+  ⟨355,576,1093075,1769472⟩,
+  ⟨483,576,10321,12288⟩,
+  ⟨483,576,185791,221184⟩,
+  ⟨483,576,2972667,3538944⟩,
+  ⟨483,576,23223,27648⟩,
+  ⟨483,576,123859,147456⟩,
+  ⟨483,576,247717,294912⟩,
+  ⟨483,576,1114725,1327104⟩,
+  ⟨483,576,5945203,7077888⟩,
+  ⟨483,576,1981725,2359296⟩,
+  ⟨483,576,1486293,1769472⟩,
+  ⟨483,576,3344157,3981312⟩,
+  ⟨483,576,1486291,1769472⟩,
+  ⟨547,576,93499,98304⟩,
+  ⟨547,576,4487995,4718592⟩,
+  ⟨547,576,631123,663552⟩,
+  ⟨547,576,70123,73728⟩,
+  ⟨547,576,420741,442368⟩,
+  ⟨547,576,2243955,2359296⟩,
+  ⟨547,576,140241,147456⟩,
+  ⟨547,576,3786525,3981312⟩,
+  ⟨547,576,1682899,1769472⟩,
+  ⟨199,256,99,128⟩,
+  ⟨2503,6912,53413,147456⟩,
+  ⟨2503,6912,480723,1327104⟩,
+  ⟨7,262144,1,55296⟩,
+  ⟨7,262144,31,995328⟩,
+  ⟨6151,131072,1297,27648⟩,
+  ⟨6151,131072,11679,248832⟩,
+  ⟨8199,32768,1729,6912⟩,
+  ⟨8199,32768,13837,55296⟩,
+  ⟨9223372036757920685,9223372036854775808,369768517786189873,369768517790072832⟩,
+  ⟨125725136747920421460999702454947064454061,125725136747920421460999702454947161309184,8621666959624149980193489071536380487453,8621666959624149980193489071536387129344⟩,
+  ⟨13,2048,1345,196608⟩,
+  ⟨13,2048,24223,3538944⟩,
+  ⟨13,2048,2269,331776⟩,
+  ⟨13,2048,93,13824⟩,
+  ⟨125725136747920421460999702454947064454061,125725136747920421460999702454947161309184,48442178143512370807781249982185205043359,48442178143512370807781249982185242361856⟩,
+  ⟨125725136747920421460999702454947064454061,125725136747920421460999702454947161309184,5040368888782875344934003960956932374571,5040368888782875344934003960956936257536⟩,
+  ⟨21,2048,2161,196608⟩,
+  ⟨21,2048,32829,2985984⟩,
+  ⟨21,2048,12967,1179648⟩,
+  ⟨21,2048,1617,147456⟩,
+  ⟨21,2048,14559,1327104⟩,
+  ⟨21,2048,807,73728⟩,
+  ⟨21,2048,9693,884736⟩,
+  ⟨21,2048,1813,165888⟩,
+  ⟨21,2048,339,31104⟩,
+  ⟨21,2048,265,24576⟩,
+  ⟨21,2048,16149,1492992⟩,
+  ⟨21,2048,17011,1572864⟩,
+  ⟨25,2048,985,73728⟩,
+  ⟨25,2048,4435,331776⟩,
+  ⟨25,2048,10507,786432⟩,
+  ⟨25,2048,166873,12582912⟩,
+  ⟨25,2048,2534395,191102976⟩,
+  ⟨25,2048,26397,1990656⟩,
+  ⟨25,2048,11731,884736⟩,
+  ⟨25,2048,157,12288⟩,
+  ⟨25,2048,265,20736⟩,
+  ⟨25,2048,20155,1572864⟩,
+  ⟨25,2048,5035,393216⟩,
+  ⟨25,2048,322225,25165824⟩,
+  ⟨25,2048,50973,3981312⟩,
+  ⟨25,2048,60411,4718592⟩,
+  ⟨25,2048,1857,147456⟩,
+  ⟨25,2048,9907,786432⟩,
+  ⟨25,2048,4179,331776⟩,
+  ⟨1,6144,37,98304⟩,
+  ⟨1,6144,339,884736⟩,
+  ⟨1,6144,73,196608⟩,
+  ⟨1,6144,14203,37748736⟩,
+  ⟨1,6144,93,248832⟩,
+  ⟨1,6144,61,165888⟩,
+  ⟨1,6144,139,393216⟩,
+  ⟨1,6144,4953,14155776⟩,
+  ⟨1,6144,1081,3145728⟩,
+  ⟨1,6144,1617,4718592⟩,
+  ⟨1,6144,601,1769472⟩,
+  ⟨1,6144,38497,113246208⟩,
+  ⟨1,6144,1597,4718592⟩,
+  ⟨1,6144,43,147456⟩,
+  ⟨1,6144,349,1179648⟩,
+  ⟨1,6144,85,294912⟩,
+  ⟨2049,6144,131185,393216⟩,
+  ⟨2049,6144,1049485,3145728⟩,
+  ⟨2049,6144,33583525,100663296⟩,
+  ⟨2049,6144,3542011,10616832⟩,
+  ⟨27,2048,1345,98304⟩,
+  ⟨27,2048,2756167,201326592⟩,
+  ⟨27,2048,3027,221184⟩,
+  ⟨27,2048,4033,294912⟩,
+  ⟨27,2048,6045,442368⟩,
+  ⟨27,2048,687865,50331648⟩,
+  ⟨27,2048,435289,31850496⟩,
+  ⟨27,2048,2751451,201326592⟩,
+  ⟨31,4096,9177,1179648⟩,
+  ⟨31,4096,69693,8957952⟩,
+  ⟨31,4096,763,98304⟩,
+  ⟨33,2048,625,36864⟩,
+  ⟨33,2048,213589,12582912⟩,
+  ⟨33,2048,351,20736⟩,
+  ⟨33,2048,1875,110592⟩,
+  ⟨33,2048,22501,1327104⟩,
+  ⟨33,2048,2811,165888⟩,
+  ⟨33,2048,3745,221184⟩,
+  ⟨33,2048,415,24576⟩,
+  ⟨33,2048,4953,294912⟩,
+  ⟨33,2048,115,6912⟩,
+  ⟨33,2048,2449,147456⟩,
+  ⟨33,2048,4233189,254803968⟩,
+  ⟨33,2048,418087,25165824⟩,
+  ⟨33,2048,811,49152⟩,
+  ⟨33,2048,2739,165888⟩,
+  ⟨33,2048,19477,1179648⟩,
+  ⟨37,6144,19417,3145728⟩,
+  ⟨37,6144,331771,53747712⟩,
+  ⟨37,6144,1819,294912⟩,
+  ⟨37,6144,12283,1990656⟩,
+  ⟨37,6144,907,147456⟩,
+  ⟨37,6144,7261,1179648⟩,
+  ⟨37,6144,2721,442368⟩,
+  ⟨2085,6144,4171,12288⟩,
+  ⟨2085,6144,14079,41472⟩,
+  ⟨2085,6144,4271893,12582912⟩,
+  ⟨2085,6144,100117,294912⟩,
+  ⟨39,2048,2881,147456⟩,
+  ⟨39,2048,23053,1179648⟩,
+  ⟨39,2048,2877,147456⟩,
+  ⟨39,2048,61369,3145728⟩,
+  ⟨7,2048,1137,294912⟩,
+  ⟨7,2048,48541,12582912⟩,
+  ⟨7,2048,46075,11943936⟩,
+  ⟨7,2048,319,82944⟩,
+  ⟨7,2048,145381,37748736⟩,
+  ⟨7,2048,2269,589824⟩,
+  ⟨2725,6144,348913,786432⟩,
+  ⟨2725,6144,1570111,3538944⟩,
+  ⟨2725,6144,7065501,15925248⟩,
+  ⟨2725,6144,33495649,75497472⟩,
+  ⟨2725,6144,2093473,4718592⟩,
+  ⟨2725,6144,2791291,6291456⟩,
+  ⟨2725,6144,147193,331776⟩,
+  ⟨4773,6144,9547,12288⟩,
+  ⟨4773,6144,76381,98304⟩,
+  ⟨4773,6144,229141,294912⟩,
+  ⟨1,6144,465915,1358954496⟩,
+  ⟨1,6144,18427,53747712⟩,
+  ⟨2077,6144,265969,786432⟩,
+  ⟨2077,6144,1196863,3538944⟩,
+  ⟨2077,6144,19149819,56623104⟩,
+  ⟨2077,6144,598431,1769472⟩,
+  ⟨2077,6144,149605,442368⟩,
+  ⟨2077,6144,852051,2519424⟩,
+  ⟨2077,6144,224407,663552⟩,
+  ⟨2077,6144,12766305,37748736⟩,
+  ⟨2077,6144,34043479,100663296⟩,
+  ⟨4125,6144,8251,12288⟩,
+  ⟨21,2048,9727,884736⟩,
+  ⟨21,2048,175099,15925248⟩,
+  ⟨21,2048,276691,25165824⟩,
+  ⟨21,2048,6055,559872⟩,
+  ⟨21,2048,48445,4478976⟩,
+  ⟨31,4096,82593,10616832⟩,
+  ⟨31,4096,20647,2654208⟩,
+  ⟨31,4096,11613,1492992⟩,
+  ⟨31,4096,27525,3538944⟩,
+  ⟨31,4096,146803,18874368⟩,
+  ⟨217,2048,5233,49152⟩,
+  ⟨217,2048,41869,393216⟩,
+  ⟨217,2048,423931,3981312⟩,
+  ⟨217,2048,2943,27648⟩,
+  ⟨217,2048,15699,147456⟩,
+  ⟨217,2048,1471,13824⟩,
+  ⟨217,2048,23547,221184⟩,
+  ⟨217,2048,183,1728⟩,
+  ⟨1557,2048,74827,98304⟩,
+  ⟨1557,2048,126271,165888⟩,
+  ⟨1557,2048,153246763,201326592⟩,
+  ⟨1557,2048,2394475,3145728⟩,
+  ⟨1557,2048,7891,10368⟩,
+  ⟨1557,2048,9349,12288⟩,
+  ⟨1557,2048,74797,98304⟩,
+  ⟨1557,2048,27263833,35831808⟩,
+  ⟨1557,2048,2692723,3538944⟩,
+  ⟨1557,2048,448779,589824⟩,
+  ⟨1557,2048,897559,1179648⟩,
+  ⟨1557,2048,224385,294912⟩,
+  ⟨1557,2048,2692615,3538944⟩,
+  ⟨1557,2048,5385217,7077888⟩,
+  ⟨1557,2048,72700437,95551488⟩,
+  ⟨1557,2048,229769275,301989888⟩,
+  ⟨1557,2048,378645,497664⟩,
+  ⟨1557,2048,72699915,95551488⟩,
+  ⟨1557,2048,64622137,84934656⟩,
+  ⟨1557,2048,149587,196608⟩,
+  ⟨43,6144,1393,196608⟩,
+  ⟨43,6144,12543,1769472⟩,
+  ⟨43,6144,150523,21233664⟩,
+  ⟨43,6144,44587,6291456⟩,
+  ⟨43,6144,150483,21233664⟩,
+  ⟨43,6144,4179,589824⟩,
+  ⟨43,6144,789,110592⟩,
+  ⟨43,6144,4737,663552⟩,
+  ⟨43,6144,101049,14155776⟩,
+  ⟨43,6144,170517,23887872⟩,
+  ⟨43,6144,134727,18874368⟩,
+  ⟨2091,6144,535513,1572864⟩,
+  ⟨2091,6144,602451,1769472⟩,
+  ⟨2091,6144,66937,196608⟩,
+  ⟨2091,6144,4284019,12582912⟩,
+  ⟨2097,6144,134257,393216⟩,
+  ⟨2097,6144,1074061,3145728⟩,
+  ⟨2097,6144,8156155,23887872⟩,
+  ⟨2097,6144,75519,221184⟩,
+  ⟨2097,6144,805543,2359296⟩,
+  ⟨98353,165888,22380945,37748736⟩,
+  ⟨98353,165888,28325883,47775744⟩,
+  ⟨49,18432,277,98304⟩,
+  ⟨49,18432,51,18432⟩,
+  ⟨49,18432,4953,1769472⟩,
+  ⟨49,18432,115,41472⟩,
+  ⟨49,18432,4363,1572864⟩,
+  ⟨49,18432,1081,393216⟩,
+  ⟨49,18432,1617,589824⟩,
+  ⟨49,18432,7454779,2717908992⟩,
+  ⟨49,18432,1209,442368⟩,
+  ⟨49,18432,265,98304⟩,
+  ⟨49,18432,2125,786432⟩,
+  ⟨49,18432,271879,100663296⟩,
+  ⟨49,18432,3262579,1207959552⟩,
+  ⟨49,18432,152925,56623104⟩,
+  ⟨49,18432,203905,75497472⟩,
+  ⟨12337,18432,526411,786432⟩,
+  ⟨12337,18432,134761381,201326592⟩,
+  ⟨12337,18432,4737703,7077888⟩,
+  ⟨6193,165888,132133,3538944⟩,
+  ⟨6193,165888,2378407,63700992⟩,
+  ⟨24625,165888,525349,3538944⟩,
+  ⟨24625,165888,9456295,63700992⟩,
+  ⟨43057,165888,918565,3538944⟩,
+  ⟨43057,165888,16534183,63700992⟩,
+  ⟨61489,165888,1311781,3538944⟩,
+  ⟨61489,165888,23612071,63700992⟩,
+  ⟨79921,165888,1704997,3538944⟩,
+  ⟨79921,165888,30689959,63700992⟩,
+  ⟨116785,165888,2491429,3538944⟩,
+  ⟨116785,165888,44845735,63700992⟩,
+  ⟨135217,165888,2884645,3538944⟩,
+  ⟨135217,165888,51923623,63700992⟩,
+  ⟨153649,165888,3277861,3538944⟩,
+  ⟨153649,165888,59001511,63700992⟩,
+  ⟨451,576,92210172063,117546246144⟩,
+  ⟨55,6144,21543,2359296⟩,
+  ⟨55,6144,5383,589824⟩,
+  ⟨55,6144,1789,196608⟩,
+  ⟨55,6144,10725,1179648⟩,
+  ⟨55,6144,7635,839808⟩,
+  ⟨55,6144,12061,1327104⟩,
+  ⟨55,6144,85767,9437184⟩,
+  ⟨45111,55296,7699101,9437184⟩,
+  ⟨45111,55296,721789,884736⟩,
+  ⟨45111,55296,2887129,3538944⟩,
+  ⟨45111,55296,12992083,15925248⟩,
+  ⟨45111,55296,2887125,3538944⟩,
+  ⟨45111,55296,11548501,14155776⟩,
+  ⟨45111,55296,5132665,6291456⟩,
+  ⟨45111,55296,2887123,3538944⟩,
+  ⟨45111,55296,1443577,1769472⟩,
+  ⟨2103,55296,538585,14155776⟩,
+  ⟨2103,55296,2423635,63700992⟩,
+  ⟨2103,55296,807877,21233664⟩,
+  ⟨2103,55296,454429,11943936⟩,
+  ⟨2103,55296,1211809,31850496⟩,
+  ⟨2103,55296,275754301,7247757312⟩,
+  ⟨8247,55296,2111449,14155776⟩,
+  ⟨8247,55296,9501523,63700992⟩,
+  ⟨8247,55296,3167173,21233664⟩,
+  ⟨8247,55296,1781533,11943936⟩,
+  ⟨8247,55296,4750753,31850496⟩,
+  ⟨8247,55296,1081060669,7247757312⟩,
+  ⟨14391,55296,3684313,14155776⟩,
+  ⟨14391,55296,16579411,63700992⟩,
+  ⟨14391,55296,5526469,21233664⟩,
+  ⟨14391,55296,3108637,11943936⟩,
+  ⟨14391,55296,8289697,31850496⟩,
+  ⟨14391,55296,1886367037,7247757312⟩,
+  ⟨20535,55296,5257177,14155776⟩,
+  ⟨20535,55296,23657299,63700992⟩,
+  ⟨20535,55296,7885765,21233664⟩,
+  ⟨20535,55296,4435741,11943936⟩,
+  ⟨20535,55296,11828641,31850496⟩,
+  ⟨20535,55296,2691673405,7247757312⟩,
+  ⟨26679,55296,6830041,14155776⟩,
+  ⟨26679,55296,30735187,63700992⟩,
+  ⟨26679,55296,10245061,21233664⟩,
+  ⟨26679,55296,5762845,11943936⟩,
+  ⟨26679,55296,15367585,31850496⟩,
+  ⟨26679,55296,3496979773,7247757312⟩,
+  ⟨32823,55296,8402905,14155776⟩,
+  ⟨32823,55296,37813075,63700992⟩,
+  ⟨32823,55296,12604357,21233664⟩,
+  ⟨32823,55296,7089949,11943936⟩,
+  ⟨32823,55296,18906529,31850496⟩,
+  ⟨32823,55296,4302286141,7247757312⟩,
+  ⟨38967,55296,9975769,14155776⟩,
+  ⟨38967,55296,44890963,63700992⟩,
+  ⟨38967,55296,14963653,21233664⟩,
+  ⟨38967,55296,8417053,11943936⟩,
+  ⟨38967,55296,22445473,31850496⟩,
+  ⟨38967,55296,5107592509,7247757312⟩,
+  ⟨51255,55296,13121497,14155776⟩,
+  ⟨51255,55296,59046739,63700992⟩,
+  ⟨51255,55296,19682245,21233664⟩,
+  ⟨51255,55296,11071261,11943936⟩,
+  ⟨51255,55296,29523361,31850496⟩,
+  ⟨51255,55296,6718205245,7247757312⟩,
+  ⟨57,6144,529,55296⟩,
+  ⟨57,6144,30133,3145728⟩,
+  ⟨57,6144,6355,663552⟩,
+  ⟨57,6144,595,62208⟩,
+  ⟨57,6144,87,9216⟩,
+  ⟨57,6144,14809,1572864⟩,
+  ⟨57,6144,66643,7077888⟩,
+  ⟨57,6144,947809,100663296⟩,
+  ⟨57,6144,3513,373248⟩,
+  ⟨57,6144,14803,1572864⟩,
+  ⟨4153,6144,37393,55296⟩,
+  ⟨4153,6144,4254571,6291456⟩,
+  ⟨4153,6144,448723,663552⟩,
+  ⟨4153,6144,42067,62208⟩,
+  ⟨4153,6144,6231,9216⟩,
+  ⟨4153,6144,7009,10368⟩,
+  ⟨4153,6144,265849,393216⟩,
+  ⟨69,6144,139,12288⟩,
+  ⟨69,6144,1117,98304⟩,
+  ⟨69,6144,3349,294912⟩,
+  ⟨4165,6144,4265905,6291456⟩,
+  ⟨4165,6144,3599355,5308416⟩,
+  ⟨4165,6144,28119,41472⟩,
+  ⟨4165,6144,149971,221184⟩,
+  ⟨4165,6144,199957,294912⟩] := by rfl
+theorem weightsMatch : weights = [
+  ⟨32,3,17179869184⟩,
+  ⟨256,199,68719476736⟩,
+  ⟨2048,341,557918780⟩,
+  ⟨2048,1075,63472558907⟩,
+  ⟨2048,7,16547492⟩,
+  ⟨2048,13,15553⟩,
+  ⟨2048,941,4962⟩,
+  ⟨2048,21,72311⟩,
+  ⟨2048,25,558428⟩,
+  ⟨2048,1,13961946⟩,
+  ⟨2048,27,563126⟩,
+  ⟨2048,31,279369⟩,
+  ⟨2048,33,709996⟩,
+  ⟨2048,37,49710⟩,
+  ⟨2048,39,8730⟩,
+  ⟨2048,677,69052⟩,
+  ⟨2048,29,92072⟩,
+  ⟨2048,217,10952⟩,
+  ⟨2048,1557,828889⟩,
+  ⟨2048,43,22025⟩,
+  ⟨6144,2097,21849⟩,
+  ⟨165888,98353,1619⟩,
+  ⟨18432,49,846179⟩,
+  ⟨18432,12337,61373⟩,
+  ⟨165888,6193,2158⟩,
+  ⟨165888,24625,2158⟩,
+  ⟨165888,43057,2158⟩,
+  ⟨165888,61489,2158⟩,
+  ⟨165888,79921,2158⟩,
+  ⟨165888,116785,2158⟩,
+  ⟨165888,135217,2158⟩,
+  ⟨165888,153649,2158⟩,
+  ⟨6144,55,8683⟩,
+  ⟨55296,45111,1619⟩,
+  ⟨55296,2103,736567⟩,
+  ⟨55296,8247,736479⟩,
+  ⟨55296,14391,736466⟩,
+  ⟨55296,20535,736461⟩,
+  ⟨55296,26679,736458⟩,
+  ⟨55296,32823,736457⟩,
+  ⟨55296,38967,736455⟩,
+  ⟨55296,51255,736454⟩,
+  ⟨2048,57,92616⟩,
+  ⟨2048,69,5755⟩] := by rfl
+theorem historicalFailure :
+    ¬4096*rank 32381075511 < 729*rank 451 := by decide +kernel
+theorem historicalCap (w : Nat) (h :
+    4096*(w*(2*32381075511+1)) < 729*(17179869184*(2*451+1))) : w ≤ 42 := by omega
+theorem sourcePrice : AutoRank.wt weights 32381075511 = 736466 := by decide +kernel
+theorem destination69 : AutoRank.Edge rows (656133+1889568*26) (8533+24576*26) :=
+  ⟨⟨8533,24576,656133,1889568⟩,List.mem_of_getElem? (i:=51) rfl,26,rfl,rfl⟩
+end P53Local521
+#check CollatzResidualBase0Rank0P53Phase49.convergence_iff_remaining
+#check CollatzResidualBase0Rank0P53Phase49.pending55
+#print P53Local521.Live
+#print P53Local521.Exterior
+#print P53Local521.Target
+#print P53Local521.IH
+#print P53Local521.Use
+#print P53Local521.Route
+#print P53Local345.Meet
+#check P53Local521.counts
+#print axioms P53Local521.counts
+#check P53Local521.before
+#print axioms P53Local521.before
+#check P53Local521.after
+#print axioms P53Local521.after
+#check P53Local521.newCall
+#print axioms P53Local521.newCall
+#check P53Local521.retains
+#print axioms P53Local521.retains
+#check P53Local521.includes
+#print axioms P53Local521.includes
+#check P53Local521.oldFails
+#print axioms P53Local521.oldFails
+#check P53Local521.repaired
+#print axioms P53Local521.repaired
+#check P53Local521.entry69
+#print axioms P53Local521.entry69
+#check P53Local521.cap69
+#print axioms P53Local521.cap69
+#check P53Local521.price69
+#print axioms P53Local521.price69
+#check P53Local521.checked
+#print axioms P53Local521.checked
+#check P53Local521.contraction
+#print axioms P53Local521.contraction
+#check P53Local521.strict
+#print axioms P53Local521.strict
+#check P53Local521.wf521
+#print axioms P53Local521.wf521
+#check P53Local521.noCycle521
+#print axioms P53Local521.noCycle521
+#check P53Local521.awayNew
+#print axioms P53Local521.awayNew
+#check P53Local521.noReentry
+#print axioms P53Local521.noReentry
+#check P53Local521.roots
+#print axioms P53Local521.roots
+#check P53Local521.leaves
+#print axioms P53Local521.leaves
+#check P53Local521.noFollow
+#print axioms P53Local521.noFollow
+#check P53Local521.liveSpec
+#print axioms P53Local521.liveSpec
+#check P53Local521.pay
+#print axioms P53Local521.pay
+#check P53Local521.runRoute
+#print axioms P53Local521.runRoute
+#check P53Local521.source
+#print axioms P53Local521.source
+#check P53Local521.path451_0
+#print axioms P53Local521.path451_0
+#check P53Local521.path451_1
+#print axioms P53Local521.path451_1
+#check P53Local521.path451_2
+#print axioms P53Local521.path451_2
+#check P53Local521.path451_3
+#print axioms P53Local521.path451_3
+#check P53Local521.path451_4
+#print axioms P53Local521.path451_4
+#check P53Local521.path451_5
+#print axioms P53Local521.path451_5
+#check P53Local521.path451_6
+#print axioms P53Local521.path451_6
+#check P53Local521.path451_7
+#print axioms P53Local521.path451_7
+#check P53Local521.path451_8
+#print axioms P53Local521.path451_8
+#check P53Local521.path451_9
+#print axioms P53Local521.path451_9
+#check P53Local521.path451_10
+#print axioms P53Local521.path451_10
+#check P53Local521.path451_11
+#print axioms P53Local521.path451_11
+#check P53Local521.path451_12
+#print axioms P53Local521.path451_12
+#check P53Local521.path451_13
+#print axioms P53Local521.path451_13
+#check P53Local521.path451_14
+#print axioms P53Local521.path451_14
+#check P53Local521.path451_15
+#print axioms P53Local521.path451_15
+#check P53Local521.path451_16
+#print axioms P53Local521.path451_16
+#check P53Local521.path451_17
+#print axioms P53Local521.path451_17
+#check P53Local521.path451_18
+#print axioms P53Local521.path451_18
+#check P53Local521.path451_19
+#print axioms P53Local521.path451_19
+#check P53Local521.path451_20
+#print axioms P53Local521.path451_20
+#check P53Local521.path451_21
+#print axioms P53Local521.path451_21
+#check P53Local521.path451_22
+#print axioms P53Local521.path451_22
+#check P53Local521.path451_23
+#print axioms P53Local521.path451_23
+#check P53Local521.path451_24
+#print axioms P53Local521.path451_24
+#check P53Local521.path451_25
+#print axioms P53Local521.path451_25
+#check P53Local521.path451_26
+#print axioms P53Local521.path451_26
+#check P53Local521.path451_27
+#print axioms P53Local521.path451_27
+#check P53Local521.path451_28
+#print axioms P53Local521.path451_28
+#check P53Local521.path451_29
+#print axioms P53Local521.path451_29
+#check P53Local521.path451_30
+#print axioms P53Local521.path451_30
+#check P53Local521.path451_31
+#print axioms P53Local521.path451_31
+#check P53Local521.path451_32
+#print axioms P53Local521.path451_32
+#check P53Local521.path451_33
+#print axioms P53Local521.path451_33
+#check P53Local521.path451_34
+#print axioms P53Local521.path451_34
+#check P53Local521.path451_35
+#print axioms P53Local521.path451_35
+#check P53Local521.path451_36
+#print axioms P53Local521.path451_36
+#check P53Local521.path451_37
+#print axioms P53Local521.path451_37
+#check P53Local521.route451
+#print axioms P53Local521.route451
+#check P53Local521.path55_0
+#print axioms P53Local521.path55_0
+#check P53Local521.path55_1
+#print axioms P53Local521.path55_1
+#check P53Local521.path55_2
+#print axioms P53Local521.path55_2
+#check P53Local521.path55_3
+#print axioms P53Local521.path55_3
+#check P53Local521.path55_4
+#print axioms P53Local521.path55_4
+#check P53Local521.path55_5
+#print axioms P53Local521.path55_5
+#check P53Local521.path55_6
+#print axioms P53Local521.path55_6
+#check P53Local521.path55_7
+#print axioms P53Local521.path55_7
+#check P53Local521.path55_8
+#print axioms P53Local521.path55_8
+#check P53Local521.path55_9
+#print axioms P53Local521.path55_9
+#check P53Local521.path55_10
+#print axioms P53Local521.path55_10
+#check P53Local521.path55_11
+#print axioms P53Local521.path55_11
+#check P53Local521.path55_12
+#print axioms P53Local521.path55_12
+#check P53Local521.path55_13
+#print axioms P53Local521.path55_13
+#check P53Local521.path55_14
+#print axioms P53Local521.path55_14
+#check P53Local521.path55_15
+#print axioms P53Local521.path55_15
+#check P53Local521.route55
+#print axioms P53Local521.route55
+#check P53Local521.path45111_0
+#print axioms P53Local521.path45111_0
+#check P53Local521.path45111_1
+#print axioms P53Local521.path45111_1
+#check P53Local521.path45111_2
+#print axioms P53Local521.path45111_2
+#check P53Local521.path45111_3
+#print axioms P53Local521.path45111_3
+#check P53Local521.path45111_4
+#print axioms P53Local521.path45111_4
+#check P53Local521.path45111_5
+#print axioms P53Local521.path45111_5
+#check P53Local521.path45111_6
+#print axioms P53Local521.path45111_6
+#check P53Local521.path45111_7
+#print axioms P53Local521.path45111_7
+#check P53Local521.path45111_8
+#print axioms P53Local521.path45111_8
+#check P53Local521.path45111_9
+#print axioms P53Local521.path45111_9
+#check P53Local521.path45111_10
+#print axioms P53Local521.path45111_10
+#check P53Local521.path45111_11
+#print axioms P53Local521.path45111_11
+#check P53Local521.path45111_12
+#print axioms P53Local521.path45111_12
+#check P53Local521.path45111_13
+#print axioms P53Local521.path45111_13
+#check P53Local521.path45111_14
+#print axioms P53Local521.path45111_14
+#check P53Local521.path45111_15
+#print axioms P53Local521.path45111_15
+#check P53Local521.path45111_16
+#print axioms P53Local521.path45111_16
+#check P53Local521.path45111_17
+#print axioms P53Local521.path45111_17
+#check P53Local521.path45111_18
+#print axioms P53Local521.path45111_18
+#check P53Local521.path45111_19
+#print axioms P53Local521.path45111_19
+#check P53Local521.route45111
+#print axioms P53Local521.route45111
+#check P53Local521.path2103_0
+#print axioms P53Local521.path2103_0
+#check P53Local521.path2103_1
+#print axioms P53Local521.path2103_1
+#check P53Local521.path2103_2
+#print axioms P53Local521.path2103_2
+#check P53Local521.path2103_3
+#print axioms P53Local521.path2103_3
+#check P53Local521.path2103_4
+#print axioms P53Local521.path2103_4
+#check P53Local521.path2103_5
+#print axioms P53Local521.path2103_5
+#check P53Local521.path2103_6
+#print axioms P53Local521.path2103_6
+#check P53Local521.path2103_7
+#print axioms P53Local521.path2103_7
+#check P53Local521.path2103_8
+#print axioms P53Local521.path2103_8
+#check P53Local521.path2103_9
+#print axioms P53Local521.path2103_9
+#check P53Local521.path2103_10
+#print axioms P53Local521.path2103_10
+#check P53Local521.path2103_11
+#print axioms P53Local521.path2103_11
+#check P53Local521.path2103_12
+#print axioms P53Local521.path2103_12
+#check P53Local521.path2103_13
+#print axioms P53Local521.path2103_13
+#check P53Local521.route2103
+#print axioms P53Local521.route2103
+#check P53Local521.path8247_0
+#print axioms P53Local521.path8247_0
+#check P53Local521.path8247_1
+#print axioms P53Local521.path8247_1
+#check P53Local521.path8247_2
+#print axioms P53Local521.path8247_2
+#check P53Local521.path8247_3
+#print axioms P53Local521.path8247_3
+#check P53Local521.path8247_4
+#print axioms P53Local521.path8247_4
+#check P53Local521.path8247_5
+#print axioms P53Local521.path8247_5
+#check P53Local521.path8247_6
+#print axioms P53Local521.path8247_6
+#check P53Local521.path8247_7
+#print axioms P53Local521.path8247_7
+#check P53Local521.path8247_8
+#print axioms P53Local521.path8247_8
+#check P53Local521.path8247_9
+#print axioms P53Local521.path8247_9
+#check P53Local521.path8247_10
+#print axioms P53Local521.path8247_10
+#check P53Local521.path8247_11
+#print axioms P53Local521.path8247_11
+#check P53Local521.path8247_12
+#print axioms P53Local521.path8247_12
+#check P53Local521.path8247_13
+#print axioms P53Local521.path8247_13
+#check P53Local521.route8247
+#print axioms P53Local521.route8247
+#check P53Local521.path14391_0
+#print axioms P53Local521.path14391_0
+#check P53Local521.path14391_1
+#print axioms P53Local521.path14391_1
+#check P53Local521.path14391_2
+#print axioms P53Local521.path14391_2
+#check P53Local521.path14391_3
+#print axioms P53Local521.path14391_3
+#check P53Local521.path14391_4
+#print axioms P53Local521.path14391_4
+#check P53Local521.path14391_5
+#print axioms P53Local521.path14391_5
+#check P53Local521.path14391_6
+#print axioms P53Local521.path14391_6
+#check P53Local521.path14391_7
+#print axioms P53Local521.path14391_7
+#check P53Local521.path14391_8
+#print axioms P53Local521.path14391_8
+#check P53Local521.path14391_9
+#print axioms P53Local521.path14391_9
+#check P53Local521.path14391_10
+#print axioms P53Local521.path14391_10
+#check P53Local521.path14391_11
+#print axioms P53Local521.path14391_11
+#check P53Local521.path14391_12
+#print axioms P53Local521.path14391_12
+#check P53Local521.path14391_13
+#print axioms P53Local521.path14391_13
+#check P53Local521.route14391
+#print axioms P53Local521.route14391
+#check P53Local521.path20535_0
+#print axioms P53Local521.path20535_0
+#check P53Local521.path20535_1
+#print axioms P53Local521.path20535_1
+#check P53Local521.path20535_2
+#print axioms P53Local521.path20535_2
+#check P53Local521.path20535_3
+#print axioms P53Local521.path20535_3
+#check P53Local521.path20535_4
+#print axioms P53Local521.path20535_4
+#check P53Local521.path20535_5
+#print axioms P53Local521.path20535_5
+#check P53Local521.path20535_6
+#print axioms P53Local521.path20535_6
+#check P53Local521.path20535_7
+#print axioms P53Local521.path20535_7
+#check P53Local521.path20535_8
+#print axioms P53Local521.path20535_8
+#check P53Local521.path20535_9
+#print axioms P53Local521.path20535_9
+#check P53Local521.path20535_10
+#print axioms P53Local521.path20535_10
+#check P53Local521.path20535_11
+#print axioms P53Local521.path20535_11
+#check P53Local521.path20535_12
+#print axioms P53Local521.path20535_12
+#check P53Local521.path20535_13
+#print axioms P53Local521.path20535_13
+#check P53Local521.route20535
+#print axioms P53Local521.route20535
+#check P53Local521.path26679_0
+#print axioms P53Local521.path26679_0
+#check P53Local521.path26679_1
+#print axioms P53Local521.path26679_1
+#check P53Local521.path26679_2
+#print axioms P53Local521.path26679_2
+#check P53Local521.path26679_3
+#print axioms P53Local521.path26679_3
+#check P53Local521.path26679_4
+#print axioms P53Local521.path26679_4
+#check P53Local521.path26679_5
+#print axioms P53Local521.path26679_5
+#check P53Local521.path26679_6
+#print axioms P53Local521.path26679_6
+#check P53Local521.path26679_7
+#print axioms P53Local521.path26679_7
+#check P53Local521.path26679_8
+#print axioms P53Local521.path26679_8
+#check P53Local521.path26679_9
+#print axioms P53Local521.path26679_9
+#check P53Local521.path26679_10
+#print axioms P53Local521.path26679_10
+#check P53Local521.path26679_11
+#print axioms P53Local521.path26679_11
+#check P53Local521.path26679_12
+#print axioms P53Local521.path26679_12
+#check P53Local521.path26679_13
+#print axioms P53Local521.path26679_13
+#check P53Local521.route26679
+#print axioms P53Local521.route26679
+#check P53Local521.path32823_0
+#print axioms P53Local521.path32823_0
+#check P53Local521.path32823_1
+#print axioms P53Local521.path32823_1
+#check P53Local521.path32823_2
+#print axioms P53Local521.path32823_2
+#check P53Local521.path32823_3
+#print axioms P53Local521.path32823_3
+#check P53Local521.path32823_4
+#print axioms P53Local521.path32823_4
+#check P53Local521.path32823_5
+#print axioms P53Local521.path32823_5
+#check P53Local521.path32823_6
+#print axioms P53Local521.path32823_6
+#check P53Local521.path32823_7
+#print axioms P53Local521.path32823_7
+#check P53Local521.path32823_8
+#print axioms P53Local521.path32823_8
+#check P53Local521.path32823_9
+#print axioms P53Local521.path32823_9
+#check P53Local521.path32823_10
+#print axioms P53Local521.path32823_10
+#check P53Local521.path32823_11
+#print axioms P53Local521.path32823_11
+#check P53Local521.path32823_12
+#print axioms P53Local521.path32823_12
+#check P53Local521.path32823_13
+#print axioms P53Local521.path32823_13
+#check P53Local521.route32823
+#print axioms P53Local521.route32823
+#check P53Local521.path38967_0
+#print axioms P53Local521.path38967_0
+#check P53Local521.path38967_1
+#print axioms P53Local521.path38967_1
+#check P53Local521.path38967_2
+#print axioms P53Local521.path38967_2
+#check P53Local521.path38967_3
+#print axioms P53Local521.path38967_3
+#check P53Local521.path38967_4
+#print axioms P53Local521.path38967_4
+#check P53Local521.path38967_5
+#print axioms P53Local521.path38967_5
+#check P53Local521.path38967_6
+#print axioms P53Local521.path38967_6
+#check P53Local521.path38967_7
+#print axioms P53Local521.path38967_7
+#check P53Local521.path38967_8
+#print axioms P53Local521.path38967_8
+#check P53Local521.path38967_9
+#print axioms P53Local521.path38967_9
+#check P53Local521.path38967_10
+#print axioms P53Local521.path38967_10
+#check P53Local521.path38967_11
+#print axioms P53Local521.path38967_11
+#check P53Local521.path38967_12
+#print axioms P53Local521.path38967_12
+#check P53Local521.path38967_13
+#print axioms P53Local521.path38967_13
+#check P53Local521.route38967
+#print axioms P53Local521.route38967
+#check P53Local521.path51255_0
+#print axioms P53Local521.path51255_0
+#check P53Local521.path51255_1
+#print axioms P53Local521.path51255_1
+#check P53Local521.path51255_2
+#print axioms P53Local521.path51255_2
+#check P53Local521.path51255_3
+#print axioms P53Local521.path51255_3
+#check P53Local521.path51255_4
+#print axioms P53Local521.path51255_4
+#check P53Local521.path51255_5
+#print axioms P53Local521.path51255_5
+#check P53Local521.path51255_6
+#print axioms P53Local521.path51255_6
+#check P53Local521.path51255_7
+#print axioms P53Local521.path51255_7
+#check P53Local521.path51255_8
+#print axioms P53Local521.path51255_8
+#check P53Local521.path51255_9
+#print axioms P53Local521.path51255_9
+#check P53Local521.path51255_10
+#print axioms P53Local521.path51255_10
+#check P53Local521.path51255_11
+#print axioms P53Local521.path51255_11
+#check P53Local521.path51255_12
+#print axioms P53Local521.path51255_12
+#check P53Local521.path51255_13
+#print axioms P53Local521.path51255_13
+#check P53Local521.route51255
+#print axioms P53Local521.route51255
+#check P53Local521.path57_0
+#print axioms P53Local521.path57_0
+#check P53Local521.path57_1
+#print axioms P53Local521.path57_1
+#check P53Local521.path57_2
+#print axioms P53Local521.path57_2
+#check P53Local521.path57_3
+#print axioms P53Local521.path57_3
+#check P53Local521.path57_4
+#print axioms P53Local521.path57_4
+#check P53Local521.path57_5
+#print axioms P53Local521.path57_5
+#check P53Local521.path57_6
+#print axioms P53Local521.path57_6
+#check P53Local521.path57_7
+#print axioms P53Local521.path57_7
+#check P53Local521.path57_8
+#print axioms P53Local521.path57_8
+#check P53Local521.path57_9
+#print axioms P53Local521.path57_9
+#check P53Local521.path57_10
+#print axioms P53Local521.path57_10
+#check P53Local521.path57_11
+#print axioms P53Local521.path57_11
+#check P53Local521.path57_12
+#print axioms P53Local521.path57_12
+#check P53Local521.path57_13
+#print axioms P53Local521.path57_13
+#check P53Local521.path57_14
+#print axioms P53Local521.path57_14
+#check P53Local521.path57_15
+#print axioms P53Local521.path57_15
+#check P53Local521.path57_16
+#print axioms P53Local521.path57_16
+#check P53Local521.path57_17
+#print axioms P53Local521.path57_17
+#check P53Local521.path57_18
+#print axioms P53Local521.path57_18
+#check P53Local521.path57_19
+#print axioms P53Local521.path57_19
+#check P53Local521.path57_20
+#print axioms P53Local521.path57_20
+#check P53Local521.path57_21
+#print axioms P53Local521.path57_21
+#check P53Local521.route57
+#print axioms P53Local521.route57
+#check P53Local521.path4153_0
+#print axioms P53Local521.path4153_0
+#check P53Local521.path4153_1
+#print axioms P53Local521.path4153_1
+#check P53Local521.path4153_2
+#print axioms P53Local521.path4153_2
+#check P53Local521.path4153_3
+#print axioms P53Local521.path4153_3
+#check P53Local521.path4153_4
+#print axioms P53Local521.path4153_4
+#check P53Local521.path4153_5
+#print axioms P53Local521.path4153_5
+#check P53Local521.path4153_6
+#print axioms P53Local521.path4153_6
+#check P53Local521.path4153_7
+#print axioms P53Local521.path4153_7
+#check P53Local521.path4153_8
+#print axioms P53Local521.path4153_8
+#check P53Local521.path4153_9
+#print axioms P53Local521.path4153_9
+#check P53Local521.path4153_10
+#print axioms P53Local521.path4153_10
+#check P53Local521.path4153_11
+#print axioms P53Local521.path4153_11
+#check P53Local521.path4153_12
+#print axioms P53Local521.path4153_12
+#check P53Local521.path4153_13
+#print axioms P53Local521.path4153_13
+#check P53Local521.path4153_14
+#print axioms P53Local521.path4153_14
+#check P53Local521.path4153_15
+#print axioms P53Local521.path4153_15
+#check P53Local521.route4153
+#print axioms P53Local521.route4153
+#check P53Local521.path69_0
+#print axioms P53Local521.path69_0
+#check P53Local521.path69_1
+#print axioms P53Local521.path69_1
+#check P53Local521.path69_2
+#print axioms P53Local521.path69_2
+#check P53Local521.path69_3
+#print axioms P53Local521.path69_3
+#check P53Local521.path69_4
+#print axioms P53Local521.path69_4
+#check P53Local521.path69_5
+#print axioms P53Local521.path69_5
+#check P53Local521.path69_6
+#print axioms P53Local521.path69_6
+#check P53Local521.path69_7
+#print axioms P53Local521.path69_7
+#check P53Local521.route69
+#print axioms P53Local521.route69
+#check P53Local521.path4165_0
+#print axioms P53Local521.path4165_0
+#check P53Local521.path4165_1
+#print axioms P53Local521.path4165_1
+#check P53Local521.path4165_2
+#print axioms P53Local521.path4165_2
+#check P53Local521.path4165_3
+#print axioms P53Local521.path4165_3
+#check P53Local521.path4165_4
+#print axioms P53Local521.path4165_4
+#check P53Local521.path4165_5
+#print axioms P53Local521.path4165_5
+#check P53Local521.path4165_6
+#print axioms P53Local521.path4165_6
+#check P53Local521.path4165_7
+#print axioms P53Local521.path4165_7
+#check P53Local521.path4165_8
+#print axioms P53Local521.path4165_8
+#check P53Local521.path4165_9
+#print axioms P53Local521.path4165_9
+#check P53Local521.path4165_10
+#print axioms P53Local521.path4165_10
+#check P53Local521.path4165_11
+#print axioms P53Local521.path4165_11
+#check P53Local521.route4165
+#print axioms P53Local521.route4165
+#check P53Local521.blockCount
+#print axioms P53Local521.blockCount
+#check P53Local521.matchingMod
+#print axioms P53Local521.matchingMod
+#check P53Local521.grid
+#print axioms P53Local521.grid
+#check P53Local521.multiplicity
+#print axioms P53Local521.multiplicity
+#check P53Local521.dispatch
+#print axioms P53Local521.dispatch
+#check P53Local521.phase
+#print axioms P53Local521.phase
+#check P53Local521.phase55
+#print axioms P53Local521.phase55
+#check P53Local521.phase57
+#print axioms P53Local521.phase57
+#check P53Local521.phase69
+#print axioms P53Local521.phase69
+#check P53Local521.strictCalls
+#print axioms P53Local521.strictCalls
+#check P53Local521.fromExterior
+#print axioms P53Local521.fromExterior
+#check P53Local521.repair451
+#print axioms P53Local521.repair451
+#check P53Local521.repairFromExterior
+#print axioms P53Local521.repairFromExterior
+#check P53Local521.joint
+#print axioms P53Local521.joint
+#check P53Local521.pendingWitness
+#print axioms P53Local521.pendingWitness
+#check P53Local521.noNine
+#print axioms P53Local521.noNine
+#check P53Local521.liveIff
+#print axioms P53Local521.liveIff
+#check P53Local521.gridCount
+#print axioms P53Local521.gridCount
+#check P53Local521.livePeriodic
+#print axioms P53Local521.livePeriodic
+#check P53Local521.fresh55
+#print axioms P53Local521.fresh55
+#check P53Local521.fresh57
+#print axioms P53Local521.fresh57
+#check P53Local521.fresh69
+#print axioms P53Local521.fresh69
+#check P53Local521.fresh4153
+#print axioms P53Local521.fresh4153
+#check P53Local521.fresh4165
+#print axioms P53Local521.fresh4165
+#check P53Local521.fresh45111
+#print axioms P53Local521.fresh45111
+#print axioms P53Local521.rowsMatch
+#print axioms P53Local521.weightsMatch
+#print axioms P53Local521.historicalFailure
+#print axioms P53Local521.historicalCap
+#print axioms P53Local521.sourcePrice
+#print axioms P53Local521.destination69

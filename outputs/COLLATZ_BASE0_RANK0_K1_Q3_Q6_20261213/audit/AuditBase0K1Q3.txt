@@ -1,0 +1,42 @@
+Base0K1Q3.Remaining0 : Prop
+Base0K1Q3.aX (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0K1Q3.a z)) 71
+    (5690 + 79766443076872509863361 * z) 43 24850754795117400669289
+    "OEEEEEOOEOOEOEOOEOOOOOOOOOOOEOEEOOOOOOEOOOEEOEOEOEOOEOEEOEOOEOOEEEEOOEO"
+Base0K1Q3.uX (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0K1Q3.u z)) 20
+    (5690 + 79766443076872509863361 * z) 13 8412389 "OEOOEEOEOOOOOEOOOOEE"
+Base0K1Q3.aY (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0K1Q3.a z)) 66
+    (749 + 10504222956625186484064 * z) 36 79799833468476831377
+    "OOOOOOEEEOEOOEOOEEOEOEEOEOOEOOEEOOOOEEEOEEOOOOOOEOEOEOOEEEOEEEEOEO"
+Base0K1Q3.uY (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0K1Q3.u z)) 15
+    (749 + 10504222956625186484064 * z) 6 23317 "OOEEEEEOEEOOOEE"
+Base0K1Q3.price (z : Nat) : Base0K1Q3.u z < Base0K1Q3.a z
+Base0K1Q3.q_phase (z : Nat) : Base0K1Q3.q z % 196608 = 3
+Base0K1Q3.u_phase (z : Nat) : Base0K1Q3.u z % 32 = 29
+Base0K1Q3.uNeighborMod (z c : Nat) (entry : Base0K1Q3.u z = 4 * c + 1) : (81 * c + 25) % 1024 = 640
+Base0K1Q3.uEligible (z : Nat) : VecinosResiduals.Eligible0 (Base0K1Q3.u z)
+Base0K1Q3.fresh (z : Nat) :
+  Base0K1Q3.a z % 2 = 1 ∧
+    VecinosResiduals.Eligible0 (Base0K1Q3.a z) ∧
+      Base0K1Q3.a z % 32 ≠ 15 ∧
+        ¬Base0Direct27.Direct (Base0K1Q3.a z) ∧
+          ¬CollatzResidualBase0Rank0Cylinder45.Excluded (Base0K1Q3.a z) ∧
+            Base0K1Q3.a z % 128 ≠ 103 ∧
+              ¬Base0K1FirstCut.Retired (Base0K1Q3.a z) ∧
+                ¬Base0K1Q0.Removed (Base0K1Q3.a z) ∧ Base0K1Q3.Removed (Base0K1Q3.a z)
+Base0K1Q3.source_transfer (rem : Base0K1Q3.Remaining0) (z : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1Q3.u z)
+Base0K1Q3.transferFamily (rem : Base0K1Q3.Remaining0) (z : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1Q3.a z)
+Base0K1Q3.restore (rem : Base0K1Q3.Remaining0) : CollatzResidualBase0Rank0K1Q0.Remaining0
+'Base0K1Q3.aX' depends on axioms: [propext, Quot.sound]
+'Base0K1Q3.uX' depends on axioms: [propext, Quot.sound]
+'Base0K1Q3.aY' depends on axioms: [propext, Quot.sound]
+'Base0K1Q3.uY' depends on axioms: [propext, Quot.sound]
+'Base0K1Q3.uEligible' depends on axioms: [propext, Quot.sound]
+'Base0K1Q3.fresh' depends on axioms: [propext, Quot.sound]
+'Base0K1Q3.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1Q3.restore' depends on axioms: [propext, Classical.choice, Quot.sound]

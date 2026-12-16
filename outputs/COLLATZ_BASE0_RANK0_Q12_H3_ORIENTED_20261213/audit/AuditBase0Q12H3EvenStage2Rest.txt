@@ -1,0 +1,24 @@
+Base0Q12H3EvenStage2Rest.transfer112_288 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (112 + 288 * j)
+Base0Q12H3EvenStage2Rest.transfer208_288 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (208 + 288 * j)
+Base0Q12H3EvenStage2Rest.transfer28_288 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (28 + 288 * j)
+Base0Q12H3EvenStage2Rest.transfer220_288 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (220 + 288 * j)
+Base0Q12H3EvenStage2Rest.transfer48_288 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (48 + 288 * j)
+Base0Q12H3EvenStage2Rest.transfer240_288 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (240 + 288 * j)
+Base0Q12H3EvenStage2Rest.transfer60_288 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (60 + 288 * j)
+Base0Q12H3EvenStage2Rest.transfer156_288 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (156 + 288 * j)
+Base0Q12H3EvenStage2Rest.transfer480_768 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (480 + 768 * j)
+Base0Q12H3EvenStage2Rest.transfer672_768 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (672 + 768 * j)
+'Base0Q12H3EvenStage2Rest.transfer112_288' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenStage2Rest.transfer220_288' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenStage2Rest.transfer156_288' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenStage2Rest.transfer672_768' depends on axioms: [propext, Quot.sound]

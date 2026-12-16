@@ -1,0 +1,4 @@
+import Base0Q12H3EvenBase96
+
+#check Base0Q12H3EvenBase96.transfer96_192
+#print axioms Base0Q12H3EvenBase96.transfer96_192

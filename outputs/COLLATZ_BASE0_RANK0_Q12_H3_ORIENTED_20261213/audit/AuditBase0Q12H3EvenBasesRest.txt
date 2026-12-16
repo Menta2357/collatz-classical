@@ -1,0 +1,12 @@
+Base0Q12H3EvenBasesRest.transfer432_864 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (432 + 864 * j)
+Base0Q12H3EvenBasesRest.transfer192_1152 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (192 + 1152 * j)
+Base0Q12H3EvenBasesRest.transfer576_1152 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (576 + 1152 * j)
+Base0Q12H3EvenBasesRest.transfer960_1152 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (960 + 1152 * j)
+'Base0Q12H3EvenBasesRest.transfer432_864' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenBasesRest.transfer192_1152' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenBasesRest.transfer576_1152' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenBasesRest.transfer960_1152' depends on axioms: [propext, Quot.sound]

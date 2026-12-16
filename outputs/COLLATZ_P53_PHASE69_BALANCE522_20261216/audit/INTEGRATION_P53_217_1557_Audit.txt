@@ -1,0 +1,29 @@
+CollatzResidualBase0Rank0P53Phase217_1557.exterior (rem : CollatzResidualBase0Rank0P53Phase217_1557.Remaining0) :
+  P53Local376.Exterior
+'CollatzResidualBase0Rank0P53Phase217_1557.exterior' does not depend on any axioms
+CollatzResidualBase0Rank0P53Phase217_1557.restore (rem : CollatzResidualBase0Rank0P53Phase217_1557.Remaining0) :
+  CollatzResidualBase0Rank0P53Phase29.Remaining0
+'CollatzResidualBase0Rank0P53Phase217_1557.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Rank0P53Phase217_1557.remaining_iff :
+  CollatzResidualBase0Rank0P53Phase29.Remaining0 ↔ CollatzResidualBase0Rank0P53Phase217_1557.Remaining0
+'CollatzResidualBase0Rank0P53Phase217_1557.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Rank0P53Phase217_1557.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0Rank0P53Phase217_1557.Remaining0
+'CollatzResidualBase0Rank0P53Phase217_1557.convergence_iff_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CollatzResidualBase0Rank0P53Phase217_1557.exact_delta (i : Nat) :
+  P53Weighted.Need i ∧
+      ¬CollatzResidualBase0Rank0P53Phase217_1557.Prior i ∧
+        (CollatzResidualBase0Rank0P53Phase217_1557.Prior i ∨ P53Local376.Target i) ↔
+    P53Local376.Live i ∧ P53Local376.Target i
+'CollatzResidualBase0Rank0P53Phase217_1557.exact_delta' does not depend on any axioms
+CollatzResidualBase0Rank0P53Phase217_1557.fresh217 (t : Nat) :
+  P53Local376.Live (217 + 55296 * t) ∧ P53Local376.Target (217 + 55296 * t)
+'CollatzResidualBase0Rank0P53Phase217_1557.fresh217' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Rank0P53Phase217_1557.fresh1557 (t : Nat) :
+  P53Local376.Live (1557 + 55296 * t) ∧ P53Local376.Target (1557 + 55296 * t)
+'CollatzResidualBase0Rank0P53Phase217_1557.fresh1557' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Rank0P53Phase217_1557.pending43 : P53Local376.Live 43 ∧ ¬P53Local376.Target 43
+'CollatzResidualBase0Rank0P53Phase217_1557.pending43' depends on axioms: [propext, Quot.sound]

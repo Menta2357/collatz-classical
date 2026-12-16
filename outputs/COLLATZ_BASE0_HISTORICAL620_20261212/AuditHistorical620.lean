@@ -1,0 +1,21 @@
+import CollatzResidualBase0Historical620
+#print axioms CollatzResidualBase0Historical620.historical
+#print axioms CollatzResidualBase0Historical620.origX
+#print axioms CollatzResidualBase0Historical620.auxX
+#print axioms CollatzResidualBase0Historical620.middle
+#print axioms CollatzResidualBase0Historical620.origY
+#print axioms CollatzResidualBase0Historical620.auxY
+#print axioms CollatzResidualBase0Historical620.aux_eligible
+#print axioms CollatzResidualBase0Historical620.return_eligible
+#print axioms CollatzResidualBase0Historical620.first_transfer
+#print axioms CollatzResidualBase0Historical620.entry
+#print axioms CollatzResidualBase0Historical620.high_transfer
+#print axioms CollatzResidualBase0Historical620.all_orders
+#print axioms CollatzResidualBase0Historical620.support
+#print axioms CollatzResidualBase0Historical620.outside
+#print axioms CollatzResidualBase0Historical620.remaining_iff
+#print axioms CollatzResidualBase0Historical620.convergence_iff_remaining
+#check CollatzResidualBase0Historical620.entry
+#check CollatzResidualBase0Historical620.high_transfer
+#check CollatzResidualBase0Historical620.all_orders
+#check CollatzResidualBase0Historical620.convergence_iff_remaining

@@ -1,0 +1,15 @@
+Base0Q12H3EvenRank2S7.transfer1194_3072 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (1194 + 3072 * j)
+Base0Q12H3EvenRank2S7.transfer5802_6144 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (5802 + 6144 * j)
+Base0Q12H3EvenRank2S7.transfer6826_24576 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (6826 + 24576 * j)
+Base0Q12H3EvenRank2S7.transfer12970_24576 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (12970 + 24576 * j)
+Base0Q12H3EvenRank2S7.transfer19114_49152 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (19114 + 49152 * j)
+'Base0Q12H3EvenRank2S7.transfer1194_3072' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenRank2S7.transfer5802_6144' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenRank2S7.transfer6826_24576' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenRank2S7.transfer12970_24576' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenRank2S7.transfer19114_49152' depends on axioms: [propext, Classical.choice, Quot.sound]

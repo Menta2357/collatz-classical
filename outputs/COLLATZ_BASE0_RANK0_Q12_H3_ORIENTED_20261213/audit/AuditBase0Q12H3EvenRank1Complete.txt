@@ -1,0 +1,3 @@
+Base0Q12H3EvenRank1Complete.transferMult4 (clean : Base0Q12H3Even.CleanOdd) (i : Nat) (div4 : i % 4 = 0)
+  (phase : i % 3 ≠ 2) : CollatzCharacterBridge.CoberturaInverted.Transfer i
+'Base0Q12H3EvenRank1Complete.transferMult4' depends on axioms: [propext, Classical.choice, Quot.sound]

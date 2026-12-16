@@ -1,0 +1,133 @@
+SelectorCierre.collatz_iff_selector (rank : Nat → Nat) :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔ SelectorCierre.CompleteSelector rank
+P53Replace29.replacement (t : Nat) (ih : P53Replace29.IH (1 + 6144 * t)) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (1 + 6144 * t)
+P53Local29.phase29 (i : Nat) (p : P53Local29.Target i) (need : P53Weighted.Need i) (ih : P53Local29.IH i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+structure P53Real.Tree (Q : Type) : Type
+number of parameters: 1
+fields:
+  P53Real.Tree.start : Q
+  P53Real.Tree.next : Q → Bool → Q
+  P53Real.Tree.stop : Q → Bool
+constructor:
+  P53Real.Tree.mk {Q : Type} (start : Q) (next : Q → Bool → Q) (stop : Q → Bool) : P53Real.Tree Q
+inductive P53Real.Served : {Q : Type} → P53Real.Tree Q → Q → Nat → Prop
+number of parameters: 2
+constructors:
+P53Real.Served.done : ∀ {Q : Type} {T : P53Real.Tree Q} {q : Q} {n : Nat}, T.stop q = true → P53Real.Served T q n
+P53Real.Served.next : ∀ {Q : Type} {T : P53Real.Tree Q} {q : Q} {n : Nat},
+  T.stop q = false → P53Real.Served T (P53Real.child T q n) (n / 2) → P53Real.Served T q n
+inductive P53Real.Visit : {Q : Type} → P53Real.Tree Q → Nat → Q → Nat → Prop
+number of parameters: 3
+constructors:
+P53Real.Visit.start : ∀ {Q : Type} {T : P53Real.Tree Q} {i : Nat}, P53Real.Visit T i T.start i
+P53Real.Visit.step : ∀ {Q : Type} {T : P53Real.Tree Q} {i : Nat} {q : Q} {n : Nat},
+  P53Real.Visit T i q n → T.stop q = false → P53Real.Visit T i (P53Real.child T q n) (n / 2)
+def P53Real.BadTail : {Q : Type} → P53Real.Tree Q → Prop :=
+fun {Q} T =>
+  ∃ i q B, SelectorCierre.Live i ∧ P53Real.Visit T i q 0 ∧ B q ∧ ∀ (x : Q), B x → T.stop x = false ∧ B (T.next x false)
+def P53Real.Leaves : {Q : Type} → P53Real.Tree Q → (Nat → Nat) → Prop :=
+fun {Q} T rank =>
+  ∀ (i : Nat),
+    SelectorCierre.Live i →
+      ∀ (q : Q) (n : Nat),
+        P53Real.Visit T i q n →
+          T.stop q = true →
+            (∀ (j : Nat),
+                SelectorCierre.Live j → rank j < rank i → CollatzCharacterBridge.CoberturaInverted.Transfer j) →
+              CollatzCharacterBridge.CoberturaInverted.Transfer i
+def P53Real.IH341 : Nat → Prop :=
+fun i =>
+  ∀ (j : Nat),
+    P53Local29.Live j →
+      ¬P53Local29.Target j →
+        4096 * P53Replace29.rank j < 729 * P53Replace29.rank i → CollatzCharacterBridge.CoberturaInverted.Transfer j
+P53Real.propagate {Q : Type} (T : P53Real.Tree Q) {i n : Nat} {q : Q} (v : P53Real.Visit T i q n)
+  (s : P53Real.Served T T.start i) : P53Real.Served T q n
+'P53Real.propagate' depends on axioms: [propext]
+P53Real.drain {Q : Type} (T : P53Real.Tree Q) {i : Nat} (zero : ∀ (q : Q), P53Real.Visit T i q 0 → P53Real.Served T q 0)
+  (n : Nat) (q : Q) : P53Real.Visit T i q n → P53Real.Served T q n
+'P53Real.drain' depends on axioms: [propext, Quot.sound]
+P53Real.zeroCriterion {Q : Type} (T : P53Real.Tree Q) :
+  P53Real.Covers T ↔ ∀ (i : Nat), SelectorCierre.Live i → ∀ (q : Q), P53Real.Visit T i q 0 → P53Real.Served T q 0
+'P53Real.zeroCriterion' depends on axioms: [propext, Quot.sound]
+P53Real.noTrapOnServed {Q : Type} (T : P53Real.Tree Q) {B : Q → Prop}
+  (inv : ∀ (x : Q), B x → T.stop x = false ∧ B (T.next x false)) {q : Q} {n : Nat} (s : P53Real.Served T q n) :
+  n = 0 → B q → False
+'P53Real.noTrapOnServed' depends on axioms: [propext]
+P53Real.concreteBranch {Q : Type} (T : P53Real.Tree Q) : P53Real.Covers T ↔ ¬P53Real.BadTail T
+'P53Real.concreteBranch' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Real.byFuel {Q : Type} (T : P53Real.Tree Q) (fuel : Q → Nat)
+  (drop :
+    ∀ (i : Nat),
+      SelectorCierre.Live i → ∀ (q : Q), P53Real.Visit T i q 0 → T.stop q = false → fuel (T.next q false) < fuel q) :
+  P53Real.Covers T
+'P53Real.byFuel' depends on axioms: [propext, Quot.sound]
+P53Real.reachLeaf {Q : Type} (T : P53Real.Tree Q) {i n : Nat} {q : Q} (s : P53Real.Served T q n)
+  (v : P53Real.Visit T i q n) : ∃ x m, P53Real.Visit T i x m ∧ T.stop x = true
+'P53Real.reachLeaf' does not depend on any axioms
+P53Real.selector {Q : Type} (T : P53Real.Tree Q) (rank : Nat → Nat) (leaves : P53Real.Leaves T rank)
+  (no : ¬P53Real.BadTail T) : SelectorCierre.CompleteSelector rank
+'P53Real.selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Real.sufficient {Q : Type} (T : P53Real.Tree Q) (rank : Nat → Nat) (leaves : P53Real.Leaves T rank)
+  (no : ¬P53Real.BadTail T) (n : Nat) : 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n
+'P53Real.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Real.size341 : P53Replace29.rows.length = 341
+'P53Real.size341' does not depend on any axioms
+P53Real.sameTen : P53Replace29.rows = List.take 331 P53Replace29.rows ++ P53Local29.extra
+'P53Real.sameTen' does not depend on any axioms
+P53Real.noRoot {rows : List Four.Row} {r : Nat} (skip : rows.all (P53Real.skips r) = true) {i j : Nat}
+  (p : i % 2048 = r) : ¬AutoRank.Edge rows j i
+'P53Real.noRoot' depends on axioms: [propext, Quot.sound]
+P53Real.noOld29 : P53Local29.clean.all (P53Real.skips 29) = true
+'P53Real.noOld29' depends on axioms: [propext]
+P53Real.transferEdge {i j : Nat} (p : P53Local29.Target i) (e : AutoRank.Edge P53Local29.rows j i) :
+  AutoRank.Edge P53Replace29.rows j i
+'P53Real.transferEdge' depends on axioms: [propext, Quot.sound]
+P53Real.noCycle341 (i : Nat) : ¬Relation.TransGen (AutoRank.Edge P53Replace29.rows) i i
+'P53Real.noCycle341' depends on axioms: [propext, Quot.sound]
+P53Real.pay341 {i j : Nat} (p : P53Local29.Target i) (ih : P53Real.IH341 i) (ok : P53Local29.Use i j) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer j
+'P53Real.pay341' depends on axioms: [propext, Quot.sound]
+P53Real.run341 {i lim x n : Nat} (p : P53Local29.Target i) (ih : P53Real.IH341 i) (route : P53Local29.Route i lim x n) :
+  CollatzCharacterBridge.CoberturaInverted.Converges x →
+    CollatzCharacterBridge.CoberturaInverted.Converges (CollatzCharacterBridge.CoberturaInverted.Y i)
+'P53Real.run341' depends on axioms: [propext, Quot.sound]
+P53Real.phase29alt (i : Nat) (p : P53Local29.Target i) (need : P53Weighted.Need i) (ih : P53Real.IH341 i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'P53Real.phase29alt' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Real.step29 (i : Nat) (li : SelectorCierre.Live i) (p : P53Local29.Target i)
+  (ih :
+    ∀ (j : Nat),
+      SelectorCierre.Live j →
+        P53Replace29.rank j < P53Replace29.rank i → CollatzCharacterBridge.CoberturaInverted.Transfer j) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'P53Real.step29' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Real.reduceLeaves {Q : Type} (T : P53Real.Tree Q)
+  (other :
+    ∀ (i : Nat),
+      SelectorCierre.Live i →
+        ¬P53Local29.Target i →
+          ∀ (q : Q) (n : Nat),
+            P53Real.Visit T i q n →
+              T.stop q = true →
+                (∀ (j : Nat),
+                    SelectorCierre.Live j →
+                      P53Replace29.rank j < P53Replace29.rank i → CollatzCharacterBridge.CoberturaInverted.Transfer j) →
+                  CollatzCharacterBridge.CoberturaInverted.Transfer i) :
+  P53Real.Leaves T P53Replace29.rank
+'P53Real.reduceLeaves' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Real.gap43 : P53Local29.rows.all (P53Real.skips 43) = true ∧ P53Replace29.rows.all (P53Real.skips 43) = true
+'P53Real.gap43' depends on axioms: [propext]
+P53Real.noCall43 {i : Nat} (h : i % 2048 = 43) (j : Nat) :
+  ¬AutoRank.Edge P53Local29.rows j i ∧ ¬AutoRank.Edge P53Replace29.rows j i
+'P53Real.noCall43' depends on axioms: [propext, Quot.sound]
+P53Real.active43 {i : Nat} (p : i % 2048 = 43) (hs : P53Three.Safe i) : P53Local29.Live i ∧ ¬P53Local29.Target i
+'P53Real.active43' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Real.witness43 (t : Nat) :
+  P53Local29.Live (43 + 55296 * t) ∧
+    ¬P53Local29.Target (43 + 55296 * t) ∧
+      ∀ (j : Nat),
+        ¬AutoRank.Edge P53Local29.rows j (43 + 55296 * t) ∧ ¬AutoRank.Edge P53Replace29.rows j (43 + 55296 * t)
+'P53Real.witness43' depends on axioms: [propext, Classical.choice, Quot.sound]

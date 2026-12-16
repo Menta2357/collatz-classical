@@ -1,0 +1,4 @@
+import Base0Q12H3EvenStage2
+
+#check Base0Q12H3EvenStage2.transfer72_96
+#print axioms Base0Q12H3EvenStage2.transfer72_96

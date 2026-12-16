@@ -1,0 +1,21 @@
+parent directories: 93
+CollatzResidualBase65Selector.transfer (rem : CollatzResidualBase0W768Complete.Remaining0) (a : Nat)
+  (phase : a % 81 = 65) : CollatzCharacterBridge.CoberturaInverted.Transfer a
+CollatzResidualBase65Selector.lowResidual65 (rem : CollatzResidualBase0W768Complete.Remaining0) :
+  VecinosResiduals.LowResidual65
+CollatzResidualBase65Selector.remaining65 (rem : CollatzResidualBase0W768Complete.Remaining0) :
+  CollatzResidualBase65Zero63.Remaining65
+CollatzResidualBase65Selector.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0W768Complete.Remaining0
+CollatzResidualBase65Selector.convergence_iff_exterior :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    ∀ (i : Nat),
+      VecinosResiduals.LowRank i →
+        VecinosResiduals.Eligible0 i →
+          ¬CollatzResidualBase0W768Complete.Removed i → CollatzCharacterBridge.CoberturaInverted.Transfer i
+'CollatzResidualBase65Selector.transfer' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65Selector.lowResidual65' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65Selector.remaining65' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65Selector.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase65Selector.convergence_iff_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]

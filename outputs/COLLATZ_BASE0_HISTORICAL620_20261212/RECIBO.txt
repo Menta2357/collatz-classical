@@ -1,0 +1,43 @@
+Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)
+Main and separate import exit 0. -j1 -s65536 -DwarningAsError=true -DElab.async=false. Parent objects reused.
+'CollatzResidualBase0Historical620.historical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Historical620.origX' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Historical620.auxX' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Historical620.middle' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Historical620.origY' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Historical620.auxY' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Historical620.aux_eligible' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Historical620.return_eligible' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Historical620.first_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Historical620.entry' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Historical620.high_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Historical620.all_orders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Historical620.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Historical620.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Historical620.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Historical620.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Historical620.entry (z : Nat)
+  (hi : CollatzCharacterBridge.CoberturaInverted.Transfer (CollatzResidualBase0Historical620.i z)) :
+  CollatzCharacterBridge.CoberturaInverted.Converges
+      (CollatzCharacterBridge.CoberturaInverted.X (Base0Regional574.w (CollatzResidualBase0Historical620.t z))) →
+    CollatzCharacterBridge.CoberturaInverted.Converges
+      (CollatzCharacterBridge.CoberturaInverted.X (CollatzResidualBase0Historical620.c z))
+CollatzResidualBase0Historical620.high_transfer (base : Base0Reserve15Witness.Outside) (z : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Regional574.w (CollatzResidualBase0Historical620.t z))
+CollatzResidualBase0Historical620.all_orders (base : Base0Reserve15Witness.Outside) {x : Nat} (h : x % 1024 = 620) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Regional574.w x)
+CollatzResidualBase0Historical620.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0Historical620.Remaining0 ∧ CollatzResidualP2H0.Remaining65
+OK EOOEOOEOOEOEEEOEEEEO 20 9 641246 (28086911, 34012224)
+OK EE 2 0 0 (28086911, 34012224)
+OK OOOEOOOEE 9 6 817 (1011128798, 1224440064)
+OK EEEOEEEEOOOEEOEOOEOOEOOEO 25 12 174682840 (213284981, 258280326)
+OK OEOEOOEEEOEEOOEE 16 7 28949 (213284981, 258280326)
+4fd141c7d528e0995bbd1c72462f15c6a9aa9d586987997aca78614484338813  AuditHistorical620.lean
+ca8c8263f771540d6c20c441f126c8347a571065e6169cefaa42b2bfc5967d26  CollatzResidualBase0Historical620.lean
+9314bc3f48ffe530f386dde300af4ef5a12a4a53b9e038ba3dfa38bc2c11d228  CollatzResidualBase0Historical620.olean
+b9d67ba7b5936c740589384608d4a736145a232fef29010e04fadba2941a2f9b  check.py
+07785e7e60448ed8e78387466ea2d708bc62c7d102755a50ddad731e83188ff7  RESULTADO.md
+55df4d06f49f940955bbb420dcb4765f1c7a427bd1bfc9d090bf4abb866081f9  CollatzResidualBase0OrdersComplete.lean
+594b52802beb6e1ca6531fc1ae97df91649426ad1e2efc583382d61196f285cc  CollatzResidualBase0OrdersComplete.olean

@@ -1,0 +1,10 @@
+'Base0L15AdaptiveEven.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0L15AdaptiveEven.join' depends on axioms: [propext, Quot.sound]
+'Base0L15AdaptiveEven.shortDescent' depends on axioms: [propext, Quot.sound]
+Base0L15AdaptiveEven.expandingControl :
+  TerrasClock.orbit (CollatzCharacterBridge.CoberturaInverted.X 1876) 11 =
+      CollatzCharacterBridge.CoberturaInverted.Y 2004 ∧
+    TerrasClock.orbit (CollatzCharacterBridge.CoberturaInverted.Y 1876) 11 =
+      CollatzCharacterBridge.CoberturaInverted.X 2004
+Base0L15AdaptiveEven.directControl : Base0L15AdaptiveEven.Join 17006039759294001
+Base0L15AdaptiveEven.reverseThenDirectControl : Base0L15AdaptiveEven.Join 2182955985547791921

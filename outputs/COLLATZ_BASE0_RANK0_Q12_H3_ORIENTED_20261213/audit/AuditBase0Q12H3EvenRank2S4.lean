@@ -1,0 +1,5 @@
+import Base0Q12H3EvenRank2S4
+
+#check Base0Q12H3EvenRank2S4.transfer1450_1536
+
+#print axioms Base0Q12H3EvenRank2S4.transfer1450_1536

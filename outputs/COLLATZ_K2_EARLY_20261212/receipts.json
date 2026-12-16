@@ -1,0 +1,63 @@
+{
+  "CollatzResidualK2Early": {
+    "audit_exit": 0,
+    "axioms": {
+      "CollatzResidualK2Early.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+      "CollatzResidualK2Early.early_transfer": "propext, Quot.sound",
+      "CollatzResidualK2Early.former_iff": "",
+      "CollatzResidualK2Early.fresh_R25": "propext, Quot.sound",
+      "CollatzResidualK2Early.fresh_exact": "propext, Quot.sound",
+      "CollatzResidualK2Early.fresh_original": "propext, Quot.sound",
+      "CollatzResidualK2Early.remaining_iff": "propext, Classical.choice, Quot.sound"
+    },
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "main_exit": 0,
+    "original_receipt_sha256": "3f9ce90db419a8eb93bfbef1b776a0e5e430756dd3c2a68d37bd0c3d737e2e9a",
+    "parent_pins": 288,
+    "parent_receipt": "9cb262c77711ad75b3cbb0e302ce3e21cf01bf9b615158bc1370bfa1bc0cb1d0",
+    "parents_recompiled": 0,
+    "sha256": {
+      "AuditResidualK2Early.lean": "b7f2f3ee19f831a953b22884c384f57bebe200456fd5b5f8b2c19cb1301b3ac8",
+      "AuditResidualK2Early.olean": "f91a821a9b37190c9f219d749648c8cf2c513bad14d03806bbd0dd66646bbcb6",
+      "CollatzResidualK2Early.audit.txt": "a7bfba16f6226f36b491745d517c955d309f9649699b0838562ae517d406cc6f",
+      "CollatzResidualK2Early.lean": "5988df9e818cc85f84942ff7fda46244a2e9deaf9ce5a733a4fbd3b9393fdab2",
+      "CollatzResidualK2Early.olean": "899adb9facf5e4edfdf2838b5c099df23c7ccd4494d72eac4f0387089cb68400"
+    },
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "version": "Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)"
+  },
+  "K2Early": {
+    "axioms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "lean_version": "4.21.0",
+    "original_receipt_sha256": "9cb262c77711ad75b3cbb0e302ce3e21cf01bf9b615158bc1370bfa1bc0cb1d0",
+    "parents_recompiled": 0,
+    "pinned_parent_files_verified": 280,
+    "premise": "CollatzResidualBase0W768Complete.Remaining0",
+    "sha256": {
+      "Audit.lean": "86d86af746e88039b65bba0166d804e66c2695b09f2b17ee6de821cff243595b",
+      "Audit.olean": "2ddb9a6381fe9ccd2fe437ead4ab7678f476725c54fe97cd60253b0bf606a897",
+      "K2Early.audit.txt": "96cb6bdc71f3e824bb9443702361064def6d486677fc470a5c395601db084030",
+      "K2Early.lean": "49e2c998b2d41e84fa327711b8189a9d0639660e907c27f7c9c9857219732d1d",
+      "K2Early.olean": "9ab569dd82d8eacf0a2282b8c341fea98e40e9051b3514122380c1e57d9ed490"
+    },
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "verified_theorems": [
+      "K2Early.transferFamily",
+      "K2Early.transferOriginal"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)
+Main and separate import exit 0. -j1 -s65536 -DwarningAsError=true -DElab.async=false. Parent objects reused.
+'CollatzResidualBase0W768.start' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0W768.between' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0W768.left' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0W768.right' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0W768.finish' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0W768.paths' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0W768.rigid' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0W768.dyadic' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0W768.ternary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0W768.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0W768.exact_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0W768.historical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0W768.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0W768.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0W768.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0W768.rigid {x a b d z : Nat} (h : CollatzResidualBase0W768.Paths x a b d z) :
+  ∃ t,
+    x = CollatzResidualBase0W768.u t ∧
+      a = CollatzResidualBase0W768.i t ∧
+        b = CollatzResidualBase0W768.j t ∧ d = CollatzResidualBase0W768.c t ∧ z = CollatzResidualBase0W768.K t
+CollatzResidualBase0W768.exact_domain (x : Nat) :
+  (∃ a b d z,
+      CollatzResidualBase0W768.Paths x a b d z ∧
+        CollatzResidualBase0W768.Available a ∧
+          CollatzResidualBase0W768.Available b ∧ CollatzResidualBase0W768.Available d) ↔
+    CollatzResidualBase0W768.Removed x
+CollatzResidualBase0W768.historical (s : Nat) : CollatzResidualBase0W768.Removed (Base0Regional574.w s)
+CollatzResidualBase0W768.transfer (base : CollatzResidualBase0W768.Remaining0) (t : Nat)
+  (g : CollatzResidualBase0W768.Guard t) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (CollatzResidualBase0W768.u t)
+CollatzResidualBase0W768.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0W768.Remaining0 ∧ CollatzResidualP2H0.Remaining65
+e671389d72d6302ca4e32e365fdaf64c5c194d3904513e4d3d3cfebe3bfdefac  CollatzResidualBase0W768.lean
+0bf7ee7ed75349cd35656b753249c2e1a69e0655ae18f6792482b3086b1fb2c4  CollatzResidualBase0W768.olean
+3cd50a26f82fdab22b202d9d4ac8ee46e25c860fd402c7768ec7a8098b3cfda7  AuditW768.lean
+b15a387cfc1abab62a2c287b7e201f4aaecf3776da4c608b96cb9659e81d2573  check.py
+99ec052d196bfd2295bec7aeb0f8b3db4f1b426112d22aac0785409b647e61d2  CollatzResidualBase0WholeW.lean
+321f96ab89c4ba76b6e3264c096d369e7aaa02c94f568c78e02f4add5f2292d8  CollatzResidualBase0WholeW.olean

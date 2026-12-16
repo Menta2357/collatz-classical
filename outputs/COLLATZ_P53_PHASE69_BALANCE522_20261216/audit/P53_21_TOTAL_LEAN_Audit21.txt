@@ -1,0 +1,25 @@
+Phase21.Exterior : Prop
+Phase21.source (t : Nat) (ih : Phase21.IH (21 + 2048 * t)) (b d : Nat) (ok : P53N17.Allowed b d)
+  (n1075 : b % d.gcd 2048 ≠ 1075 % d.gcd 2048) (n199 : b % d.gcd 256 ≠ 199 % d.gcd 256)
+  (n7 : b % d.gcd 2048 ≠ 7 % d.gcd 2048) (n941 : b % d.gcd 2048 ≠ 941 % d.gcd 2048)
+  (n283 : b % d.gcd 2048 ≠ 283 % d.gcd 2048) (n13 : b % d.gcd 2048 ≠ 13 % d.gcd 2048)
+  (n21 : b % d.gcd 2048 ≠ 21 % d.gcd 2048) (n25 : b % d.gcd 2048 ≠ 25 % d.gcd 2048)
+  (mem : { a := 21, d := 2048, b := b, s := d } ∈ Phase21.newRows) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (b + d * t)
+Phase21.oneChain (t : Nat) (ih : Phase21.IH (21 + 2048 * t)) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (21 + 2048 * t)
+Phase21.localTransfer (i : Nat) (phase : i % 2048 = 21) (ih : Phase21.IH i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+Phase21.transferFamily (ext : Phase21.Exterior) (i : Nat) (phase : i % 2048 = 21) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+Phase21.fresh21 :
+  P53Weighted.Need 21 ∧
+    ¬(CollatzResidualBase0Rank0P53Phase13.Prior 21 ∨ 21 % 2048 = 13) ∧ 21 % 2048 = 21 ∧ 21 % 2048 ≠ 25
+Phase21.checked : Phase21.rows.all (AutoRank.check Phase21.weights) = true
+Phase21.wf : WellFounded (AutoRank.Edge Phase21.rows)
+'Phase21.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase21.oneChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase21.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Phase21.fresh21' depends on axioms: [propext, Quot.sound]
+'Phase21.checked' depends on axioms: [propext]
+'Phase21.wf' depends on axioms: [propext, Quot.sound]

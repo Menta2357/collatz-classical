@@ -1,0 +1,101 @@
+A11Favorable.x443 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (A11Favorable.a 443 q)) 11 (3 * (158 + 729 * q) + 2)
+    6 4549 "OOEEOEEOEOO"
+A11Favorable.y443 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (A11Favorable.a 443 q)) 11 (158 + 729 * q) 3 97
+    "OEEOEEOEEEE"
+A11Favorable.x797 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (A11Favorable.a 797 q)) 11 (3 * (284 + 729 * q) + 2)
+    6 4495 "OEOOEEEOEOO"
+A11Favorable.y797 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (A11Favorable.a 797 q)) 11 (284 + 729 * q) 3 79
+    "OOEEEEOEEEE"
+A11Favorable.x855 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (A11Favorable.a 855 q)) 11
+    (3 * (914 + 2187 * q) + 2) 7 5683 "OOOEOEEOEOO"
+A11Favorable.y855 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (A11Favorable.a 855 q)) 11 (914 + 2187 * q) 4 367
+    "OEOEOEEEOEE"
+A11Favorable.x973 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (A11Favorable.a 973 q)) 11
+    (3 * (1040 + 2187 * q) + 2) 7 5629 "OEOOOOEEEOO"
+A11Favorable.y973 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (A11Favorable.a 973 q)) 11 (1040 + 2187 * q) 4 349
+    "OOEEOEEEOEE"
+A11Favorable.x1087 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (A11Favorable.a 1087 q)) 11
+    (3 * (3485 + 6561 * q) + 2) 8 7393 "OOOOOOEOEEO"
+A11Favorable.y1087 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (A11Favorable.a 1087 q)) 11 (3485 + 6561 * q) 5 613
+    "OEOOEOEEOEE"
+A11Favorable.x1251 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (A11Favorable.a 1251 q)) 11
+    (3 * (1337 + 2187 * q) + 2) 7 6439 "OOEOEOEOEOO"
+A11Favorable.y1251 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (A11Favorable.a 1251 q)) 11 (1337 + 2187 * q) 4 619
+    "OEEEOEOEOEE"
+A11Favorable.x1387 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (A11Favorable.a 1387 q)) 11
+    (3 * (494 + 729 * q) + 2) 6 4405 "OOEEEOOEEOO"
+A11Favorable.y1387 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (A11Favorable.a 1387 q)) 11 (494 + 729 * q) 3 49
+    "OEEOOEEEEEE"
+A11Favorable.x1431 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (A11Favorable.a 1431 q)) 11
+    (3 * (1529 + 2187 * q) + 2) 7 5107 "OOOEOEOEEOO"
+A11Favorable.y1431 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (A11Favorable.a 1431 q)) 11 (1529 + 2187 * q) 4 175
+    "OEOEOEOEEEE"
+A11Favorable.x1563 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (A11Favorable.a 1563 q)) 11
+    (3 * (1670 + 2187 * q) + 2) 7 5359 "OOEEOOOOEEO"
+A11Favorable.y1563 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (A11Favorable.a 1563 q)) 11 (1670 + 2187 * q) 4 259
+    "OEEOEOOEEEE"
+A11Favorable.x1917 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (A11Favorable.a 1917 q)) 11
+    (3 * (2048 + 2187 * q) + 2) 7 5197 "OEOOEOOOEEO"
+A11Favorable.y1917 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (A11Favorable.a 1917 q)) 11 (2048 + 2187 * q) 4 205
+    "OOEEEOOEEEE"
+A11Favorable.x1959 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (A11Favorable.a 1959 q)) 11
+    (3 * (2093 + 2187 * q) + 2) 7 6115 "OOOEEOEOEOO"
+A11Favorable.y1959 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (A11Favorable.a 1959 q)) 11 (2093 + 2187 * q) 4 511
+    "OEOEEEOEOEE"
+A11Favorable.x2015 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (A11Favorable.a 2015 q)) 11
+    (3 * (6458 + 6561 * q) + 2) 8 7681 "OOOOOEOOEEO"
+A11Favorable.y2015 (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (A11Favorable.a 2015 q)) 11 (6458 + 6561 * q) 5 709
+    "OEOOEEOEOEE"
+A11Favorable.Bank : Nat → Nat → Prop
+A11Favorable.bankPrefix {a0 s : Nat} (row : A11Favorable.Bank a0 s) :
+  ∃ ox bx oy by0 wx wy,
+    Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X a0) 11 (3 * s + 2) ox bx wx ∧
+      Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y a0) 11 s oy by0 wy
+A11Favorable.meetFromBooks {a0 s ox bx oy by0 h u : Nat}
+  (left : Base0Direct27.Book (CollatzCharacterBridge.CoberturaInverted.X a0) 11 (3 * s + 2) ox bx)
+  (right : Base0Direct27.Book (CollatzCharacterBridge.CoberturaInverted.Y a0) 11 s oy by0) (entry : s + 1 = 2 ^ h * u)
+  (odd : u % 2 = 1) (phase : 3 ^ h * u % 4 = 3) :
+  let z := (3 * (3 ^ h * u) - 1) / 4;
+  Base0Direct27.Book (CollatzCharacterBridge.CoberturaInverted.X a0) (13 + h) z (ox + h)
+      (3 ^ h * bx + 2048 * Base0Direct27.oddCost h) ∧
+    Base0Direct27.Book (CollatzCharacterBridge.CoberturaInverted.Y a0) (13 + h) z (oy + h + 1)
+      (3 ^ (h + 1) * by0 + 2048 * (3 * Base0Direct27.oddCost h + 2 ^ (h + 1)))
+A11Favorable.bankBooks {a0 s h u : Nat} (row : A11Favorable.Bank a0 s) (entry : s + 1 = 2 ^ h * u) (odd : u % 2 = 1)
+  (phase : 3 ^ h * u % 4 = 3) :
+  let z := (3 * (3 ^ h * u) - 1) / 4;
+  ∃ ox bx oy by0,
+    Base0Direct27.Book (CollatzCharacterBridge.CoberturaInverted.X a0) (13 + h) z ox bx ∧
+      Base0Direct27.Book (CollatzCharacterBridge.CoberturaInverted.Y a0) (13 + h) z oy by0
+A11Favorable.bankTransfer {a0 s h u : Nat} (row : A11Favorable.Bank a0 s) (entry : s + 1 = 2 ^ h * u) (odd : u % 2 = 1)
+  (phase : 3 ^ h * u % 4 = 3) : CollatzCharacterBridge.CoberturaInverted.Transfer a0
+A11Favorable.negative973 : ¬∃ h u, 1040 + 1 = 2 ^ h * u ∧ u % 2 = 1 ∧ 3 ^ h * u % 4 = 3
+'A11Favorable.x443' depends on axioms: [propext, Quot.sound]
+'A11Favorable.y2015' depends on axioms: [propext, Quot.sound]
+'A11Favorable.meetFromBooks' depends on axioms: [propext, Quot.sound]
+'A11Favorable.bankBooks' depends on axioms: [propext, Quot.sound]
+'A11Favorable.bankTransfer' depends on axioms: [propext, Quot.sound]
+'A11Favorable.negative973' depends on axioms: [propext, Quot.sound]

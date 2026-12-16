@@ -1,0 +1,5 @@
+import CollatzResidualBase0OrdersComplete
+#print axioms CollatzResidualBase0OrdersComplete.full_transfer
+#print axioms CollatzResidualBase0OrdersComplete.historical_complement
+#print axioms CollatzResidualBase0OrdersComplete.convergence_iff_remaining
+#check CollatzResidualBase0OrdersComplete.convergence_iff_remaining

@@ -1,0 +1,6 @@
+Base0Q12H3EvenRank2Skip.price (j : Nat) : 42 + 384 * j < 2730 + 24576 * j
+Base0Q12H3EvenRank2Skip.skipWith (clean : Base0Q12H3Even.CleanOdd) (j : Nat)
+  (payB : CollatzCharacterBridge.CoberturaInverted.Transfer (42 + 384 * j)) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (2730 + 24576 * j)
+'Base0Q12H3EvenRank2Skip.price' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenRank2Skip.skipWith' depends on axioms: [propext, Classical.choice, Quot.sound]

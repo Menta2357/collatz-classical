@@ -1,0 +1,8 @@
+'Base0K1L15Even24.transfer24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15Even24.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15Even24.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1L15Even24.fresh' depends on axioms: [propext, Quot.sound]
+'Base0K1L15Even24.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0K1L15Even24.controlGood : Base0K1L15Even24.Good 9868531422009 0 27443540217 74181225873 1 81117170492259
+Base0K1L15Even24.controlTransfer (rem : Base0K1L15Even24.Remaining0) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer 34105644594466353

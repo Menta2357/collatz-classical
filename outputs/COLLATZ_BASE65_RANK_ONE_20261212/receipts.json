@@ -1,0 +1,176 @@
+{
+  "Base65Odd1": {
+    "axioms": {
+      "Base65Odd1.firstSource": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65Odd1.firstX": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65Odd1.firstY": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65Odd1.originalX": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65Odd1.originalY": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65Odd1.secondSource": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65Odd1.secondX": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65Odd1.secondY": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65Odd1.transferFamily": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "lean_version": "4.21.0",
+    "original_receipt_sha256": "187a89e452662cf377cfa91c1bd911c08b1acae99ef6c1f28aa9cb7aaa565dd6",
+    "parents_recompiled": 0,
+    "pinned_files_checked": 288,
+    "premise": "CollatzResidualBase0W768Complete.Remaining0",
+    "sha256": {
+      "AuditBase65Odd1.lean": "10293bd8f7b2e9cd024e62a8593bf7d96f192568c50903a447ed4f3b3e2657f2",
+      "AuditBase65Odd1.olean": "bdf5a263dcfd3e57a408692ceaf7da5757a7e821ed5042acaa4e0fa8b9542b91",
+      "AuditBase65Odd1.txt": "ace30b5aea0132229da161979cb731d29364d74fd23a3a6257d3b1050db80ba1",
+      "Base65Odd1.lean": "65bee67acfac40c53c68ed0ba3215c1a0ac9c5a72d86fd4af13e7f382795b26f",
+      "Base65Odd1.olean": "4fce537cbe6d121fcaab831c4a92216e8807232c8765b9ab261502e23f3c469d"
+    },
+    "signature": "Base65Odd1.transferFamily (rem : CollatzResidualBase0W768Complete.Remaining0) (j : Nat) : CollatzCharacterBridge.CoberturaInverted.Transfer (632 + 1296 * j)",
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT"
+  },
+  "Base65Odd3": {
+    "axioms": {
+      "Base65Odd3.originalX": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65Odd3.sourceU": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65Odd3.sourceUX": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65Odd3.sourceV": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65Odd3.sourceVX": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65Odd3.sourceVY": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65Odd3.transferFamily": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "lean_version": "Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)",
+    "original_receipt_sha256": "1539607a447a0deb8a22db10e4dcbc61fbb1a2926a590e8454ae560e7d16d8af",
+    "parents_recompiled": 0,
+    "pinned_files_checked": 295,
+    "premise": "CollatzResidualBase0W768Complete.Remaining0",
+    "sha256": {
+      "AuditBase65Odd3.lean": "22f080ff8292c969331e13736a0276211a85ae120fa14a313dbe7e300964cec3",
+      "AuditBase65Odd3.olean": "2f5bf7d7d5c4817b38c0bc997bccecfe7497e252eb75ea055592b2fcb77ff36a",
+      "AuditBase65Odd3.txt": "659c8c83b9a1c536bff3c9985059052d921de3e4780bc45235d98127065e4974",
+      "Base65Odd3.lean": "b02f78373d82f2bcdcd6e3bc0d77924c68d519bb6e0229cc553860aa172da2db",
+      "Base65Odd3.olean": "4d11010d90b6bbbd0678b4f5e7e4268e39a426b7fd2f8d66b7fb018c6abd5ba1"
+    },
+    "signature": "Base65Odd3.transferFamily (rem : CollatzResidualBase0W768Complete.Remaining0) (j : Nat) : Transfer (1280 + 1296 * j)",
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT"
+  },
+  "CollatzResidualBase65RankOne": {
+    "axioms": {
+      "CollatzResidualBase65RankOne.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65RankOne.covered_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65RankOne.early_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65RankOne.odd_live_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65RankOne.remaining_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65RankOne.transferFamily": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "lean_version": "4.21.0",
+    "original_receipt_sha256": "2776fa28f5d6d7cb8d5aa26a38d68f2db7e4bb4e365f877f77b6f0a24ebfbb7f",
+    "parent_receipts_sha256": {
+      "BASE65_IMPAR_S1": "187a89e452662cf377cfa91c1bd911c08b1acae99ef6c1f28aa9cb7aaa565dd6",
+      "BASE65_IMPAR_S3": "1539607a447a0deb8a22db10e4dcbc61fbb1a2926a590e8454ae560e7d16d8af",
+      "BASE65_VECINOS_S4": "017b679db6a73734192308e9f5725fbbd46de05be259ec5174eccc4d54ff3aa3"
+    },
+    "parents_recompiled": 0,
+    "pinned_files_checked": 292,
+    "premise": "CollatzResidualBase0W768Complete.Remaining0",
+    "rank_one_parameter": {
+      "already_covered_by_overlapping_earlier_families": 145,
+      "modulus": 8192,
+      "new_odd": 3968,
+      "odd_live_iff": "s % 64 != 1 for odd s",
+      "previously_integrated_even_phase_increments": 4079
+    },
+    "sha256": {
+      "AuditCollatzResidualBase65RankOne.lean": "132e5c1d88be4602416b0348d993a84fbe13de663bc96ecbf2896920b895d398",
+      "AuditCollatzResidualBase65RankOne.olean": "9aeac00f71bd6ec0960000c8a8cf24dd6d249ebd6b146c0a484bd0dbe9363fb6",
+      "AuditCollatzResidualBase65RankOne.txt": "8d4a3f792ba174ed3aa1eccefb4d2c1715dcd38960b205ff4bd5bccd61f08960",
+      "CollatzResidualBase65RankOne.lean": "dc4cd5b0c1830fcb3f13ff4c8947798028cd949a9a42c9f1949e50b9092e779e",
+      "CollatzResidualBase65RankOne.olean": "f0b59de33be7f46a9b402246ee1631d368e548838f5ab27bf78b8988ea046c86"
+    },
+    "signature": "CollatzResidualBase65RankOne.convergence_iff_remaining : (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔ CollatzResidualBase0W768Complete.Remaining0 ∧ Remaining65",
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT"
+  }
+}

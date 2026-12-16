@@ -1,0 +1,34 @@
+CollatzResidualBase0Rank0P53Phase21_25.exterior (rem : CollatzResidualBase0Rank0P53Phase21_25.Remaining0) :
+  Phase21.Exterior
+'CollatzResidualBase0Rank0P53Phase21_25.exterior' depends on axioms: [propext, Quot.sound]
+CollatzResidualBase0Rank0P53Phase21_25.restore (rem : CollatzResidualBase0Rank0P53Phase21_25.Remaining0) :
+  CollatzResidualBase0Rank0P53Phase13.Remaining0
+'CollatzResidualBase0Rank0P53Phase21_25.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Rank0P53Phase21_25.remaining_iff :
+  CollatzResidualBase0Rank0P53Phase13.Remaining0 ↔ CollatzResidualBase0Rank0P53Phase21_25.Remaining0
+'CollatzResidualBase0Rank0P53Phase21_25.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Rank0P53Phase21_25.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0Rank0P53Phase21_25.Remaining0
+'CollatzResidualBase0Rank0P53Phase21_25.convergence_iff_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CollatzResidualBase0Rank0P53Phase21_25.exact_delta (i : Nat) :
+  P53Weighted.Need i ∧
+      ¬CollatzResidualBase0Rank0P53Phase21_25.Prior i ∧
+        (CollatzResidualBase0Rank0P53Phase21_25.Prior i ∨ CollatzResidualBase0Rank0P53Phase21_25.Added i) ↔
+    P53Weighted.Need i ∧
+      ¬CollatzResidualBase0Rank0P53Phase21_25.Prior i ∧ CollatzResidualBase0Rank0P53Phase21_25.Added i
+'CollatzResidualBase0Rank0P53Phase21_25.exact_delta' does not depend on any axioms
+CollatzResidualBase0Rank0P53Phase21_25.fresh21 :
+  P53Weighted.Need 21 ∧
+    ¬CollatzResidualBase0Rank0P53Phase21_25.Prior 21 ∧ CollatzResidualBase0Rank0P53Phase21_25.Added 21
+'CollatzResidualBase0Rank0P53Phase21_25.fresh21' depends on axioms: [propext, Quot.sound]
+CollatzResidualBase0Rank0P53Phase21_25.fresh25 :
+  P53Weighted.Need 25 ∧
+    ¬CollatzResidualBase0Rank0P53Phase21_25.Prior 25 ∧ CollatzResidualBase0Rank0P53Phase21_25.Added 25
+'CollatzResidualBase0Rank0P53Phase21_25.fresh25' depends on axioms: [propext, Quot.sound]
+CollatzResidualBase0Rank0P53Phase21_25.pending1 :
+  P53Weighted.Need 1 ∧
+    ¬(CollatzResidualBase0Rank0P53Phase21_25.Prior 1 ∨ CollatzResidualBase0Rank0P53Phase21_25.Added 1)
+'CollatzResidualBase0Rank0P53Phase21_25.pending1' depends on axioms: [propext, Quot.sound]

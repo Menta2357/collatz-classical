@@ -1,0 +1,42 @@
+Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)
+Main and separate import exit 0. -j1 -s65536 -DwarningAsError=true -DElab.async=false. Parent objects reused.
+'CollatzResidualBase0T14.disjoint' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T14.first' does not depend on any axioms
+'CollatzResidualBase0T14.failed_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T14.cut' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T14.bridge0' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T14.back0' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T14.bridge1' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T14.back1' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T14.bridge2' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T14.back2' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T14.support32' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T14.support' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T14.auxiliary' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T14.indirect' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T14.transfer' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T14.first_transfer' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T14.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T14.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0T14.disjoint {x : Nat} (h : CollatzResidualBase0T14.Added x) : ¬CollatzResidualBase0T11.Removed x
+CollatzResidualBase0T14.support32 {x : Nat} (h : CollatzResidualBase0T14.Removed x) : x % 32 = 28
+CollatzResidualBase0T14.auxiliary (rem : CollatzResidualBase0T14.Remaining0) {x : Nat}
+  (phase : x % 32 = 12 ∨ x % 32 = 27 ∨ x % 32 = 2) (ter : ¬3 ∣ x + 1) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer x
+CollatzResidualBase0T14.indirect (rem : CollatzResidualBase0T14.Remaining0) (q : Nat)
+  (ok : CollatzResidualBase0T14.Phase q) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (CollatzResidualBase0W768.c (CollatzResidualBase0T14.t q))
+CollatzResidualBase0T14.transfer (rem : CollatzResidualBase0T14.Remaining0) (q : Nat)
+  (g : CollatzResidualBase0T14.Guard q) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (CollatzResidualBase0W768.u (CollatzResidualBase0T14.t q))
+CollatzResidualBase0T14.first_transfer (rem : CollatzResidualBase0T14.Remaining0) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer 11260
+CollatzResidualBase0T14.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0T14.Remaining0 ∧ CollatzResidualP2H0.Remaining65
+f6e455a1f184f7266a611725920b318d74f77d1a9dcdf848f81157cd694dc97c  CollatzResidualBase0T14.lean
+dcd3696dc188704f91f659a2816545d9fe89266f264a8d5726b4f59f534e910d  CollatzResidualBase0T14.olean
+b9298ff3a4a3cdbfbad442235580520af497f16cd3655ed282ff039ca3a13252  AuditT14.lean
+e7a0964dcb6f4f14320ce62402ec2155ae421949c73d090a77b87f695a996782  check.py
+0bc9dedc71b0fb52c5beb987f3bc65184abaf376cb7d7d415257bb5bd4671db3  CollatzResidualBase0T11.lean
+eb2bf2380c6423036c4cd5c02d86d50c6b67faa443db4460e34803839d407df7  CollatzResidualBase0T11.olean

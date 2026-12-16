@@ -1,0 +1,25 @@
+parent directories: 103
+Base0SeventyThree.Outside70 : Prop
+Base0SeventyThree.fresh70 (j : Nat) :
+  VecinosResiduals.LowRank (70 + 96 * j) ∧
+    VecinosResiduals.Eligible0 (70 + 96 * j) ∧
+      ¬CollatzResidualBase0W768Complete.Removed (70 + 96 * j) ∧
+        (70 + 96 * j) % 32 ≠ 15 ∧
+          ¬Base0Direct27.Direct (70 + 96 * j) ∧
+            ¬CollatzResidualBase0Inversion95.Nexo (70 + 96 * j) ∧
+              ¬CollatzResidualBase0Inversion95.Monks (70 + 96 * j) ∧
+                (¬∃ k, 70 + 96 * j = 6 + 96 * k) ∧ (70 + 96 * j) % 128 ≠ 84
+Base0SeventyThree.phase15_dependencies (m : Nat) :
+  Base0Outside15.u m % 32 = 30 ∧
+    Base0Outside15.v m % 32 = 2 ∧
+      ¬Base0SeventyThree.Excluded (Base0Outside15.u m) ∧ ¬Base0SeventyThree.Excluded (Base0Outside15.v m)
+Base0SeventyThree.family633 (t : Nat) : CollatzCharacterBridge.CoberturaInverted.Transfer (70 + 96 * (633 + 1024 * t))
+Base0SeventyThree.family7 (rem : Base0SeventyThree.Outside70) (t : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (70 + 96 * (7 + 128 * t))
+Base0SeventyThree.family64 (rem : Base0SeventyThree.Outside70) (t : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (70 + 96 * (64 * t))
+'Base0SeventyThree.fresh70' depends on axioms: [propext, Quot.sound]
+'Base0SeventyThree.phase15_dependencies' depends on axioms: [propext, Quot.sound]
+'Base0SeventyThree.family633' depends on axioms: [propext, Quot.sound]
+'Base0SeventyThree.family7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0SeventyThree.family64' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,61 @@
+Base0Q12H2Prefix.aEq (j : Nat) : Base0Q12H2Prefix.a j = Base0Corte58Q12.aQ (2 + 8 * j)
+Base0Q12H2Prefix.price (j : Nat) :
+  0 < Base0Q12H2Prefix.b j ∧
+    Base0Q12H2Prefix.b j < Base0Q12H2Prefix.a j ∧
+      0 < Base0Q12H2Prefix.c j ∧
+        Base0Q12H2Prefix.c j < Base0Q12H2Prefix.a j ∧
+          0 < Base0Q12H2Prefix.g j ∧ Base0Q12H2Prefix.g j < Base0Q12H2Prefix.a j
+Base0Q12H2Prefix.ax (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H2Prefix.a j)) 14
+    (8310407949893765063 + 33241631799575052288 * j) 5 18449 "OEEEEEOEOEEOEO"
+Base0Q12H2Prefix.bx (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H2Prefix.b j)) 18
+    (8310407949893765063 + 33241631799575052288 * j) 8 257033 "OOOEEEEEEOEOEOOOEE"
+Base0Q12H2Prefix.byp (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H2Prefix.b j)) 58
+    (19212113318015892089 + 76848453272063549952 * j) 32 124860511459462703
+    "OEOEEOOOOEOEOOOEOEEEOOOOOOEEEOOOEOOOOEOEEOEOEEOEEOEOOEEOEE"
+Base0Q12H2Prefix.cx (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H2Prefix.c j)) 12
+    (19212113318015892089 + 76848453272063549952 * j) 7 4691 "OOOEOOEOEEEO"
+Base0Q12H2Prefix.cy (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H2Prefix.c j)) 15
+    (194522647344910907393 + 778090589379643443264 * j) 9 74365 "OEOEOOOOOEEEOEO"
+Base0Q12H2Prefix.gx (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H2Prefix.g j)) 0
+    (194522647344910907393 + 778090589379643443264 * j) 0 0 ""
+Base0Q12H2Prefix.gy (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H2Prefix.g j)) 6
+    (738578176637708601509 + 2954312706550833698643 * j) 3 23 "OOEOEE"
+Base0Q12H2Prefix.ay (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H2Prefix.a j)) 62
+    (1477156353275417203019 + 5908625413101667397286 * j) 38 5927484912834604697
+    "OOOOOOEOEEOOEEEOOOOOOEEOOOOOEOEOOOOOOEEOEEOOEOOOOEOOEEEEOEEOEE"
+Base0Q12H2Fusion.directBooks (j h u m : Nat) (entry : Base0Q12H2Prefix.t j + 1 = 2 ^ (h + 1) * u) (odd : u % 2 = 1)
+  (phase : 3 ^ h * u = 4 * m + 3) :
+  Base0Direct27.Book (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H2Prefix.g j)) (8 + h) (3 * m + 2) (h + 4)
+      (3 ^ (h + 1) * 23 + 2 ^ 6 * (3 * Base0Direct27.oddCost h + 2 ^ h * 2)) ∧
+    Base0Direct27.Book (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H2Prefix.a j)) (65 + h) (3 * m + 2) (h + 39)
+      (3 ^ (h + 1) * 5927484912834604697 + 2 ^ 62 * Base0Direct27.oddCost (h + 1))
+Base0Q12H2Fusion.auxBooks (j h u i : Nat) (entry : Base0Q12H2Prefix.t j + 1 = 2 ^ (h + 1) * u) (odd : u % 2 = 1)
+  (phase : 3 ^ h * u = 12 * i + 9) :
+  Base0Direct27.Book (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H2Prefix.g j)) (8 + h)
+      (CollatzCharacterBridge.CoberturaInverted.X i) (h + 3) (3 ^ h * 23 + 2 ^ 6 * Base0Direct27.oddCost h) ∧
+    Base0Direct27.Book (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H2Prefix.a j)) (65 + h)
+      (CollatzCharacterBridge.CoberturaInverted.Y i) (h + 40)
+      (3 ^ (h + 2) * 5927484912834604697 + 2 ^ 62 * (3 * Base0Direct27.oddCost (h + 1) + 2 ^ (h + 1) * 2))
+Base0Q12H2Fusion.payAux (clean : Base0Q12H3Even.CleanOdd) (j h u i : Nat)
+  (entry : Base0Q12H2Prefix.t j + 1 = 2 ^ (h + 1) * u) (positive : 0 < h) (phase : 3 ^ h * u = 12 * i + 9) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+Base0Q12H2Fusion.transferJ (rem : Base0Q12H3Leaves.OutsideQ) (j : Nat) (guard : j % 4 ≠ 1) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12H2Prefix.a j)
+Base0Q12H2Fusion.transferFamily (rem : Base0Q12H3Leaves.OutsideQ) (z : Nat)
+  (guard : z % 32 = 2 ∨ z % 32 = 18 ∨ z % 32 = 26) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Corte58Q12.aQ z)
+'Base0Q12H2Prefix.ax' depends on axioms: [propext, Quot.sound]
+'Base0Q12H2Prefix.byp' depends on axioms: [propext, Quot.sound]
+'Base0Q12H2Prefix.gy' depends on axioms: [propext, Quot.sound]
+'Base0Q12H2Fusion.directBooks' depends on axioms: [propext, Quot.sound]
+'Base0Q12H2Fusion.auxBooks' depends on axioms: [propext, Quot.sound]
+'Base0Q12H2Fusion.payAux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H2Fusion.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]

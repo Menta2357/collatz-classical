@@ -1,0 +1,64 @@
+{
+  "LabelsOddTwo": {
+    "receipt_sha256": "dda3c92170759d4044522b7ee772557a324aed78c211547a33319beade81871b",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS",
+    "checked_parent_pins": 345,
+    "original_parent_manifest_sha256": "c6b934df137774cf80fd2c1a83b5b76cd50001369c55d7442427d0abddd384e5",
+    "original_audit_log_sha256": "27ca972a9e2ff0d0152e9ac5c03ff95e57a4b0986ce6f746078921a506060fe2",
+    "audited_object_sha256": "91ad234f0ec54dca6715de82e0bb172b2f1a84c17fdc05f7dbd7f9d3d2f69a6c",
+    "published_files": {
+      "lean/LabelsOddTwo.lean": "8d0cd7de78dec0e5d20236941cd59f47cc96714ca9b822b58661bdfb4be969c0",
+      "audit/AuditLabelsOddTwo.lean": "f5b2cb5d6ccbd1e88f76d8443a65587351f31f088ee0070276ba7d7f81e3269d",
+      "audit/AuditLabelsOddTwo.txt": "4589ab03f0a687a6f84579651bac35ef43f1f481aecb9714b5da1b93a9696e00"
+    },
+    "axioms": {
+      "LabelsOddTwo.row35": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LabelsOddTwo.row159": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LabelsOddTwo.row69": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LabelsOddTwo.row59": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LabelsOddTwo.row19": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LabelsOddTwo.row9": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LabelsOddTwo.row37": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LabelsOddTwo.row75": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LabelsOddTwo.row65": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LabelsOddTwo.collatz_iff_expanded": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LabelsOddTwo.zeroSource": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  }
+}

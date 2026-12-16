@@ -1,0 +1,56 @@
+Base0Anchor45.L (t : Nat) : Nat
+Base0Anchor45.S (t : Nat) : Nat
+Base0Anchor45.I (t : Nat) : Prop
+Base0Anchor45.anchor_two {x k o B : Nat} {w : String} (p : Base0Variable620.Path x k 2 o B w) :
+  CollatzCharacterBridge.CoberturaInverted.Converges x
+Base0Anchor45.L0_base :
+  Base0Variable620.Path (Base0Anchor45.L 0) 41 2 21 454493353573 "OEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEE"
+Base0Anchor45.S0_base : Base0Variable620.Path (Base0Anchor45.S 0) 3 2 1 1 "OEE"
+Base0Anchor45.L121_base :
+  Base0Variable620.Path (Base0Anchor45.L 121) 52 2 16 702907364976332
+    "EEOEEOEEEOEOEEOOOEOEEEEEEOEOOEEEOEEEEEOEEEEOOEEEEOEE"
+Base0Anchor45.S121_base :
+  Base0Variable620.Path (Base0Anchor45.S 121) 33 2 8 1553876656 "EEEEOEEEEOOEEEOEEEEEEEEOOOEEEEOEE"
+Base0Anchor45.L0_lift (q : Nat) :
+  Base0Variable620.Path (Base0Anchor45.L (2 ^ 41 * q)) 41 (2 + 3 ^ 34 * q) 21 454493353573
+    "OEOOEOOOOOOEEOOOOEEEOEOEOEEEOEEOOOEEEEOEE"
+Base0Anchor45.S0_lift (q : Nat) :
+  Base0Variable620.Path (Base0Anchor45.S (2 ^ 41 * q)) 3 (2 + 2 ^ 38 * 3 ^ 10 * q) 1 1 "OEE"
+Base0Anchor45.L121_lift (q : Nat) :
+  Base0Variable620.Path (Base0Anchor45.L (121 + 2 ^ 52 * q)) 52 (2 + 3 ^ 29 * q) 16 702907364976332
+    "EEOEEOEEEOEOEEOOOEOEEEEEEOEOOEEEOEEEEEOEEEEOOEEEEOEE"
+Base0Anchor45.S121_lift (q : Nat) :
+  Base0Variable620.Path (Base0Anchor45.S (121 + 2 ^ 52 * q)) 33 (2 + 2 ^ 19 * 3 ^ 17 * q) 8 1553876656
+    "EEEEOEEEEOOEEEOEEEEEEEEOOOEEEEOEE"
+Base0Anchor45.both0 :
+  CollatzCharacterBridge.CoberturaInverted.Converges (Base0Anchor45.L 0) ∧
+    CollatzCharacterBridge.CoberturaInverted.Converges (Base0Anchor45.S 0)
+Base0Anchor45.both121 :
+  CollatzCharacterBridge.CoberturaInverted.Converges (Base0Anchor45.L 121) ∧
+    CollatzCharacterBridge.CoberturaInverted.Converges (Base0Anchor45.S 121)
+Base0Anchor45.I0_equiv (z : Nat) : Base0Anchor45.I (2 ^ 41 * (4 * z)) ↔ Base0Anchor45.I (2 ^ 41 * (3 * z))
+Base0Anchor45.I121_equiv (z : Nat) : Base0Anchor45.I (121 + 2 ^ 52 * (4 * z)) ↔ Base0Anchor45.I (121 + 2 ^ 52 * (3 * z))
+Base0Anchor45.descent0 (z : Nat) (positive : 0 < z) : 2 ^ 41 * (3 * z) < 2 ^ 41 * (4 * z)
+Base0Anchor45.descent121 (z : Nat) (positive : 0 < z) : 121 + 2 ^ 52 * (3 * z) < 121 + 2 ^ 52 * (4 * z)
+Base0Anchor45.reduce0 (oddBase : ∀ (q : Nat), q % 2 = 1 → Base0Anchor45.I (2 ^ 41 * q))
+  (doubleBase : ∀ (q : Nat), q % 2 = 1 → Base0Anchor45.I (2 ^ 42 * q)) (q : Nat) : Base0Anchor45.I (2 ^ 41 * q)
+Base0Anchor45.reduce121 (oddBase : ∀ (q : Nat), q % 2 = 1 → Base0Anchor45.I (121 + 2 ^ 52 * q))
+  (doubleBase : ∀ (q : Nat), q % 2 = 1 → Base0Anchor45.I (121 + 2 ^ 53 * q)) (q : Nat) :
+  Base0Anchor45.I (121 + 2 ^ 52 * q)
+'Base0Anchor45.L0_base' does not depend on any axioms
+'Base0Anchor45.S0_base' does not depend on any axioms
+'Base0Anchor45.L121_base' does not depend on any axioms
+'Base0Anchor45.S121_base' does not depend on any axioms
+'Base0Anchor45.anchor_two' depends on axioms: [propext, Quot.sound]
+'Base0Anchor45.L0_lift' depends on axioms: [propext, Quot.sound]
+'Base0Anchor45.S0_lift' depends on axioms: [propext, Quot.sound]
+'Base0Anchor45.L121_lift' depends on axioms: [propext, Quot.sound]
+'Base0Anchor45.S121_lift' depends on axioms: [propext, Quot.sound]
+'Base0Anchor45.both0' depends on axioms: [propext, Quot.sound]
+'Base0Anchor45.both121' depends on axioms: [propext, Quot.sound]
+'Base0Anchor45.I0_equiv' depends on axioms: [propext, Quot.sound]
+'Base0Anchor45.I121_equiv' depends on axioms: [propext, Quot.sound]
+'Base0Anchor45.descent0' depends on axioms: [propext, Quot.sound]
+'Base0Anchor45.descent121' depends on axioms: [propext, Quot.sound]
+'Base0Anchor45.reduce0' depends on axioms: [propext, Quot.sound]
+'Base0Anchor45.reduce121' depends on axioms: [propext, Quot.sound]

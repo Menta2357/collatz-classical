@@ -1,0 +1,58 @@
+def Base0Phase84.Outside : Prop :=
+∀ (i : Nat),
+  VecinosResiduals.LowRank i →
+    VecinosResiduals.Eligible0 i →
+      ¬CollatzResidualBase0W768Complete.Removed i →
+        i % 32 ≠ 15 →
+          ¬Base0Direct27.Direct i →
+            ¬CollatzResidualBase0Inversion95.Nexo i →
+              ¬CollatzResidualBase0Inversion95.Monks i →
+                (¬∃ j, i = 6 + 96 * j) → i % 128 ≠ 84 → CollatzCharacterBridge.CoberturaInverted.Transfer i
+Base0Phase84.normalReserve (j : Nat) : 8192 ∣ 63 + 96 * j + 1 ↔ j % 256 = 170
+Base0Phase84.regularAX (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (84 + 128 * j)) 2 (191 + 288 * j) 1 2 "EO"
+Base0Phase84.regularVX (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (339 + 512 * j)) 4 (1721 + 2592 * j) 3 23 "OOEO"
+Base0Phase84.regularVY (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (339 + 512 * j)) 7 (215 + 324 * j) 1 1 "OEEEEEE"
+Base0Phase84.regularAY (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (84 + 128 * j)) 5 (215 + 324 * j) 1 16 "EEEEO"
+Base0Phase84.exceptionAX (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (21844 + 32768 * j)) 5 (165887 + 248832 * j) 4 130
+    "EOOOO"
+Base0Phase84.exceptionUX (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (4194277 + 6291456 * j)) 11 (165887 + 248832 * j) 3
+    85 "OEOEEEOEEEE"
+Base0Phase84.exceptionUY (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (4194277 + 6291456 * j)) 13 (1119737 + 1679616 * j)
+    4 85 "OOEOOEEEEEEEE"
+Base0Phase84.exceptionVX (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (524283 + 786432 * j)) 10 (1119737 + 1679616 * j) 6
+    2309 "OOEEOEOOEO"
+Base0Phase84.exceptionVY (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (524283 + 786432 * j)) 10 (124415 + 186624 * j) 2 11
+    "OEEOEEEEEE"
+Base0Phase84.exceptionAY (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (21844 + 32768 * j)) 7 (124415 + 186624 * j) 3 304
+    "EEEEOOO"
+Base0Phase84.regular (outside : Base0Phase84.Outside) (j : Nat) (branch : j % 256 ≠ 170)
+  (ternary : ¬3 ∣ 84 + 128 * j + 1) : CollatzCharacterBridge.CoberturaInverted.Transfer (84 + 128 * j)
+Base0Phase84.exceptional (outside : Base0Phase84.Outside) (k : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (21844 + 32768 * k)
+Base0Phase84.transfer (outside : Base0Phase84.Outside) (j : Nat) (ternary : ¬3 ∣ 84 + 128 * j + 1) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (84 + 128 * j)
+Base0Phase84.transferOfPhase (outside : Base0Phase84.Outside) (i : Nat) (phase : i % 128 = 84) (ternary : ¬3 ∣ i + 1) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+Base0Phase84.fresh3924 :
+  VecinosResiduals.LowRank 3924 ∧
+    VecinosResiduals.Eligible0 3924 ∧
+      ¬CollatzResidualBase0W768Complete.Removed 3924 ∧
+        3924 % 32 ≠ 15 ∧
+          ¬Base0Direct27.Direct 3924 ∧
+            ¬CollatzResidualBase0Inversion95.Nexo 3924 ∧
+              ¬CollatzResidualBase0Inversion95.Monks 3924 ∧ (¬∃ j, 3924 = 6 + 96 * j) ∧ 3924 % 128 = 84
+'Base0Phase84.regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Phase84.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Phase84.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Phase84.transferOfPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Phase84.fresh3924' depends on axioms: [propext, Quot.sound]

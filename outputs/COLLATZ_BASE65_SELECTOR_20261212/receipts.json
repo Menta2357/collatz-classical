@@ -1,0 +1,254 @@
+{
+  "Base65ZeroPaths": {
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "original_receipt_sha256": "629d6a9ac1261bea54849b57181172b435c26ab951b7b5d6e016fa3d7d8eef7a",
+    "lean": "4.21.0",
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "axioms": {
+      "Base65ZeroPaths.originalX": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65ZeroPaths.sourceUX": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65ZeroPaths.middle": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65ZeroPaths.sourceVY": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65ZeroPaths.originalY": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65ZeroPaths.transport": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "sha256": {
+      "Base65ZeroPaths.lean": "cf5f79e0f82ccbe9d965c616f3baa3cf937fefe66734730860131ce72fe5714b",
+      "AuditBase65ZeroPaths.lean": "f6e155b3bb654abb16c880f421029729a6086911ac7cbc10b36ae2e09b6bd767",
+      "AuditBase65ZeroPaths.txt": "3c46607982acdbb9f097d5f4b06fac031be1d493ab081b36475180c580feb9dc",
+      "Base65ZeroPaths.olean": "db2b44969d2ac85e4b650e5952fe7b804771f5f8658206be681d3b26b9366dd8",
+      "AuditBase65ZeroPaths.olean": "2e49378d6328821fcf37c9867d0d5c8714b32d6d8ac3752ca5e6098ca2196373"
+    },
+    "pinned_files_checked": 307
+  },
+  "Base65ZeroAdmission": {
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "original_receipt_sha256": "8597e1b054f5e2a5342b5b7af244b255539eb69778f4fef78475171ba1d2fdb1",
+    "lean": "4.21.0",
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "axioms": {
+      "Base65ZeroAdmission.u_admission": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65ZeroAdmission.v_admission": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65ZeroAdmission.sources": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65ZeroAdmission.guard_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65ZeroAdmission.existed_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base65ZeroAdmission.original_odd_clear": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base65ZeroAdmission.witness_fresh": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base65ZeroAdmission.witness_injective": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "sha256": {
+      "Base65ZeroAdmission.lean": "527cb6d8593365ed1237c00cb263cb7cf3f8ab8fe3e32d18568dbf8abc1e45f8",
+      "AuditBase65ZeroAdmission.lean": "e0063802d8550882aeef952431e3a7242d6e19dc164aea9375c52c8f949d6cb9",
+      "AuditBase65ZeroAdmission.txt": "81c47762b2fb48c3770e6f44dcea2622328bc451b0f635860e4ab82d5bd6c2dd",
+      "Base65ZeroAdmission.olean": "d67a6dc9b6f55db5a16194c658d339ad016ce0ccb9612461c510a5d9fe490ca9",
+      "AuditBase65ZeroAdmission.olean": "065936e379205cae714a604063368f8228145413f5c380f7a30242a1df26384e"
+    },
+    "pinned_files_checked": 294
+  },
+  "CollatzResidualBase65Zero63": {
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "original_receipt_sha256": "cefa7d28a956f876e531687eb409520143205d8265efcf93379bb66479064a92",
+    "lean": "4.21.0",
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "axioms": {
+      "CollatzResidualBase65Zero63.transferFamily": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65Zero63.transfer_of_guard": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65Zero63.producer_facts": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65Zero63.transferProducer": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65Zero63.fresh_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65Zero63.witness_fresh": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65Zero63.remaining_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65Zero63.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "sha256": {
+      "CollatzResidualBase65Zero63.lean": "2e6256ea1f08cd0ddd4eea6c25ecd83e375b64b39ec255c671fac8ec305de458",
+      "AuditCollatzResidualBase65Zero63.lean": "31d8fb4021a2d6247b5a27e42e76d2855284d43b297d6b167691815c5d79b96e",
+      "AuditCollatzResidualBase65Zero63.txt": "354b4b232c39cf4b0a7e8eacfbaa6711ddcb0a0fa2c11f263bc98dda2b662539",
+      "CollatzResidualBase65Zero63.olean": "8eef69f1e2fdabe0093c887bf0a436ce9112e5746f9a78b04daeda0e1b9e774a",
+      "AuditCollatzResidualBase65Zero63.olean": "76a7c1b42b5f6e0a22bbcff4a2357552ca8da1a9b536e7d032f575fc814d7361"
+    },
+    "pinned_files_checked": 298
+  },
+  "Base65SelectorOdd": {
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "original_receipt_sha256": "45b96577834ed449057e10bbf847397de600d788580c2c9a82ed03902a3c93fb",
+    "lean": "4.21.0",
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "axioms": {
+      "Base65SelectorOdd.transfer": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "sha256": {
+      "Base65SelectorOdd.lean": "3372f3eba34ed9ad5fe6a2a2a411e904bc88ccb8424d53b862a773ee7c17a3b3",
+      "AuditBase65SelectorOdd.lean": "3ede3c606e90bb520a20656ae6caa2995fe4540121bac14e0c9615ee6143ebda",
+      "AuditBase65SelectorOdd.txt": "963ce2cc04b25abd0c0d72c947cd6faf121ab6d5dd72d70480be23872111c6ac",
+      "Base65SelectorOdd.olean": "63ea5f2e62669ffd0a96e58b4ffc66449fb6f1eea32f34c291387476e604aee7",
+      "AuditBase65SelectorOdd.olean": "b13b7b1e598df033a69ca80392db2e54bf9dcac3d19ac6f837a574fc5653e299"
+    },
+    "pinned_files_checked": 321
+  },
+  "Base65SelectorTwo": {
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "original_receipt_sha256": "ad4c50d8d61cbd87da9c83af7fece7e6f808fb6d305619e534f382d172baa7d0",
+    "lean": "4.21.0",
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "axioms": {
+      "Base65SelectorTwo.transfer": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "sha256": {
+      "Base65SelectorTwo.lean": "d0a4600b696fbc5d1117feba7f79978afd48ea64f87f2f9e38c7780368930262",
+      "AuditBase65SelectorTwo.lean": "38a8b83dff99d7ff6cd02ca127ecb7ef40106b72a45ea58266cc00267b855310",
+      "AuditBase65SelectorTwo.txt": "fdd6a834fe889669d3cc5d1bda90dbdacc24349337d3e49425b27fcf389a4ae9",
+      "Base65SelectorTwo.olean": "079a50ccd5810eeefeee5632f6e25bed095e17eee11e22c0a2566571508e03e3",
+      "AuditBase65SelectorTwo.olean": "4f5f6770befd4e7efa72429b73f68c7083bc9f95e2838812dd5d3f0796faf3e7"
+    },
+    "parent_olean_sha256": "9318afc1f402a998f1d68496d4d59c43d7cf1c6e289fc64f4b58acfbeb92c94b"
+  },
+  "CollatzResidualBase65Selector": {
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "original_receipt_sha256": "ed6f7687d26f4c0e6508953b8a7c3a058b33a35622b3a71771911107fb508d4b",
+    "lean": "4.21.0",
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "axioms": {
+      "CollatzResidualBase65Selector.transfer": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65Selector.lowResidual65": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65Selector.remaining65": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65Selector.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65Selector.convergence_iff_exterior": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "sha256": {
+      "CollatzResidualBase65Selector.lean": "587bd07483a2739fdbae0018adf01fca505150eda0294532047b38fab0b826bb",
+      "AuditCollatzResidualBase65Selector.lean": "bb46e35cd76333e8eee0d6cfa00a185f98328edb712f8ba077e97f259f555bab",
+      "AuditCollatzResidualBase65Selector.txt": "d42fb5fb3b4bb0f14c6c735b1885f18b224acff1a0e0597462994c1294733c80",
+      "CollatzResidualBase65Selector.olean": "c509bd426f62fe22ea00098c61e1819a1bf3e409609d722a089391e023ece09d",
+      "AuditCollatzResidualBase65Selector.olean": "05cc1184c24f963dbb05516e8190f612f7aa948f143fab2b3f96acd2e4e4d04b"
+    },
+    "pinned_files_checked": 304
+  }
+}

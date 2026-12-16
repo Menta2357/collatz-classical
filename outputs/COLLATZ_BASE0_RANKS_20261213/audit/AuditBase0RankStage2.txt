@@ -1,0 +1,17 @@
+Base0RankStage2.Outside : Prop
+Base0RankStage2.transfer22 (rem : Base0RankStage2.Outside)
+  (_phase14 :
+    ∀ (i : Nat), VecinosResiduals.Eligible0 i → i % 32 = 14 → CollatzCharacterBridge.CoberturaInverted.Transfer i)
+  (j : Nat) : CollatzCharacterBridge.CoberturaInverted.Transfer (Base0RankStage2.a22 j)
+Base0RankStage2.transfer54 (rem : Base0RankStage2.Outside)
+  (phase14 :
+    ∀ (i : Nat), VecinosResiduals.Eligible0 i → i % 32 = 14 → CollatzCharacterBridge.CoberturaInverted.Transfer i)
+  (j : Nat) : CollatzCharacterBridge.CoberturaInverted.Transfer (Base0RankStage2.a54 j)
+Base0RankStage2.restore22 (rem : Base0RankStage2.Outside)
+  (phase14 :
+    ∀ (i : Nat), VecinosResiduals.Eligible0 i → i % 32 = 14 → CollatzCharacterBridge.CoberturaInverted.Transfer i)
+  (i : Nat) (eligible : VecinosResiduals.Eligible0 i) (phase : i % 32 = 22) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'Base0RankStage2.transfer22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0RankStage2.transfer54' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0RankStage2.restore22' depends on axioms: [propext, Classical.choice, Quot.sound]

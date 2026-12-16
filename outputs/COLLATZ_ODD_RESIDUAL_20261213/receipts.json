@@ -1,0 +1,99 @@
+{
+  "CollatzResidualBase0Rank0Cylinder45": {
+    "receipt_sha256": "12cd16d5d0717bc584a22a448bf4846cb0c30eb337af3451529a35ccf79c2c82",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "checked_parent_pins": 366,
+    "original_parent_manifest_sha256": "7bcbe4ab7ce90558d3a4c9e401aeb50eaee5e402ca857940244839218c6ad161",
+    "original_audit_log_sha256": "47a1ed33a726e3c0ddba84b7bf78f74eaf49f7b904bd7b5a471353524f24ba1b",
+    "audited_object_sha256": "b515c2c6f7f5c931c1f66c8fa0354ebcd330523ac86176953ca7d7a1915b27f9",
+    "published_files": {
+      "lean/CollatzResidualBase0Rank0Cylinder45.lean": "42e7efe8a42179fe7289fa96c9b896cf5f1f1209a740dde2fcabd0a0f21db69e",
+      "audit/AuditCollatzResidualBase0Rank0Cylinder45.lean": "d683acb783668a2970e3ac2be942fd559de6238380ff10dcb7c2c90759fe5b7b",
+      "audit/AuditCollatzResidualBase0Rank0Cylinder45.txt": "a95ee35926062e5ba10ebf1907ad289484f084644d34ddde20f0f83e852f953c"
+    },
+    "axioms": {
+      "CollatzResidualBase0Rank0Cylinder45.transferExcluded": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0Cylinder45.restore": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0Cylinder45.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0Cylinder45.convergence_iff_exterior": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0Cylinder45.original_admitted": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0Cylinder45.excluded_fresh": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0Cylinder45.parameter_residues": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0Cylinder45.original_injective": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  },
+  "LabelsOdd": {
+    "receipt_sha256": "3366ca38a4affe8d59bc93b393192640e34c3a155796da320428922f68c90c42",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS",
+    "checked_parent_pins": 342,
+    "original_parent_manifest_sha256": "ab4525578314f4713e256b98c2f4302cc7f6bb7c6b323815a6628147516be8db",
+    "original_audit_log_sha256": "ca1125b1ca8454c4a05df15119252f5ce0fb6994a814c1c3b3fb42b7382e148d",
+    "audited_object_sha256": "c88183b592044921566cdf13471a7c93835ddb3cfdabd4781fa4c1111a87a41a",
+    "published_files": {
+      "lean/LabelsOdd.lean": "932cfd5cdba817cffb96f4b367953c3bce60642f87f1b555240cee436a06372a",
+      "audit/AuditLabelsOdd.lean": "9500cbe936fdb8edf54c0ce74967985e9de9107ee2f71fdef509fe42dc29111c",
+      "audit/AuditLabelsOdd.txt": "b98e619f3678a937dbf3b3c1b02a10b0acae08bc73ff7e0fd66778bbc2fb80a6"
+    },
+    "axioms": {
+      "LabelsOdd.phase13_book": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LabelsOdd.phase23_book": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LabelsOdd.phase12_book": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LabelsOdd.powerWitness": [
+        "propext",
+        "Quot.sound"
+      ],
+      "LabelsOdd.collatz_iff_hybrid": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "LabelsOdd.collatz_iff_exterior": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  }
+}

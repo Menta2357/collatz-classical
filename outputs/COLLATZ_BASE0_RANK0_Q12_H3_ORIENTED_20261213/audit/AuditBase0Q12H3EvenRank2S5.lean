@@ -1,0 +1,11 @@
+import Base0Q12H3EvenRank2S5
+
+#check Base0Q12H3EvenRank2S5.transfer18_384
+#check Base0Q12H3EvenRank2S5.transfer114_384
+#check Base0Q12H3EvenRank2S5.transfer210_384
+#check Base0Q12H3EvenRank2S5.transfer306_384
+
+#print axioms Base0Q12H3EvenRank2S5.transfer18_384
+#print axioms Base0Q12H3EvenRank2S5.transfer114_384
+#print axioms Base0Q12H3EvenRank2S5.transfer210_384
+#print axioms Base0Q12H3EvenRank2S5.transfer306_384

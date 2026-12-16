@@ -1,0 +1,35 @@
+{
+  "Base0PositiveReturns": {
+    "receipt_sha256": "6e944a4ec112f5b9491f0e6484260247a4260f58c3e92a6a7abbf9298ab8f129",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS",
+    "checked_parent_pins": 342,
+    "original_parent_manifest_sha256": "d98e2c1c5faa7a18ef732fd7017d476a203a060d4d5e259c1dba9aec261588ff",
+    "original_audit_log_sha256": "155ea4af52b356d40b23d8efee405abfe555cf2f85e8e3ccd8a5203874923412",
+    "audited_object_sha256": "af2e0ff661a744437e79b0e7f5c654ac59189ab8ba293d2fc6e950687eaf29aa",
+    "published_files": {
+      "lean/Base0PositiveReturns.lean": "30409496af355f7892f1deb3129039459966b8062d8b864a5502accc3a3e64da",
+      "audit/AuditBase0PositiveReturns.lean": "8a5e357a962c1afab8c46312ad779d7c6378014ef47ccd159c4809148cce8e23",
+      "audit/AuditBase0PositiveReturns.txt": "22e0feb45dead33a42154b1aacb984abac873663089513816bb70c5d84a5d869"
+    },
+    "axioms": {
+      "Base0PositiveReturns.row23I_equiv": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0PositiveReturns.row24I_equiv": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0PositiveReturns.row23Descent": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0PositiveReturns.row24Descent": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+Base65ZeroPaths.originalX (j : Nat) : Base0Variable620.Path (X (a j)) 1 (meetingX j) 1 1 "O"
+Base65ZeroPaths.sourceUX (j : Nat) : Base0Variable620.Path (X (u j)) 2 (meetingX j) 0 0 "EE"
+Base65ZeroPaths.middle (j : Nat) : Y (u j) = X (v j)
+Base65ZeroPaths.sourceVY (j : Nat) : Base0Variable620.Path (Y (v j)) 7 (meetingY j) 1 16 "EEEEOEE"
+Base65ZeroPaths.originalY (j : Nat) : Base0Variable620.Path (Y (a j)) 6 (meetingY j) 4 119 "OEOOEO"
+transport : ∀ (j : Nat), Transfer (6 * (63 + 64 * j) + 4) → Transfer (54 * (63 + 64 * j) + 42) → Transfer (63 + 64 * j)
+'Base65ZeroPaths.originalX' depends on axioms: [propext, Quot.sound]
+'Base65ZeroPaths.sourceUX' depends on axioms: [propext, Quot.sound]
+'Base65ZeroPaths.middle' depends on axioms: [propext, Quot.sound]
+'Base65ZeroPaths.sourceVY' depends on axioms: [propext, Quot.sound]
+'Base65ZeroPaths.originalY' depends on axioms: [propext, Quot.sound]
+'Base65ZeroPaths.transport' depends on axioms: [propext, Quot.sound]
+real 59.08
+user 0.96
+sys 4.26
