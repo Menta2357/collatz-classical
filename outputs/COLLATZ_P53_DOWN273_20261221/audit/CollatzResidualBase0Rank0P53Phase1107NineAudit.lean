@@ -1,0 +1,21 @@
+import CollatzResidualBase0Rank0P53Phase1107Nine
+#check CollatzResidualBase0Rank0P53Phase1107Nine.remaining_iff
+#print axioms CollatzResidualBase0Rank0P53Phase1107Nine.remaining_iff
+#check CollatzResidualBase0Rank0P53Phase1107Nine.restore
+#print axioms CollatzResidualBase0Rank0P53Phase1107Nine.restore
+#check CollatzResidualBase0Rank0P53Phase1107Nine.convergence_iff_remaining
+#print axioms CollatzResidualBase0Rank0P53Phase1107Nine.convergence_iff_remaining
+#check CollatzResidualBase0Rank0P53Phase1107Nine.exact_delta
+#print axioms CollatzResidualBase0Rank0P53Phase1107Nine.exact_delta
+#check CollatzResidualBase0Rank0P53Phase1107Nine.fresh
+#print axioms CollatzResidualBase0Rank0P53Phase1107Nine.fresh
+#check NineCRT.exactCells
+#print axioms NineCRT.exactCells
+#check Nine1107Complete.pending
+#print axioms Nine1107Complete.pending
+#check Nine1107Complete.pay
+#print axioms Nine1107Complete.pay
+#check Nine1107Witness.strict
+#print axioms Nine1107Witness.strict
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

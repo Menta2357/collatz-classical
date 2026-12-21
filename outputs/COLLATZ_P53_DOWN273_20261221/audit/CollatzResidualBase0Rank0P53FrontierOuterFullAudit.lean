@@ -1,0 +1,21 @@
+import CollatzResidualBase0Rank0P53FrontierOuterFull
+#check CollatzResidualBase0Rank0P53FrontierOuterFull.remaining_iff
+#print axioms CollatzResidualBase0Rank0P53FrontierOuterFull.remaining_iff
+#check CollatzResidualBase0Rank0P53FrontierOuterFull.restore
+#print axioms CollatzResidualBase0Rank0P53FrontierOuterFull.restore
+#check CollatzResidualBase0Rank0P53FrontierOuterFull.convergence_iff_remaining
+#print axioms CollatzResidualBase0Rank0P53FrontierOuterFull.convergence_iff_remaining
+#check CollatzResidualBase0Rank0P53FrontierOuterFull.exact_delta
+#print axioms CollatzResidualBase0Rank0P53FrontierOuterFull.exact_delta
+#check CollatzResidualBase0Rank0P53FrontierOuterFull.fresh
+#print axioms CollatzResidualBase0Rank0P53FrontierOuterFull.fresh
+#check FrontierOuterFull.all
+#print axioms FrontierOuterFull.all
+#check FrontierOuterFull.strict_over_outer
+#print axioms FrontierOuterFull.strict_over_outer
+#check FrontierOuterFull.remaining_iff
+#print axioms FrontierOuterFull.remaining_iff
+#check CentralBridge.below
+#print axioms CentralBridge.below
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

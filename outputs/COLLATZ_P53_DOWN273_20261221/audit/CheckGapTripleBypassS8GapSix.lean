@@ -1,0 +1,14 @@
+import GapTripleBypassS8GapSix25
+import GapTripleBypassS8GapSix26
+#print axioms GapTripleBypassS8GapSix25.cover8_3_0
+#print axioms GapTripleBypassS8GapSix25.cover8_26_1
+#print axioms GapTripleBypassS8GapSix25.cover8_60_2
+#print axioms GapTripleBypassS8GapSix26.cover8_3_0
+#print axioms GapTripleBypassS8GapSix26.cover8_3_1
+#print axioms GapTripleBypassS8GapSix26.cover8_3_2
+#print axioms GapTripleBypassS8GapSix26.cover8_26_3
+#print axioms GapTripleBypassS8GapSix26.cover8_26_4
+#print axioms GapTripleBypassS8GapSix26.cover8_26_5
+#print axioms GapTripleBypassS8GapSix26.cover8_60_6
+#print axioms GapTripleBypassS8GapSix26.cover8_60_7
+#print axioms GapTripleBypassS8GapSix26.cover8_60_8
