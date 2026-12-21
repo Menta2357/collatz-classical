@@ -1,0 +1,24 @@
+import CollatzResidualBase0Rank0P53R23Even
+
+#check CollatzResidualBase0Rank0P53R23Even.remaining_iff
+#print axioms CollatzResidualBase0Rank0P53R23Even.remaining_iff
+#check CollatzResidualBase0Rank0P53R23Even.restore
+#print axioms CollatzResidualBase0Rank0P53R23Even.restore
+#check CollatzResidualBase0Rank0P53R23Even.convergence_iff_remaining
+#print axioms CollatzResidualBase0Rank0P53R23Even.convergence_iff_remaining
+#check CollatzResidualBase0Rank0P53R23Even.exact_delta
+#print axioms CollatzResidualBase0Rank0P53R23Even.exact_delta
+#check CollatzResidualBase0Rank0P53R23Even.stillOpen
+#print axioms CollatzResidualBase0Rank0P53R23Even.stillOpen
+#check R23Label205Closure.jRetained
+#print axioms R23Label205Closure.jRetained
+#check R23Label205Closure.zRetained
+#print axioms R23Label205Closure.zRetained
+#check R23Label205Closure.dRetained
+#print axioms R23Label205Closure.dRetained
+#check R23Label205Closure.notLocalPriceZ
+#print axioms R23Label205Closure.notLocalPriceZ
+#check R23Label205Closure.notLocalPriceD
+#print axioms R23Label205Closure.notLocalPriceD
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

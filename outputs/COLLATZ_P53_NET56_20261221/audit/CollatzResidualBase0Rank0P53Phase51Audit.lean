@@ -1,0 +1,20 @@
+import CollatzResidualBase0Rank0P53Phase51
+
+#check CollatzResidualBase0Rank0P53Phase51.remaining_iff
+#print axioms CollatzResidualBase0Rank0P53Phase51.remaining_iff
+#check CollatzResidualBase0Rank0P53Phase51.restore
+#print axioms CollatzResidualBase0Rank0P53Phase51.restore
+#check CollatzResidualBase0Rank0P53Phase51.convergence_iff_remaining
+#print axioms CollatzResidualBase0Rank0P53Phase51.convergence_iff_remaining
+#check CollatzResidualBase0Rank0P53Phase51.exact_delta
+#print axioms CollatzResidualBase0Rank0P53Phase51.exact_delta
+#check CollatzResidualBase0Rank0P53Phase51.stillOpen
+#print axioms CollatzResidualBase0Rank0P53Phase51.stillOpen
+#check Joint51.withRank
+#print axioms Joint51.withRank
+#check Joint51.residual_iff
+#print axioms Joint51.residual_iff
+#check Rank51.noCycle
+#print axioms Rank51.noCycle
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

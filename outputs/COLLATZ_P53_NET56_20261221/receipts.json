@@ -1,0 +1,511 @@
+{
+  "baseline_receipt_sha256": "a12b902214fe3489632b812af554b083f016108d96087b31e9258066061e31df",
+  "stages": [
+    {
+      "module": "CollatzResidualBase0Rank0R107Added135",
+      "receipt_sha256": "9023d580c9b50ebd06c9ce3c385cf3894e6b49f06cc5329c7489a3c1dfc3bad6",
+      "previous_receipt_sha256": "a12b902214fe3489632b812af554b083f016108d96087b31e9258066061e31df",
+      "lean_version": "4.21.0",
+      "independent_import": "PASS",
+      "parents_recompiled": 0,
+      "source_sha256": "6d38459e129af0dc090bc68eece9f21d446afcd2a01746b2f635a468fff5405c",
+      "audited_object_sha256": "d7ca0b15e9a8775e141269ff1509e0d079827ce1fcf8123f4871aba95912ca64",
+      "audit_source": "audit/CollatzResidualBase0Rank0R107Added135Audit.lean",
+      "audit_source_sha256": "bac13494dcb10963fbb89a8fc3cc37199340d6d681da2d5b63245569084242a7",
+      "original_audit_log_sha256": "44f118450fbb42fe9a0ea43dbe74e4cdc81094fcf6a84f561f94905137507ccd",
+      "parent_manifest_sha256": "1942a0b184cfab79d46e2b5d8aaed82aa8070b580554cc76d8227597dea1f94c",
+      "parent_entries": 982,
+      "axioms": {
+        "CollatzResidualBase0Rank0R107Added135.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0R107Added135.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0R107Added135.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0R107Added135.exact_delta": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0R107Added135.fresh": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0R107Added135.retainedLeaf": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R107Adaptive.xLink": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R107Adaptive.yLink": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R107Adaptive.sourceLink": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R107Adaptive.splice": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R107Adaptive.transport": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R107Adaptive.route522": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ],
+        "R107Adaptive.fresh": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R107Adaptive.kept": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R107Adaptive.gapLeaf": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R107Adaptive.disjointNumerical": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "CollatzResidualBase0Rank0P53Phase51",
+      "receipt_sha256": "426b3bf555e5fa183d3d4f732f25e6fce1fe0c8829da766c4b76cbf9b300966b",
+      "previous_receipt_sha256": "9023d580c9b50ebd06c9ce3c385cf3894e6b49f06cc5329c7489a3c1dfc3bad6",
+      "lean_version": "4.21.0",
+      "independent_import": "PASS",
+      "parents_recompiled": 0,
+      "source_sha256": "e89b21849385446ccc2d53910681b8935572f95a9cae4fe8b5ce2023ce7bc496",
+      "audited_object_sha256": "4b15020af0f1d8ed26ac11cfbf5fb56ee780c5103d029b328683b48dc6c3ed1c",
+      "audit_source": "audit/CollatzResidualBase0Rank0P53Phase51Audit.lean",
+      "audit_source_sha256": "12e8dcd0bb1e91499b13a45c27c2b745745716070a63b6cbb05ff8bcb3a91f2f",
+      "original_audit_log_sha256": "2afd239a2bf468df4269d428fff659f6ae2641ff3f14f4217b8ca1418abadbdd",
+      "parent_manifest_sha256": "c935dc06e09a00c066a339a123dbe5c60d9200ede0a6d0bbee562ed7a05f0fff",
+      "parent_entries": 1028,
+      "axioms": {
+        "CollatzResidualBase0Rank0P53Phase51.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase51.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase51.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase51.exact_delta": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase51.stillOpen": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Joint51.withRank": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Joint51.residual_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Rank51.noCycle": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "CollatzResidualBase0Rank0P53R23Even",
+      "receipt_sha256": "08e711185aec87bc733afa1a071d3acca4457b8b9a84196ad8f186c69d630d7a",
+      "previous_receipt_sha256": "426b3bf555e5fa183d3d4f732f25e6fce1fe0c8829da766c4b76cbf9b300966b",
+      "lean_version": "4.21.0",
+      "independent_import": "PASS",
+      "parents_recompiled": 0,
+      "source_sha256": "1d931e4965ffe364beb9292de05f3ac67be9e709235fa4d910bf5537939a19fd",
+      "audited_object_sha256": "88a6b04374acb02b2b118b15d3d100623c616ecaef4b259071c0a957d3e46da3",
+      "audit_source": "audit/CollatzResidualBase0Rank0P53R23EvenAudit.lean",
+      "audit_source_sha256": "8b79e8e0fe9e4734c286aa547e13ffc1a648665a944ae49368f28af68d4cc388",
+      "original_audit_log_sha256": "a23d0bd2222ac9feff9527f787cde70af281c75f9d832b92cf7febdaed01d02b",
+      "parent_manifest_sha256": "ca41520408313b1266faa5cbbf894c756a4e01f91c0e698f2c66c21dabac9e91",
+      "parent_entries": 1044,
+      "axioms": {
+        "CollatzResidualBase0Rank0P53R23Even.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53R23Even.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53R23Even.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53R23Even.exact_delta": [],
+        "CollatzResidualBase0Rank0P53R23Even.stillOpen": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R23Label205Closure.jRetained": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R23Label205Closure.zRetained": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R23Label205Closure.dRetained": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R23Label205Closure.notLocalPriceZ": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R23Label205Closure.notLocalPriceD": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "CollatzResidualBase0Rank0P53Phase51Total",
+      "receipt_sha256": "ed7f265e0b4c7b84dfe63ae2a7a47bb32810c4b0c59390ba5a5049b75fe1c4d5",
+      "previous_receipt_sha256": "08e711185aec87bc733afa1a071d3acca4457b8b9a84196ad8f186c69d630d7a",
+      "lean_version": "4.21.0",
+      "independent_import": "PASS",
+      "parents_recompiled": 0,
+      "source_sha256": "e7594d94b342268de53465a80aaa54f430360ff388c825b35b621cff3e57b855",
+      "audited_object_sha256": "ff9c9354b148da183dbd594d66fc5b20714013dd95aed9bbc6286586a83ec9d7",
+      "audit_source": "audit/CollatzResidualBase0Rank0P53Phase51TotalAudit.lean",
+      "audit_source_sha256": "b4a341aa56303df07bba3c2226e56bca934e39ebf13c365edee24c14c9e89099",
+      "original_audit_log_sha256": "1c4290bc2c37598c384ecac3aab47b850624f63f22b3d6742a70a40b7056a177",
+      "parent_manifest_sha256": "ac3020a4c038b9f1c5143ead343d1ffd9dd49bee8edbdcfdb77a1e34ccb4303f",
+      "parent_entries": 1056,
+      "axioms": {
+        "CollatzResidualBase0Rank0P53Phase51Total.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase51Total.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase51Total.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase51Total.exact_delta": [
+          "propext"
+        ],
+        "Phase51Routes.remaining_iff_rest": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CheckPhase51Prices.substitute": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "CollatzResidualBase0Rank0P53Phase1569",
+      "receipt_sha256": "a122fee09a2068ac3ade6f28a04db30a70c5f5dddf3c546e665f98397a3dca0a",
+      "previous_receipt_sha256": "ed7f265e0b4c7b84dfe63ae2a7a47bb32810c4b0c59390ba5a5049b75fe1c4d5",
+      "lean_version": "4.21.0",
+      "independent_import": "PASS",
+      "parents_recompiled": 0,
+      "source_sha256": "a2b6b76d45f01bba0ae2a40cd58bced901fd393d33b921eec45f15732dd0c08a",
+      "audited_object_sha256": "a6807fdb9ce1aaca5bdb0d0a3cfb2a9825b07b10472ffc20d468dada1783d48e",
+      "audit_source": "audit/CollatzResidualBase0Rank0P53Phase1569Audit.lean",
+      "audit_source_sha256": "ea1a31d116ccd2bed48bf5758c81fb544fbd2c92b05add31cea285d36ff7b606",
+      "original_audit_log_sha256": "e50606e19eed155aed0bf809e1d0d64548c9fe851e4419f08d374b88c85e4986",
+      "parent_manifest_sha256": "6234a5f868ce82bd27ad7835561b515bc53223ee520d7b492410e8823cd8b64a",
+      "parent_entries": 1066,
+      "axioms": {
+        "CollatzResidualBase0Rank0P53Phase1569.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase1569.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase1569.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase1569.exact_delta": [
+          "propext"
+        ],
+        "Phase1569Routes.remaining_iff_rest1569": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "CollatzResidualBase0Rank0P53MultiPhase523",
+      "receipt_sha256": "14729a32fa1a3dc762adf856f885de4f7f6ee46f6295bd3625494f6f1252b973",
+      "previous_receipt_sha256": "a122fee09a2068ac3ade6f28a04db30a70c5f5dddf3c546e665f98397a3dca0a",
+      "lean_version": "4.21.0",
+      "independent_import": "PASS",
+      "parents_recompiled": 0,
+      "source_sha256": "a506ba8d1cd9ec976e8c52d7b0b2911d6ef26985e215d89f58b97d644762d1df",
+      "audited_object_sha256": "2ae918126e9ffa29dac50a8217377da95903c8ca93ad89bb752eaa80f84a357c",
+      "audit_source": "audit/CollatzResidualBase0Rank0P53MultiPhase523Audit.lean",
+      "audit_source_sha256": "bc24e7e36ccf31419a3a9daa883f5fdcb4f2185acb614cdcfd208478423bee8b",
+      "original_audit_log_sha256": "856f0451ccd1875c3f41ed4b6df5129324169d7dbdb81f3856538bd7ee54a9ad",
+      "parent_manifest_sha256": "bc90f3212de5b194a25e1e0144a2942b1d2a656b2413bc77e75c960ab54119b3",
+      "parent_entries": 1076,
+      "axioms": {
+        "CollatzResidualBase0Rank0P53MultiPhase523.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53MultiPhase523.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53MultiPhase523.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53MultiPhase523.exact_delta": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MultiPhaseRoutes.remaining_iff_restBlock": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MultiPhaseRoutes.payBlock": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MultiPhase523.pay": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "CollatzResidualBase0Rank0P53Phase829",
+      "receipt_sha256": "4c4485a9273b7e25e66b533abf4e3d3773ee7ab122d96bf1ae5d09684a7f8d30",
+      "previous_receipt_sha256": "14729a32fa1a3dc762adf856f885de4f7f6ee46f6295bd3625494f6f1252b973",
+      "lean_version": "4.21.0",
+      "independent_import": "PASS",
+      "parents_recompiled": 0,
+      "source_sha256": "88a06234e121813ce71cecd58ef30459d7d1fc5da8dc0dc73e8b26cccc3017b1",
+      "audited_object_sha256": "ad9d90b87f7d4d36a70e53b7d090cda031b954c9c4414286890c55de1e773571",
+      "audit_source": "audit/CollatzResidualBase0Rank0P53Phase829Audit.lean",
+      "audit_source_sha256": "4ae5b8dbc39d25192a50efba82408dd80778d9e260d7119a398a4958ec99752e",
+      "original_audit_log_sha256": "869b12db2c8e0f1109fde7a99f721564ff10173a81c0ec4cc24b3b35bce1e249",
+      "parent_manifest_sha256": "09a86ba8abd9d5bbc1357d28ee287a433b14dab42943c3cd2c52d4242639a15e",
+      "parent_entries": 1096,
+      "axioms": {
+        "CollatzResidualBase0Rank0P53Phase829.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase829.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase829.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase829.exact_delta": [],
+        "Phase829Complete.pay829": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Phase829.pay": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Phase829Incoming.unique523": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Phase829Operational.row308": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Phase829Row308.price1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Phase829Row308.price2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Phase829Sources.row308_source1": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Phase829Sources.row308_source2": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "CollatzResidualBase0Rank0P53Joint73_1107_85",
+      "receipt_sha256": "2f1061bd08980eca12d3d8d7cd1a5c73e43f8dc8fce692fb059493f19d532b40",
+      "previous_receipt_sha256": "4c4485a9273b7e25e66b533abf4e3d3773ee7ab122d96bf1ae5d09684a7f8d30",
+      "lean_version": "4.21.0",
+      "independent_import": "PASS",
+      "parents_recompiled": 0,
+      "source_sha256": "8d4f5c65a1eaa800419270a32495951eeb286f357a06140f17364a9493b2bd2b",
+      "audited_object_sha256": "21fa7f31ae815cc90007eac599ccc9f550ea1f815d7d00ea6b1dfcccc87d8f86",
+      "audit_source": "audit/CollatzResidualBase0Rank0P53Joint73_1107_85Audit.lean",
+      "audit_source_sha256": "dcb3df22810f11ec65e850b0ac7080479ad888836aeeba298fda4fc4164e2baf",
+      "original_audit_log_sha256": "6fba64fe8ac5cd91187b10ff6712266fe794994c17516d98d6f8f70770a4787e",
+      "parent_manifest_sha256": null,
+      "parent_entries": null,
+      "axioms": {
+        "CollatzResidualBase0Rank0P53Joint73_1107_85.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Joint73_1107_85.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Joint73_1107_85.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Joint73_1107_85.exact_active_scope": [],
+        "CollatzResidualBase0Rank0P53Joint73_1107_85.count85": [],
+        "CollatzResidualBase0Rank0P53Joint73_1107_85.removed85_was_pending": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Joint73_1107_85.removed85_proven": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "CollatzResidualBase0Rank0P53Phase1107Net56",
+      "receipt_sha256": "a1ff1236d79c205cb7c2fb3d4448ca9167b1f32b3ea2d85eca67583638e35db6",
+      "previous_receipt_sha256": "2f1061bd08980eca12d3d8d7cd1a5c73e43f8dc8fce692fb059493f19d532b40",
+      "lean_version": "4.21.0",
+      "independent_import": "PASS",
+      "parents_recompiled": 0,
+      "source_sha256": "bb2b180aaf4396ccbcc24514597859dbe840b041dbaf2bbf10164528b4438184",
+      "audited_object_sha256": "be6d651ce585ff6f092e79b0dc24f250273924fbc7852e897558b3365ff1289f",
+      "audit_source": "audit/CollatzResidualBase0Rank0P53Phase1107Net56Audit.lean",
+      "audit_source_sha256": "2f62ed98ea06831ea5f3c01d546dd81e9487c58e94b9b3bb1402c93c9723834f",
+      "original_audit_log_sha256": "abf7a9aadaf4cd563e21328926d7f0f5c3e5a0d7aa6e382daad227365b99447e",
+      "parent_manifest_sha256": null,
+      "parent_entries": null,
+      "axioms": {
+        "CollatzResidualBase0Rank0P53Phase1107Net56.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase1107Net56.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase1107Net56.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase1107Net56.exact_active_scope": [],
+        "CollatzResidualBase0Rank0P53Phase1107Net56.strictly_new": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase1107Net56.count56": []
+      }
+    }
+  ]
+}
