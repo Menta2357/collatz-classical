@@ -1,0 +1,17 @@
+import Forward1175InverseNineDelta
+
+#check Forward1175InverseNineDelta.paid
+#check Forward1175InverseNineDelta.convergence_iff_remaining
+#check Forward1175InverseNineDelta.exact_delta_after_active
+#check R107Adaptive.checked523
+#print axioms Forward1175InverseNineDelta.fresh
+#print axioms Forward1175InverseNineDelta.paid
+#print axioms Forward1175InverseNineDelta.restore
+#print axioms Forward1175InverseNineDelta.after_active
+#print axioms Forward1175InverseNineDelta.convergence_iff_remaining
+#print axioms Forward1175InverseNineDelta.exact_delta_after_active
+#print axioms R107Adaptive.checked523
+#check Forward1175InverseNineDelta.witnessPoint
+#check Forward1175InverseNineDelta.witnessFamily
+#print axioms Forward1175InverseNineDelta.witnessPoint
+#print axioms Forward1175InverseNineDelta.witnessFamily

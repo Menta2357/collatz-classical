@@ -1,0 +1,16 @@
+import SignedUniversalDelta
+
+#check SignedUniversalDelta.paid
+#check SignedUniversalDelta.convergence_iff_remaining
+#check SignedUniversalDelta.exact_delta_after_active
+#check R107Adaptive.checked523
+#print axioms SignedUniversalDelta.fresh
+#print axioms SignedUniversalDelta.paid
+#print axioms SignedUniversalDelta.restore
+#print axioms SignedUniversalDelta.after_active
+#print axioms SignedUniversalDelta.convergence_iff_remaining
+#print axioms SignedUniversalDelta.exact_delta_after_active
+#print axioms R107Adaptive.checked523
+#print axioms SignedRationalUniversalDirectFamilies.families
+#print axioms SignedRationalUniversalDirectFamilies.unique
+#print axioms SignedUniversalDelta.witness

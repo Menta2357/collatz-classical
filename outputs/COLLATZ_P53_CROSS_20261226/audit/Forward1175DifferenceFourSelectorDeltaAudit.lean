@@ -1,0 +1,15 @@
+import Forward1175DifferenceFourSelectorDelta
+
+#check Forward1175DifferenceFourSelectorDelta.paid
+#check Forward1175DifferenceFourSelectorDelta.convergence_iff_remaining
+#check Forward1175DifferenceFourSelectorDelta.exact_delta_after_active
+#check Forward1175DifferenceFourSelectorDelta.witness
+#check R107Adaptive.checked523
+#print axioms Forward1175DifferenceFourSelectorDelta.fresh
+#print axioms Forward1175DifferenceFourSelectorDelta.paid
+#print axioms Forward1175DifferenceFourSelectorDelta.restore
+#print axioms Forward1175DifferenceFourSelectorDelta.after_active
+#print axioms Forward1175DifferenceFourSelectorDelta.convergence_iff_remaining
+#print axioms Forward1175DifferenceFourSelectorDelta.exact_delta_after_active
+#print axioms Forward1175DifferenceFourSelectorDelta.witness
+#print axioms R107Adaptive.checked523

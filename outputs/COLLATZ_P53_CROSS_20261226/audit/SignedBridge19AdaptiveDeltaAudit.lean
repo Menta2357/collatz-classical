@@ -1,0 +1,18 @@
+import SignedBridge19AdaptiveDelta
+
+#check SignedBridge19AdaptiveDelta.paid
+#check SignedBridge19AdaptiveDelta.convergence_iff_remaining
+#check SignedBridge19AdaptiveDelta.exact_delta_after_active
+#check R107Adaptive.checked523
+#print axioms SignedBridge19AdaptiveDelta.fresh
+#print axioms SignedBridge19AdaptiveDelta.paid
+#print axioms SignedBridge19AdaptiveDelta.restore
+#print axioms SignedBridge19AdaptiveDelta.after_active
+#print axioms SignedBridge19AdaptiveDelta.convergence_iff_remaining
+#print axioms SignedBridge19AdaptiveDelta.exact_delta_after_active
+#print axioms R107Adaptive.checked523
+#print axioms SignedBridge19AdaptiveDelta.preserve_all_cuts
+#print axioms SignedBridge19AdaptiveDelta.restore_local
+#print axioms ShadowBurdaDyadicSignedBridge19AdaptiveFamilies.families
+#print axioms ShadowBurdaDyadicSignedBridge19AdaptiveDistinct.unique
+#print axioms SignedBridge19AdaptiveDelta.witness

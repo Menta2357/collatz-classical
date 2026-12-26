@@ -1,0 +1,20 @@
+import Forward1175NeighborDelta
+
+#check Forward1175NeighborDelta.paid
+#check Forward1175NeighborDelta.convergence_iff_remaining
+#check Forward1175NeighborDelta.exact_delta_after_active
+#check Forward1175NeighborDelta.reserved
+#check Forward1175NeighborDelta.witness41
+#check Forward1175NeighborDelta.witness51
+#check R107Adaptive.checked523
+#print axioms Forward1175NeighborDelta.separate_from_parent_cut
+#print axioms Forward1175NeighborDelta.reserved
+#print axioms Forward1175NeighborDelta.fresh
+#print axioms Forward1175NeighborDelta.paid
+#print axioms Forward1175NeighborDelta.restore
+#print axioms Forward1175NeighborDelta.after_active
+#print axioms Forward1175NeighborDelta.convergence_iff_remaining
+#print axioms Forward1175NeighborDelta.exact_delta_after_active
+#print axioms Forward1175NeighborDelta.witness41
+#print axioms Forward1175NeighborDelta.witness51
+#print axioms R107Adaptive.checked523
