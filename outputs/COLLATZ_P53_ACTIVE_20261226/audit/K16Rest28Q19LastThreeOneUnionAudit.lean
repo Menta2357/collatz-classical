@@ -1,0 +1,103 @@
+import K16Rest28Q19LastThreeOneUnion
+#check K16Rest28Q19LastThreeOneUnion.fresh
+#print axioms K16Rest28Q19LastThreeOneUnion.fresh
+#check K16Rest28Q19LastThreeOneUnion.retained
+#print axioms K16Rest28Q19LastThreeOneUnion.retained
+#check K16Rest28Q19LastThreeOneUnion.retained_first
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_first
+#check K16Rest28Q19LastThreeOneUnion.retained_mid
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_mid
+#check K16Rest28Q19LastThreeOneUnion.retained_source
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_source
+#check K16Rest28Q19LastThreeOneUnion.retained_rule
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_rule
+#check K16Rest28Q19LastThreeOneUnion.retained_pair
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_pair
+#check K16Rest28Q19LastThreeOneUnion.retained_restore
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_restore
+#check K16Rest28Q19LastThreeOneUnion.retained_gap
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_gap
+#check K16Rest28Q19LastThreeOneUnion.retained_small
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_small
+#check K16Rest28Q19LastThreeOneUnion.retained_neighbor
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_neighbor
+#check K16Rest28Q19LastThreeOneUnion.retained_third29
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_third29
+#check K16Rest28Q19LastThreeOneUnion.transfer
+#print axioms K16Rest28Q19LastThreeOneUnion.transfer
+#check K16Rest28Q19LastThreeOneUnion.restore
+#print axioms K16Rest28Q19LastThreeOneUnion.restore
+#check K16Rest28Q19LastThreeOneUnion.after_previous
+#print axioms K16Rest28Q19LastThreeOneUnion.after_previous
+#check K16Rest28Q19LastThreeOneUnion.remaining_iff
+#print axioms K16Rest28Q19LastThreeOneUnion.remaining_iff
+#check K16Rest28Q19LastThreeOneUnion.convergence_iff_remaining
+#print axioms K16Rest28Q19LastThreeOneUnion.convergence_iff_remaining
+#check K16Rest28Q19LastThreeOneUnion.exact_delta_after_previous
+#print axioms K16Rest28Q19LastThreeOneUnion.exact_delta_after_previous
+#check K16Rest28Q19LastThreeOneUnion.after_active
+#print axioms K16Rest28Q19LastThreeOneUnion.after_active
+#check K16Rest28Q19LastThreeOneUnion.exact_delta_after_active
+#print axioms K16Rest28Q19LastThreeOneUnion.exact_delta_after_active
+#check K16Rest28Q19LastThreeOneUnion.disjoint_repair
+#print axioms K16Rest28Q19LastThreeOneUnion.disjoint_repair
+#check K16Rest28Q19LastThreeOneUnion.disjoint_third29
+#print axioms K16Rest28Q19LastThreeOneUnion.disjoint_third29
+#check K16Rest28Q19LastThreeOneUnion.retained_R28A
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_R28A
+#check K16Rest28Q19LastThreeOneUnion.retained_R28B
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_R28B
+#check K16Rest28Q19LastThreeOneUnion.retained_R29
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_R29
+#check K16Rest28Q19LastThreeOneUnion.retained_full
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_full
+#check K16Rest28Q19LastThreeOneUnion.retained_All28_J
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_All28_J
+#check K16Rest28Q19LastThreeOneUnion.retained_All28_K
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_All28_K
+#check K16Rest28Q19LastThreeOneUnion.retained_All28_L
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_All28_L
+#check K16Rest28Q19LastThreeOneUnion.retained_One29_J
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_One29_J
+#check K16Rest28Q19LastThreeOneUnion.retained_One29_K
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_One29_K
+#check K16Rest28Q19LastThreeOneUnion.retained_One29_L
+#print axioms K16Rest28Q19LastThreeOneUnion.retained_One29_L
+#check K16Rest28Q19LastThreeOneUnion.height3_witness_delta
+#print axioms K16Rest28Q19LastThreeOneUnion.height3_witness_delta
+#check K16Rest28Q19LastThreeOneUnion.height4_witness_delta
+#print axioms K16Rest28Q19LastThreeOneUnion.height4_witness_delta
+#check K16Rest28Q19LastThreeOneUnion.height5_witness_delta
+#print axioms K16Rest28Q19LastThreeOneUnion.height5_witness_delta
+#check NexoQ19LastThreeH3.result
+#print axioms NexoQ19LastThreeH3.result
+#check NexoQ19LastThreeH3.budget
+#print axioms NexoQ19LastThreeH3.budget
+#check NexoQ19LastThreeH4.result
+#print axioms NexoQ19LastThreeH4.result
+#check NexoQ19LastThreeH4.budget
+#print axioms NexoQ19LastThreeH4.budget
+#check NexoQ19LastThreeH5.result
+#print axioms NexoQ19LastThreeH5.result
+#check NexoQ19LastThreeH5.budget
+#print axioms NexoQ19LastThreeH5.budget
+#check NexoQ19Third29H3.budget
+#print axioms NexoQ19Third29H3.budget
+#check NexoQ19Third29H4.budget
+#print axioms NexoQ19Third29H4.budget
+#check NexoQ19Third29H5.budget
+#print axioms NexoQ19Third29H5.budget
+#check Third29.bridge
+#print axioms Third29.bridge
+#check NexoThird29Fresh.witness3
+#print axioms NexoThird29Fresh.witness3
+#check NexoThird29Fresh.witness4
+#print axioms NexoThird29Fresh.witness4
+#check NexoThird29Fresh.witness5
+#print axioms NexoThird29Fresh.witness5
+#check Q19AsyncRestore.down
+#print axioms Q19AsyncRestore.down
+#check Q19PairHeight.down
+#print axioms Q19PairHeight.down
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

@@ -1,0 +1,51 @@
+import K16Rest28Q19PairHeightUnion
+#check K16Rest28Q19PairHeightUnion.fresh
+#print axioms K16Rest28Q19PairHeightUnion.fresh
+#check K16Rest28Q19PairHeightUnion.retained
+#print axioms K16Rest28Q19PairHeightUnion.retained
+#check K16Rest28Q19PairHeightUnion.retained_first
+#print axioms K16Rest28Q19PairHeightUnion.retained_first
+#check K16Rest28Q19PairHeightUnion.retained_mid
+#print axioms K16Rest28Q19PairHeightUnion.retained_mid
+#check K16Rest28Q19PairHeightUnion.retained_source
+#print axioms K16Rest28Q19PairHeightUnion.retained_source
+#check K16Rest28Q19PairHeightUnion.retained_rule
+#print axioms K16Rest28Q19PairHeightUnion.retained_rule
+#check K16Rest28Q19PairHeightUnion.retained_pair
+#print axioms K16Rest28Q19PairHeightUnion.retained_pair
+#check K16Rest28Q19PairHeightUnion.transfer
+#print axioms K16Rest28Q19PairHeightUnion.transfer
+#check K16Rest28Q19PairHeightUnion.h3Pair_subsumed
+#print axioms K16Rest28Q19PairHeightUnion.h3Pair_subsumed
+#check K16Rest28Q19PairHeightUnion.h3Select_subsumed
+#print axioms K16Rest28Q19PairHeightUnion.h3Select_subsumed
+#check K16Rest28Q19PairHeightUnion.restore
+#print axioms K16Rest28Q19PairHeightUnion.restore
+#check K16Rest28Q19PairHeightUnion.after_previous
+#print axioms K16Rest28Q19PairHeightUnion.after_previous
+#check K16Rest28Q19PairHeightUnion.remaining_iff
+#print axioms K16Rest28Q19PairHeightUnion.remaining_iff
+#check K16Rest28Q19PairHeightUnion.convergence_iff_remaining
+#print axioms K16Rest28Q19PairHeightUnion.convergence_iff_remaining
+#check K16Rest28Q19PairHeightUnion.exact_delta_after_previous
+#print axioms K16Rest28Q19PairHeightUnion.exact_delta_after_previous
+#check K16Rest28Q19PairHeightUnion.after_active
+#print axioms K16Rest28Q19PairHeightUnion.after_active
+#check K16Rest28Q19PairHeightUnion.exact_delta_after_active
+#print axioms K16Rest28Q19PairHeightUnion.exact_delta_after_active
+#check K16Rest28Q19PairHeightUnion.height_four_witness_delta
+#print axioms K16Rest28Q19PairHeightUnion.height_four_witness_delta
+#check K16Rest28Q19PairHeightUnion.height_ten_witness_delta
+#print axioms K16Rest28Q19PairHeightUnion.height_ten_witness_delta
+#check Q19PairHeight.allHeights
+#print axioms Q19PairHeight.allHeights
+#check Q19PairHeight.four
+#print axioms Q19PairHeight.four
+#check Q19PairHeight.crt
+#print axioms Q19PairHeight.crt
+#check Q19PairHeight.down
+#print axioms Q19PairHeight.down
+#check Q19PairHeight.paid
+#print axioms Q19PairHeight.paid
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

@@ -1,0 +1,37 @@
+import K16Rest28Q19LastTrimUnion
+#check K16Rest28Q19LastTrimUnion.fresh
+#print axioms K16Rest28Q19LastTrimUnion.fresh
+#check K16Rest28Q19LastTrimUnion.retained
+#print axioms K16Rest28Q19LastTrimUnion.retained
+#check K16Rest28Q19LastTrimUnion.retained_first
+#print axioms K16Rest28Q19LastTrimUnion.retained_first
+#check K16Rest28Q19LastTrimUnion.retained_mid
+#print axioms K16Rest28Q19LastTrimUnion.retained_mid
+#check K16Rest28Q19LastTrimUnion.retained_source
+#print axioms K16Rest28Q19LastTrimUnion.retained_source
+#check K16Rest28Q19LastTrimUnion.retained_trim
+#print axioms K16Rest28Q19LastTrimUnion.retained_trim
+#check K16Rest28Q19LastTrimUnion.restore
+#print axioms K16Rest28Q19LastTrimUnion.restore
+#check K16Rest28Q19LastTrimUnion.after_previous
+#print axioms K16Rest28Q19LastTrimUnion.after_previous
+#check K16Rest28Q19LastTrimUnion.remaining_iff
+#print axioms K16Rest28Q19LastTrimUnion.remaining_iff
+#check K16Rest28Q19LastTrimUnion.convergence_iff_remaining
+#print axioms K16Rest28Q19LastTrimUnion.convergence_iff_remaining
+#check K16Rest28Q19LastTrimUnion.exact_delta_after_previous
+#print axioms K16Rest28Q19LastTrimUnion.exact_delta_after_previous
+#check K16Rest28Q19LastTrimUnion.trim30118_witness_delta
+#print axioms K16Rest28Q19LastTrimUnion.trim30118_witness_delta
+#check K16Rest28Q19LastTrimUnion.trim62886_witness_delta
+#print axioms K16Rest28Q19LastTrimUnion.trim62886_witness_delta
+#check LastTrim.result
+#print axioms LastTrim.result
+#check LastTrim.price
+#print axioms LastTrim.price
+#check LastTrim.phase
+#print axioms LastTrim.phase
+#check LastTrim.sibling
+#print axioms LastTrim.sibling
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

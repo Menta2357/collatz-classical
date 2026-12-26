@@ -1,0 +1,41 @@
+import K16Rest28Q19LastC3Union
+#check K16Rest28Q19LastC3Union.fresh
+#print axioms K16Rest28Q19LastC3Union.fresh
+#check K16Rest28Q19LastC3Union.retained
+#print axioms K16Rest28Q19LastC3Union.retained
+#check K16Rest28Q19LastC3Union.retained_first
+#print axioms K16Rest28Q19LastC3Union.retained_first
+#check K16Rest28Q19LastC3Union.retained_mid
+#print axioms K16Rest28Q19LastC3Union.retained_mid
+#check K16Rest28Q19LastC3Union.retained_source
+#print axioms K16Rest28Q19LastC3Union.retained_source
+#check K16Rest28Q19LastC3Union.retained_last
+#print axioms K16Rest28Q19LastC3Union.retained_last
+#check K16Rest28Q19LastC3Union.restore
+#print axioms K16Rest28Q19LastC3Union.restore
+#check K16Rest28Q19LastC3Union.after_previous
+#print axioms K16Rest28Q19LastC3Union.after_previous
+#check K16Rest28Q19LastC3Union.remaining_iff
+#print axioms K16Rest28Q19LastC3Union.remaining_iff
+#check K16Rest28Q19LastC3Union.convergence_iff_remaining
+#print axioms K16Rest28Q19LastC3Union.convergence_iff_remaining
+#check K16Rest28Q19LastC3Union.exact_delta_after_previous
+#print axioms K16Rest28Q19LastC3Union.exact_delta_after_previous
+#check K16Rest28Q19LastC3Union.last16060_witness_delta
+#print axioms K16Rest28Q19LastC3Union.last16060_witness_delta
+#check K16Rest28Q19LastC3Union.last6022_witness_delta
+#print axioms K16Rest28Q19LastC3Union.last6022_witness_delta
+#check K16Rest28Q19LastC3Union.last13734_witness_delta
+#print axioms K16Rest28Q19LastC3Union.last13734_witness_delta
+#check K16Rest28Q19LastC3Union.c314760_witness_delta
+#print axioms K16Rest28Q19LastC3Union.c314760_witness_delta
+#check K16Rest28Q19LastC3Union.c34958_witness_delta
+#print axioms K16Rest28Q19LastC3Union.c34958_witness_delta
+#check Q19Last.transfer_last
+#print axioms Q19Last.transfer_last
+#check C3Direct.transfer
+#print axioms C3Direct.transfer
+#check Q19Second.price
+#print axioms Q19Second.price
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

@@ -1,0 +1,63 @@
+import K16Rest28Q19GapSixSmallUnion
+#check K16Rest28Q19GapSixSmallUnion.fresh
+#print axioms K16Rest28Q19GapSixSmallUnion.fresh
+#check K16Rest28Q19GapSixSmallUnion.retained
+#print axioms K16Rest28Q19GapSixSmallUnion.retained
+#check K16Rest28Q19GapSixSmallUnion.retained_first
+#print axioms K16Rest28Q19GapSixSmallUnion.retained_first
+#check K16Rest28Q19GapSixSmallUnion.retained_mid
+#print axioms K16Rest28Q19GapSixSmallUnion.retained_mid
+#check K16Rest28Q19GapSixSmallUnion.retained_source
+#print axioms K16Rest28Q19GapSixSmallUnion.retained_source
+#check K16Rest28Q19GapSixSmallUnion.retained_rule
+#print axioms K16Rest28Q19GapSixSmallUnion.retained_rule
+#check K16Rest28Q19GapSixSmallUnion.retained_pair
+#print axioms K16Rest28Q19GapSixSmallUnion.retained_pair
+#check K16Rest28Q19GapSixSmallUnion.retained_restore
+#print axioms K16Rest28Q19GapSixSmallUnion.retained_restore
+#check K16Rest28Q19GapSixSmallUnion.retained_gap
+#print axioms K16Rest28Q19GapSixSmallUnion.retained_gap
+#check K16Rest28Q19GapSixSmallUnion.retained_small
+#print axioms K16Rest28Q19GapSixSmallUnion.retained_small
+#check K16Rest28Q19GapSixSmallUnion.transfer
+#print axioms K16Rest28Q19GapSixSmallUnion.transfer
+#check K16Rest28Q19GapSixSmallUnion.restore
+#print axioms K16Rest28Q19GapSixSmallUnion.restore
+#check K16Rest28Q19GapSixSmallUnion.after_previous
+#print axioms K16Rest28Q19GapSixSmallUnion.after_previous
+#check K16Rest28Q19GapSixSmallUnion.remaining_iff
+#print axioms K16Rest28Q19GapSixSmallUnion.remaining_iff
+#check K16Rest28Q19GapSixSmallUnion.convergence_iff_remaining
+#print axioms K16Rest28Q19GapSixSmallUnion.convergence_iff_remaining
+#check K16Rest28Q19GapSixSmallUnion.exact_delta_after_previous
+#print axioms K16Rest28Q19GapSixSmallUnion.exact_delta_after_previous
+#check K16Rest28Q19GapSixSmallUnion.after_active
+#print axioms K16Rest28Q19GapSixSmallUnion.after_active
+#check K16Rest28Q19GapSixSmallUnion.exact_delta_after_active
+#print axioms K16Rest28Q19GapSixSmallUnion.exact_delta_after_active
+#check K16Rest28Q19GapSixSmallUnion.height3_witness_delta
+#print axioms K16Rest28Q19GapSixSmallUnion.height3_witness_delta
+#check K16Rest28Q19GapSixSmallUnion.height4_witness_delta
+#print axioms K16Rest28Q19GapSixSmallUnion.height4_witness_delta
+#check K16Rest28Q19GapSixSmallUnion.height5_witness_delta
+#print axioms K16Rest28Q19GapSixSmallUnion.height5_witness_delta
+#check NexoQ19GapSixSmallH3.result
+#print axioms NexoQ19GapSixSmallH3.result
+#check NexoQ19GapSixSmallH4.result
+#print axioms NexoQ19GapSixSmallH4.result
+#check NexoQ19GapSixSmallH5.result
+#print axioms NexoQ19GapSixSmallH5.result
+#check NexoQ19GapSixSmallH3.budget
+#print axioms NexoQ19GapSixSmallH3.budget
+#check NexoQ19GapSixSmallH4.budget
+#print axioms NexoQ19GapSixSmallH4.budget
+#check NexoQ19GapSixSmallH5.budget
+#print axioms NexoQ19GapSixSmallH5.budget
+#check GapSixSmallLocal.bridge
+#print axioms GapSixSmallLocal.bridge
+#check Q19AsyncRestore.down
+#print axioms Q19AsyncRestore.down
+#check Q19PairHeight.down
+#print axioms Q19PairHeight.down
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

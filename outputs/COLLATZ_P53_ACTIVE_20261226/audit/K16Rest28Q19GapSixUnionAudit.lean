@@ -1,0 +1,51 @@
+import K16Rest28Q19GapSixUnion
+#check K16Rest28Q19GapSixUnion.fresh
+#print axioms K16Rest28Q19GapSixUnion.fresh
+#check K16Rest28Q19GapSixUnion.retained
+#print axioms K16Rest28Q19GapSixUnion.retained
+#check K16Rest28Q19GapSixUnion.retained_first
+#print axioms K16Rest28Q19GapSixUnion.retained_first
+#check K16Rest28Q19GapSixUnion.retained_mid
+#print axioms K16Rest28Q19GapSixUnion.retained_mid
+#check K16Rest28Q19GapSixUnion.retained_source
+#print axioms K16Rest28Q19GapSixUnion.retained_source
+#check K16Rest28Q19GapSixUnion.retained_rule
+#print axioms K16Rest28Q19GapSixUnion.retained_rule
+#check K16Rest28Q19GapSixUnion.retained_pair
+#print axioms K16Rest28Q19GapSixUnion.retained_pair
+#check K16Rest28Q19GapSixUnion.retained_restore
+#print axioms K16Rest28Q19GapSixUnion.retained_restore
+#check K16Rest28Q19GapSixUnion.retained_gap
+#print axioms K16Rest28Q19GapSixUnion.retained_gap
+#check K16Rest28Q19GapSixUnion.transfer
+#print axioms K16Rest28Q19GapSixUnion.transfer
+#check K16Rest28Q19GapSixUnion.restore
+#print axioms K16Rest28Q19GapSixUnion.restore
+#check K16Rest28Q19GapSixUnion.after_previous
+#print axioms K16Rest28Q19GapSixUnion.after_previous
+#check K16Rest28Q19GapSixUnion.remaining_iff
+#print axioms K16Rest28Q19GapSixUnion.remaining_iff
+#check K16Rest28Q19GapSixUnion.convergence_iff_remaining
+#print axioms K16Rest28Q19GapSixUnion.convergence_iff_remaining
+#check K16Rest28Q19GapSixUnion.exact_delta_after_previous
+#print axioms K16Rest28Q19GapSixUnion.exact_delta_after_previous
+#check K16Rest28Q19GapSixUnion.height3_witness_delta
+#print axioms K16Rest28Q19GapSixUnion.height3_witness_delta
+#check K16Rest28Q19GapSixUnion.height4_witness_delta
+#print axioms K16Rest28Q19GapSixUnion.height4_witness_delta
+#check K16Rest28Q19GapSixUnion.height5_witness_delta
+#print axioms K16Rest28Q19GapSixUnion.height5_witness_delta
+#check NexoQ19GapSixLiveH3.result
+#print axioms NexoQ19GapSixLiveH3.result
+#check NexoQ19GapSixLive.result
+#print axioms NexoQ19GapSixLive.result
+#check NexoQ19GapSixLiveH5.result
+#print axioms NexoQ19GapSixLiveH5.result
+#check GapSixLocal.bridge
+#print axioms GapSixLocal.bridge
+#check Q19AsyncRestore.down
+#print axioms Q19AsyncRestore.down
+#check Q19PairHeight.down
+#print axioms Q19PairHeight.down
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

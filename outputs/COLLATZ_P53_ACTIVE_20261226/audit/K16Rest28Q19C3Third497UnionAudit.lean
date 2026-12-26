@@ -1,0 +1,51 @@
+import K16Rest28Q19C3Third497Union
+#check K16Rest28Q19C3Third497Union.fresh
+#print axioms K16Rest28Q19C3Third497Union.fresh
+#check K16Rest28Q19C3Third497Union.retained
+#print axioms K16Rest28Q19C3Third497Union.retained
+#check K16Rest28Q19C3Third497Union.retained_first
+#print axioms K16Rest28Q19C3Third497Union.retained_first
+#check K16Rest28Q19C3Third497Union.retained_mid
+#print axioms K16Rest28Q19C3Third497Union.retained_mid
+#check K16Rest28Q19C3Third497Union.retained_source
+#print axioms K16Rest28Q19C3Third497Union.retained_source
+#check K16Rest28Q19C3Third497Union.retained_rule
+#print axioms K16Rest28Q19C3Third497Union.retained_rule
+#check K16Rest28Q19C3Third497Union.retained_K
+#print axioms K16Rest28Q19C3Third497Union.retained_K
+#check K16Rest28Q19C3Third497Union.retained_497
+#print axioms K16Rest28Q19C3Third497Union.retained_497
+#check K16Rest28Q19C3Third497Union.transfer
+#print axioms K16Rest28Q19C3Third497Union.transfer
+#check K16Rest28Q19C3Third497Union.branches_disjoint
+#print axioms K16Rest28Q19C3Third497Union.branches_disjoint
+#check K16Rest28Q19C3Third497Union.restore
+#print axioms K16Rest28Q19C3Third497Union.restore
+#check K16Rest28Q19C3Third497Union.after_previous
+#print axioms K16Rest28Q19C3Third497Union.after_previous
+#check K16Rest28Q19C3Third497Union.remaining_iff
+#print axioms K16Rest28Q19C3Third497Union.remaining_iff
+#check K16Rest28Q19C3Third497Union.convergence_iff_remaining
+#print axioms K16Rest28Q19C3Third497Union.convergence_iff_remaining
+#check K16Rest28Q19C3Third497Union.exact_delta_after_previous
+#print axioms K16Rest28Q19C3Third497Union.exact_delta_after_previous
+#check K16Rest28Q19C3Third497Union.after_active
+#print axioms K16Rest28Q19C3Third497Union.after_active
+#check K16Rest28Q19C3Third497Union.exact_delta_after_active
+#print axioms K16Rest28Q19C3Third497Union.exact_delta_after_active
+#check K16Rest28Q19C3Third497Union.third_witness_delta
+#print axioms K16Rest28Q19C3Third497Union.third_witness_delta
+#check K16Rest28Q19C3Third497Union.source497_witness_delta
+#print axioms K16Rest28Q19C3Third497Union.source497_witness_delta
+#check C3Third.family3447
+#print axioms C3Third.family3447
+#check C3Third.point3447
+#print axioms C3Third.point3447
+#check Q19All.price
+#print axioms Q19All.price
+#check Q19Source497.family
+#print axioms Q19Source497.family
+#check Q19Source497.price
+#print axioms Q19Source497.price
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

@@ -1,0 +1,49 @@
+import K16Rest28Q19C3EvenUnion
+#check K16Rest28Q19C3EvenUnion.fresh
+#print axioms K16Rest28Q19C3EvenUnion.fresh
+#check K16Rest28Q19C3EvenUnion.retained
+#print axioms K16Rest28Q19C3EvenUnion.retained
+#check K16Rest28Q19C3EvenUnion.retained_first
+#print axioms K16Rest28Q19C3EvenUnion.retained_first
+#check K16Rest28Q19C3EvenUnion.retained_mid
+#print axioms K16Rest28Q19C3EvenUnion.retained_mid
+#check K16Rest28Q19C3EvenUnion.retained_source
+#print axioms K16Rest28Q19C3EvenUnion.retained_source
+#check K16Rest28Q19C3EvenUnion.retained_rule
+#print axioms K16Rest28Q19C3EvenUnion.retained_rule
+#check K16Rest28Q19C3EvenUnion.retained_K
+#print axioms K16Rest28Q19C3EvenUnion.retained_K
+#check K16Rest28Q19C3EvenUnion.transfer
+#print axioms K16Rest28Q19C3EvenUnion.transfer
+#check K16Rest28Q19C3EvenUnion.family79
+#print axioms K16Rest28Q19C3EvenUnion.family79
+#check K16Rest28Q19C3EvenUnion.family13451
+#print axioms K16Rest28Q19C3EvenUnion.family13451
+#check K16Rest28Q19C3EvenUnion.restore
+#print axioms K16Rest28Q19C3EvenUnion.restore
+#check K16Rest28Q19C3EvenUnion.after_previous
+#print axioms K16Rest28Q19C3EvenUnion.after_previous
+#check K16Rest28Q19C3EvenUnion.remaining_iff
+#print axioms K16Rest28Q19C3EvenUnion.remaining_iff
+#check K16Rest28Q19C3EvenUnion.convergence_iff_remaining
+#print axioms K16Rest28Q19C3EvenUnion.convergence_iff_remaining
+#check K16Rest28Q19C3EvenUnion.exact_delta_after_previous
+#print axioms K16Rest28Q19C3EvenUnion.exact_delta_after_previous
+#check K16Rest28Q19C3EvenUnion.after_active
+#print axioms K16Rest28Q19C3EvenUnion.after_active
+#check K16Rest28Q19C3EvenUnion.exact_delta_after_active
+#print axioms K16Rest28Q19C3EvenUnion.exact_delta_after_active
+#check K16Rest28Q19C3EvenUnion.seed79_witness_delta
+#print axioms K16Rest28Q19C3EvenUnion.seed79_witness_delta
+#check K16Rest28Q19C3EvenUnion.seed13451_witness_delta
+#print axioms K16Rest28Q19C3EvenUnion.seed13451_witness_delta
+#check C3EvenTotal.family79
+#print axioms C3EvenTotal.family79
+#check C3EvenTotal.family13451
+#print axioms C3EvenTotal.family13451
+#check Q19All.price
+#print axioms Q19All.price
+#check C3EvenBridge.transferEven
+#print axioms C3EvenBridge.transferEven
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

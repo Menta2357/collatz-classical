@@ -1,0 +1,21 @@
+import ForwardDyadic471Delta
+
+#check ForwardDyadic471Delta.support_guard
+#check ForwardDyadic471Delta.paid
+#check ForwardDyadic471Delta.preserve_all_cuts
+#check ForwardDyadic471Delta.restore_local
+#check ForwardDyadic471Delta.convergence_iff_remaining
+#check ForwardDyadic471Delta.exact_delta_after_active
+#check ForwardDyadic471Delta.witness188887
+#check R107Adaptive.checked523
+#print axioms ForwardDyadic471Delta.support_guard
+#print axioms ForwardDyadic471Delta.fresh
+#print axioms ForwardDyadic471Delta.paid
+#print axioms ForwardDyadic471Delta.preserve_all_cuts
+#print axioms ForwardDyadic471Delta.restore_local
+#print axioms ForwardDyadic471Delta.restore
+#print axioms ForwardDyadic471Delta.after_active
+#print axioms ForwardDyadic471Delta.convergence_iff_remaining
+#print axioms ForwardDyadic471Delta.exact_delta_after_active
+#print axioms ForwardDyadic471Delta.witness188887
+#print axioms R107Adaptive.checked523

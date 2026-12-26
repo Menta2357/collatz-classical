@@ -1,0 +1,49 @@
+import K16Rest28Q19C1AllLowUnion
+#check K16Rest28Q19C1AllLowUnion.fresh
+#print axioms K16Rest28Q19C1AllLowUnion.fresh
+#check K16Rest28Q19C1AllLowUnion.retained
+#print axioms K16Rest28Q19C1AllLowUnion.retained
+#check K16Rest28Q19C1AllLowUnion.retained_first
+#print axioms K16Rest28Q19C1AllLowUnion.retained_first
+#check K16Rest28Q19C1AllLowUnion.retained_mid
+#print axioms K16Rest28Q19C1AllLowUnion.retained_mid
+#check K16Rest28Q19C1AllLowUnion.retained_source
+#print axioms K16Rest28Q19C1AllLowUnion.retained_source
+#check K16Rest28Q19C1AllLowUnion.retained_c1
+#print axioms K16Rest28Q19C1AllLowUnion.retained_c1
+#check K16Rest28Q19C1AllLowUnion.retained_all
+#print axioms K16Rest28Q19C1AllLowUnion.retained_all
+#check K16Rest28Q19C1AllLowUnion.disjoint
+#print axioms K16Rest28Q19C1AllLowUnion.disjoint
+#check K16Rest28Q19C1AllLowUnion.restore
+#print axioms K16Rest28Q19C1AllLowUnion.restore
+#check K16Rest28Q19C1AllLowUnion.after_previous
+#print axioms K16Rest28Q19C1AllLowUnion.after_previous
+#check K16Rest28Q19C1AllLowUnion.remaining_iff
+#print axioms K16Rest28Q19C1AllLowUnion.remaining_iff
+#check K16Rest28Q19C1AllLowUnion.convergence_iff_remaining
+#print axioms K16Rest28Q19C1AllLowUnion.convergence_iff_remaining
+#check K16Rest28Q19C1AllLowUnion.exact_delta_after_previous
+#print axioms K16Rest28Q19C1AllLowUnion.exact_delta_after_previous
+#check K16Rest28Q19C1AllLowUnion.c1_witness_delta
+#print axioms K16Rest28Q19C1AllLowUnion.c1_witness_delta
+#check K16Rest28Q19C1AllLowUnion.all_ladder_witness_delta
+#print axioms K16Rest28Q19C1AllLowUnion.all_ladder_witness_delta
+#check K16Rest28Q19C1AllLowUnion.all_c1_witness_delta
+#print axioms K16Rest28Q19C1AllLowUnion.all_c1_witness_delta
+#check K16Rest28Q19C1AllLowUnion.low_81892_witness_delta
+#print axioms K16Rest28Q19C1AllLowUnion.low_81892_witness_delta
+#check K16Rest28Q19C1AllLowUnion.low_27924_witness_delta
+#print axioms K16Rest28Q19C1AllLowUnion.low_27924_witness_delta
+#check Q19C1.transfer
+#print axioms Q19C1.transfer
+#check Q19Pre.price
+#print axioms Q19Pre.price
+#check Q19All.transfer
+#print axioms Q19All.transfer
+#check Q19All.price
+#print axioms Q19All.price
+#check Q19Low.transfer
+#print axioms Q19Low.transfer
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

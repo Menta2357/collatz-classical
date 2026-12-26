@@ -1,0 +1,51 @@
+import K16Rest28Q19HighThreeUnion
+#check K16Rest28Q19HighThreeUnion.fresh
+#print axioms K16Rest28Q19HighThreeUnion.fresh
+#check K16Rest28Q19HighThreeUnion.retained
+#print axioms K16Rest28Q19HighThreeUnion.retained
+#check K16Rest28Q19HighThreeUnion.retained_first
+#print axioms K16Rest28Q19HighThreeUnion.retained_first
+#check K16Rest28Q19HighThreeUnion.retained_mid
+#print axioms K16Rest28Q19HighThreeUnion.retained_mid
+#check K16Rest28Q19HighThreeUnion.retained_source
+#print axioms K16Rest28Q19HighThreeUnion.retained_source
+#check K16Rest28Q19HighThreeUnion.retained_rule
+#print axioms K16Rest28Q19HighThreeUnion.retained_rule
+#check K16Rest28Q19HighThreeUnion.retained_pair
+#print axioms K16Rest28Q19HighThreeUnion.retained_pair
+#check K16Rest28Q19HighThreeUnion.retained_restore
+#print axioms K16Rest28Q19HighThreeUnion.retained_restore
+#check K16Rest28Q19HighThreeUnion.retained_new
+#print axioms K16Rest28Q19HighThreeUnion.retained_new
+#check K16Rest28Q19HighThreeUnion.transfer
+#print axioms K16Rest28Q19HighThreeUnion.transfer
+#check K16Rest28Q19HighThreeUnion.restore
+#print axioms K16Rest28Q19HighThreeUnion.restore
+#check K16Rest28Q19HighThreeUnion.after_previous
+#print axioms K16Rest28Q19HighThreeUnion.after_previous
+#check K16Rest28Q19HighThreeUnion.remaining_iff
+#print axioms K16Rest28Q19HighThreeUnion.remaining_iff
+#check K16Rest28Q19HighThreeUnion.convergence_iff_remaining
+#print axioms K16Rest28Q19HighThreeUnion.convergence_iff_remaining
+#check K16Rest28Q19HighThreeUnion.exact_delta_after_previous
+#print axioms K16Rest28Q19HighThreeUnion.exact_delta_after_previous
+#check K16Rest28Q19HighThreeUnion.after_active
+#print axioms K16Rest28Q19HighThreeUnion.after_active
+#check K16Rest28Q19HighThreeUnion.exact_delta_after_active
+#print axioms K16Rest28Q19HighThreeUnion.exact_delta_after_active
+#check K16Rest28Q19HighThreeUnion.witness_delta
+#print axioms K16Rest28Q19HighThreeUnion.witness_delta
+#check Q19HighThreeDelta.witness
+#print axioms Q19HighThreeDelta.witness
+#check Q19HighThreeDelta.retainedNew
+#print axioms Q19HighThreeDelta.retainedNew
+#check Q19HighThree.down
+#print axioms Q19HighThree.down
+#check Q19HighThree.paid
+#print axioms Q19HighThree.paid
+#check Q19AsyncRestore.down
+#print axioms Q19AsyncRestore.down
+#check Q19PairHeight.down
+#print axioms Q19PairHeight.down
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523
