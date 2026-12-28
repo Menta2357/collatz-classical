@@ -1,0 +1,4 @@
+import NexoPhase1021Gap15Direct
+#print axioms NexoPhase1021Gap15Direct.physical
+#print axioms NexoPhase1021Gap15Direct.whole
+#print axioms NexoPhase1021Gap15Direct.sample
