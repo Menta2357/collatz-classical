@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "rank": 523,
+  "parent_receipt_sha256": "f3299fa7bda921dbe19d91a8bb50f53a1ae40c6d7a4bf0f31927aca9b4490a8d",
+  "parent_pointer_sha256": "99e296ecf1f43d27c3e0ac2fcd54a07da60093416deb41873f9013b14c0622e8",
+  "certificate_manifests_sha256": {
+    "NEXO-R370-Y58-REBASE-JOB106-01": "e7e4804ad09117a9ab09f3377257039508ed18e66796e1ab1fc4e62b57a7d589"
+  },
+  "entrypoint": "R370Y58Job106.Remaining",
+  "equivalence": "R370Y58Activation.convergence_iff_remaining",
+  "exact_delta": "R370Y58Job106.exact_delta",
+  "guard": "R370 Y58 progression",
+  "witness": "R370Y58Job106.witness",
+  "independent_reimport": "PASS",
+  "parents_recompiled": 0,
+  "pins_checked": 2615,
+  "axioms": {
+    "R370Y58Activation.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+    "R370Y58Job106.remaining_iff": "propext, Classical.choice, Quot.sound",
+    "R370Y58Job106.exact_delta": "propext, Classical.choice, Quot.sound",
+    "R370Y58Job106.witness": "propext, Classical.choice, Quot.sound"
+  },
+  "delta": {
+    "intercept": 41589053708906265597,
+    "stride": 630359832643793584128,
+    "parameter": "Nat"
+  },
+  "sha256": {
+    "PADRES.sha256": "c4dac4fa397d205068c081b3e903773131960813e49abf3ccd3efdba797aa899",
+    "R370Y58Activation.lean": "cb4d8b61314880a3541b8c7ab7258fd05d96465783733dab7e9615e9a87c42ab",
+    "R370Y58ActivationAudit.log": "744818239d85ef0f4669f1ccb986baf5d574fac4399b376e84ae6f76a51bc6de",
+    "R370Y58ActivationAudit.lean": "1ed2d2491c82eb47c5234cdcefb80a0aa09a2bc789578ad4fdb745086f6919c9",
+    "R370Y58Activation.olean": "f41bc0f42502c5a0b7516b58188be5563bf4a77879a892cd4ecd44038682f2d5"
+  }
+}

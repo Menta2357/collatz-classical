@@ -1,0 +1,61 @@
+{
+  "parent_commit": "b1689a3a5d4f49eb88868f492392eae647b940d9",
+  "active_receipt": "cc02ddb4c196b5125e8a7e00b91e3862a4f73d029afb2b661cf85342d76ee645",
+  "comparison_receipt": "c59f6457bab50bd6c923370f35e5cdeb23ae13d6ad22f8517af34126a7adf953",
+  "same_delta": {
+    "intercept": 41589053708906265597,
+    "stride": 630359832643793584128,
+    "parameter": "Nat"
+  },
+  "parent_pins": 2604,
+  "new_modules": {
+    "R370Y58Activation": {
+      "source_sha256": "cb4d8b61314880a3541b8c7ab7258fd05d96465783733dab7e9615e9a87c42ab",
+      "audited_object_sha256": "f41bc0f42502c5a0b7516b58188be5563bf4a77879a892cd4ecd44038682f2d5"
+    },
+    "R370Y58Job106": {
+      "source_sha256": "a534f66e1f9efd167e8c6676d673a973706424a7d980b630c92835f7a1df9843",
+      "audited_object_sha256": "fcbea4edd53c6b10929ffdca7cb58195b4441b51924de91c41038052310951fd"
+    },
+    "R370Y58Finish": {
+      "source_sha256": "ef4476f211992e90830930a56491bb85d91a048901489d8f97a65933a47f0a5c",
+      "audited_object_sha256": "f2303dc205a888179cb6f8850a0e40a9e3cfcf648f41b5e492ecd95e1488dd26"
+    },
+    "R370Y58SourceHistory": {
+      "source_sha256": "d2f38f5517f432e259097baa95f9816533f797cd60802502e07c23b16fe70291",
+      "audited_object_sha256": "cbc6870cb2dffd6d19aba4d8bd3443b3fb1a62958867b71ecad2b185df2a2b98"
+    },
+    "R370Y58Middle1925": {
+      "source_sha256": "32b6ef4bdc3e5fb0cc0caaaa940fec922cba0a54d153e4cd0925701eb697d37e",
+      "audited_object_sha256": "2693234d7901f3b425772ed45bea1b83e79513e27b1c5ff42efc857fafeb4237"
+    },
+    "R370Y58Live": {
+      "source_sha256": "f2e70c1cc66af7692ef2e7422fba001fa72bd15f280310012692ad1df15d6de1",
+      "audited_object_sha256": "7b4881c12071f46971ad3e2a87c1529074687be7e8fc7a028fa19bcbf66a7871"
+    },
+    "NexoR370Job101ActualSource": {
+      "source_sha256": "e733c079767f2a314ea784007b081f164d588eda3ff71b494624e58bea73c4d6",
+      "audited_object_sha256": "827ddd05a7caf2b36e42db78589819caa7cdf0ff3258d342fc1d084feb20064e"
+    },
+    "R370Y58Physical": {
+      "source_sha256": "b772f60d60ec53d06fc74512bed19c44bb1acba3ebab31f7c3abc8159e09d000",
+      "audited_object_sha256": "4cbd7579c9cff1d3ac77694b694f9711622687b8ddfb44237a992e2d9af01226"
+    },
+    "R370Y58OriginHistory": {
+      "source_sha256": "e72a10d5bf20b250fd417f8870ac561132338da796e0e31078180f562048018a",
+      "audited_object_sha256": "1f85fb8fdc7a77b0eed79467ed3041da4e55f7d3d07719b2871bd2dee1f130db"
+    },
+    "R370Y58LastCuts": {
+      "source_sha256": "1fbbdb7ea62ade59381cd9fd666d2e24525c3507581d81ed968ea444ce8e04c9",
+      "audited_object_sha256": "9f45870027559bd2ae627f323a84ce382a21fd27058231cfa3f419678f3c71fb"
+    },
+    "R370Y58Job103": {
+      "source_sha256": "03a74c595f0c3db51ca0d5775ab654c9d6825e3dff60cfb0a1110eb3fa4d7d5c",
+      "audited_object_sha256": "cb4ba052b1f599615d03c1fbc062706a00aaa4f97f67b23340836fedde4edbf6"
+    },
+    "R370Y58Core": {
+      "source_sha256": "9cbc7a8a2046ae93ed909fab21c9975d436c100706d334099b7d6ed82e5f0f1e",
+      "audited_object_sha256": "dc131832e87c172c7c89aebc940b9e24731d954d6f0244f551e3af49fd274868"
+    }
+  }
+}
