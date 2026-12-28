@@ -1,0 +1,5 @@
+import Job94PaletteChainDelta1021
+#print axioms Job94PaletteChainDelta1021.witness
+#print axioms Job94PaletteChainDelta1021.restore
+#print axioms Job94PaletteChainDelta1021.exact_delta_after_active
+#print axioms Job94PaletteChainDelta1021.convergence_iff_remaining

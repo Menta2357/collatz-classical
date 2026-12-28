@@ -1,0 +1,4 @@
+import Job60ExtraEvenDelta1021
+#print axioms Job60ExtraEvenDelta1021.witness
+#print axioms Job60ExtraEvenDelta1021.convergence_iff_remaining
+#print axioms Job60ExtraEvenDelta1021.exact_delta_after_active

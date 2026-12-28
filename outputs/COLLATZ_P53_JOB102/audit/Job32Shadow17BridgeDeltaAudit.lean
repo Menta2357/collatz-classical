@@ -1,0 +1,7 @@
+import Job32Shadow17BridgeDelta
+#check R107Adaptive.checked523
+#print axioms Job32Shadow17BridgeDelta.witness
+#print axioms Job32Shadow17BridgeDelta.each
+#print axioms Job32Shadow17BridgeDelta.restore_local
+#print axioms Job32Shadow17BridgeDelta.exact_delta_after_active
+#print axioms Job32Shadow17BridgeDelta.convergence_iff_remaining

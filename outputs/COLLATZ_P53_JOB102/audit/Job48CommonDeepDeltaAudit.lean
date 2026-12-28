@@ -1,0 +1,5 @@
+import Job48CommonDeepDelta
+#print axioms Job48CommonDeepDelta.witness
+#print axioms Job48CommonDeepDelta.restore_local
+#print axioms Job48CommonDeepDelta.exact_delta_after_active
+#print axioms Job48CommonDeepDelta.convergence_iff_remaining

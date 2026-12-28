@@ -1,0 +1,9 @@
+import Job80V77UnionDelta1021
+#print axioms Job80V77UnionDelta1021.unionPaid
+#print axioms Job80V77UnionDelta1021.paid
+#print axioms Job80V77UnionDelta1021.preserve_all_cuts
+#print axioms Job80V77UnionDelta1021.restore
+#print axioms Job80V77UnionDelta1021.after_active
+#print axioms Job80V77UnionDelta1021.convergence_iff_remaining
+#print axioms Job80V77UnionDelta1021.exact_delta_after_active
+#print axioms Job80V77UnionDelta1021.witness

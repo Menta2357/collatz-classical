@@ -1,0 +1,5 @@
+import Job95PaletteHistory63Delta1021
+#print axioms Job95PaletteHistory63Delta1021.witness
+#print axioms Job95PaletteHistory63Delta1021.restore
+#print axioms Job95PaletteHistory63Delta1021.exact_delta_after_active
+#print axioms Job95PaletteHistory63Delta1021.convergence_iff_remaining

@@ -1,0 +1,6 @@
+import Job47Common75Delta
+#print axioms Job47Common75Delta.witness
+#print axioms Job47Common75Delta.witnessOne
+#print axioms Job47Common75Delta.restore_local
+#print axioms Job47Common75Delta.exact_delta_after_active
+#print axioms Job47Common75Delta.convergence_iff_remaining

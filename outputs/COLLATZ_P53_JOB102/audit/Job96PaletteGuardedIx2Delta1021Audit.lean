@@ -1,0 +1,6 @@
+import Job96PaletteGuardedIx2Delta1021
+#print axioms Job96PaletteGuardedIx2Delta1021.witness
+#print axioms Job96PaletteGuardedIx2Delta1021.witness2
+#print axioms Job96PaletteGuardedIx2Delta1021.restore
+#print axioms Job96PaletteGuardedIx2Delta1021.exact_delta_after_active
+#print axioms Job96PaletteGuardedIx2Delta1021.convergence_iff_remaining

@@ -1,0 +1,7 @@
+import Job24Gap6DirectDelta
+#check R107Adaptive.checked523
+#print axioms Job24Gap6DirectDelta.witness
+#print axioms Job24Gap6DirectDelta.each
+#print axioms Job24Gap6DirectDelta.restore_local
+#print axioms Job24Gap6DirectDelta.exact_delta_after_active
+#print axioms Job24Gap6DirectDelta.convergence_iff_remaining

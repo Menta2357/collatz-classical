@@ -1,0 +1,7 @@
+import Job37CrossCycleChain229Delta
+#check R107Adaptive.checked523
+#print axioms Job37CrossCycleChain229Delta.witness
+#print axioms Job37CrossCycleChain229Delta.each
+#print axioms Job37CrossCycleChain229Delta.restore_local
+#print axioms Job37CrossCycleChain229Delta.exact_delta_after_active
+#print axioms Job37CrossCycleChain229Delta.convergence_iff_remaining

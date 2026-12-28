@@ -1,0 +1,4 @@
+import Job56Gap47Delta1021
+#print axioms Job56Gap47Delta1021.witness
+#print axioms Job56Gap47Delta1021.convergence_iff_remaining
+#print axioms Job56Gap47Delta1021.exact_delta_after_active

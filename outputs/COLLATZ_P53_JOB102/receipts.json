@@ -1,0 +1,3224 @@
+{
+  "baseline_receipt_sha256": "1330f0b9abfa248112ebcf4ac8249910a5bee0a35f074f068ef207da2e1b863e",
+  "cut_receipt_sha256": "ac1ce0278c3053e20dea59cf7735130d459ca8e8e8c3d4048d76c7df031530cf",
+  "stages": [
+    {
+      "module": "CrossInverseR5FullDelta",
+      "receipt_sha256": "a79ac56509a5732f9a3d33e1b7b814cd20e58f557050f1ed681d802315c595df",
+      "parent_receipt_sha256": "1330f0b9abfa248112ebcf4ac8249910a5bee0a35f074f068ef207da2e1b863e",
+      "equivalence": "CrossInverseR5FullDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "c013bc9159c464c77a46cd1744500a475c1aa34ae6478cea0b220de44c05c8f5",
+      "audited_object_sha256": "0b8e6cfd5fb3db89853b612defb9925205f3bbe19e5b67a90a541f5aa576b472",
+      "audit_source": "audit/CrossInverseR5FullDeltaAudit.lean",
+      "audit_source_sha256": "d3ecc799fa55780feaa1b3fc92a6c5b6682f3e3d12c302d3474945c0c13abd8a",
+      "original_audit_log_sha256": "da87472d363fc54b991465746691e2fb79ada25caf9660aa02cdc9b3b2f2a760",
+      "axioms": {
+        "CrossInverseR5FullDelta.fresh5": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossInverseR5FullDelta.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossInverseR5FullDelta.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossInverseR5FullDelta.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossInverseR5FullDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossInverseR5FullDelta.exact_delta_after_active": [
+          "propext"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ],
+        "CrossInverseR5FullDelta.preserve_all_cuts": [
+          "propext"
+        ],
+        "CrossInverseR5FullDelta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossInverseR5FullDelta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossInverseR5TwoLeavesV2.pay": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossInverseR5FullDelta.outsideAdaptive": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Holdout81Delta",
+      "receipt_sha256": "6abc106df22d1e261652e357414575fe97b46075110c146fc0c60bfdcfe46f6b",
+      "parent_receipt_sha256": "a79ac56509a5732f9a3d33e1b7b814cd20e58f557050f1ed681d802315c595df",
+      "equivalence": "Holdout81Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "ef3ce6993899263a19219e23cd894befbe249c373d1b94bb622be097acc1702d",
+      "audited_object_sha256": "bf2d9d918afb3dc8bb1a95f806483ae352fbc5c1ad35569b977e1b5dd0b723aa",
+      "audit_source": "audit/Holdout81DeltaAudit.lean",
+      "audit_source_sha256": "62cdffca287e6059d0511579a0c190db4d32233641dbc226539e9e7a4551e378",
+      "original_audit_log_sha256": "02b3b60952fdb6a53ad1aadface382e70241b11197b091a15486a0be18180791",
+      "axioms": {
+        "Holdout81Delta.fresh81": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Holdout81Delta.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Holdout81Delta.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Holdout81Delta.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Holdout81Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Holdout81Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ],
+        "Holdout81Delta.preserve_all_cuts": [
+          "propext"
+        ],
+        "Holdout81Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Holdout81Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossInverse1175Holdout81.pay": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossInverse1175Holdout81.pricel": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CrossInverse1175Holdout81.pricer": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Bank108Delta",
+      "receipt_sha256": "399f16e7463455c14d57c5110b1137c8c4679bd63a7e7bd9d893630b87c94b1f",
+      "parent_receipt_sha256": "6abc106df22d1e261652e357414575fe97b46075110c146fc0c60bfdcfe46f6b",
+      "equivalence": "Bank108Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "d37eb8cf9386f9bee27207eb536e1ae8bec8cf10cb7de828395fee3652cce399",
+      "audited_object_sha256": "98d16c5e2cb9091f606eacdb24bc69546a6b780bd327cdde2f0d6ee891abcb17",
+      "audit_source": "audit/Bank108DeltaAudit.lean",
+      "audit_source_sha256": "487563a85ab698a4602c8852535ddc58f9edc5303f49e3bafbaa5b07490db59b",
+      "original_audit_log_sha256": "1331bd44982c569ea05df8b2d81e00d5e25656349bd8b8c0bccf50f24841fa7a",
+      "axioms": {
+        "Bank108Delta.fresh82": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bank108Delta.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bank108Delta.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bank108Delta.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bank108Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bank108Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ],
+        "Bank108Delta.preserve_all_cuts": [
+          "propext"
+        ],
+        "Bank108Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bank108Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossInverse1175Holdout81.pay": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Bank108Delta.catalog": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CrossInverse1175GenericTwoLeavesV2.pay": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Signature340Delta",
+      "receipt_sha256": "aa722d326630b210c9841e02269586e3b61fb4557f2b047ee1534c4547dfb529",
+      "parent_receipt_sha256": "399f16e7463455c14d57c5110b1137c8c4679bd63a7e7bd9d893630b87c94b1f",
+      "equivalence": "Signature340Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "85757db21837d3eee649cfb19377fe7b53527480254ad320662ecf2e8a59e022",
+      "audited_object_sha256": "3616980b35fad51b0661b2c556611ae5911afaf40ad5178f3e22f8e49c0cff9f",
+      "audit_source": "audit/Signature340DeltaAudit.lean",
+      "audit_source_sha256": "407539866c7be305e03707d314b125ba4b2431c90b3b9886702195f8bb95546b",
+      "original_audit_log_sha256": "c6e95c05a6977b5973b398aef36f56f7d614044079c07cd2dbfa02891157b0b7",
+      "axioms": {
+        "Signature340Delta.fresh36": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Signature340Delta.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Signature340Delta.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Signature340Delta.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Signature340Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Signature340Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ],
+        "Signature340Delta.preserve_all_cuts": [
+          "propext"
+        ],
+        "Signature340Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Signature340Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossInverse1175Holdout81.pay": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Signature340Delta.catalog": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CrossInverse1175GenericTwoLeavesV2.pay": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Refined201240Delta",
+      "receipt_sha256": "4b026a1ceeb53af35f68db3f198be43a92df21fc8d6adcdfa610961799a3fdec",
+      "parent_receipt_sha256": "aa722d326630b210c9841e02269586e3b61fb4557f2b047ee1534c4547dfb529",
+      "equivalence": "Refined201240Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "3e236848f34674276639ee72b3370a029bb19c9c0cad4368b47d6cc4a14b85dc",
+      "audited_object_sha256": "7834e3e42a70a3dee16a457acc25dc5aaac2ebc91b8728273dda1697fdb71762",
+      "audit_source": "audit/Refined201240DeltaAudit.lean",
+      "audit_source_sha256": "cd43a2e5b860c6005b58f738794477cd7ff9d7237f5eb75b58eac4fe517ce248",
+      "original_audit_log_sha256": "afa06e2309fe8cab1ad40691339abd7fa0b4b0578729207a9c0f965c7f6bb3c2",
+      "axioms": {
+        "Refined201240Delta.fresh240": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Refined201240Delta.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Refined201240Delta.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Refined201240Delta.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Refined201240Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Refined201240Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ],
+        "Refined201240Delta.preserve_all_cuts": [
+          "propext"
+        ],
+        "Refined201240Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Refined201240Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossInverse1175Holdout81.pay": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Refined201240Delta.catalog": [],
+        "CrossInverse1175RefinedV3.every201": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "CommonCore238Delta",
+      "receipt_sha256": "4cafe42d10026d64dd331a20d23b137f641451a0f176031226623ca4ac33dc53",
+      "parent_receipt_sha256": "4b026a1ceeb53af35f68db3f198be43a92df21fc8d6adcdfa610961799a3fdec",
+      "equivalence": "CommonCore238Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "af69722e5d437da7f7766e2da19fe832b5c4572a5666bee99471c69d9333f2fa",
+      "audited_object_sha256": "d9659e671d74533cbcb90ac4657327c6410642750e770e5b05eb8b1d9b3c85c8",
+      "audit_source": "audit/CommonCore238DeltaAudit.lean",
+      "audit_source_sha256": "9c0240b035ca6791804f1d1c97df5f2090b47e89fea009790b5e5b6da485a434",
+      "original_audit_log_sha256": "440a9d4108aac825e0087874994eec864a866599cef9ad4a357e2d50448223a0",
+      "axioms": {
+        "CommonCore238Delta.fresh4839": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CommonCore238Delta.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CommonCore238Delta.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CommonCore238Delta.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CommonCore238Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CommonCore238Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ],
+        "CommonCore238Delta.preserve_all_cuts": [
+          "propext"
+        ],
+        "CommonCore238Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CommonCore238Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossInverse1175Holdout81.pay": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CommonCore238Delta.catalog": [],
+        "CrossInverse1175CommonCoreDiag.every18708": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Independent469Delta",
+      "receipt_sha256": "23186fee9509b05bbd4af6b63236919352ac962f526d4d661f4d6d03d156a6f5",
+      "parent_receipt_sha256": "4cafe42d10026d64dd331a20d23b137f641451a0f176031226623ca4ac33dc53",
+      "equivalence": "Independent469Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "c98d3ba2f2a894427f9f2b2e9ba793662dfb9ec03be9db1c26eca73c1710b097",
+      "audited_object_sha256": "42a04cea06bc55e012a1717e712c6a9322727e98e6959d29d30ddd81237bb9b0",
+      "audit_source": "audit/Independent469DeltaAudit.lean",
+      "audit_source_sha256": "e33571c76a8c9344dc6c33fb2102ddd7df3a7ec2565e984f3cf6d1169afecef8",
+      "original_audit_log_sha256": "96a1858af4234c60878612c2d05b36b54a374e66ca7047939b3d779a622eea85",
+      "axioms": {
+        "Independent469Delta.freshIndependent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Independent469Delta.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Independent469Delta.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Independent469Delta.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Independent469Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Independent469Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ],
+        "Independent469Delta.preserve_all_cuts": [
+          "propext"
+        ],
+        "Independent469Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Independent469Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CrossInverse1175Holdout81.pay": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Independent469Delta.catalog": [],
+        "CrossInverse1175IndependentBank1V2.every": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job20H200Delta",
+      "receipt_sha256": "37930edc55f6672cb2592ba04992e6d50f4094b8bd1443ce8c6f7610e1f74ad8",
+      "parent_receipt_sha256": "23186fee9509b05bbd4af6b63236919352ac962f526d4d661f4d6d03d156a6f5",
+      "equivalence": "Job20H200Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "46bcc2cfc2f5ceec7fdb77c46f3f2acf50430a78188b0deeb8feeadd61d39d22",
+      "audited_object_sha256": "8dd0f7fb1524ca14ed6f59afaf0dbb02a3855b6e7d562c2f470380e670d6b85b",
+      "audit_source": "audit/Job20H200DeltaAudit.lean",
+      "audit_source_sha256": "bc3756fc8edf97eda82277b0b0aacb2ee09151e2f4efa50bf4d1ae3a1c005bf4",
+      "original_audit_log_sha256": "8c0f0ab20e6ef33161235a2089ab75325c40be247c00177d53b1a4613460ed33",
+      "axioms": {
+        "Job20H200Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job20H200Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job20H200Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job20H200Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "MinYRec167FreshHP.support": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job21Wide145Delta",
+      "receipt_sha256": "936f9211d4a63414c19f39d326ff41b3bbf0afb6998ec82eb5ebb6e64d9a8eee",
+      "parent_receipt_sha256": "37930edc55f6672cb2592ba04992e6d50f4094b8bd1443ce8c6f7610e1f74ad8",
+      "equivalence": "Job21Wide145Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "5ac91c1aedc7c7261b3b2782a2090f43300d79059b4762e43581f2031d49dae4",
+      "audited_object_sha256": "d04df8e4d6c83290f06cc7f75850495070ba762fbf765a0197f98c0a380ca652",
+      "audit_source": "audit/Job21Wide145DeltaAudit.lean",
+      "audit_source_sha256": "8f03ef69647e46461db926f15128cc6f0321ed06b146d63f3000bc0b60ebe8ad",
+      "original_audit_log_sha256": "8c180255c7cda445e55475f7006f2a614c1016f3e91ffd2286742590f6ddcf97",
+      "axioms": {
+        "Job21Wide145Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job21Wide145Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job21Wide145Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job21Wide145Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job22Wide198Delta",
+      "receipt_sha256": "28267c223c3371b17deff7adeb7c2ecdd3145086057490546c1f1b8834ecd17f",
+      "parent_receipt_sha256": "936f9211d4a63414c19f39d326ff41b3bbf0afb6998ec82eb5ebb6e64d9a8eee",
+      "equivalence": "Job22Wide198Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "bafa7e8e2ee13d09a7575ca2887c9f78bd6772199f45b2b20a56357fd7a6d248",
+      "audited_object_sha256": "ed2d34841f22c3ab710867921b02c7b650b21b32e8ceda0a7de9b4366890f6a1",
+      "audit_source": "audit/Job22Wide198DeltaAudit.lean",
+      "audit_source_sha256": "d0f4b9112c9a67183c3b09ad39b0ab1bd2b0345ce870b12aefa9d206fd571c70",
+      "original_audit_log_sha256": "e795fb5974dda4012b1a225415a62e3a900addf33f21e061de7fd6e86f4c878a",
+      "axioms": {
+        "Job22Wide198Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job22Wide198Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job22Wide198Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job22Wide198Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job24Gap6DirectDelta",
+      "receipt_sha256": "7d4f45b0b7609541e9261f99962231eb7eba8eac4744c6cc2ecb77051d3b89fa",
+      "parent_receipt_sha256": "28267c223c3371b17deff7adeb7c2ecdd3145086057490546c1f1b8834ecd17f",
+      "equivalence": "Job24Gap6DirectDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "bc6a0765caf759cf0db4bd0ecea334f993f3fbce4373a0b0f98a512e011cc7cf",
+      "audited_object_sha256": "13a120ff3396ae05e94381f7c2b961b6c920e848df1a03ac6ea8349f54d1c46f",
+      "audit_source": "audit/Job24Gap6DirectDeltaAudit.lean",
+      "audit_source_sha256": "797dfc9aa5ad7a08585c474359dcd3779879b4cd768c6cfc92b4aec8b547afbd",
+      "original_audit_log_sha256": "d3c986f7993325e4a8dac40631527922e04c394ef60a7f5308114d4e5b096a97",
+      "axioms": {
+        "Job24Gap6DirectDelta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job24Gap6DirectDelta.each": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job24Gap6DirectDelta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job24Gap6DirectDelta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job24Gap6DirectDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job25Chain83Delta",
+      "receipt_sha256": "e9b67c90ed61e1d1f32d8706eb5bb78befb05e6e06f46cca7a30dfbadeb74285",
+      "parent_receipt_sha256": "7d4f45b0b7609541e9261f99962231eb7eba8eac4744c6cc2ecb77051d3b89fa",
+      "equivalence": "Job25Chain83Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "f48abc5d0c81def2fb0652a02d50fc589d563cfc29860f792277a076c0aec9af",
+      "audited_object_sha256": "006e6b8180031fce2f14d7c92f5fcfeb307ac71a35232beaeaa66f8ee33dfb19",
+      "audit_source": "audit/Job25Chain83DeltaAudit.lean",
+      "audit_source_sha256": "439f08c15d896d576c8f50f73da2cc0a124390b713c7135bd3d1cc52d6589552",
+      "original_audit_log_sha256": "de91987ec9487cfb99976bb29cc75e6a68ac1a3e807441365d404ab8a01bbadd",
+      "axioms": {
+        "Job25Chain83Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job25Chain83Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job25Chain83Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job25Chain83Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job26Gap6OddInverseDelta",
+      "receipt_sha256": "78b3a5ccbd1047df4a410472846e314a342e45db5a5e6819a2800cbf0c42893c",
+      "parent_receipt_sha256": "e9b67c90ed61e1d1f32d8706eb5bb78befb05e6e06f46cca7a30dfbadeb74285",
+      "equivalence": "Job26Gap6OddInverseDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "5117636246f35bd657f6ec58beaf45685794fa21cb49372fe9adf3b1b776494d",
+      "audited_object_sha256": "ff7f94e0975e0a3c2d1c26d4f53037819bec311d3de456c1738202125b9c8524",
+      "audit_source": "audit/Job26Gap6OddInverseDeltaAudit.lean",
+      "audit_source_sha256": "792577bf94b1d500306392dc7d64c52b7c85a577683d043704027e624cef4c6f",
+      "original_audit_log_sha256": "c43602aa4d239ec58dca2cdac8f5f4d22c23c0c7ab033d64c73b9d28dac60047",
+      "axioms": {
+        "Job26Gap6OddInverseDelta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job26Gap6OddInverseDelta.each": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job26Gap6OddInverseDelta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job26Gap6OddInverseDelta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job26Gap6OddInverseDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job27Wide64Delta",
+      "receipt_sha256": "0a234ee5097eda79f33c98a0262353b4b83a7f825cdd91205628c2b9db2af8e0",
+      "parent_receipt_sha256": "78b3a5ccbd1047df4a410472846e314a342e45db5a5e6819a2800cbf0c42893c",
+      "equivalence": "Job27Wide64Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "38e97a932d46294e94d19f3573900fb6d758b6d8bf353b11065fdf3963dd1953",
+      "audited_object_sha256": "94a4bc28639fc83d60e4069ab969db0231be6eb26f71c68cde891d6515e94775",
+      "audit_source": "audit/Job27Wide64DeltaAudit.lean",
+      "audit_source_sha256": "6479c458521f1387fea80738e728b0cb7d1eba55b3895084ccc6a39f75d1316e",
+      "original_audit_log_sha256": "77b1b5042357b410cb93a0e1ad3e810fe45492c91fba6e0d5015f629a45dea5a",
+      "axioms": {
+        "Job27Wide64Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job27Wide64Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job27Wide64Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job27Wide64Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job28AstraBankDelta",
+      "receipt_sha256": "3ddefb0f945f175c8a301a831b6d1550c9d40b9eab044fb1fefacfa86ad39e43",
+      "parent_receipt_sha256": "0a234ee5097eda79f33c98a0262353b4b83a7f825cdd91205628c2b9db2af8e0",
+      "equivalence": "Job28AstraBankDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "2b23a1cd61de4336934de32156e35e12c915f278f6d7c52f3526a915c68dfb88",
+      "audited_object_sha256": "c8962c663621db6df811632401357452dced946293f4bca360ca02709c073231",
+      "audit_source": "audit/Job28AstraBankDeltaAudit.lean",
+      "audit_source_sha256": "3d3ae04f89581725de60d06508a82bf538ee7f647c7b7fd9a183bf7f9abc7c6f",
+      "original_audit_log_sha256": "ee46b045f348acec268af3a88a5c454b98e2b7d891053175c5a84084a2632719",
+      "axioms": {
+        "Job28AstraBankDelta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job28AstraBankDelta.each": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job28AstraBankDelta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job28AstraBankDelta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job28AstraBankDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job29R39AdjacentDelta",
+      "receipt_sha256": "66c07ef9eb96b21ef049e01d6ae8e43465afc9326ffaf9f9c142b0eea0c2dabe",
+      "parent_receipt_sha256": "3ddefb0f945f175c8a301a831b6d1550c9d40b9eab044fb1fefacfa86ad39e43",
+      "equivalence": "Job29R39AdjacentDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "957447d4d3c5fbdb66223dfb8607434be3bd7fad97ca0f857a3b376108bdc6a0",
+      "audited_object_sha256": "0187bb67a0a7acd7b5b0bf1b0f4d0a88ec062eada9eb575cd6bed7fe1cc7ca84",
+      "audit_source": "audit/Job29R39AdjacentDeltaAudit.lean",
+      "audit_source_sha256": "69ca4ea1276244ba7b9353b76d8743db3dd4c4a623710ecbcd8322b4eab24455",
+      "original_audit_log_sha256": "6aeab495def3f1dcb7822031c81f79e04fc8f7fe37c90124b2b613d8e3828118",
+      "axioms": {
+        "Job29R39AdjacentDelta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job29R39AdjacentDelta.each": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job29R39AdjacentDelta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job29R39AdjacentDelta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job29R39AdjacentDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job30R39TerminalBankDelta",
+      "receipt_sha256": "fb272e48c6a4522b89746888de81cdd3a233a10ce5131a79b5d58ab17e4d0e26",
+      "parent_receipt_sha256": "66c07ef9eb96b21ef049e01d6ae8e43465afc9326ffaf9f9c142b0eea0c2dabe",
+      "equivalence": "Job30R39TerminalBankDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "7c658de000ae12f05a624751f7489bfdefddfc45ecb5bb0b03995bb6297efd59",
+      "audited_object_sha256": "169854ac17cd2dac4a558ac7c9f6bceff49b090dd919471d5158afd404454e5b",
+      "audit_source": "audit/Job30R39TerminalBankDeltaAudit.lean",
+      "audit_source_sha256": "1e712c236b57d158725a4305236adad0beff83a58b51d130734062377744cbf7",
+      "original_audit_log_sha256": "258280acc85e0db0dd138653b29a062182a369e85a2f94c9ba750aa019af3b1d",
+      "axioms": {
+        "Job30R39TerminalBankDelta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job30R39TerminalBankDelta.each": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job30R39TerminalBankDelta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job30R39TerminalBankDelta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job30R39TerminalBankDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job31R39ShadowSourceDelta",
+      "receipt_sha256": "5ae187b039003ae3b93fb0f3cf6441e04014a0b319ba275ee774c7a0ec23d562",
+      "parent_receipt_sha256": "fb272e48c6a4522b89746888de81cdd3a233a10ce5131a79b5d58ab17e4d0e26",
+      "equivalence": "Job31R39ShadowSourceDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "b05a8b516b03493c8262d74b78d024f15385394cb584d09a20d249cbaab7bc48",
+      "audited_object_sha256": "416b5ed73a79253011b9e75d32f1726535b17c9d8a6ed24405d3ce29df80bf62",
+      "audit_source": "audit/Job31R39ShadowSourceDeltaAudit.lean",
+      "audit_source_sha256": "506031e983ad4f0a39aef46f697f6bfa10385ce62d7089cda678cf86881f73f4",
+      "original_audit_log_sha256": "c137f8cb854b890baf1406a407f8784fa97433a8bdb13f0f0bd27b81cba22b32",
+      "axioms": {
+        "Job31R39ShadowSourceDelta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job31R39ShadowSourceDelta.each": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job31R39ShadowSourceDelta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job31R39ShadowSourceDelta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job31R39ShadowSourceDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job32Shadow17BridgeDelta",
+      "receipt_sha256": "348e487c55f1d0b7bd5114856b3ed897e9aa06cc7af9c0b88fce1198abcec706",
+      "parent_receipt_sha256": "5ae187b039003ae3b93fb0f3cf6441e04014a0b319ba275ee774c7a0ec23d562",
+      "equivalence": "Job32Shadow17BridgeDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "6d406654380bbdd2501d29a857036332280ce4d2700584f9042ec5f34b2ae17e",
+      "audited_object_sha256": "0b1b7905c313a681789d032fcb981ce29d37591b869b579b60734125ea007152",
+      "audit_source": "audit/Job32Shadow17BridgeDeltaAudit.lean",
+      "audit_source_sha256": "649c49ff255b1a047d423eceba152ccc981d7dba2525b3a060e551ec727fcbeb",
+      "original_audit_log_sha256": "527743d73cb95468d17baa1f830a676208f41fb2efda3e6d80c3573d38149baf",
+      "axioms": {
+        "Job32Shadow17BridgeDelta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job32Shadow17BridgeDelta.each": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job32Shadow17BridgeDelta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job32Shadow17BridgeDelta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job32Shadow17BridgeDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job33Charge20EndpointsDelta",
+      "receipt_sha256": "53d6230168c1b00028d788e4f488a69dc25518ad34f330fd3f3b4b19036d9508",
+      "parent_receipt_sha256": "348e487c55f1d0b7bd5114856b3ed897e9aa06cc7af9c0b88fce1198abcec706",
+      "equivalence": "Job33Charge20EndpointsDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "063591a454e75fb1a3703ebbb607431d01ad402de9fbb837fd22e718f1a8c0e7",
+      "audited_object_sha256": "76dcb214cf30f1a40cc19e5fe6762bb94fe70f54fb967293a08636cbf8cddeb2",
+      "audit_source": "audit/Job33Charge20EndpointsDeltaAudit.lean",
+      "audit_source_sha256": "16cb445be66cb1f3ed1332bdf351574226a8ca6c2af72ad184a1b456d5465fa3",
+      "original_audit_log_sha256": "6e326be5c69a1450d2c9ba2830cab7fad0e9363919bebf002ea9df348787a302",
+      "axioms": {
+        "Job33Charge20EndpointsDelta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job33Charge20EndpointsDelta.each": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job33Charge20EndpointsDelta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job33Charge20EndpointsDelta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job33Charge20EndpointsDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job34to36CrossCycleDelta",
+      "receipt_sha256": "d8f180c094d79cbac804876cf31cf9bf57415bec76bf79fcfd267f7b5ea9c1e2",
+      "parent_receipt_sha256": "53d6230168c1b00028d788e4f488a69dc25518ad34f330fd3f3b4b19036d9508",
+      "equivalence": "Job34to36CrossCycleDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "0e6dfc1a0c2289a75cb37ed87125bddb58e15af2d5382fe08b69341cf2889ddd",
+      "audited_object_sha256": "240cfa3c974b7d04674dd6ecfd40cf981e074a5dd30251fbb9b0ff54c9c81f68",
+      "audit_source": "audit/Job34to36CrossCycleDeltaAudit.lean",
+      "audit_source_sha256": "669c2e66f5bafd984737977ab853f7e4b6887206670b7c20633d4f6968846337",
+      "original_audit_log_sha256": "3feb9efa5f3942560716448af9f4b91dec6d641aa4735e0b3af87de6bc1ace60",
+      "axioms": {
+        "Job34to36CrossCycleDelta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job34to36CrossCycleDelta.each": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job34to36CrossCycleDelta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job34to36CrossCycleDelta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job34to36CrossCycleDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job37CrossCycleChain229Delta",
+      "receipt_sha256": "d9de90fa0ad6325cc9f24accae421e26b963e2a718a66a74da7096584f14c172",
+      "parent_receipt_sha256": "d8f180c094d79cbac804876cf31cf9bf57415bec76bf79fcfd267f7b5ea9c1e2",
+      "equivalence": "Job37CrossCycleChain229Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "09b1f2c3c0aa818e1c6a9c55f8d7d501ecfe9c4398d53359266160933c4e66b4",
+      "audited_object_sha256": "30c9c240ae733010af6aa9bd8bbcbfb02302b84b30262da2c45e46f4d95dcc02",
+      "audit_source": "audit/Job37CrossCycleChain229DeltaAudit.lean",
+      "audit_source_sha256": "3071859112ccc24e61032199ea844ba9a393ed2c99348041c43e2cbc1c924fc9",
+      "original_audit_log_sha256": "4164636a7068f68abee0cfa2c046e5766cef0c9aea1b4d098f4d551348d28137",
+      "axioms": {
+        "Job37CrossCycleChain229Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job37CrossCycleChain229Delta.each": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job37CrossCycleChain229Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job37CrossCycleChain229Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job37CrossCycleChain229Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job38Positive2Delta",
+      "receipt_sha256": "1cf295ab2cb42b985c6a4f0b3e1a3bcc9c7f5531732c7cfad80cb899ddc06b73",
+      "parent_receipt_sha256": "d9de90fa0ad6325cc9f24accae421e26b963e2a718a66a74da7096584f14c172",
+      "equivalence": "Job38Positive2Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "72234cf2d9661c10dab493e9d17f9da7fab1d95999a1ea7ccfef5f282649af62",
+      "audited_object_sha256": "4f45d50f4ec4044859770c231cb9299f6a99ff407d4d8acdc281118a2dc852a5",
+      "audit_source": "audit/Job38Positive2DeltaAudit.lean",
+      "audit_source_sha256": "42485d6c17686f55139e7ccfe12fe8e401a0cbf20f667a08c47ee5aec066666d",
+      "original_audit_log_sha256": "76a51b6bf4a1eb146208faf1caf63e4186c256f99f4b02d73bd032e443cb0bc9",
+      "axioms": {
+        "Job38Positive2Delta.witness167": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job38Positive2Delta.witness1021": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job38Positive2Delta.each167": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job38Positive2Delta.each1021": [
+          "propext"
+        ],
+        "Job38Positive2Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job38Positive2Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job38Positive2Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job39HighShadowDelta",
+      "receipt_sha256": "4360f0a2038b2a7e6c9f0800175e4c18ddc8c404c95ef21f8838cc47c21edc61",
+      "parent_receipt_sha256": "1cf295ab2cb42b985c6a4f0b3e1a3bcc9c7f5531732c7cfad80cb899ddc06b73",
+      "equivalence": "Job39HighShadowDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "34982fa17ae9f5031f70870f586cffdace53f920b92155c02055dc208accb524",
+      "audited_object_sha256": "0eec1c28110a295dc715e5a67308c0880839e02c631822c71ee650337c5cc2b4",
+      "audit_source": "audit/Job39HighShadowDeltaAudit.lean",
+      "audit_source_sha256": "d1ab80974cf0c1291167792dba82329ac6c4ba2e29e76adb6dab791710a48bcc",
+      "original_audit_log_sha256": "76911d6067b61d79e0cd1a604e203c3ff131524cd2d3ebce33bdf8976f5a97b8",
+      "axioms": {
+        "Job39HighShadowDelta.witness167": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job39HighShadowDelta.witness1021": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job39HighShadowDelta.each167": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job39HighShadowDelta.each1021": [
+          "propext"
+        ],
+        "Job39HighShadowDelta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job39HighShadowDelta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job39HighShadowDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job40HighShadow13Delta",
+      "receipt_sha256": "d54eb9dc69fadfba35d155be23d76d1b3fd2a365dbe77cfb5392dbcad1eeb318",
+      "parent_receipt_sha256": "4360f0a2038b2a7e6c9f0800175e4c18ddc8c404c95ef21f8838cc47c21edc61",
+      "equivalence": "Job40HighShadow13Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "5288119ca358f0af5e3b610c29a15f714028bfa46f258a928bc206affbda1cbf",
+      "audited_object_sha256": "ff3251a65f1a3b3aec85e3ab85b28d194c74a3429dc50ea1151969d8d3fe01de",
+      "audit_source": "audit/Job40HighShadow13DeltaAudit.lean",
+      "audit_source_sha256": "4f3cfa72110242f440387fbc8884005c3688c4ad3ce9f8821e60b6fa467e2a85",
+      "original_audit_log_sha256": "1cd37addcbd779d1f5977431ed0ce6cadd7f93fab7671c735e095b266270f907",
+      "axioms": {
+        "Job40HighShadow13Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job40HighShadow13Delta.each": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job40HighShadow13Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job40HighShadow13Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job40HighShadow13Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job41HighShadow9Delta",
+      "receipt_sha256": "1581a220a65bacff8806134c5d05e5c4a7386463f76d9922255a0dc0a15e96cb",
+      "parent_receipt_sha256": "d54eb9dc69fadfba35d155be23d76d1b3fd2a365dbe77cfb5392dbcad1eeb318",
+      "equivalence": "Job41HighShadow9Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "4dc201221f2f3d75295a941d396faa5892357cd39532531f3386eaba038b3402",
+      "audited_object_sha256": "46880c3fd63a462e7c657d42318b4b14d7fe4a053e4e03a8d6373f81d6b41c31",
+      "audit_source": "audit/Job41HighShadow9DeltaAudit.lean",
+      "audit_source_sha256": "979d85b3556dcc0235b8459e2d23567a467624a71de484c0526c76ccc1896a0e",
+      "original_audit_log_sha256": "c8c00a5ffcf8df5c88f0df95cb6d2271f27cf072636c10a295ce0c747e5cc97d",
+      "axioms": {
+        "Job41HighShadow9Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job41HighShadow9Delta.each": [
+          "propext"
+        ],
+        "Job41HighShadow9Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job41HighShadow9Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job41HighShadow9Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job42HighShadow167H9Delta",
+      "receipt_sha256": "3b09eeb5416e3d6ab459a7e625ab010791d0dd1d55bc5f9ae644a10775dea550",
+      "parent_receipt_sha256": "1581a220a65bacff8806134c5d05e5c4a7386463f76d9922255a0dc0a15e96cb",
+      "equivalence": "Job42HighShadow167H9Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "b15dda7431152ddc19084cfa85cfedafaaa430e4f8b5942509925d3ede103581",
+      "audited_object_sha256": "1c678de517a891da86868bc3f758b767acca1525c6247be36068a967086396a8",
+      "audit_source": "audit/Job42HighShadow167H9DeltaAudit.lean",
+      "audit_source_sha256": "bcf464d2c90fb1435123683c043604bd981b4fb45ef63309f6f7a57b9ef6cb1b",
+      "original_audit_log_sha256": "81acaf32529e9fb804a1c81266ff4a0968987eae04e5ac9208cb6329cb999bb5",
+      "axioms": {
+        "Job42HighShadow167H9Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job42HighShadow167H9Delta.each": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job42HighShadow167H9Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job42HighShadow167H9Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job42HighShadow167H9Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R107Adaptive.checked523": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job43MixedEven167Delta",
+      "receipt_sha256": "544c11588d890a0f1d6ce4725980dff117b099b93aecc2f16b09f318d916c7d7",
+      "parent_receipt_sha256": "3b09eeb5416e3d6ab459a7e625ab010791d0dd1d55bc5f9ae644a10775dea550",
+      "equivalence": "Job43MixedEven167Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "ccf87efb8dbf97cfaddaebe2c9acdd26a122a50e81a5b60835f1f3319fbc6252",
+      "audited_object_sha256": "ba28ebf8bf5f385c7344955f525d9c70486f54650ff749d1fde1b5c9d16aaed1",
+      "audit_source": "audit/Job43MixedEven167DeltaAudit.lean",
+      "audit_source_sha256": "61566eaa50ce81e04b7c87da8522cf12a00ae54b3dcf4a4653ef49b8d6faeff5",
+      "original_audit_log_sha256": "413b982ff811dd02190dbf0ad70490c6c897a0014b4dd05b51a54d77c32aa15b",
+      "axioms": {
+        "Job43MixedEven167Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job43MixedEven167Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job43MixedEven167Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job43MixedEven167Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job44Low43Delta",
+      "receipt_sha256": "b8cd527c5ae1bfbbe3a2da27f38687c8d8b4906dbb719cdd00f1bd3d841e4a87",
+      "parent_receipt_sha256": "544c11588d890a0f1d6ce4725980dff117b099b93aecc2f16b09f318d916c7d7",
+      "equivalence": "Job44Low43Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "65115e29f175592e3f1cc226633713b6a860fd0acf6e0fb35e128744e6d0cb07",
+      "audited_object_sha256": "b57a92934bdb7720758038ae5071a695ce3d9023f32e4e0117224bb910c10ea6",
+      "audit_source": "audit/Job44Low43DeltaAudit.lean",
+      "audit_source_sha256": "a9a476aefc44a6678e76cbc6ab26b6b9ded92e55b5cbc7fd3e7536ecdc3c4a4f",
+      "original_audit_log_sha256": "0c8b9f07ceee71179208f66694b6a8a982b2d02e77dba543ba10cd007500afb6",
+      "axioms": {
+        "Low43Admit167.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Low43Physical167.bridge": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Low43Active167.paid167": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Low43Fresh167.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job44Low43Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job44Low43Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job44Low43Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job44Low43Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job45CommonLow167Delta",
+      "receipt_sha256": "4e5a1e3deaaf56bd3f538cf74f2a073b06552f659fd6b3a5e241c9fab87ed956",
+      "parent_receipt_sha256": "b8cd527c5ae1bfbbe3a2da27f38687c8d8b4906dbb719cdd00f1bd3d841e4a87",
+      "equivalence": "Job45CommonLow167Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "4a5ecde591dd18e0a74ac7d0b121e1e5ae992252cd3d3677e9b7af2978f82fcc",
+      "audited_object_sha256": "e1db9e95bb00dec6f401c0cf7d3f3427a99bb30ca11efdf4a1d842a3bc96afd4",
+      "audit_source": "audit/Job45CommonLow167DeltaAudit.lean",
+      "audit_source_sha256": "135e253e2c5b7b608792d804a44afc32ff306eed4bd5e5283bf7b04a010d9693",
+      "original_audit_log_sha256": "3b8b2ed94cad81f70de42ba5fa2c1caddb2f71563b32d53fabd958aa12fd8a50",
+      "axioms": {
+        "CommonLowAdmit167.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CommonLowPhysical167.bridge": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CommonLowActive167.paid167": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CommonLowFresh167.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job45CommonLow167Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job45CommonLow167Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job45CommonLow167Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job45CommonLow167Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job46Red19Delta",
+      "receipt_sha256": "28f1e674c4e47e6ea14e0e19b6aaabd410b94f42a7fd038f40bf11bbf1a72385",
+      "parent_receipt_sha256": "4e5a1e3deaaf56bd3f538cf74f2a073b06552f659fd6b3a5e241c9fab87ed956",
+      "equivalence": "Job46Red19Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "0d266776a763a389645bf3c5c2a73899f92ef9bb132b9f30fc7afafe978caf1e",
+      "audited_object_sha256": "81e395bd77ea330d5d9c5536954f8c5b316dc4d4380d8d953d7be906e9327bea",
+      "audit_source": "audit/Job46Red19DeltaAudit.lean",
+      "audit_source_sha256": "c0be5d678d949b34f33fedfe48577959008b2ebbffad2803156360d4020639a3",
+      "original_audit_log_sha256": "ee6016db6cb3b8eb8747b4ffc976ac215e8c54c854883bd927e172e79c66079c",
+      "axioms": {
+        "Red19Fresh167.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Red19Replay.redSource": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Red19Replay.redW": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Red19Replay.redZ": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Job46Red19Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job46Red19Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job46Red19Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job46Red19Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job47Common75Delta",
+      "receipt_sha256": "bb7b2373860c35b9f852b50327a4f48c6abc782e532c88da06b748ec8b4d7c6c",
+      "parent_receipt_sha256": "28f1e674c4e47e6ea14e0e19b6aaabd410b94f42a7fd038f40bf11bbf1a72385",
+      "equivalence": "Job47Common75Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "2f61574389ca1be9e083bfc0a561cac3c96fe51ca42f8313931ef6d9a6d3bd90",
+      "audited_object_sha256": "99539a5a59edae92be1036db525264a9c60cff4bd4368bc7b7cf0714769775cf",
+      "audit_source": "audit/Job47Common75DeltaAudit.lean",
+      "audit_source_sha256": "cb4923248ac19ab0224fe6ae68b9bb57e834fb75d25ce67dee10cb2746502d94",
+      "original_audit_log_sha256": "2bbed75d9d15db634419feea712eb23d89f568c8179a9e4a37606f3dbd1122cd",
+      "axioms": {
+        "Job47Common75Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job47Common75Delta.witnessOne": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job47Common75Delta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job47Common75Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job47Common75Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job48CommonDeepDelta",
+      "receipt_sha256": "a0795ac7274b7ac0ffade38187919009e1d5c14bc9bd687140c8316c948268f0",
+      "parent_receipt_sha256": "bb7b2373860c35b9f852b50327a4f48c6abc782e532c88da06b748ec8b4d7c6c",
+      "equivalence": "Job48CommonDeepDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "f64d552b077e9d6f566295fcce4c1db295f4deda39d71337bfa309f87004194f",
+      "audited_object_sha256": "30e54884af974fc6f050eba7a3fb6d3e000160bc2fd8929bcdf58994c98cf1c7",
+      "audit_source": "audit/Job48CommonDeepDeltaAudit.lean",
+      "audit_source_sha256": "5a3f5e28987271e5e820bdcebc9043e7e9514536b4f14884ecd722cde7b0be1c",
+      "original_audit_log_sha256": "e0eb543134f0df477c259f1b70a60ce40205bd7e186a87e302273d5507409aa1",
+      "axioms": {
+        "Job48CommonDeepDelta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job48CommonDeepDelta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job48CommonDeepDelta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job48CommonDeepDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job49CommonHistoricDelta",
+      "receipt_sha256": "a6b65340d5ced160fc5a73ba3eb8bfa22890d16a1dc2b444fdf8abca1cf26f5a",
+      "parent_receipt_sha256": "a0795ac7274b7ac0ffade38187919009e1d5c14bc9bd687140c8316c948268f0",
+      "equivalence": "Job49CommonHistoricDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "aef6ec855e6cd0d3daadb7af1e4f611a2f4b32e576df561ea2a49e50f4b89f6d",
+      "audited_object_sha256": "a036fefa646f9c25f9d18f5031661b16e77d25b18112aae297b2742ae19a1d35",
+      "audit_source": "audit/Job49CommonHistoricDeltaAudit.lean",
+      "audit_source_sha256": "209f8869b1a440938679d4e04e758fc12ff59519db5c131469a3c0e886c47dde",
+      "original_audit_log_sha256": "41c3d3caa4d027b2c3b9abeae8d006ee773c7e1c5b598972ab4eb263feacb3dd",
+      "axioms": {
+        "Job49CommonHistoricDelta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job49CommonHistoricDelta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job49CommonHistoricDelta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job49CommonHistoricDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job50ExceptTwoDelta",
+      "receipt_sha256": "9eee477e0bf3810c8512638ee2560340244346e8126078bcdd5a73de84dcf3a5",
+      "parent_receipt_sha256": "a6b65340d5ced160fc5a73ba3eb8bfa22890d16a1dc2b444fdf8abca1cf26f5a",
+      "equivalence": "Job50ExceptTwoDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "b8829ddddac8671938d088790efb3464c6be82cb317c4499b9882f9fc3cd642a",
+      "audited_object_sha256": "8cd290c1026c867766ce34bc14039a046b9d817d97895685b463f9a3bfa8d0ac",
+      "audit_source": "audit/Job50ExceptTwoDeltaAudit.lean",
+      "audit_source_sha256": "92aa775651ba595f3bbe80ee79122bd73be5ef4768e2d8fab18381cb3c16387a",
+      "original_audit_log_sha256": "52b45cf384940415cac9d8f28c883aee39a34a1cc7221a47743f63c4b7bfada9",
+      "axioms": {
+        "Job50ExceptTwoDelta.witnessGuard": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Job50ExceptTwoDelta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job50ExceptTwoDelta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job50ExceptTwoDelta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job50ExceptTwoDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job51AllDelta",
+      "receipt_sha256": "958faefec8895c05cfa0b9e6dcfc60a0ffe3b34979e306bcccbb19f6d65e9569",
+      "parent_receipt_sha256": "9eee477e0bf3810c8512638ee2560340244346e8126078bcdd5a73de84dcf3a5",
+      "equivalence": "Job51AllDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "df807219fd7bfafe3831bb9bafc6da591fba8c80b691bd71e38ad19aca40d839",
+      "audited_object_sha256": "b4aa606a17ebfe9c07f615ce94dceee57117b6dacf3bd33176fb3e80c6f2fcb6",
+      "audit_source": "audit/Job51AllDeltaAudit.lean",
+      "audit_source_sha256": "0e3b39140c4066ab27db743215a6e75bc6a2313adbcc4c71f7160555c562b8df",
+      "original_audit_log_sha256": "d705c9d9ebb0f0de985fa93bda7377d882519af8ae59f8b9e6ef9bf0659e83d8",
+      "axioms": {
+        "Job51AllDelta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job51AllDelta.restore_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job51AllDelta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job51AllDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job53T45Delta1021",
+      "receipt_sha256": "20f74118aca473e1eed976c9f8f3a58f93123b5ab17402db4a5c8059d4028023",
+      "parent_receipt_sha256": "958faefec8895c05cfa0b9e6dcfc60a0ffe3b34979e306bcccbb19f6d65e9569",
+      "equivalence": "Job53T45Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "baa3d4d81e9b6ce9b2004b6a6390710b9d551d6d38a236428a3ca77dc1fe821a",
+      "audited_object_sha256": "8ab9ce82fdd5b6715cf4b10391a93476d508ac9e1ed6a5c256fcacb500324a50",
+      "audit_source": "audit/Job53T45Delta1021Audit.lean",
+      "audit_source_sha256": "fa33fcd83c7c667f15eb594f41dc8f9fc34deb6062e96fab2ab3afb6f4fd8411",
+      "original_audit_log_sha256": "4614a18e2ae1239aa51e843fc367d1a5829de97120babd5a59cc1720388aa978",
+      "axioms": {
+        "Job53T45Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job53T45Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job53T45Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job54Offset17Delta1021",
+      "receipt_sha256": "dc22a21876922bf1c661860ec1410c6878aa6624a7bb78b478969d0c872c77d4",
+      "parent_receipt_sha256": "20f74118aca473e1eed976c9f8f3a58f93123b5ab17402db4a5c8059d4028023",
+      "equivalence": "Job54Offset17Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "0ef4ef5c44e2bae4245bab96f5f8d354ea4e6e760a0c074b789b8a05601698d0",
+      "audited_object_sha256": "6d6b1c5e7ffa7e0d00d33cd9ad0d1cace5a53fa6a10ddca3c5038183460b47c4",
+      "audit_source": "audit/Job54Offset17Delta1021Audit.lean",
+      "audit_source_sha256": "0c22dc7f905b37e87cea156296e7e457ab4e249e656a378d4454212e46f9455b",
+      "original_audit_log_sha256": "3f784794ea39d0c6414b2fe891f43af7017b8d3e587ef013969174c039f8e2f3",
+      "axioms": {
+        "Job54Offset17Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job54Offset17Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job54Offset17Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job55Gap54Delta1021",
+      "receipt_sha256": "048bf54ffc0bdd64be7c8c6720410e8def636f62133f75d684163f11e9b2e947",
+      "parent_receipt_sha256": "dc22a21876922bf1c661860ec1410c6878aa6624a7bb78b478969d0c872c77d4",
+      "equivalence": "Job55Gap54Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "14110f42da543b6fe11a66da60f4d950cf7a6403950b33106957ba80ffa096d8",
+      "audited_object_sha256": "9605966e115ffccddf2df93ccaa3cf3255716d642d720573709c2c3b5076c42b",
+      "audit_source": "audit/Job55Gap54Delta1021Audit.lean",
+      "audit_source_sha256": "001f0c63ede8e96a2eec3f685bf48f1070e288638a61084f7ee25526b5c0e990",
+      "original_audit_log_sha256": "66c9128dc2a3a4e85110a770502f6e74dc9a01473a9232ea0c33c624a547145c",
+      "axioms": {
+        "Job55Gap54Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job55Gap54Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job55Gap54Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job56Gap47Delta1021",
+      "receipt_sha256": "9059c831e8ef5bdb7c638a6ca613bd815443790edc0a1cbe0c69b909fb223799",
+      "parent_receipt_sha256": "048bf54ffc0bdd64be7c8c6720410e8def636f62133f75d684163f11e9b2e947",
+      "equivalence": "Job56Gap47Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "7386706ed57067dca065348760357db0991b195d344567f15c05c2257d069ae0",
+      "audited_object_sha256": "b1441dd9888805a955c783456c462005b35515ed6e48643ee4c6cfae1b43bc74",
+      "audit_source": "audit/Job56Gap47Delta1021Audit.lean",
+      "audit_source_sha256": "58a62065c00cf898bd082be141d3c051e1c5d3860c791b59f7c57fabbf2cdd1f",
+      "original_audit_log_sha256": "4a95618329ef92912f4e9f4dbdf58d7bdd2636548c8b520e63d1ff67591829af",
+      "axioms": {
+        "Job56Gap47Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job56Gap47Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job56Gap47Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job57Gap14Delta1021",
+      "receipt_sha256": "0171ea2db94627f9811e87bb0aac11fe34e9cd4f38f1ee3ff39c5eba2c683cec",
+      "parent_receipt_sha256": "9059c831e8ef5bdb7c638a6ca613bd815443790edc0a1cbe0c69b909fb223799",
+      "equivalence": "Job57Gap14Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "3dc9e2aebb825992080ca63b1bf27cf7dba51bdc7305d71b3fa193dfe8101ec9",
+      "audited_object_sha256": "f66a53f05f3513f117d71480670c8b3936b13b8ef06a246e85baa108fa3d923b",
+      "audit_source": "audit/Job57Gap14Delta1021Audit.lean",
+      "audit_source_sha256": "4892512d8cd131cbf28dcf24b3af5cdd774fdbb8475aa511134dafb11b865f72",
+      "original_audit_log_sha256": "ea1a1eea36e4330bbafb224d57132da2edd341490b3a91e453408f5378f483e4",
+      "axioms": {
+        "Job57Gap14Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job57Gap14Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job57Gap14Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job58Gap8Delta1021",
+      "receipt_sha256": "1bf0c859045064fd772e39fccc7dcff350fa96dbabf2fa6a9e98a78f65fce62b",
+      "parent_receipt_sha256": "0171ea2db94627f9811e87bb0aac11fe34e9cd4f38f1ee3ff39c5eba2c683cec",
+      "equivalence": "Job58Gap8Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "a828911c9569e867d8f9da6ae1ab90ea9e84094fe18c1b23ac7bebba8b8e81f9",
+      "audited_object_sha256": "60fda94adeed7815ad5a43970471374f0afbe27cf6cf3d7f94f64c0db6ffe694",
+      "audit_source": "audit/Job58Gap8Delta1021Audit.lean",
+      "audit_source_sha256": "9dc6bf7ecc2b5111c0e7cf9660507d4ef0a44913e349086269ed61dafeb9ee9a",
+      "original_audit_log_sha256": "3ab428af4ec0dac0071d2a77a08144d91c38760b6c6079ba91aa28120f91b1ae",
+      "axioms": {
+        "Job58Gap8Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job58Gap8Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job58Gap8Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job59Run2Delta1021",
+      "receipt_sha256": "c2039f103fb2ce67d8a8fe05d396b6a0454db5dfd2fc51f66af797fe003cab6d",
+      "parent_receipt_sha256": "1bf0c859045064fd772e39fccc7dcff350fa96dbabf2fa6a9e98a78f65fce62b",
+      "equivalence": "Job59Run2Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "e99b856d0a7b90252217ad8d4df1ba3dae1b76b96e373ba172c21c9cb10361ca",
+      "audited_object_sha256": "6ca8c7cb8506b1f5ba3669a32fd7567d29720cdaaed7e16ab5b6a236171f9538",
+      "audit_source": "audit/Job59Run2Delta1021Audit.lean",
+      "audit_source_sha256": "0a8d3686944343e13b6a894a33e51861c09754d3eb71da9eae5c8413224570d7",
+      "original_audit_log_sha256": "f417704c5ef3a7e7fb5c634770b0e20c8b50d649f9baa05042d1fb5501a19546",
+      "axioms": {
+        "Job59Run2Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job59Run2Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job59Run2Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job60ExtraEvenDelta1021",
+      "receipt_sha256": "849ea266fd7ba052dcfe7b92b61f40f4d474b7928fd98d48aae5e94516e38626",
+      "parent_receipt_sha256": "c2039f103fb2ce67d8a8fe05d396b6a0454db5dfd2fc51f66af797fe003cab6d",
+      "equivalence": "Job60ExtraEvenDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "df8a4da2f757d08b0dde04359c460a594ceec53e9911a8d689fcc07973dca7d5",
+      "audited_object_sha256": "14d35880f291e34dd12e343d2b462eb8992a231ae397d425702da9c0a1b55559",
+      "audit_source": "audit/Job60ExtraEvenDelta1021Audit.lean",
+      "audit_source_sha256": "3d89d1d5d858110e6aa7e3c4fc877c72dadad20e37c8accd7600d0b7542fe5d9",
+      "original_audit_log_sha256": "918ff2e0bd3f7bb5f36d32a130c199253cf4591b992e59f4ec691d3996d0ed06",
+      "axioms": {
+        "Job60ExtraEvenDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job60ExtraEvenDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job60ExtraEvenDelta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job61RedV41Delta1021",
+      "receipt_sha256": "dc040d64b3c9777dab160e3cba629170951c1f17b9003f402d31d6793b852726",
+      "parent_receipt_sha256": "849ea266fd7ba052dcfe7b92b61f40f4d474b7928fd98d48aae5e94516e38626",
+      "equivalence": "Job61RedV41Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "8ec527e0277eb3723cb48efece596d102d5026da1c95a62b70154d31f2df4cee",
+      "audited_object_sha256": "7e4916dcb862a5a344804869953e8293bb9a66349bf4da2956746c47d82a0ece",
+      "audit_source": "audit/Job61RedV41Delta1021Audit.lean",
+      "audit_source_sha256": "27d101fddc4e567c01f2865dc817b4a2726a64bdbff9d17b854d9094ef9459c1",
+      "original_audit_log_sha256": "5cc9f1b04119899094273f56099c5a81204eda94d96cf59f24044e366797fc2e",
+      "axioms": {
+        "Job61RedV41Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job61RedV41Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job61RedV41Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job62ThreeEvenDelta1021",
+      "receipt_sha256": "c8da5aa377f65c7a79fe4fed6360e935633bc5412f5fd8e6c0a8873a1cbb8531",
+      "parent_receipt_sha256": "dc040d64b3c9777dab160e3cba629170951c1f17b9003f402d31d6793b852726",
+      "equivalence": "Job62ThreeEvenDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "65336284ef52f6e2fa59aaca7ecce446364453b758ee2e1457856e06a3731e3f",
+      "audited_object_sha256": "7cd0c572f5c3cd329116d15446ddc8486d661ee395b8abd73986366d58ed0622",
+      "audit_source": "audit/Job62ThreeEvenDelta1021Audit.lean",
+      "audit_source_sha256": "8e23f26742caf625c660478a4ce3ded74cc7e8a0ccef98b102dcb34e669cbc8a",
+      "original_audit_log_sha256": "ae416fb985df07d6584560b1c80c6aba8f714820b6897bbced0beb98f5e58733",
+      "axioms": {
+        "Job62ThreeEvenDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job62ThreeEvenDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job62ThreeEvenDelta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job63ThreeEvenOddDelta1021",
+      "receipt_sha256": "588ba68ec466a53690c79a9b54be4bb29d243019e40aebdd91c5331ff5b79ed2",
+      "parent_receipt_sha256": "c8da5aa377f65c7a79fe4fed6360e935633bc5412f5fd8e6c0a8873a1cbb8531",
+      "equivalence": "Job63ThreeEvenOddDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "47dd550cd75036238263a2f2b6683c2dd013d1ef43109063ef08874619d9caca",
+      "audited_object_sha256": "c462b55dd86132b6722c9e81ee0f36e37413cb95fae1ae693f1ead35516b90b2",
+      "audit_source": "audit/Job63ThreeEvenOddDelta1021Audit.lean",
+      "audit_source_sha256": "f22512758cd0aa8bec4e0bde1867f10d4c260c630d0fc5947094cd5880549377",
+      "original_audit_log_sha256": "fe1c866583c8beda25150040afb93a5030cbbf245dd8e643049db6ebd3548aa6",
+      "axioms": {
+        "Job63ThreeEvenOddDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job63ThreeEvenOddDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job63ThreeEvenOddDelta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job64RedV43Delta1021",
+      "receipt_sha256": "550d02c8040e399ee2ea2d22c772af1a425f83f345b84a96eb7cf5e9d585c86f",
+      "parent_receipt_sha256": "588ba68ec466a53690c79a9b54be4bb29d243019e40aebdd91c5331ff5b79ed2",
+      "equivalence": "Job64RedV43Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "de0c4a1dafbec81b0a1c07c28122d8ebe2455938a748c5d4ed33b4dfc76c9c17",
+      "audited_object_sha256": "dc73a8879627b1e46487b2df2504830b6247c15aa1645717aff61803ca9cd20f",
+      "audit_source": "audit/Job64RedV43Delta1021Audit.lean",
+      "audit_source_sha256": "defaba5e5153ec0efc950b907dc2bc46b089790c3adaf87e77997bcd1f1b5f70",
+      "original_audit_log_sha256": "9f9aba1fa44a2e9046b71b47b6759da79de9144d2a6dcae7b80eb134e2c555da",
+      "axioms": {
+        "Job64RedV43Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job64RedV43Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job64RedV43Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job65H9RationalDelta",
+      "receipt_sha256": "69a0afe06eec187bb052d07e5e7ed5b16944ecb0a206e0b586378c305d2bc723",
+      "parent_receipt_sha256": "550d02c8040e399ee2ea2d22c772af1a425f83f345b84a96eb7cf5e9d585c86f",
+      "equivalence": "Job65H9RationalDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "7d3844c0cdea2a030268048a3bf0f8981684b8666a63533c9e5da034f5eeae28",
+      "audited_object_sha256": "da9cd0d5d99727883ee5b77b42d7c2941cd41535f06d9321312351adbb0d0fe8",
+      "audit_source": "audit/Job65H9RationalDeltaAudit.lean",
+      "audit_source_sha256": "1c75b438475a5f11c0e5c8547c0f14920430ab6370138380f19b20e810ee8347",
+      "original_audit_log_sha256": "0304567cf8156df20124380b8b84c73a07c1a5751d46cb1b9fcef4b9e662c6f0",
+      "axioms": {
+        "Job65H9RationalDelta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job65H9RationalDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job65H9RationalDelta.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job66RedV44Delta1021",
+      "receipt_sha256": "98df8c1a6815107bbe0dfbf0484c3def7cb1361e5fd534d26b861209bd96acba",
+      "parent_receipt_sha256": "69a0afe06eec187bb052d07e5e7ed5b16944ecb0a206e0b586378c305d2bc723",
+      "equivalence": "Job66RedV44Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "e9d4082b019013dd2e217e61c353aa0bb95eea35d2d6e0390abc5af12ebde32d",
+      "audited_object_sha256": "8b040dbdf5695992ad81b56c6190807e1d0466ab2359d768a2489e7fe2531022",
+      "audit_source": "audit/Job66RedV44Delta1021Audit.lean",
+      "audit_source_sha256": "5c257c044c7f4a21466edfc06590ec6a65d049a9b6040f27ce9e31c5f9c37617",
+      "original_audit_log_sha256": "39c71b7f562e8b875e65cf488957f7b4a974a3faf3c98fa71fec6f39ba611565",
+      "axioms": {
+        "Job66RedV44Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job66RedV44Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job66RedV44Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job67RationalHeightDelta",
+      "receipt_sha256": "7832e0417e535a1b0efe989e75d768b349561f6ef9ad3a4242fff4dfad225bf9",
+      "parent_receipt_sha256": "98df8c1a6815107bbe0dfbf0484c3def7cb1361e5fd534d26b861209bd96acba",
+      "equivalence": "Job67RationalHeightDelta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "bfe0b17d65f0110d1a4818e3725ae940f5897c9d976fefdbd058f3040f8f7cf9",
+      "audited_object_sha256": "f1c90912f99b68fd4f929c8addd4397c37ae3bc59f3713590d2e7057f0df4d72",
+      "audit_source": "audit/Job67RationalHeightDeltaAudit.lean",
+      "audit_source_sha256": "60368431b47066090ebadec56bd656cbc9f7ef9ac761deca897ebf86dea0dda0",
+      "original_audit_log_sha256": "41c927e64451484177e9f42bc9f7c18147e0ff5e2a8a57dcf73032ef348d3f41",
+      "axioms": {
+        "Job67RationalHeightDelta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job67RationalHeightDelta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job67RationalHeightDelta.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job68RedV45Delta1021",
+      "receipt_sha256": "63675a80fc7e85f8e7a4a06bce40ddf18ae455cc4656cc7520e6191f10fbad78",
+      "parent_receipt_sha256": "7832e0417e535a1b0efe989e75d768b349561f6ef9ad3a4242fff4dfad225bf9",
+      "equivalence": "Job68RedV45Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "5679bd2cb4bfcae2820c1f036345c56e46216df818c4d8bcfea7b6dc984a7302",
+      "audited_object_sha256": "e7fccd55fc12f2175358b5b51486d43b1eed16b8d685fde40cd2035bfedd2adf",
+      "audit_source": "audit/Job68RedV45Delta1021Audit.lean",
+      "audit_source_sha256": "7d8e51d865797f36cfa152b5d01f66e84a5b1e19c322d539dd08bf7568a215f1",
+      "original_audit_log_sha256": "9cd9e4a641c48a16fc666ca8c296b51b5f028bf4a127b8cf8ec58d9cc0c5b9ee",
+      "axioms": {
+        "Job68RedV45Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job68RedV45Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job68RedV45Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job69RedRecutDelta1021",
+      "receipt_sha256": "742676a41d7122a83717ca459dc1c500e816f37112fe9c4bfb6c93de7b782e1e",
+      "parent_receipt_sha256": "63675a80fc7e85f8e7a4a06bce40ddf18ae455cc4656cc7520e6191f10fbad78",
+      "equivalence": "Job69RedRecutDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "24d8336f0a01ea9622cea5644efd1597fd67328c56f79ccde0099f1ba2df4d27",
+      "audited_object_sha256": "fa4d2d54221dfb6d77fbaeefc53499fa923141c1f34ea5fbb57c289b7053ad2a",
+      "audit_source": "audit/Job69RedRecutDelta1021Audit.lean",
+      "audit_source_sha256": "abd6fcfe3df6f60e77dba0f58724e46eafbd92d33c714b9a78880b51abf74d51",
+      "original_audit_log_sha256": "0f54e82921f077917e984425dea1513daa1e45b9b122ef70b0fbf2e2bc033d45",
+      "axioms": {
+        "Job69RedRecutDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job69RedRecutDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job69RedRecutDelta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job70RedV47Delta1021",
+      "receipt_sha256": "b832e0e1814e357c34f182087c369cc4925ceec3ef437e9da5251dd099be4433",
+      "parent_receipt_sha256": "742676a41d7122a83717ca459dc1c500e816f37112fe9c4bfb6c93de7b782e1e",
+      "equivalence": "Job70RedV47Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "1d3d66480def6a31d73c989097f6354d5bde92b1facc669b886ea3d87cbb425b",
+      "audited_object_sha256": "0ab581986790fc7b4fd7a5a467574ae3dbd647b9900df23e0d9103d06ba44190",
+      "audit_source": "audit/Job70RedV47Delta1021Audit.lean",
+      "audit_source_sha256": "f40134bac22a273c9e6a33828841344af19e2d6479dd221f1fe6b9fb7d054d3f",
+      "original_audit_log_sha256": "ff94a1304c00a57cbf93e037dd2df5f7e4f60854ca69f5b83c979dea717d4c21",
+      "axioms": {
+        "Job70RedV47Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job70RedV47Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job70RedV47Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job71RedV47JointDelta1021",
+      "receipt_sha256": "56eb06742fbd757055362e22af575cb8216273a8e6db4949c25cb73fc9c87af8",
+      "parent_receipt_sha256": "b832e0e1814e357c34f182087c369cc4925ceec3ef437e9da5251dd099be4433",
+      "equivalence": "Job71RedV47JointDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "5b17e1b07968ca4981f5faf91e4664ba340cc7329bd0a781ad7d12780b90dd17",
+      "audited_object_sha256": "f4ae40b255307c1cc14369d05b65afbb5dc59bfbe2196414bab4742957999ff2",
+      "audit_source": "audit/Job71RedV47JointDelta1021Audit.lean",
+      "audit_source_sha256": "f4e1d3569cb249c0db3a40ccc80a35ee709a559e88023926752aee4e83ad8585",
+      "original_audit_log_sha256": "8e34019f758eadef9957d2b7521dbbbdbaf5f47a6c7f5f9bacd64a03dd461c65",
+      "axioms": {
+        "Job71RedV47JointDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job71RedV47JointDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job71RedV47JointDelta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job72RedV48Delta1021",
+      "receipt_sha256": "f43165188dbdb3f38a7ef068827e7d3c6af11f6b91d315176afd5eafab0b5eac",
+      "parent_receipt_sha256": "56eb06742fbd757055362e22af575cb8216273a8e6db4949c25cb73fc9c87af8",
+      "equivalence": "Job72RedV48Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "1dcc945075aacf758b4e6575e302bf410b2672ab6c1177af6951600c2c6d27ce",
+      "audited_object_sha256": "08d56ca9130ac9f5d18eef438cc9bd60048c77963fed446445a482b8b1e3c3b2",
+      "audit_source": "audit/Job72RedV48Delta1021Audit.lean",
+      "audit_source_sha256": "a847bc2ca83f1ffb6c7b36794118eb6244ff90f7c2efb8131f991e3cbf04ef65",
+      "original_audit_log_sha256": "9f9c90dd036ee9bfbf4889d775139ecdc979effaab1e3a9948c2b99bd27496f7",
+      "axioms": {
+        "Job72RedV48Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job72RedV48Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job72RedV48Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job73RedV49Delta1021",
+      "receipt_sha256": "3b5aa5db567a8af11fcd3f3fa8fd554e2dfa406715cf24e17927681b2b979675",
+      "parent_receipt_sha256": "f43165188dbdb3f38a7ef068827e7d3c6af11f6b91d315176afd5eafab0b5eac",
+      "equivalence": "Job73RedV49Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "6140a69f3f42f0842c3435d6bc97cad1be69057df41ceacccd9735abf2ce4064",
+      "audited_object_sha256": "4336958e66110511908c4f0934e65468981684042edcf6009336b99d51f9541b",
+      "audit_source": "audit/Job73RedV49Delta1021Audit.lean",
+      "audit_source_sha256": "27354acc494d9b89592f7a243003e4a9a90433ceeaf5fa118f9e89f6d13a46f3",
+      "original_audit_log_sha256": "026384a0d9ff66f65d8cbda8e798b41a87189a79e92096582e99533bb1f97ca4",
+      "axioms": {
+        "Job73RedV49Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job73RedV49Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job73RedV49Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job74RedV50Delta1021",
+      "receipt_sha256": "21436861d7568d144c56b141e702a9b98a98c929482cee3630292d1d5dcca3c8",
+      "parent_receipt_sha256": "3b5aa5db567a8af11fcd3f3fa8fd554e2dfa406715cf24e17927681b2b979675",
+      "equivalence": "Job74RedV50Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "2736ac6ce6b90f96be7aa438bdd5d11b65800fd78a47cc30a0206f795aaeb2c4",
+      "audited_object_sha256": "9dc346987406fce82baf4e4490ade04e3feefaa0fba398ad02ed95c59d35059d",
+      "audit_source": "audit/Job74RedV50Delta1021Audit.lean",
+      "audit_source_sha256": "d21d6c4a0fe18f2701143aea62873a1ad0684aa4ab4b57121bb2ae40a39884f1",
+      "original_audit_log_sha256": "36059f894b0cde84df8cac7bcc4838418b59550b26d5cd8519c0df740a55f1d4",
+      "axioms": {
+        "Job74RedV50Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job74RedV50Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job74RedV50Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job75RedV51Delta1021",
+      "receipt_sha256": "f8673ca8bf89e3243051226b43d8e696bcf7688afab891eeece0930d0e463fff",
+      "parent_receipt_sha256": "21436861d7568d144c56b141e702a9b98a98c929482cee3630292d1d5dcca3c8",
+      "equivalence": "Job75RedV51Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "c1f5cbbbe96010e3650566fdfaad780d3c9b23c01b5c87aeb54cb75bbe34ce79",
+      "audited_object_sha256": "18cc2d6dbf2268a9e6424815b76f2fc58d97c9bf0e0598ed842cedef2553436e",
+      "audit_source": "audit/Job75RedV51Delta1021Audit.lean",
+      "audit_source_sha256": "9963ee95448f61caf2104052da97cdbe612de106bd14756eb320f8f6278e4f6f",
+      "original_audit_log_sha256": "1880946f98d87d737946d301a1d7444ed279abcd867347460869ff427cd2a99d",
+      "axioms": {
+        "Job75RedV51Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job75RedV51Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job75RedV51Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job76RedV52Delta1021",
+      "receipt_sha256": "320e2e490f71558f929419ad8834002681ecae24b5740ef05a17b48915528e31",
+      "parent_receipt_sha256": "f8673ca8bf89e3243051226b43d8e696bcf7688afab891eeece0930d0e463fff",
+      "equivalence": "Job76RedV52Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "ce24174d0fdd42146783d80c07c66824c7a40c510eec387823b48333ea760dd3",
+      "audited_object_sha256": "0c4eab8d09093a9c76a6645d526477170b1ce75bad8824961d29bbeb41d5493b",
+      "audit_source": "audit/Job76RedV52Delta1021Audit.lean",
+      "audit_source_sha256": "b61184172226f71ea2d53735bd4260405426978f2eb6bd59b1f01b2f597813c7",
+      "original_audit_log_sha256": "7230cf59ef60d4a1fa1316dfe22b3bf463409489b57c25ab35089aad203a41d1",
+      "axioms": {
+        "Job76RedV52Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job76RedV52Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job76RedV52Delta1021.exact_delta_after_active": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "module": "Job77V73DirectDelta1021",
+      "receipt_sha256": "e0b6fc7efc48e0fb0c0a6567e1714abb612e2b0581ee764415e45d6f6dfa5395",
+      "parent_receipt_sha256": "320e2e490f71558f929419ad8834002681ecae24b5740ef05a17b48915528e31",
+      "equivalence": "Job77V73DirectDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "b0011689518f99131b949aacd0e15c241bf6c77a99119214fd3e7ff8796e8426",
+      "audited_object_sha256": "bf21bfea6365464d9ab44fc8ddb76b15cdcefb48e120a7ea93bb0e037a4a95a9",
+      "audit_source": "audit/Job77V73DirectDelta1021Audit.lean",
+      "audit_source_sha256": "0dd28bf06f8527a02a2a0b4618fb4a4347314120e5da4c5f12f37acf1d32eb16",
+      "original_audit_log_sha256": "e88d9ef303cb26c0b9e21843e55024a5ff34276be472f629ce22b6108df59a41",
+      "axioms": {
+        "Job77V73DirectDelta1021.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job77V73DirectDelta1021.preserve_all_cuts": [
+          "propext"
+        ],
+        "Job77V73DirectDelta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job77V73DirectDelta1021.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job77V73DirectDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job77V73DirectDelta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job77V73DirectDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job78V75DirectDelta1021",
+      "receipt_sha256": "1dbb73d7716822edec62eec80b6f7d1dfc994ac4587c216679c5855f4088bd30",
+      "parent_receipt_sha256": "e0b6fc7efc48e0fb0c0a6567e1714abb612e2b0581ee764415e45d6f6dfa5395",
+      "equivalence": "Job78V75DirectDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "10c72f61b61a3619873d590ae389935670100e3fc8e819a6c2fa35cc25cf7465",
+      "audited_object_sha256": "2c018820921a2a9de765de181e5bdccae6a70d98ab3e805cdb81eecbe7f5cc12",
+      "audit_source": "audit/Job78V75DirectDelta1021Audit.lean",
+      "audit_source_sha256": "44f16113033d0cca7ec7ddc8bac2399769ea4e94e73334861301ac2ce80cf35a",
+      "original_audit_log_sha256": "56054d46e46c356e04403d9bb4f8ff2abc44913c40a2b9467c48f2c8e07aa408",
+      "axioms": {
+        "Job78V75DirectDelta1021.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job78V75DirectDelta1021.preserve_all_cuts": [
+          "propext"
+        ],
+        "Job78V75DirectDelta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job78V75DirectDelta1021.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job78V75DirectDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job78V75DirectDelta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job78V75DirectDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job79V76WideDelta1021",
+      "receipt_sha256": "950e2c986c0241304044e43f68f5b6c14353fba2b0f915b658eb722a18a7abed",
+      "parent_receipt_sha256": "1dbb73d7716822edec62eec80b6f7d1dfc994ac4587c216679c5855f4088bd30",
+      "equivalence": "Job79V76WideDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "7257786137971898326048d4792127ca92db2b9a609284239d41ad788bbc462a",
+      "audited_object_sha256": "a10f286dfb82a49bbb120d56021cf637a63b2c879f4e6fbf2feae2ccadcc3b42",
+      "audit_source": "audit/Job79V76WideDelta1021Audit.lean",
+      "audit_source_sha256": "7544b41692f40352e2cedee35556b242e2d450d34e94c3b75f546ba36a4aeb16",
+      "original_audit_log_sha256": "6538083376af0f124532a09bc8084db3a612ff91e4de03e18222a40436301cea",
+      "axioms": {
+        "Job79V76WideDelta1021.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job79V76WideDelta1021.preserve_all_cuts": [
+          "propext"
+        ],
+        "Job79V76WideDelta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job79V76WideDelta1021.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job79V76WideDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job79V76WideDelta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job79V76WideDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job80V77UnionDelta1021",
+      "receipt_sha256": "57dbd2c07f815bf6f864ae23e9efd392772c01d9d7dec8d2d6fb0966c1e7c106",
+      "parent_receipt_sha256": "950e2c986c0241304044e43f68f5b6c14353fba2b0f915b658eb722a18a7abed",
+      "equivalence": "Job80V77UnionDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "13fa99fe5d0010671ebf6ad869ce7aacf3addade08bab1920888a543a72a2ae7",
+      "audited_object_sha256": "eeaa0481731b8fa50db554376303b950bc0e047f2ea15b5114ad30f231cb347e",
+      "audit_source": "audit/Job80V77UnionDelta1021Audit.lean",
+      "audit_source_sha256": "0d77908f357d703e879e259960124d6826582c9d040837afb8f500d18375fb4c",
+      "original_audit_log_sha256": "b6153f0607345dc36bdf0a79bbef3dc45ca695d3d4a58cfa637ac172002e6162",
+      "axioms": {
+        "Job80V77UnionDelta1021.unionPaid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job80V77UnionDelta1021.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job80V77UnionDelta1021.preserve_all_cuts": [
+          "propext"
+        ],
+        "Job80V77UnionDelta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job80V77UnionDelta1021.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job80V77UnionDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job80V77UnionDelta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job80V77UnionDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job81V78GapTwoDelta1021",
+      "receipt_sha256": "03d9ca4bc6cd1ff007f6bebadf38a186d33fa4f5ffc503b60169a78f3bbf82bb",
+      "parent_receipt_sha256": "57dbd2c07f815bf6f864ae23e9efd392772c01d9d7dec8d2d6fb0966c1e7c106",
+      "equivalence": "Job81V78GapTwoDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "21a5fea5bcc77fcf033324bbf4c5a227b34fdcc2b812e71c6df0ee5d53423244",
+      "audited_object_sha256": "2bdc8482d61c0fbac2b7a7d16bfef75cb046f641d540df5883424cbeafd33c62",
+      "audit_source": "audit/Job81V78GapTwoDelta1021Audit.lean",
+      "audit_source_sha256": "e367cd2402a9a519386c26774d330c37c88c90328313efb384d69634da5ff6e6",
+      "original_audit_log_sha256": "1112e90a0c3117b0350d1b504622595d4c461db141d39bc5e696ab52e40b41ca",
+      "axioms": {
+        "Job81V78GapTwoDelta1021.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job81V78GapTwoDelta1021.preserve_all_cuts": [
+          "propext"
+        ],
+        "Job81V78GapTwoDelta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job81V78GapTwoDelta1021.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job81V78GapTwoDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job81V78GapTwoDelta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job81V78GapTwoDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job82V79HeightDelta1021",
+      "receipt_sha256": "d8d4b8ed9316967b9916614e543773676021b6d2ad95a3d9872c82adaacca3b5",
+      "parent_receipt_sha256": "03d9ca4bc6cd1ff007f6bebadf38a186d33fa4f5ffc503b60169a78f3bbf82bb",
+      "equivalence": "Job82V79HeightDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "9b53544e6def2cfc2bc9384fa052d0065efd3d42a206718faa154b2c5b171ec7",
+      "audited_object_sha256": "2aa02e5cbdbedc8f55a3d0beae6823b20515e84d0a7d941305cefb61cd883a3d",
+      "audit_source": "audit/Job82V79HeightDelta1021Audit.lean",
+      "audit_source_sha256": "db149eec0ba30ed24bfd8342f90e32f8121be2ffcda4beb51d484fafca8e18e2",
+      "original_audit_log_sha256": "da3f934485894152e669a4cc32160ce8eef80074456ce2a352602f0417813aa1",
+      "axioms": {
+        "Job82V79HeightDelta1021.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job82V79HeightDelta1021.preserve_all_cuts": [
+          "propext"
+        ],
+        "Job82V79HeightDelta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job82V79HeightDelta1021.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job82V79HeightDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job82V79HeightDelta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job82V79HeightDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job83V80MinusDelta1021",
+      "receipt_sha256": "43d543b0ddf185d84ffcec2634717844bfa12131d07c4e1d481105e138b78870",
+      "parent_receipt_sha256": "d8d4b8ed9316967b9916614e543773676021b6d2ad95a3d9872c82adaacca3b5",
+      "equivalence": "Job83V80MinusDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "4bbc9c7aa7b80eb7f284e33808cd7f3ed417b7a6d9f6ecb3e5e246932a393237",
+      "audited_object_sha256": "5176595b182df03b8c7b5bb1f48983192e07e6c74e2b5f7d4f35c49bcb16a7d8",
+      "audit_source": "audit/Job83V80MinusDelta1021Audit.lean",
+      "audit_source_sha256": "64e5dfb1101a4a2e0bef86b26b7418f2c99f600e69e32c63ed473f023d5da572",
+      "original_audit_log_sha256": "9d9532c24cb868f0b11a27889bb47cd70853dd498e42e49d195f55b834011727",
+      "axioms": {
+        "Job83V80MinusDelta1021.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job83V80MinusDelta1021.preserve_all_cuts": [
+          "propext"
+        ],
+        "Job83V80MinusDelta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job83V80MinusDelta1021.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job83V80MinusDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job83V80MinusDelta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job83V80MinusDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job84V81ReverseDelta1021",
+      "receipt_sha256": "c74eddbe147cb1757790b4a866298bc98ed8a0d397c2e96a696544b364a907b8",
+      "parent_receipt_sha256": "43d543b0ddf185d84ffcec2634717844bfa12131d07c4e1d481105e138b78870",
+      "equivalence": "Job84V81ReverseDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "621c32923028829572cc5daa44c9ff44c9347a25c238549f0a5acbb911c465fa",
+      "audited_object_sha256": "320857432c4e54651f0e5a2ad9cb06f8959c73c59c299e84db09e6d585a11dd3",
+      "audit_source": "audit/Job84V81ReverseDelta1021Audit.lean",
+      "audit_source_sha256": "135cfe5ce5d78a57f9206ad6b72c82da4bf6840c62ba798568da56b9437f2c67",
+      "original_audit_log_sha256": "9cec33b6bc4b33ff0fe79ee0dd8ff55ce328ab2f00c69575b5ba9140ef463f47",
+      "axioms": {
+        "Job84V81ReverseDelta1021.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job84V81ReverseDelta1021.preserve_all_cuts": [
+          "propext"
+        ],
+        "Job84V81ReverseDelta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job84V81ReverseDelta1021.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job84V81ReverseDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job84V81ReverseDelta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job84V81ReverseDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job85V82SevenDelta1021",
+      "receipt_sha256": "904b8bb636b6da65b6652f440325413dec2f059d8cf90f4d16f7f52ccf71f879",
+      "parent_receipt_sha256": "c74eddbe147cb1757790b4a866298bc98ed8a0d397c2e96a696544b364a907b8",
+      "equivalence": "Job85V82SevenDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "06539746726bd3b4e3c81f4ddb164650e9edbf1106a8fe9db59612938c57fae7",
+      "audited_object_sha256": "894d5e89af05b35928bc77299ef45b090bea5c0958191fec4d8aaee4c8fcf64a",
+      "audit_source": "audit/Job85V82SevenDelta1021Audit.lean",
+      "audit_source_sha256": "74b52d109d6eb7ac8ec2ec724bcf1f1656ddfdec8ced1a7d4ab199691264c8bc",
+      "original_audit_log_sha256": "61e5cfdb132bd8f29aa6d86825dd5951d664fdfc186169d88ae173b1dfd72d9a",
+      "axioms": {
+        "Job85V82SevenDelta1021.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job85V82SevenDelta1021.preserve_all_cuts": [
+          "propext"
+        ],
+        "Job85V82SevenDelta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job85V82SevenDelta1021.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job85V82SevenDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job85V82SevenDelta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job85V82SevenDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job86V83FiveDelta1021",
+      "receipt_sha256": "3661e6f736e3214bfefd3d70d07eda96361330d085d865292bd2801dd0cc632a",
+      "parent_receipt_sha256": "904b8bb636b6da65b6652f440325413dec2f059d8cf90f4d16f7f52ccf71f879",
+      "equivalence": "Job86V83FiveDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "d2a24187c836c3809ecd6040117e92879ce40e6746256b652f34c0b308086607",
+      "audited_object_sha256": "df47f498a5195d9f921d66556fa0da49a33c70c3ec07d90ce034362a759a62bc",
+      "audit_source": "audit/Job86V83FiveDelta1021Audit.lean",
+      "audit_source_sha256": "91f93a43e59ccda67db5bc523ea056a7b2e5c22834db75907409054678c75bc3",
+      "original_audit_log_sha256": "51d7a3eab386e3f67a7dedf115dfa4c5f7a0982189a744331901ea92c30fefb4",
+      "axioms": {
+        "Job86V83FiveDelta1021.paid": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job86V83FiveDelta1021.preserve_all_cuts": [
+          "propext"
+        ],
+        "Job86V83FiveDelta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job86V83FiveDelta1021.after_active": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job86V83FiveDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job86V83FiveDelta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job86V83FiveDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job87EarlyAnchor75Delta1021",
+      "receipt_sha256": "50065eaeae9e485978713753f19d1437add2921089f8d6c6fe4417423cfacac0",
+      "parent_receipt_sha256": "3661e6f736e3214bfefd3d70d07eda96361330d085d865292bd2801dd0cc632a",
+      "equivalence": "Job87EarlyAnchor75Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "9178d7dcba41f6d5c48870908964327b0665eed389e7df43f6330880c5322a71",
+      "audited_object_sha256": "6b11b61cda9e2763fd82d565cf9bc029235cab2460f5e57c33bbd32c480ef301",
+      "audit_source": "audit/Job87EarlyAnchor75Delta1021Audit.lean",
+      "audit_source_sha256": "79e3ad60c991a5257e5792db74f1c2662378538d59aba6cc9ad2516582c3bb3a",
+      "original_audit_log_sha256": "cfdd1b52c1b953eea88358ef81888e15a208f0a88d117916218ac5f216d06725",
+      "axioms": {
+        "Job87EarlyAnchor75Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job87EarlyAnchor75Delta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job87EarlyAnchor75Delta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job87EarlyAnchor75Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job88Early75MaxDelta1021",
+      "receipt_sha256": "5b4b8398f80004a833156a53a38f2fed77117a8479eda4915768b9f626300db4",
+      "parent_receipt_sha256": "50065eaeae9e485978713753f19d1437add2921089f8d6c6fe4417423cfacac0",
+      "equivalence": "Job88Early75MaxDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "effdb12e5296e29502e8ec76787b7c76e3c26e8154f08e73028faeed2df49f41",
+      "audited_object_sha256": "78ec6b304684f2146206aef908f6bcc73402dee1c9abd7666eee4eb36127964c",
+      "audit_source": "audit/Job88Early75MaxDelta1021Audit.lean",
+      "audit_source_sha256": "b0d7c48dfe0fa5a1d15a7acd13214ac129ac93a5300dab195dfae37f8278aa75",
+      "original_audit_log_sha256": "47c06ef1dd1e057bcaf486fed1e216fe5111d3f603e3a96ce004b0132f2ddcf3",
+      "axioms": {
+        "Job88Early75MaxDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job88Early75MaxDelta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job88Early75MaxDelta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job88Early75MaxDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job89AnchorX50Inv3MaxDelta1021",
+      "receipt_sha256": "2c5ec9a7df6bd5928ea037f3c71503d9531aadac592f61e558b19f0b836a5cfd",
+      "parent_receipt_sha256": "5b4b8398f80004a833156a53a38f2fed77117a8479eda4915768b9f626300db4",
+      "equivalence": "Job89AnchorX50Inv3MaxDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "95614b6d8974e5e24b3f84e6b2a1eec815a0f7d0f8bb40603c9ae0fdfd9a44fa",
+      "audited_object_sha256": "b6955ccffc5759efe5f93f0d827e058d9d51fff94cae9758e8207e1d98e7ec69",
+      "audit_source": "audit/Job89AnchorX50Inv3MaxDelta1021Audit.lean",
+      "audit_source_sha256": "4ae3ddd287531198be4f2a9cc6c5c38667b14ef190c5109c185ad8fa4610354d",
+      "original_audit_log_sha256": "38082ebc03eb2ef74cefa76d303df4056a192add071c1936886e673e1a6d7252",
+      "axioms": {
+        "Job89AnchorX50Inv3MaxDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job89AnchorX50Inv3MaxDelta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job89AnchorX50Inv3MaxDelta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job89AnchorX50Inv3MaxDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job90OddRest28Anchor33Delta1021",
+      "receipt_sha256": "2bd3fc3c695342c562c030c9220a90edfa916c8d8cdb1be8fd607847eee976b1",
+      "parent_receipt_sha256": "2c5ec9a7df6bd5928ea037f3c71503d9531aadac592f61e558b19f0b836a5cfd",
+      "equivalence": "Job90OddRest28Anchor33Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "a1383f0f3e0effcac84b9827a7f72af76af23d80837083af1c76112e44d08bd6",
+      "audited_object_sha256": "37872ab4d2fe321fd6520840b59d08fc6607980b535af813fbbf2cc865ab8c1f",
+      "audit_source": "audit/Job90OddRest28Anchor33Delta1021Audit.lean",
+      "audit_source_sha256": "df76f38dcbb871555375ae1a82e0b660a876513fd14f3ca2d8e012b2d637a454",
+      "original_audit_log_sha256": "4b2590a5d4c1c4be2b0e8d733c45873469131deeadb1830f77e3e70a06f1e924",
+      "axioms": {
+        "Job90OddRest28Anchor33Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job90OddRest28Anchor33Delta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job90OddRest28Anchor33Delta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job90OddRest28Anchor33Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job91OddRest28W23Delta1021",
+      "receipt_sha256": "2e446d013cee3d102594d71c18caa6076c896fc365278e0c3dfbe46e97a769ac",
+      "parent_receipt_sha256": "2bd3fc3c695342c562c030c9220a90edfa916c8d8cdb1be8fd607847eee976b1",
+      "equivalence": "Job91OddRest28W23Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "828d1f5de2340e768fbbbd6100b224f9aa9fc8a001d9791b304fd3e9836a4243",
+      "audited_object_sha256": "903c4141291d4c89644bb7d6483e0ece9a258f8e363c326cac8af7db3227ce9d",
+      "audit_source": "audit/Job91OddRest28W23Delta1021Audit.lean",
+      "audit_source_sha256": "2f214f7aaaeac125142a8ab04e7b33777519843b92b1d35e83c08855bef27718",
+      "original_audit_log_sha256": "508bd10c101996e686280e552a6da170768aa268fe04f127b64396ba5b5f49bb",
+      "axioms": {
+        "Job91OddRest28W23Delta1021.witness2": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job91OddRest28W23Delta1021.witness3": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job91OddRest28W23Delta1021.disjoint_pieces": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Job91OddRest28W23Delta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job91OddRest28W23Delta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job91OddRest28W23Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job92Shared14BankDelta1021",
+      "receipt_sha256": "10ce6b23215f5c6cd2a80dbdb3bb7a38fd22261f0886d256505ab1a23c33266e",
+      "parent_receipt_sha256": "2e446d013cee3d102594d71c18caa6076c896fc365278e0c3dfbe46e97a769ac",
+      "equivalence": "Job92Shared14BankDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "af5e2f73606bd1fa828fc93a2f878b43f2cbc10528d4b09d6e4d30facf8d07b4",
+      "audited_object_sha256": "8ca2c61b1410d341d605e07ed7125d9deb4606eb329d989da132a6c376a38d4a",
+      "audit_source": "audit/Job92Shared14BankDelta1021Audit.lean",
+      "audit_source_sha256": "feb3e427d62d4cc1611367b88661ddfee5d5542de37baaabd73b5c1719b1f638",
+      "original_audit_log_sha256": "2e00447c0f1b077b36473ce2caeb9db49472ff8ff14b04a44edb05f1b06a759d",
+      "axioms": {
+        "Job92Shared14BankDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job92Shared14BankDelta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job92Shared14BankDelta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job92Shared14BankDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job93Shared29BankDelta1021",
+      "receipt_sha256": "68558a12fb8bb6e133fda56583de2188ae519ca9e76d2fc1dfd3be926cf76708",
+      "parent_receipt_sha256": "10ce6b23215f5c6cd2a80dbdb3bb7a38fd22261f0886d256505ab1a23c33266e",
+      "equivalence": "Job93Shared29BankDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "78dff8d462dffe25f776e976a93fbc9b3bc30f9ce9dffe253a88eb5471e2cfbe",
+      "audited_object_sha256": "83bd6756203b50627a8367d00c5c8495f4569dc222352553b62024e33de0b08c",
+      "audit_source": "audit/Job93Shared29BankDelta1021Audit.lean",
+      "audit_source_sha256": "9e6963a033099ae6e0d6d6851d2c055e563c92d4d779fb0915b9432ac25b66f7",
+      "original_audit_log_sha256": "81befe7d781147b10101afa66a75f7bbfea139ac4a395be567ad9ca07921374e",
+      "axioms": {
+        "Job93Shared29BankDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job93Shared29BankDelta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job93Shared29BankDelta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job93Shared29BankDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job94PaletteChainDelta1021",
+      "receipt_sha256": "67cf937f0c28d3b8a5989c1fdede727e04ed2fd867d4dd6dafa1bd205cb4af44",
+      "parent_receipt_sha256": "68558a12fb8bb6e133fda56583de2188ae519ca9e76d2fc1dfd3be926cf76708",
+      "equivalence": "Job94PaletteChainDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "4383e2d93d47a9de689f186f78d5d14857e890e4131ca2fb8209d157d79b409e",
+      "audited_object_sha256": "361f9a254a5c51d4d5ad7ea7d2adde5b4f8dee4b9fd6a925426121e8649cf86b",
+      "audit_source": "audit/Job94PaletteChainDelta1021Audit.lean",
+      "audit_source_sha256": "8d36322dde43deb8ae1fe923fc5fea739a2ffc92555799191de36ff4202d8463",
+      "original_audit_log_sha256": "5c1906732d24899714622f794cc1a842c282a0921652bf70d819b06d44baa582",
+      "axioms": {
+        "Job94PaletteChainDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job94PaletteChainDelta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job94PaletteChainDelta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job94PaletteChainDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job95PaletteHistory63Delta1021",
+      "receipt_sha256": "2937f01c9b1bc7edfbef60b7995b274a9035a29eb95442962a60f38f37b86fbb",
+      "parent_receipt_sha256": "67cf937f0c28d3b8a5989c1fdede727e04ed2fd867d4dd6dafa1bd205cb4af44",
+      "equivalence": "Job95PaletteHistory63Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "0a76514017d48abc25c4bd325525a811a438873fa0fd2de0d904475a4252eadc",
+      "audited_object_sha256": "5b7f5221d7eaec4d53998a5e36b1b3acd2a395c5820b03d91999d72692ff387e",
+      "audit_source": "audit/Job95PaletteHistory63Delta1021Audit.lean",
+      "audit_source_sha256": "63418b89361dab3663dfafbf9f33479e4f423c26c942cefac0b9b4d10bc2fd6e",
+      "original_audit_log_sha256": "344792ad50046811c90855edb0fcfff7ee36a89dff03bb3624e81322063249cf",
+      "axioms": {
+        "Job95PaletteHistory63Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job95PaletteHistory63Delta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job95PaletteHistory63Delta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job95PaletteHistory63Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job96PaletteGuardedIx2Delta1021",
+      "receipt_sha256": "20628aafe7ca300f7860bb85b2571873d4c03fb6ed60eaf2f981ef4c60c12bf8",
+      "parent_receipt_sha256": "2937f01c9b1bc7edfbef60b7995b274a9035a29eb95442962a60f38f37b86fbb",
+      "equivalence": "Job96PaletteGuardedIx2Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "354f8ad6092c4e207bd64ada95c2e3bbd6e40ebb3f236eaa08812b06a6ac7428",
+      "audited_object_sha256": "86ab75513979dc5604afc71b141ed37831680c73359fcdcc114085ebd1bd1ff4",
+      "audit_source": "audit/Job96PaletteGuardedIx2Delta1021Audit.lean",
+      "audit_source_sha256": "1262725034496b99ef6c4c44d895757d7919463b98e315709bb9757bd3483918",
+      "original_audit_log_sha256": "218fbf1065f99845a15d117cddf7804119fe3148a46a0dcc2ef0296c8d3f7095",
+      "axioms": {
+        "Job96PaletteGuardedIx2Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job96PaletteGuardedIx2Delta1021.witness2": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job96PaletteGuardedIx2Delta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job96PaletteGuardedIx2Delta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job96PaletteGuardedIx2Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job97UniformIx2TripleDelta1021",
+      "receipt_sha256": "0a1fe3a90732250d4cdbd7549f66765d9c29d101330cfe11c852d4b9f0c35035",
+      "parent_receipt_sha256": "20628aafe7ca300f7860bb85b2571873d4c03fb6ed60eaf2f981ef4c60c12bf8",
+      "equivalence": "Job97UniformIx2TripleDelta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "24853a29f6a2856d8cd0672ba38ec413da28981ffe797f43b993ea85bfa2400b",
+      "audited_object_sha256": "7f9243d25e4a9107fea41c4c48df56ea50801cb20bf540439408644ac63f35ad",
+      "audit_source": "audit/Job97UniformIx2TripleDelta1021Audit.lean",
+      "audit_source_sha256": "c05a9aebcc994c1db916f6caf6a7b271c5ae37bdfdf9bd9ed2dc154ae40454fe",
+      "original_audit_log_sha256": "92abb281dd79adcf410122760f2545124f69aabb6814b84e92ef6026bc8bbac2",
+      "axioms": {
+        "Job97UniformIx2TripleDelta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job97UniformIx2TripleDelta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job97UniformIx2TripleDelta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job97UniformIx2TripleDelta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job98WholeOddRest28Delta1021",
+      "receipt_sha256": "21d1782b96272ed62abffc2bdcdcb35588d7af5fbd3e62a8824769fe5791c85b",
+      "parent_receipt_sha256": "0a1fe3a90732250d4cdbd7549f66765d9c29d101330cfe11c852d4b9f0c35035",
+      "equivalence": "Job98WholeOddRest28Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "f8beb873244a77623762d4979f2fcf926b587c5d143f42594bbf9fd7c57f582c",
+      "audited_object_sha256": "b7a5ca09dd48bd14013dae9d80cb4fa6bc08de7ec037ab0094710a1a1a06510b",
+      "audit_source": "audit/Job98WholeOddRest28Delta1021Audit.lean",
+      "audit_source_sha256": "e183397789bcc95cf68521245f60fbfe84fae018171c17a2e8e2e986bf764c69",
+      "original_audit_log_sha256": "eefd67a0c80435a7cf1e85fa1baea159c4bb762d47cfefb7bd29da500038c576",
+      "axioms": {
+        "Job98WholeOddRest28Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job98WholeOddRest28Delta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job98WholeOddRest28Delta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job98WholeOddRest28Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job99WholeEvenRest28Delta1021",
+      "receipt_sha256": "04b37637d097c630ce0fa9229ebcc97fc9f6fd067aa08ecacbda6736a7ab7976",
+      "parent_receipt_sha256": "21d1782b96272ed62abffc2bdcdcb35588d7af5fbd3e62a8824769fe5791c85b",
+      "equivalence": "Job99WholeEvenRest28Delta1021.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "b313915c3067ad348f8f3ff947e5ab371399aca2b69d57c48c6ba3ac8c4f7ec0",
+      "audited_object_sha256": "b2567e7d44e95e91204099c10ba54520f23988c86b14ad614f665311dbee9f76",
+      "audit_source": "audit/Job99WholeEvenRest28Delta1021Audit.lean",
+      "audit_source_sha256": "106b2977a0a260d3653147e86fd648ef80232881c6e36c663bee57806558f90e",
+      "original_audit_log_sha256": "6650fe5816aa556c95359f9f7ebc1671db75b8655ce0e8e693d71ffb7bba37dd",
+      "axioms": {
+        "Job99WholeEvenRest28Delta1021.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job99WholeEvenRest28Delta1021.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job99WholeEvenRest28Delta1021.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job99WholeEvenRest28Delta1021.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job100Phase1021Gap6Delta",
+      "receipt_sha256": "4d226bfc3a74f0790e90e1245529d65540a163962130320b3e9397b410f174d1",
+      "parent_receipt_sha256": "04b37637d097c630ce0fa9229ebcc97fc9f6fd067aa08ecacbda6736a7ab7976",
+      "equivalence": "Job100Phase1021Gap6Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "4a95711ea781148b3b42b13071e4c30e6d1f6240926890feb66b13dbeb367dde",
+      "audited_object_sha256": "e3c2951d60d5598e9614cdcf40f8c11bd0e9068504b32705490f4bcba9dd978e",
+      "audit_source": "audit/Job100Phase1021Gap6DeltaAudit.lean",
+      "audit_source_sha256": "d3827f767363ebf1cce0148acf54a1f65df1fdab1f3d045ac9ef4841e09d3e8f",
+      "original_audit_log_sha256": "f87ecef274fd56a4ea7b834a99656cff44983c1dadc06e3df8e94109adb11a50",
+      "axioms": {
+        "Job100Phase1021Gap6Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job100Phase1021Gap6Delta.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job100Phase1021Gap6Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job100Phase1021Gap6Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job101Phase1021Shadow39Delta",
+      "receipt_sha256": "5ec5897a17b65d1b6dc7c97814883ae32ba295672d298578607b89a485cecb32",
+      "parent_receipt_sha256": "4d226bfc3a74f0790e90e1245529d65540a163962130320b3e9397b410f174d1",
+      "equivalence": "Job101Phase1021Shadow39Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "a882e734778b46b8e475dd6cdd19f7969f85268e3cf93cb0d6d49840a6bac94f",
+      "audited_object_sha256": "32374e3e07fbd7bd2ca8fedde09d214df2b28e02044ecf119dcfba134a3f39f1",
+      "audit_source": "audit/Job101Phase1021Shadow39DeltaAudit.lean",
+      "audit_source_sha256": "17129033e593e7774801211706abaf5040206355ee9b37870815fe87f8944a73",
+      "original_audit_log_sha256": "2e1765acaa9b79d47804a8e278d58e5deed480a0d125be220ff21d3002812acb",
+      "axioms": {
+        "Job101Phase1021Shadow39Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job101Phase1021Shadow39Delta.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job101Phase1021Shadow39Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job101Phase1021Shadow39Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "Job102Phase1021SignedGap6Delta",
+      "receipt_sha256": "ac1ce0278c3053e20dea59cf7735130d459ca8e8e8c3d4048d76c7df031530cf",
+      "parent_receipt_sha256": "5ec5897a17b65d1b6dc7c97814883ae32ba295672d298578607b89a485cecb32",
+      "equivalence": "Job102Phase1021SignedGap6Delta.convergence_iff_remaining",
+      "independent_import": "PASS",
+      "source_sha256": "6dfcbe50e08ac1f56a4a276e310c812799f081554d9c4a8fda30bd19a1625776",
+      "audited_object_sha256": "c40dcb139e8bfdf7bf0913d1f7499c6e9488808f71ff940d2d5b1a66b7968615",
+      "audit_source": "audit/Job102Phase1021SignedGap6DeltaAudit.lean",
+      "audit_source_sha256": "51a834b1909993dad8787219e5f5f0a2df0fa9d472d1d4cb7fbc133129eb3914",
+      "original_audit_log_sha256": "363e977b7f082ab35816f680a0f5042184b238c00b8f597f93741245b57eb015",
+      "axioms": {
+        "Job102Phase1021SignedGap6Delta.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job102Phase1021SignedGap6Delta.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Job102Phase1021SignedGap6Delta.exact_delta_after_active": [
+          "propext"
+        ],
+        "Job102Phase1021SignedGap6Delta.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  ]
+}

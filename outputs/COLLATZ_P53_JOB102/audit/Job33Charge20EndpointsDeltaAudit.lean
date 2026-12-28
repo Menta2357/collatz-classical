@@ -1,0 +1,7 @@
+import Job33Charge20EndpointsDelta
+#check R107Adaptive.checked523
+#print axioms Job33Charge20EndpointsDelta.witness
+#print axioms Job33Charge20EndpointsDelta.each
+#print axioms Job33Charge20EndpointsDelta.restore_local
+#print axioms Job33Charge20EndpointsDelta.exact_delta_after_active
+#print axioms Job33Charge20EndpointsDelta.convergence_iff_remaining

@@ -1,0 +1,5 @@
+import Job97UniformIx2TripleDelta1021
+#print axioms Job97UniformIx2TripleDelta1021.witness
+#print axioms Job97UniformIx2TripleDelta1021.restore
+#print axioms Job97UniformIx2TripleDelta1021.exact_delta_after_active
+#print axioms Job97UniformIx2TripleDelta1021.convergence_iff_remaining
