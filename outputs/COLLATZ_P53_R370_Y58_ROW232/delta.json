@@ -1,0 +1,30 @@
+{
+  "parent_commit": "72e61b8834bb08acdcb1b7542afece964261f491",
+  "active_receipt": "c2f7d7542a92e8e362e318005df9ddff8225fb3babbe8026d16b8aaed1f4d0b9",
+  "new_modules": {
+    "R370Y58232Base": {
+      "source_sha256": "b7b88fa9ab91ca8fef7943a40bf09a167b1ce746b743ddc14a2963f1cf69b1f5",
+      "audited_object_sha256": "a595158ac8c7af76ce740855761e35d514c14c496cf3a8940e58b0bacf7e16a9"
+    },
+    "R370Y58232LastCuts": {
+      "source_sha256": "92aa1e48c024903cd26b7dfd05b4c5c81a4fb774faef21d9022f06aaf6cbc927",
+      "audited_object_sha256": "841ee510dc3f5ae40113732eef4101f307b29219ba2c16c815ba2c39a065b8c0"
+    },
+    "R370Y58232OriginHistory": {
+      "source_sha256": "5cbc650c7103edaa09c0c4a48945fd1b87d0ca012b33d048605905f80981cd7e",
+      "audited_object_sha256": "d1b17677cf9ff969fe02168e487309574f57494ea97f1bcd0395d591696c8f9e"
+    },
+    "R370Y58232SourceHistory": {
+      "source_sha256": "ae83799f427099277339d7a373429d351850f6786cc4665525a7646b0c3bbb7a",
+      "audited_object_sha256": "805ecf4dfab6d8abdd207f77044c067effa8e8b3eaa4b3ec9422f9ae42ef327f"
+    },
+    "R370Y58232History": {
+      "source_sha256": "9db6f896875670fc7bda901bf62e97a14859d22d5e8a01cc64d6512f4936dcfd",
+      "audited_object_sha256": "b4fdf7e6c71e24c2a807ed04b7c4572d4da0dc266a3716fb9c5a8501e3258097"
+    },
+    "R370Y58232Active": {
+      "source_sha256": "68df9d43d740ebee79ff39c004df0ba790d6869429917e3f05be66ebaf668e62",
+      "audited_object_sha256": "495562fa3aa6e67a1666ba208a04933364d4a6c2eac23facc94a77e4820ff19c"
+    }
+  }
+}
