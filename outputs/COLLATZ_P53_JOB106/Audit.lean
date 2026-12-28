@@ -1,0 +1,14 @@
+import Job106Phase1021Gap3HeightDelta
+
+#check Job106Phase1021Gap3HeightDelta.direct
+#check Job106Phase1021Gap3HeightDelta.restore
+#check Job106Phase1021Gap3HeightDelta.restore_local
+#check Job106Phase1021Gap3HeightDelta.convergence_iff_remaining
+#check Job106Phase1021Gap3HeightDelta.exact_delta_after_active
+#check Job106Phase1021Gap3HeightDelta.witness
+#print axioms Job106Phase1021Gap3HeightDelta.direct
+#print axioms Job106Phase1021Gap3HeightDelta.restore
+#print axioms Job106Phase1021Gap3HeightDelta.restore_local
+#print axioms Job106Phase1021Gap3HeightDelta.convergence_iff_remaining
+#print axioms Job106Phase1021Gap3HeightDelta.exact_delta_after_active
+#print axioms Job106Phase1021Gap3HeightDelta.witness
