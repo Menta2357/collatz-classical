@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "rank": 523,
+  "parent_receipt_sha256": "bb8168952cb3ba438ba593a4d7ab8eea35f14ec73d1ed278229dae702e7a5eb8",
+  "parent_pointer_sha256": "f100829392d9929cb55ae057522f2776295a0a4e036d2aa0e009136eafea4027",
+  "certificate_manifests_sha256": {
+    "NexoGap3Principal232V1": "4eabbfe88156b2aaccb0643eaf8758c6cc10e669ed4ebfd1f83bba4517a5dfde"
+  },
+  "entrypoint": "Gap3PrincipalAfterHeight.Remaining",
+  "equivalence": "Gap3PrincipalAfterHeight.convergence_iff_remaining",
+  "exact_delta": "Gap3PrincipalAfterHeight.exact_delta",
+  "guard": "GAP3 principal after Y58 height",
+  "witness": "Gap3PrincipalAfterHeight.witness",
+  "independent_reimport": "PASS",
+  "parents_recompiled": 0,
+  "pins_checked": 2670,
+  "axioms": {
+    "Gap3PrincipalAfterHeight.disjoint": "propext, Quot.sound",
+    "Gap3PrincipalAfterHeight.restore": "propext, Classical.choice, Quot.sound",
+    "Gap3PrincipalAfterHeight.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+    "Gap3PrincipalAfterHeight.exact_delta": "propext",
+    "Gap3PrincipalAfterHeight.witness": "propext, Classical.choice, Quot.sound"
+  },
+  "sha256": {
+    "PADRES.sha256": "7910eea3b39486981b8adf71b6fe429bb2739d24d7122bc0f1b620719a2620d8",
+    "Gap3PrincipalAfterHeight.lean": "a2f6bb74236c4bbb2a4d68bc26bf176516cad4102d652e297e1857413c365086",
+    "Audit.log": "8cd7a0be6b3cafb4f06cf1d1150b2183d9d4c323d5b2008b5c4c45d804900155",
+    "Audit.lean": "f985b669e8d572ada2cbdadf96a69461af91e12fb5737825118f0586b0aca844",
+    "Gap3PrincipalAfterHeight.olean": "c1de3f7e190b7bacc17e103c3e453e76904a8999622f7f67979a5efdb06b5037"
+  }
+}
