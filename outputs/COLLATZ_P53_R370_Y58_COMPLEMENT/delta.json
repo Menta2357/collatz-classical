@@ -1,0 +1,15 @@
+{
+  "parent_commit": "88c1f509a3f380894552944d606cb94234d39b65",
+  "active_receipt": "ff06eddc782b5aa27ff0006a9a6b2bbbb04db4902b57d1410b3b0d8ef5feb974",
+  "audit_source_sha256": "42de9e471e9499a843eead3d978ff955f49eab33647a790c7c19ecef79863d56",
+  "new_modules": {
+    "R370Y58Complement": {
+      "source_sha256": "c620b32106549a641e96202938bca669fb4bae8091102f2766bc580a2c1d89fc",
+      "audited_object_sha256": "45e9fc1609a792a5a3deea44c6ced6566f0fabfb0e381a26142c421ca7eb8fa8"
+    },
+    "R370Y58ComplementRebase": {
+      "source_sha256": "218cb5e7f1a0fd32bc967ca0e3c0807fc5679ba676f2eba7cf943305124fad0b",
+      "audited_object_sha256": "6793a5b6057d74022caf20ad7aa850c60aa208544ab7b21ce29ea828e092f7f5"
+    }
+  }
+}
