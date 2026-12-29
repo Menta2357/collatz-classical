@@ -1,0 +1,223 @@
+{
+  "base": "ff06eddc782b5aa27ff0006a9a6b2bbbb04db4902b57d1410b3b0d8ef5feb974",
+  "cut": "bedc9b786003c3c875a01ba4566be36e85e8304dee69d65a846872dd46fa29f1",
+  "rank": 523,
+  "remaining": "open",
+  "inventory_sha256": "6ea08a79efbcf12e9986e689913b3d92786a0ca98b9230759edb2404d51fb3c6",
+  "dependencies": {
+    "R370Y58ComplementRebase": {
+      "path": "outputs/COLLATZ_P53_R370_Y58_COMPLEMENT/lean/R370Y58ComplementRebase.lean",
+      "sha256": "218cb5e7f1a0fd32bc967ca0e3c0807fc5679ba676f2eba7cf943305124fad0b"
+    },
+    "Base0K1L15": {
+      "path": "outputs/COLLATZ_BASE0_RANK0_K1_L15_20261213/lean/Base0K1L15.lean",
+      "sha256": "cbe298921a69df7dc29df00d5734f5c5a8c4d0818f157bcd11e9c830bbc806f4"
+    },
+    "Job102Phase1021SignedGap6Delta": {
+      "path": "outputs/COLLATZ_P53_JOB102/lean/Job102Phase1021SignedGap6Delta.lean",
+      "sha256": "6dfcbe50e08ac1f56a4a276e310c812799f081554d9c4a8fda30bd19a1625776"
+    },
+    "NexoPhase1021Live": {
+      "path": "outputs/COLLATZ_P53_JOB102/lean/NexoPhase1021Live.lean",
+      "sha256": "b9c6a39d44b62b87a99a452abbe85a66d78209f4d79bed0a399de88180d400a7"
+    },
+    "NexoPaletteHistoricalBridge63": {
+      "path": "outputs/COLLATZ_P53_JOB102/lean/NexoPaletteHistoricalBridge63.lean",
+      "sha256": "defaf2fd7d6ff2ca5306f3c9a0670c7a09842e7af170cb32f0034bb64d6c7e0c"
+    },
+    "PhaseSeven": {
+      "path": "outputs/COLLATZ_P53_PHASE13_P28_20261215/lean/PhaseSeven.lean",
+      "sha256": "0207c0e20eb4517048d183140ee2ee495a36256df8a786c11e3dafefede22eb3"
+    },
+    "P53Repair677": {
+      "path": "outputs/COLLATZ_P53_PHASE69_BALANCE522_20261216/lean/P53Repair677.lean",
+      "sha256": "fd4373e00adbd1fe2d70de1e1eac2c4b1bd4e492aa02133f432c32ee7b56a312"
+    },
+    "Job100Phase1021Gap6Delta": {
+      "path": "outputs/COLLATZ_P53_JOB102/lean/Job100Phase1021Gap6Delta.lean",
+      "sha256": "4a95711ea781148b3b42b13071e4c30e6d1f6240926890feb66b13dbeb367dde"
+    },
+    "R370Y58Live": {
+      "path": "outputs/COLLATZ_P53_R370_Y58/lean/R370Y58Live.lean",
+      "sha256": "f2e70c1cc66af7692ef2e7422fba001fa72bd15f280310012692ad1df15d6de1"
+    },
+    "R370Y58Middle1925": {
+      "path": "outputs/COLLATZ_P53_R370_Y58/lean/R370Y58Middle1925.lean",
+      "sha256": "32b6ef4bdc3e5fb0cc0caaaa940fec922cba0a54d153e4cd0925701eb697d37e"
+    },
+    "NexoPhase1021Shadow39": {
+      "path": "outputs/COLLATZ_P53_JOB102/lean/NexoPhase1021Shadow39.lean",
+      "sha256": "26af461615f60baa94c072c52bf13fc276f2b3286c11e694e35947d72bb1bce3"
+    },
+    "Independent469Delta": {
+      "path": "outputs/COLLATZ_P53_JOB102/lean/Independent469Delta.lean",
+      "sha256": "c98d3ba2f2a894427f9f2b2e9ba793662dfb9ec03be9db1c26eca73c1710b097"
+    },
+    "NexoPhase1021Gap15Direct": {
+      "path": "outputs/COLLATZ_P53_JOB103/lean/NexoPhase1021Gap15Direct.lean",
+      "sha256": "1a3a6432fb99285ba61879504cede45541a1402b18ef8df3b8c50ea853426bc1"
+    },
+    "Q19Exact": {
+      "path": "outputs/COLLATZ_P53_ACTIVE_20261226/lean/Q19Exact.lean",
+      "sha256": "92fab32210e904f364ecd271fb36955b0a18676d932d610d7e29804305cd2660"
+    },
+    "ShadowBurdaRational13LowNetV2": {
+      "path": "outputs/COLLATZ_P53_CROSS_20261226/lean/ShadowBurdaRational13LowNetV2.lean",
+      "sha256": "9e811fe494b330598099f458f5449bc477a3d7cee177bef7f1985bb8159a52e9"
+    },
+    "Nine1175HighDelta": {
+      "path": "outputs/COLLATZ_P53_CROSS_20261226/lean/Nine1175HighDelta.lean",
+      "sha256": "dd2102c6080f4361609df2c7d90203f8e8870b29f504b3f2232b47dbd2f3c816"
+    },
+    "LastEvenDelta": {
+      "path": "outputs/COLLATZ_P53_ACTIVE_20261226/lean/LastEvenDelta.lean",
+      "sha256": "ffe31dcc8b3e27855de441c6c1555f62f671c86beec97e09bdc22755ba3f09dd"
+    },
+    "ShadowBurdaGenericCheck": {
+      "path": "outputs/COLLATZ_P53_CROSS_20261226/lean/ShadowBurdaGenericCheck.lean",
+      "sha256": "d3b38984fc8eb2d5677159d5a65c5a6526dc4310deddce2f50ba466b0b23eec1"
+    },
+    "P53Bridge73": {
+      "path": "outputs/COLLATZ_P53_PHASE69_BALANCE522_20261216/lean/P53Bridge73.lean",
+      "sha256": "f1700c53b9762ca67c6cca2a569d55d866000d4573050b166d1019b9e2e451be"
+    },
+    "Job101Phase1021Shadow39Delta": {
+      "path": "outputs/COLLATZ_P53_JOB102/lean/Job101Phase1021Shadow39Delta.lean",
+      "sha256": "a882e734778b46b8e475dd6cdd19f7969f85268e3cf93cb0d6d49840a6bac94f"
+    },
+    "CoberturaInverted": {
+      "path": "outputs/COLLATZ_FUSIONS_20261212/lean/CoberturaInverted.lean",
+      "sha256": "b815f8d35080822558f101e510536d8785c08248174c70c5924f1eb08c3fcc5f"
+    },
+    "Base0TwoExceptions": {
+      "path": "outputs/COLLATZ_FUSIONS_20261212/lean/Base0TwoExceptions.lean",
+      "sha256": "10676b823b2cbf5fd6aada3277d8b33b0c2ae8424a3df212a9dc712f97fa9468"
+    }
+  },
+  "modules": {
+    "R370Y58Residue6": "424616add39c7811360a2ed3efc9ebe91e21d9cf10c935e1d6965035b8558af9",
+    "R370Y58Return1414": "56f0f3501c698eb28bba4b78e9a7eb2ddbf6cb09d2101ccd26fc13638eb14f86",
+    "R370Y58_7046": "8732a15c9e353b696e1d9eab5107c115a7691d8666408b5c9d9feea3cf97a461",
+    "R370Anchor7H94": "010d43a94c3a8778cdeed2ba3bf26ed3716205bd1799ee714267fbd68f5280fc",
+    "Anchor7H94FreshLatest": "7e3fab184390d7add55a931e873328ccf3a4e2a1067e400dbdb0ce11eb575718",
+    "Anchor7H94Fresh102": "3fdc007b2da26fd203fbdeab117ad980278791e390b234ba6a2b6d6b51bf27dc",
+    "Anchor7H94": "2c1d4898c4fe0b42056d48c95b82d16c5a510f4d67c2eb70d126438ffd639db9",
+    "LegacyConeBridge": "ead0b1eb3afe12f5774cfaa5cf2c7f35cdf019275815273cb99de1b4bd2c7be8",
+    "Pay7046": "221d195d42a7962ff32199bdccd8f8597c4cd3ec737a1eca738d0dcc9fcf3115",
+    "Job99LocalPay": "82ca9d075b3d2a2105d9dca31248d242fc6ab97b175f1d2082ab8b81aedc877f",
+    "Return1414LocalPay": "4eeb8919fc82d6c73c41bbf0e9329cf158a37ac9722aef8a4c7c5140e7ed7aea",
+    "Job101LocalPay": "f2ff32fa625e0cbdcdea8d77fca858b3d7aa8aea438979a8f6a0413c2d0028d7",
+    "Y58LocalPayChain": "86ba5c14375796def543a81052951b1adb7eb0aaf0a284c620fef1486ab3bd8b",
+    "Y58LocalPay": "b8d810fe3b0ab30938c1ee86cdebc7b4dd599a5d7c987c3433699852b8684eb2",
+    "NexoConeRestore": "356c005d839e719e287b68022e5dcb615088c2621b6fb8001c8ac36a9e313a86",
+    "Job101SourceHistory": "f429c7e52db0d52bd44b4aa4e8af805a6c4bc3c29d8b14ec15da5753da8388fa",
+    "Job99SourceHistory": "48130da8759f3ff3fd552ac382dcdd678d3d57cb3448cb5425dc55d2284a7b22",
+    "Job99Middle1185": "80fe68e3bd46c6daf4b043c07e7533b20b2b32da22299ad379a4ffcc0060b568",
+    "LegacyConeRestore": "910d1f3279f4c24ad26649a79153921010e7695fdac98bbc93f3b720bfe95ac4",
+    "R370Anchor7Height69": "f91ebd24c18c330cd25c7b9ca57055f840db2e06077317b054f9af10319a6483",
+    "Anchor7H95FreshLatest": "45699a257046ca20bc9edb88fba065bd7c2972c8506a75ebf074e10ba4db5f90",
+    "Anchor7H95Fresh102": "a822a8b98269c244dd60172c966fc5898fae077ccba8eeda1e6deb5acb636960",
+    "Anchor7Height69": "5e56a99c3410cb56effe0aa431e26494bb78c562832066f36b22ff21efa0911d",
+    "Anchor7AllHeight": "2ab81123b91d4c508aa88b97a65bde317640b0da9d4605d9a9f44ca58c36e844",
+    "Anchor7HeightUniform": "7245b5ea00b326eb44fe6a71907c079f26bb51bbbfd22aac41b5e4635056fe70",
+    "Anchor7HeightLeaves": "995d3aa41a79d8fd189a65181b7b1dc7b0ce739e1dc9269c3019569d53bf2bc0",
+    "R370Anchor7Height63": "2801ad77f3661d73fc0699214cdc4c1fd1ef15632d368909cd79874888214e6e",
+    "Anchor7H63FreshLatest": "33d45c8c4db40990e83b83c08948e0c2b528363e379d8477c2f7961e1fd21c77",
+    "Anchor7H63Fresh102": "9720b70bf3d4feb402ec53e7c51d1e703d40409361ae6a9f3affc30c8fe2032b",
+    "Anchor7Height63": "9281c913c564d16756e80ba272f9914c77e65ca4fa5a7aa3b62aae05506eef02",
+    "StrictLegacyBridge": "5cc8179365619891401fa3b99ed67235bca7707e2e4e5ace2432587a25a445f8",
+    "StrictLegacyCone": "9c6eeb75bfbe00efe836adb4b44e5f6f18703a843066e83e00f5616db45d4258",
+    "NexoStrictCone": "2caa840efc1fee0e2885ae2159d1acba8bd5abb7159e2126c01672ccf8d96871",
+    "Q19Strict": "9b922a04a2511729d783cea3cd435368486638e7f840d2c03c508255411dfcce",
+    "R370BurdaStrictJoint": "b914139e3247f76ccf44f50170c867b4eadb4b1ad03b2241547776e3383f5cc7",
+    "ShadowBurdaRational13StrictLowNet": "f8645d1c80f00a670c96c661e430ced193e5098d1c408b52bb91af8212657460",
+    "ShadowBurdaRational13StrictLow": "1d13316b4b4f8b512b4888151cecf447bdc6fe39f7409d02676118353a88c9de",
+    "ShadowBurdaRational13StrictNetV2": "1ebcf1df8d547abb59eb2a9725742a6a68d244ddc5d4e715889c05cb99e76335",
+    "ShadowBurdaRational13Strict": "41b7d34f85a005409bb8611a1be300fc051ab5fb344af91e6d810a3bfc7b5493",
+    "ShadowBurdaRational13Phase127Wall": "6ad9b63f3a5224d775791bd8f19a75f4fc86c1a0f56a486f54070479a0dfd94d",
+    "BurdaStrict127Delta": "89782d538f4160ccd838995cc5d1102e491cb3abd7b371005f7cb019a9d65f7b",
+    "StrictRestore523": "2dce901d59798afa5245fda1f615ebc255ff7c00ab5d682da5feffd099307166",
+    "R370BurdaQ5": "fdd7b22c3f9ffc9b3793d27727ed84cc8e30ee41692b08894771468c52d02bda",
+    "NexoBurda1189Latest": "7ae347713b26252fcddae8e6f53a7097f7738cf0024830728429142f82136230",
+    "NexoBurda1189Fresh": "e3087c54a8d8ca2b2c5863d27fe7e0a2ec35dcfa14dd84b2ebe8d4de38aae378",
+    "NexoBurda1189Middle": "fdfa55340f434acd79b2ead66efc70fb543ff9413b35d7af7ce5dca3a43a087f",
+    "NexoBurdaQ5": "ca4e9eedd6ff9f551dc9553931146f65618c0ff60d8875442deece73f22e68df",
+    "R370232Direct33Witness": "dc1f25361c5983cd095aa0aa03c1a78be29312b83526346e4b077b1be6ce3ed4",
+    "NexoBurda695Latest": "27a0f61ee6c073830a0f4b64bb8af2bee6ba06f418ee046d45fdb3d948d83754",
+    "NexoBurda695Fresh": "e42713bf4a68750bf5523b78ab2bb16f1fa2d77cd3341e7c640f239f094e4a1c",
+    "K2R370Phase695BaseFresh": "21da81fe1e835e5ed027411e295352cb875fe0f634e55041d89044ca08b314f4",
+    "NexoBurda695Middle": "4fae5a932d5a968463c6769d1813de62da2d6fd332929679ffb13ffc2e311b12",
+    "R370232Direct33Active": "721830950694d1d2ee4c11b7920e991b47b36d02ca560177807a57f606e2d453",
+    "NexoR370232Direct33": "1e0827f6e51498255319ced5e29a74213fd7b91946068d65cd06fc68a4da6b68",
+    "NexoR370CommonRankAudit": "4ee98f82f9227910669ae863bb604b792551223ce58065494e62018995a14656",
+    "R370Scale2RouterWitness": "0748c652b8048e326251b2742f520cefa2c8e59a116465859c6ca4665e8a1f86",
+    "NexoBurda997Latest": "d39e3c442762e0a5cbdc50a0577111ac74d719b81f5b81f2d5e6f50e65bd1975",
+    "NexoBurda997Fresh": "4d997a22931fb825d8db0746358c46287b8d2c6e0ba2a6930572dc989da59f3e",
+    "K2R370Phase997BaseFresh": "9fd885e6d0524dc4283d9a8f26c6514a799071788ea54dcdb8f3c18fce751ff2",
+    "NexoBurda997Middle": "9067ba8df5a7de3f85e7e9463effdf6621af2d69e61daf930ef59e0a07b59be6",
+    "R370Scale2RouterActive": "0146e260aa5896cdc70fc0e3708f36da26a502712fdce75fb766fc1fc3512737",
+    "NexoR370Scale2Router": "b54e8d6829052d6de841af49c7963f7ba7a6d3b3443217ae0a26305f7174198b",
+    "NexoR370Scale2H15Pool": "d3ad0afb8cf52ded44cfd421d3b8afc0ec2716f42a1708707cd0ffa88a623f67",
+    "NexoR370Scale2H15": "6ade3a78ee3ead4712d5ac8fc7ea3a45d9018171c4993d0f75d21efc547bbead",
+    "NexoR370ProjectedSevenLocal": "138f48d0f00cf0e1f459890aa4938b83768d998c655f4b558dd9e61e4893220b",
+    "NexoR370Job101ProjectedBank": "db2731cba30d0ac19c9bee31f2d5e8c34e843b344d4ff95b83fd2dd9c1208978",
+    "NexoR370Job101ExternalBridgeNewRem": "9d315d48ebdfb904c4ce37ed9299871fc59532fd845e59d93efcb59292fab00f",
+    "NexoR370PositiveComponentReturnCombined": "f2f592ec1d668de963ac74383dcea618592c08c2f4ff8de730dec80ed119b20d",
+    "NexoR370PositiveComponentReturn": "350c01404a03f32520afb896e3acb95f843844a39b93456821156b2a45613060",
+    "NexoR370PositiveComponentCombined": "e3c522af6e4809d8fd5eefe47bbcc16185c254108a8fc368d0ad23aee08538fb",
+    "NexoR370PositiveComponentAdaptive": "38a67378e67f8ff90274baa698dcc35079d5608cbe4dd95c8a15b1469c0959d0",
+    "NexoR370PositiveComponentUniform": "1fe6380b7b577b0c3b42b222f8021afaba28d59c14d8ce9a2aac8825fd786c91",
+    "Selector370Final": "dfa695dda864447c603788f989d8e46e55b76d26fca6096d75c273e05d46d9c3",
+    "Selector370Coverage": "b76a91f8d9d5f988d8136d60e1244509ca763b3daa6c4a769fc3314463ad4165",
+    "Pruned370Final": "5c4304f3724f7cd0aeceff0a8e1bfa5086b75fa810fb601cb29401b4196631a6",
+    "Pruned370Batch06": "e091aaddc76fa73996db9c1476efcb1470e92743dbda28a938a9b6d6663ca38d",
+    "Pruned370Core": "cc1ac1ec56c2f15b540ce3163bc48b8f0f6ba4cc2268ad2a5b4956d9aab2fa3f",
+    "Pruned370Batch05": "779258ab39a6b8621b8c1f9864e789f90a7b4a75c539134b1ef9febb8c3bd8b4",
+    "Pruned370Batch04": "5977698d2d141efe8bea201c9f6cc5a62da82cf378142f7ef3abc47e88d59532",
+    "Pruned370Batch03": "906359053a5388594236487a216df8eb69e7c89364bdca43556f53eb8e88c42f",
+    "Pruned370Batch02": "d846589182e0006009d34a98930306ac223ca2be91d685db8d4d70072ec10ee5",
+    "Pruned370Batch01": "365260e67a897f059a084f0e4c4c98a689545afeda52f8173e0466a362766120",
+    "Pruned370Batch00": "b986c61a99e5801de5c40bf2ac1fb86789d98e3953c5cb704d05015e35cf4bf0",
+    "Selector370Good": "8b3cad9098d260e4b0470d64fd1016bf8f241f347e8d9314da643c41bb24aec1",
+    "Selector370Data": "aac6858de74457df9417421a867a8dc67949ce3dc7e33650ac91590bed68b393",
+    "Selector370Batch8": "8af9a14139f7cb0414fc335390a9616bfe158c86421bb2c73a7b9a85e7e28f84",
+    "Selector370Core": "6720428c099886f181d1e089b506db7dc078db50359d9c75e2a0b271bfd5cc2c",
+    "Selector370Batch7": "ca02b1a35b74f62bd5678cf157445e236c8e8bd399f20e001fb9ad7a20cca751",
+    "Selector370Batch6": "a175fa6b90e56b049df19d4d563d498086fe32192fc96f637b0e3f28e686a7ab",
+    "Selector370Batch5": "c9126ec7cfcb19a36f87d16229c4b16a0ba1e97923a7a024d2cfb19f16f30228",
+    "Selector370Batch4": "f736ba4de4a416d4d0644bfe3bf4aa46745874c19487ac289202f6d5274763b9",
+    "Selector370Batch3": "16bfa07136d968b732a6298957222d7cf6a3b067fbfb7cc92d40dd40cd7b02e1",
+    "Selector370Batch2": "e55ad950989aa6918011a14e668b32459894d522433e948891d792aa0892f645",
+    "Selector370Batch1": "996443eaab48ef3410d2f6320afd421548343d645338eb1a25d0ff52c98ca224",
+    "Selector370Batch0": "c5ed301bd94b6983d7531a524436f12f09ad9fbb93a0d56831f673cbe7e0546c",
+    "Selector370Link": "20d3e586189b815eafc8364d6f285905934d956c6bcb2ef57f0f23b03360643e",
+    "R370OrbitAdapter": "40a9eb0941aa832e0ee1a03b2d7f4d713e594acd7b3da75cc4551a9def248460",
+    "NexoR370ProjectedK1Dyadic": "48b7f16e5fbb762db6b8dcad1d46ea3a3dfb6005a444a62f01138a4f702454c8",
+    "R370OddTernaryInverseWitness": "7bdb8ab1bb7eb7c7e09a46617a192e955fb9a40188056a79a3f62b2e885d90e3",
+    "NexoTernary59Latest": "a0fc82075a4e3deed1b6163d34de26189daee725bb93ed0b23d2985b7ac00aaf",
+    "NexoTernary59Fresh": "d8f84fb1040222eb442f1460d1adec43310f4371ac8483f390f16dc078f707f4",
+    "K2R370TernaryBaseFresh": "5b28076542e9a2404b8f8eeb4440c84088cd0407006c019870e99423d12f40b9",
+    "NexoTernary59Middle": "52afa594f70d9863f9612a4a812d0f6ecab66a9727e51cee3edb80170abcbe38",
+    "R370OddTernaryInverseActive": "2739396cfcce7b8d4344586d4f589256d49dee3c40bf8c5a5682cbfd1de376c7",
+    "NexoOddTernaryInverseRouter": "ecc686cd427ecb469aa98e32362a40f3c08147e295eb8f2e7b42cfdf9549819b",
+    "R370MidHeightRouterWitness": "93fcaa9406cbf670654c94be86429159a56a84c3b3d2f61c3086b8896f1585ea",
+    "NexoR71899Latest": "de12bc0f2d48b4aa5031a17fa3bf217ee55b9b8eedfe03eeea9995c9a61ce6bd",
+    "NexoR71899Fresh": "45d7c43eeee431eca5dfd1defa3f3e95263b64adbefca5b90ba4d2abae668575",
+    "K2R370Phase1899BaseFresh": "d558087542508e7dc98352ba85f09e908437c133b3487bb16fd8916b9b51af9a",
+    "NexoR71899Middle": "4f96bd5d8ad555587d8cab05b16ffda708089da40465ff2a6abd4b6fab496087",
+    "NexoR7Point1899NoOldGrammar": "2ffef58fa99399c992af6f6bb1bd1a37388118e60da8a9cb005d54b1186a427a",
+    "NexoOddTernaryNoCut": "c45af65dc36a2cc6370e9366781e8f45dbbff6ab0541f46d8eb7d83994c845fe",
+    "R370MidHeightRouterActive": "292eaeb553544da86e9fcc1f55ebe3abf2fb221dc382bcf615ac2eab8b03e5b0",
+    "NexoTernaryMidHeightRouter": "8297f50985ff24785a7390309c8ad06b34115aea3ebba3354794444e44d5e047",
+    "NexoTernaryMidHeightAdmission": "5e35adc143710ba8fcda99fb1e79c25b30ef7475265e7db1ad82d1587c5ac3fc",
+    "R370ReserveShiftedSeedWitness": "b5da14c3b99a9e247b0e9497312b370e6c041b3a12ea1fdd8d77498895ea7de6",
+    "K2K13Final": "6b1e6af51d1dc2c441c086adcb4b28c26544ba8404d21312a8ca44f6cc0fc5f1",
+    "K2K13Latest": "79d9c806c8375afecfb5bc663496ea2e243e35e4f0bd661f921faa9f78c853c2",
+    "K2K13Fresh": "80626d5692d7d22a07a422884df328ba5a6dd7aa827a5337b068d78d65ca7d24",
+    "K2K13Base": "7e25554ad303387892a2728c2f791604b6d897eb6483eac14c4bef9f86d2dbf1",
+    "K2K13Middle": "1021e52fb67afeac2d2f959539b9d955064b1d19c8b37b511a75f280ef17c05a",
+    "NexoReserveShiftedSeedExamples": "429125f0f40bdc8314c8e8bc7aa4218732ac37e0f9e0a728b190cf441c44a2e8",
+    "NexoReserveShiftedSeedRouter": "dd4b903f47817cdfc17b3486c6bd8f1f9895a4805ca2c96f28a6bb2634e941ac",
+    "R370ReserveShiftedSeedActive": "83a7ddf5000a577e289ff6fb51bda8785ff6dfd564fcce2b3ebda082fa1603be"
+  }
+}
