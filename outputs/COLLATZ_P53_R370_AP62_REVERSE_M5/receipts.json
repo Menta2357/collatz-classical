@@ -1,0 +1,243 @@
+{
+  "active": [
+    {
+      "entrypoint": "R370Y58AP62.Remaining",
+      "equivalence": "R370Y58AP62.convergence_iff_remaining",
+      "exact_delta": "R370Y58AP62.exact_delta",
+      "scope": {
+        "r": "386+(2^155*3^134)*n",
+        "terminal_residue_mod64": 30,
+        "height": 1,
+        "terminal_m": 5,
+        "witness": 12536673097461016820733
+      },
+      "witness": "R370Y58AP62.witness",
+      "disjoint_from_previous_ap": null,
+      "parent": "bedc9b786003c3c875a01ba4566be36e85e8304dee69d65a846872dd46fa29f1",
+      "rank": 523,
+      "parent_pins": 6730,
+      "certificates": {
+        "R370_Y58_TERMINAL62_LEAN": {
+          "receipt": "RECIBO_AP_COMPLETA.json",
+          "sha256": "f1af2c8fc09904a54e99c65c7d66b43c4aee5a2132c9f3e30b30f3ccda5f8bfe",
+          "seal_sha256": "ce7fe8588a3bccf22805c32f897fc9c6f42c6947fc2ef7088e3796bbcd570618"
+        },
+        "R370_DEPTH4_AUX_K2": {
+          "receipt": "RECIBO.json",
+          "sha256": "e08f8aba9d3e7b49a5c3bf2fae74ea8707a1ab82baca76bae1c318196b01bd3c",
+          "seal_sha256": "c5776fb2481c88c61ed242133d8c099886b4cddd423a2fbafb57c389a42f8d37"
+        },
+        "R370_Q27_AUX_K2": {
+          "receipt": "RECIBO.json",
+          "sha256": "7fd65a92d67d6e7ca32551e31f5cdcdee852cb4dd1cb7d54c5d37b1ba9402b4b",
+          "seal_sha256": "14fe522ed4709c3f67a1f57d569f04d238e070ab69ff5f723df630ead5827aac"
+        }
+      },
+      "receipt_sha256": "8a4c036d0a86e52f2fa715590ab1e812a04379b14f35a11e3cc13e2650c4c84a"
+    },
+    {
+      "entrypoint": "R370Y58ReverseM5Rebased.Remaining",
+      "equivalence": "R370Y58ReverseM5Rebased.convergence_iff_remaining",
+      "exact_delta": "R370Y58ReverseM5Rebased.exact_delta",
+      "scope": {
+        "r": "6274+(2^155*3^134)*n",
+        "height": 1,
+        "terminal_m": 5,
+        "normalized_reverse_terminal_mod64": 46,
+        "witness": 186515986907148046040061
+      },
+      "witness": "R370Y58ReverseM5Rebased.witness",
+      "disjoint_from_previous_ap": "R370Y58ReverseM5.separatePrevious",
+      "parent": "8a4c036d0a86e52f2fa715590ab1e812a04379b14f35a11e3cc13e2650c4c84a",
+      "rank": 523,
+      "parent_pins": 6777,
+      "certificates": {
+        "R370_Y58_REVERSE_M5_LEAN": {
+          "receipt": "RECIBO.json",
+          "sha256": "a691e934d761e4e0aeb43a69fc3fd864670dcb96d4d3a628e058399afa9e8620",
+          "seal_sha256": "86f2328fd37cdc1763f7b79b4ed16287be61b745ae7b877242d8bc8c222f2589"
+        },
+        "R370_Q3_PAIR_AUX_K2": {
+          "receipt": "RECIBO.json",
+          "sha256": "324e9b0c99735f4f79bb90bd244949ca8127a75bce2b59967837fea2f0d77578",
+          "seal_sha256": "e179f64ff0f7be18fe24b2c0a79bf6d6dd28f9f2788f32d51e7c59c764905c36"
+        },
+        "R370_DEPTH4_AUX_K2": {
+          "receipt": "RECIBO.json",
+          "sha256": "e08f8aba9d3e7b49a5c3bf2fae74ea8707a1ab82baca76bae1c318196b01bd3c",
+          "seal_sha256": "c5776fb2481c88c61ed242133d8c099886b4cddd423a2fbafb57c389a42f8d37"
+        },
+        "R370_Q27_AUX_K2": {
+          "receipt": "RECIBO.json",
+          "sha256": "7fd65a92d67d6e7ca32551e31f5cdcdee852cb4dd1cb7d54c5d37b1ba9402b4b",
+          "seal_sha256": "14fe522ed4709c3f67a1f57d569f04d238e070ab69ff5f723df630ead5827aac"
+        }
+      },
+      "receipt_sha256": "3d9b6833b9abfed5b79426462664794ff26d99e6fc08e69994a630deb232119c"
+    }
+  ],
+  "reconstruction": [
+    {
+      "receipt_sha256": "d7bbeb0485ff1f8d0d82dad6bca512a2a40c24b173f8ed68edaa172c99d799c7",
+      "axioms": {
+        "R370Y58AP62.originFresh": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R370Y58AP62.sourceRetained": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R370Y58AP62.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R370Y58AP62.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R370Y58AP62.exact_delta": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R370Y58AP62.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "NexoTernaryHeightX.xPhysical": [
+          "propext",
+          "Quot.sound"
+        ],
+        "NexoTernaryHeightX.smaller": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "scope": {
+        "r": "386+(2^155*3^134)*n",
+        "terminal_residue_mod64": 30,
+        "height": 1,
+        "terminal_m": 5,
+        "witness": 12536673097461016820733
+      },
+      "lean": "4.21.0",
+      "independent_reimport": "PASS",
+      "artifacts": {
+        "NexoTernaryHeightX.lean": "21fe611bc234860b26344f657d891085bcb2e7cbaf71e4868b119765ffb272a3",
+        "BUILD_X.log": "9c06519c8d3c3acd39a189dff604628b326354d77ec8164f2d9174366709ac9f",
+        "BUILD_AP62.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "APFullAudit.lean": "384ac3a41576ef3fe0838ba25b28a15861f0f860ac34aef894c56c7c3208a300",
+        "AUDIT.log": "1c04e48e0bcb105d96b71189b439155aca4b6c3ad9c178eeeb1d0f87c6186749",
+        "R370Y58AP62.lean": "af8b7d658edf49ca6f1aed5d5281b18883576d8e776d45a1ba73f664064337b8",
+        "R370Y58AP62.olean": "88d9983f572a6bf31a0fbab86c874fe7953691e10b576f7bebc0e90b0150a3cf",
+        "AuditRebuilt.lean": "dcaf9ec9a494e7fa98b4ecc8a352eab64db1ff24a6e92a92eacf9317aaf28f77",
+        "NexoTernaryHeightX.olean": "7e375c50190f90efcae08df03bb5d7d78825763d71e44a27cd965dd2dd2796de"
+      }
+    },
+    {
+      "receipt_sha256": "9eaa0e8b477a79670d403a9e3d707342a16c96dd6013fdc94bdf8b08d5344b91",
+      "axioms": {
+        "R370Y58ReverseM5.reverseCuts": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R370Y58ReverseM5.reverseTerminal": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R370Y58ReverseM5.reverseMeet": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R370Y58ReverseM5.originFresh": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R370Y58ReverseM5.sourceRetained": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R370Y58ReverseM5.separatePrevious": [
+          "propext",
+          "Quot.sound"
+        ],
+        "R370Y58ReverseM5.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R370Y58ReverseM5.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R370Y58ReverseM5.exact_delta": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R370Y58ReverseM5.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R370Y58ReverseM5Rebased.originFresh": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R370Y58ReverseM5Rebased.sourceRetained": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R370Y58ReverseM5Rebased.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R370Y58ReverseM5Rebased.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R370Y58ReverseM5Rebased.exact_delta": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "R370Y58ReverseM5Rebased.witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "scope": {
+        "r": "6274+(2^155*3^134)*n",
+        "height": 1,
+        "terminal_m": 5,
+        "normalized_reverse_terminal_mod64": 46,
+        "witness": 186515986907148046040061
+      },
+      "lean": "4.21.0",
+      "independent_reimport": "PASS",
+      "artifacts": {
+        "R370Y58ReverseM5.olean": "7065d286f104b33edb614149879f26faf886850d2600f3e0f81caec26cf9dfae",
+        "AUDIT.log": "f79b40f2fee65c8915b762b1603fb29d3f92beef0c602688c131092a44889ae1",
+        "Audit.lean": "faaebf097296ce57545ca9002cf457322f7976d4053f9dced80f7a908ea6c2b4",
+        "R370Y58ReverseM5.lean": "2e2a768d89f0060b36b12f39c40451785b1ca7ba3dfb630cb70c054f6d724aee",
+        "BUILD.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  ],
+  "historical_ap62_input_seal_recovered": false
+}

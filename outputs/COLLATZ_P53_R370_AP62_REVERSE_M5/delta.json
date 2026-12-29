@@ -1,0 +1,38 @@
+{
+  "base": "bedc9b786003c3c875a01ba4566be36e85e8304dee69d65a846872dd46fa29f1",
+  "cut": "3d9b6833b9abfed5b79426462664794ff26d99e6fc08e69994a630deb232119c",
+  "rank": 523,
+  "remaining": "open",
+  "supporting_auxiliary_roots": [],
+  "dependencies": {
+    "R370ReserveShiftedSeedActive": {
+      "sha256": "83a7ddf5000a577e289ff6fb51bda8785ff6dfd564fcce2b3ebda082fa1603be",
+      "path": "outputs/COLLATZ_P53_R370_RESERVE_SHIFTED_SEED/lean/R370ReserveShiftedSeedActive.lean"
+    },
+    "Q19Strict": {
+      "sha256": "9b922a04a2511729d783cea3cd435368486638e7f840d2c03c508255411dfcce",
+      "path": "outputs/COLLATZ_P53_R370_RESERVE_SHIFTED_SEED/lean/Q19Strict.lean"
+    },
+    "R370Y58_7046": {
+      "sha256": "8732a15c9e353b696e1d9eab5107c115a7691d8666408b5c9d9feea3cf97a461",
+      "path": "outputs/COLLATZ_P53_R370_RESERVE_SHIFTED_SEED/lean/R370Y58_7046.lean"
+    },
+    "Pruned370Core": {
+      "sha256": "cc1ac1ec56c2f15b540ce3163bc48b8f0f6ba4cc2268ad2a5b4956d9aab2fa3f",
+      "path": "outputs/COLLATZ_P53_R370_RESERVE_SHIFTED_SEED/lean/Pruned370Core.lean"
+    },
+    "NexoOddTernaryNoCut": {
+      "sha256": "c45af65dc36a2cc6370e9366781e8f45dbbff6ab0541f46d8eb7d83994c845fe",
+      "path": "outputs/COLLATZ_P53_R370_RESERVE_SHIFTED_SEED/lean/NexoOddTernaryNoCut.lean"
+    }
+  },
+  "modules": {
+    "R370Y58ReverseM5": "2e2a768d89f0060b36b12f39c40451785b1ca7ba3dfb630cb70c054f6d724aee",
+    "R370Y58AP62": "af8b7d658edf49ca6f1aed5d5281b18883576d8e776d45a1ba73f664064337b8",
+    "R370ReserveXVetoAP62": "c632fa6d734b9160d472e76e6247dc4b2da39e2a2f61c396ad54083fc51ed0ad",
+    "R370Y58Terminal62Fresh": "6ebe28e85f9bd612e6af16bf9f1abb4349de209369c4b2ab88e02937fcbf20cc",
+    "R370ReserveXVeto62": "2e2652239a8c357ee09f5951d0453c119a6b7b76eed73dc914cbfc6d95fadd08",
+    "R370Y58Terminal62": "f6d59bc8a8c0ac131c5ba56c0595a1bd4af11eac98fdab2c646c2fde36204054",
+    "NexoTernaryHeightX": "21fe611bc234860b26344f657d891085bcb2e7cbaf71e4868b119765ffb272a3"
+  }
+}
