@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "rank": 523,
+  "parent_receipt_sha256": "c2f7d7542a92e8e362e318005df9ddff8225fb3babbe8026d16b8aaed1f4d0b9",
+  "parent_pointer_sha256": "5b59149d25c989d9788205e63354491a93dfd0c07589b34189b2e50f7eb70c1b",
+  "certificate_manifests_sha256": {
+    "R370_Y58_ALTURA_LEAN": "2c90f6d1d91798e7f5b09585ff8d23f5aa5116103f453031bf109268bae97b55"
+  },
+  "entrypoint": "R370Y58HeightActive.Remaining",
+  "equivalence": "R370Y58HeightActive.remaining_iff",
+  "parent_equivalence": "R370Y58232Active.remaining_iff",
+  "exact_delta": "R370Y58HeightActive.exact_delta",
+  "guard": "R370 Y58 alturas",
+  "witness": "R370Y58HeightActive.witness",
+  "independent_reimport": "PASS",
+  "parents_recompiled": 0,
+  "pins_checked": 2645,
+  "axioms": {
+    "R370Y58Height.crt_iff": "propext, Classical.choice, Quot.sound",
+    "R370Y58Height.crt": "propext, Classical.choice, Quot.sound",
+    "R370Y58Height.heightMeet": "propext, Quot.sound",
+    "R370Y58HeightActive.row232": "propext, Quot.sound",
+    "R370Y58HeightActive.everyHeight": "propext, Classical.choice, Quot.sound",
+    "R370Y58HeightActive.originFresh": "propext, Classical.choice, Quot.sound",
+    "R370Y58HeightActive.sourceRetained": "propext, Classical.choice, Quot.sound",
+    "R370Y58HeightActive.remaining_iff": "propext, Classical.choice, Quot.sound",
+    "R370Y58HeightActive.exact_delta": "propext, Classical.choice, Quot.sound",
+    "R370Y58HeightActive.witness": "propext, Classical.choice, Quot.sound"
+  },
+  "delta": {
+    "set": "{ A(4*r) | h,r : Nat, 1 \u2264 h, Good h r }",
+    "intercept": 1131099875562376657917,
+    "step_in_w": 7387029288794456064,
+    "height_one_witness": 5445124980218338999293
+  },
+  "sha256": {
+    "PADRES.sha256": "3539319da6129b21bd419026e889c67d9d8624a6f684be1ba2cdc4f53ae9b36a"
+  }
+}
