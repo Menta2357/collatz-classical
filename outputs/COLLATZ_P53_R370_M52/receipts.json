@@ -1,0 +1,37 @@
+{
+  "deltas": [
+    {
+      "active": {
+        "receipt_path": "F5_167_S2_FIRST/ACTIVE_R370_M52/RECIBO.json",
+        "receipt_sha256": "26b00b8ce60fc8df81a4098fad8d5f1af154600fb87112df1698b4a7f997f442",
+        "activated_at": "2026-12-31T10:38:03.006623+00:00"
+      },
+      "entrypoint": "K2M52Active.Remaining",
+      "scope": "m=52, i=500399958596721",
+      "result": "One fresh index only, X at 52 and Y at 542 agree at 1.",
+      "exact_delta": "K2M52Active.exact_delta",
+      "equivalence": "K2M52Active.convergence_iff_remaining",
+      "exact_delta_scope": "LiveNow j ∧ ¬K2Delta140.Updated j ∧ K2M52Active.Updated j ↔ j=500399958596721",
+      "witness": "K2M52Net.fresh",
+      "parent": "52599a8795984ba77d61bb373c85c3f61b23e9250c30bf9540495df11a6c3f8e",
+      "active_manifest": {
+        "sha256": "1dd5f2d30806d5122f982aab489fd68258f186f053ef8d2488e713e3a1a7e27a",
+        "entries": 14505
+      },
+      "candidate_receipt": "121a19edfaf8a8b3ace9e24d5397864c75df51915f7bb6b60fdd28bb092a4f11",
+      "candidate_manifest": {
+        "sha256": "09430dc74e7fdd21d9c6c328656b46ebec54543d38d227f6ebf7bc33d16047c0",
+        "entries": 14495
+      },
+      "build": "PASS",
+      "reimport": "PASS"
+    }
+  ],
+  "rank": 523,
+  "modules": {
+    "K2M52Active": "31d9beb2bd37c9ec49651f92cb1e80791902c12952225528ea501b6376969478",
+    "K2M52Net": "ce2012b0674d8061de21e6d4fd8539546e9a3aff9f85300e190f97980c4db152",
+    "K2M52": "47371f40ac1273885c2ea56be4aeca2bed5f9b7f3f6698ba3ba6a4f5b74eff19",
+    "Contact52": "47377bc6ba3df8b04a4fa09209f111197171f1611df0f4be65f8021f27a11d02"
+  }
+}
