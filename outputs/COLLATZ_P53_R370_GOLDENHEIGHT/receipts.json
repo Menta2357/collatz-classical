@@ -1,0 +1,43 @@
+{
+  "deltas": [
+    {
+      "active": {
+        "receipt_path": "F5_167_S2_FIRST/ACTIVE_R370_GOLDEN149_HEIGHT/RECIBO.json",
+        "receipt_sha256": "dd84715398bb3de3402df0cb586dfec99a0c609bb2754fa1621b8b978b296c24",
+        "activated_at": "2026-12-31T10:48:40.871752+00:00"
+      },
+      "entrypoint": "K2GoldenHeight.Remaining",
+      "scope": "m>=366, t>=0, I=2197+4096*s, 3524+6561*s=2^m*u, 3^m*u=129 mod 256",
+      "result": "17 disjoint classes modulo 27 in t per height m>=366. Direct contact at m+20 on both arms. Prior cuts preserved including m52.",
+      "exact_delta": "K2GoldenHeight.exact_delta",
+      "equivalence": "K2GoldenHeight.convergence_iff_remaining",
+      "exact_delta_scope": "LiveNow i ∧ ¬K2M52Active.Updated i ∧ K2GoldenHeight.Updated i ↔ GGHeight.Added i",
+      "witness": "K2GoldenHeight.gain",
+      "parent": "26b00b8ce60fc8df81a4098fad8d5f1af154600fb87112df1698b4a7f997f442",
+      "active_manifest": {
+        "sha256": "66aead20b7bcfa2ab083b0884cefe870aeb9234ba330092a90471382e4890351",
+        "entries": 14538
+      },
+      "candidate_receipt": "9e5d2e2b63f16f7fb0f850a6d22e4f32f14fa5329bdd099fda6f94565c43d514",
+      "candidate_manifest": {
+        "sha256": "3556923276f35b7d4111f379bb4e0bc7afc78e6f32b62bf47944c07e45316bac",
+        "entries": 21
+      },
+      "build": "PASS",
+      "reimport": "PASS"
+    }
+  ],
+  "rank": 523,
+  "mathlib_revision": "308445d7985027f538e281e18df29ca16ede2ba3",
+  "external_imports": [
+    "Mathlib.Data.Fintype.Card",
+    "Mathlib.Data.Nat.ModEq",
+    "Mathlib.Tactic.Ring"
+  ],
+  "modules": {
+    "K2GoldenHeight": "f604bd85b2c41d24bbe92082817c083f8c6938bede760184178b7cc9b5a78138",
+    "Golden149Height": "d82cabb6295dfd9f67998b2595054a7ecaecc23b4d30182a393afa2b0d4427ec",
+    "GGHeightPhysical": "970e0a948df6d6507e2eb0663775ff776dca43f143b4bc4f285f46dbd369eadd",
+    "GGHeightCRT": "77f696cfe97b5ef26e279f58782f9c46faff9f0459e437dcf620a19f5098ee57"
+  }
+}
