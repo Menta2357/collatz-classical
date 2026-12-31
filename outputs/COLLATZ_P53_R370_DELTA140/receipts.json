@@ -1,0 +1,210 @@
+{
+  "deltas": [
+    {
+      "active": {
+        "receipt_path": "F5_167_S2_FIRST/ACTIVE_R370_GOLDEN149/RECIBO.json",
+        "receipt_sha256": "e84cc352db76e145319994aeaaa7a13616a1ccf43abfbab5dcd6861e3071fe05",
+        "activated_at": "2026-12-31T01:33:36.469258+00:00"
+      },
+      "entrypoint": "K2Golden149.Remaining",
+      "scope": "I(t)=I0+2^385*t, t natural, t%3 != 0 and t%27 != 11",
+      "result": "Added = image of I intersect LiveNow and complement K2Live438.Updated. Exactly 17 disjoint classes t=r+27n. Direct Transfer by 385/385. No global density claim.",
+      "exact_delta": "K2Golden149.exact_delta",
+      "equivalence": "K2Golden149.convergence_iff_remaining",
+      "exact_delta_scope": "LiveNow i ∧ ¬K2Live438.Updated i ∧ K2Golden149.Updated i ↔ K2Golden149.Added i",
+      "witness": "121723498544780300849647395881692114075871925683726759578489026856743540589472243327284468950453140139091925326874773",
+      "parent": "6d6fc594b38ba6f470fd0733831fe72587dc1272281931e0d40afefbc4940639",
+      "active_manifest": {
+        "sha256": "c297c26e589b929e447eb02fe93c69765c985fda906ab80eb4314b57924a504d",
+        "entries": 11290
+      },
+      "candidate_receipt": "2be4c494c3bfc105a5a1dd7ca30d4757148b2f5f3f6076d1d889f267ff3d1fd1",
+      "candidate_manifest": {
+        "sha256": "908556fc543c4333bea0600adc68b0be8699279f814a32018d42025e131de3a4",
+        "entries": 11288
+      },
+      "build": "PASS",
+      "reimport": "PASS"
+    },
+    {
+      "active": {
+        "receipt_path": "F5_167_S2_FIRST/ACTIVE_R370_RESERVE92/RECIBO.json",
+        "receipt_sha256": "ff31b35841c86ad8d6d680fc988eeade2035f2ff0a17ac475979adcbf02c1526",
+        "activated_at": "2026-12-31T05:22:42.284505+00:00"
+      },
+      "entrypoint": "K2Reserve92.Remaining",
+      "scope": "NexoRest51.Corridor i = ∃ z : Nat, 9*i+7 = 2^(K2Period.m0+K2Period.L*z)",
+      "result": "For every z, unique i with 9*i+7=2^(m0+L*z), injective in z. Corridor iff LiveNow and outside Golden149.Updated and inside K2Reserve92.Updated. Outside exactly Rest Updated. Restore via CLOSE91. No unconditional convergence claim.",
+      "exact_delta": "K2Reserve92.exact_delta",
+      "equivalence": "K2Reserve92.convergence_iff_remaining",
+      "exact_delta_scope": "LiveNow i ∧ ¬K2Golden149.Updated i ∧ K2Reserve92.Updated i ↔ NexoRest51.Corridor i",
+      "witness": "K2Reserve92.witness (I 0)",
+      "parent": "e84cc352db76e145319994aeaaa7a13616a1ccf43abfbab5dcd6861e3071fe05",
+      "active_manifest": {
+        "sha256": "350d233ea4d1b6093cb1c1b9bbefd0d4c61fc1c8b3b2cc3af56bb1d0cad6d3ee",
+        "entries": 14288
+      },
+      "candidate_receipt": "8bf29a94f0a33d07ed46b9ab8a1b6d0aa43e33eda1aad7669e797eb78dee0a36",
+      "candidate_manifest": {
+        "sha256": "691b3ef510c31af130aadee76d19b4c067d1076c51b740a0a8e6efdaea1e81a2",
+        "entries": 14285
+      },
+      "build": "PASS",
+      "reimport": "PASS"
+    },
+    {
+      "active": {
+        "receipt_path": "F5_167_S2_FIRST/ACTIVE_R370_UNION120/RECIBO.json",
+        "receipt_sha256": "41f5a918717704184e9c4bbe35ced80f12cab07c24275eb5556920e68aed6a19",
+        "activated_at": "2026-12-31T07:01:35.145233+00:00"
+      },
+      "entrypoint": "K2Union120.Remaining",
+      "scope": "NexoUnion120.New i = ∃ t : Nat, 9*i+7 = 2^5336*NexoAffine107.u t",
+      "result": "Only cofactor106. Injective I(t) = floor(2^5336*c/9) + 2^5338*3^1101*t, c=(K2Period.r+3^1103)/2. Whole image LiveNow and outside K2Reserve92.Updated. Residual equivalence, no unconditional convergence claim.",
+      "exact_delta": "K2Union120.exact_delta",
+      "equivalence": "K2Union120.convergence_iff_remaining",
+      "exact_delta_scope": "LiveNow i ∧ ¬K2Reserve92.Updated i ∧ K2Union120.Updated i ↔ NexoUnion120.New i",
+      "witness": "K2Union120.witness (I 0)",
+      "parent": "ff31b35841c86ad8d6d680fc988eeade2035f2ff0a17ac475979adcbf02c1526",
+      "active_manifest": {
+        "sha256": "97e4d6127e73b2d449047ff171cdcb3d50f203517e04b7d615991536adad205d",
+        "entries": 14398
+      },
+      "candidate_receipt": "70f6319a08d93247a96ebb1019889268f0b5eca0ba3972f22f471a32467d5ef5",
+      "candidate_manifest": {
+        "sha256": "c1edd92fc0bedd55223cc9f5979990ed54b0afe03fe6ef7a24ad36c0c096c5cb",
+        "entries": 14395
+      },
+      "build": "PASS",
+      "reimport": "PASS"
+    },
+    {
+      "active": {
+        "receipt_path": "F5_167_S2_FIRST/ACTIVE_R370_DELTA140/RECIBO.json",
+        "receipt_sha256": "52599a8795984ba77d61bb373c85c3f61b23e9250c30bf9540495df11a6c3f8e",
+        "activated_at": "2026-12-31T08:15:57.498578+00:00"
+      },
+      "entrypoint": "K2Delta140.Remaining",
+      "scope": "NexoUnion135.Local with n≤12, restricted by LiveNow and exclusion of UNION120",
+      "result": "LiveNow i ∧ ¬K2Union120.Updated i ∧ NexoUnion135.Local i. Infinite injective witness K2Fresh137.I(t) at z=4t, m=5335, n=2. No universal freshness of Local.",
+      "exact_delta": "K2Delta140.exact_delta",
+      "equivalence": "K2Delta140.convergence_iff_remaining",
+      "exact_delta_scope": "LiveNow i ∧ ¬K2Union120.Updated i ∧ K2Delta140.Updated i ↔ LiveNow i ∧ ¬K2Union120.Updated i ∧ NexoUnion135.Local i",
+      "witness": "K2Delta140.witness t for all t",
+      "parent": "41f5a918717704184e9c4bbe35ced80f12cab07c24275eb5556920e68aed6a19",
+      "active_manifest": {
+        "sha256": "43450ff21e4f865ac51f94bc2bd38668c38b5860498fbb40d57b5d62a7445796",
+        "entries": 14474
+      },
+      "candidate_receipt": "cffdde387ce9c6622abfc33dfb0e0108fd4bee78e3e46238e97f9ffbebf89b3f",
+      "candidate_manifest": {
+        "sha256": "fb63c252244406780ad5e31143fb29e69bf404e716381c3cf2044533d379fa86",
+        "entries": 14471
+      },
+      "build": "PASS",
+      "reimport": "PASS"
+    }
+  ],
+  "rank": 523,
+  "mathlib_revision": "308445d7985027f538e281e18df29ca16ede2ba3",
+  "external_imports": [
+    "Mathlib.Data.Nat.Factorization.Basic",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.NormNum.PowMod"
+  ],
+  "modules": {
+    "K2Golden149": "907ca92368127379b9ee7c67a19bfd83ed66d66c1a7112d66b88cc9e02e94440",
+    "K2Reserve92": "cab7239ebeaf22038ff219b002c3a3408374a3b228e4c5b9d6e1a995b15e4af7",
+    "K2Union120": "1bf7781cbe34697c9f39f8c0fee3155080f7da812197c512c53a8e615da9fbc6",
+    "K2Delta140": "8efe5bee6793aed487fbdf8f2ae1b93c7af2ba3c45e49782a454019abb2dcbbf",
+    "Golden149": "3b91288c69eddf6e608b3965f2e79693f5bf8a2c0a63c49e9862eba7067f89e9",
+    "NexoClose91": "7825e113fdb71520c6e2a247dab14ffe1341d54ddec2af63130c4f91452eff2e",
+    "NexoMersenneReserveComplete": "ea377a5436614fb96d54b50545324a80aca04cc9aac6403284fb6e5009336890",
+    "K2Fresh108": "c8df70e0bb52ac7795c00111e1f00d9962ce0cf635a2faf7a422ffe03478d8ab",
+    "NexoUnion120": "3a556860474a512a72dcec85123d0e0fa3493b637e76416c5d25ef3b285a687e",
+    "NexoDelta140": "6c0e94449c05a6c9dcb799192ce3204b08e225db96fbc31f9607ab16fc730cc4",
+    "GGHistory149": "a94ec4f003fb5108eae20a7524c33ed2910658324ce1cf6c03dbe46b51e6eb75",
+    "NexoPair90": "04383270405cbe54846cb29ffa38dfd8fdc01b3062fd9e2f4468b1e6b7209f89",
+    "K2Admit90": "538421cecdca58f6a36c0214b1a4de7f715db34da27938963d6148c584a2f882",
+    "NexoReserveSlope": "46bc4ebebc2a6b86a8cb37aff7aaf46b3b2efee075851e08527e252ae8934e97",
+    "NexoOrigin116b": "8455bdb162843037a80bfe7268c98fe4136036c71c77d391b8745ad7bba0b56e",
+    "NexoPay115": "127d30f441aeacfff426a78e19014607e0b56b9ecee9194d539c02f5435f0e9f",
+    "NexoPay118": "9f5d780ce8badd533a495e8b17d31e240d3a2d4ef2d2190a03a74541962d31da",
+    "NexoSkip113": "64fb29c985eeaf466dc9eb468890e4ee54b2daea7e1509637c968a7a11d9b3e2",
+    "NexoLower114": "445aa5c75da8ac05c318fee6b52c1be98146eebd903b2d6cbb0c4fd152ed6ac6",
+    "K2Old117": "f0fef451b43c340028aaf63ece39bedf7e99e1014cbb064c09a39b3bd3ca5954",
+    "NexoUnion135": "e0ac3992dd45d6950501f8f212b04de9231ba6a7be691a48532c60497fbfab3a",
+    "K2Fresh137": "d790710b2f31d6ae93a3c4bcdeda2c3ab595f358ef22c8eaf8ed6b4c9cca4fcc",
+    "NexoVeto84b": "b0db4419365b3e64482927261f58062cc42b390e812f27c5b6579a5a3508038c",
+    "NexoWall58": "c2d3389d88d389d98ea2ec16fbd6fcff85068ff588e62a6c330d8e7228fbc0b2",
+    "K2Cone10": "3606d9769045a13e711b94a4a2173737d4352f50979905e6aca12cbbae258c8f",
+    "NexoK2CompositeConeDraft": "b4f3007e18f600577b5a04ae3960020bda0ea903d73ad0cc3bc2ad6796d8abe3",
+    "R370GlobalRegion": "4d93694943761fb9d174933d23f41f7b9d70528eaf123e0e4ee206aade09e1ce",
+    "NexoPair104": "a3cae894f3888f7519276329391c08a9c2d3bd004a0f226d5da1339b3a8a637f",
+    "NexoRight109": "e9b5664afb3619502d0eb86071570be1919f10d3a101f71a62dbbe95bb0bf5a7",
+    "NexoBridge82": "c8de63eff0f6f82fc6790224fdf8de9eb3156a22d8bf23737ca41a8c7447488b",
+    "NexoAffine107": "11c064183eabc10a304403b6dcbc20983f4432124b7b75dd57969c53db626136",
+    "NexoSync112": "ec6759a357cad208f315f7e76b962729bf87f5630392e0c9ec0e13fa75304183",
+    "NexoFold68": "2617e48138ff2117a0b2f66e7778595828c37c102991d8fc602c7e13fba2799a",
+    "K2Admit96": "7fd78ca2d36bdcc59b795ae48c81326a5077f8ef0fbd44d2ce4e14ace5c6ee24",
+    "K2Assembly320": "195f8d7c8aeb089467b97f6f7feb5c26fe3db84628fda3bb1cbd2a8725646da4",
+    "NexoLinks66": "1a5ff3d3591081ed5c54a67449f783b187331beaf9f23c4e5a9821e46bf068c7",
+    "NexoGuard134": "3ead931d8789a3e13e18be918fa70bbb044470c0d7b0e98f0623dbb520e93a10",
+    "K2Admit1137": "a8a3e9010efe78e1a4ac8987ef8e0f0ded8f034cd0a757f068d1574cd5c80dad",
+    "NexoFilter53b": "5c0727bad56afab83e93f701e28f5dacd8749873464fb6e3f7187aec17e6f8e3",
+    "K2T1Local": "44309883188e1c83460b796db45da998ec748de867a6ae9ed1e77fbe1d063776",
+    "K2Cone108": "ecf0029b02857bd28f1a2bc038ccaabdfe71eb2a5d4d3710fd8b98f1de60649c",
+    "R370GlobalLeastHard": "d8145c444227e4c1da8439bd3dc1054a12c2fecd29f49abdf28e7f984f8e5474",
+    "NexoBridge78": "d7027acf2c69462a9c8feacd0d9cf6eeb7b03ed9276069beb1ecb4aef4761620",
+    "K2Admit101": "1a550ac2e7753a21eee756b3cae023531df932907c595ab2a80e185d77178b6c",
+    "NexoFold79": "14fbc2ae3a245e0cb6520679b75536d7d082013d72a5cf73f689b5de47fa527f",
+    "NexoJump65": "d068d049927662b1c2e670307ce07db2199b79d5a2a16b9b8f37136fe436f8eb",
+    "K2Admit81": "389c03cd962e129b816940ce29a1f8546650c2812ea2881b082a9383b567df3d",
+    "NexoJoint49c": "0dc372263ffcd4b18a55f260e42ef2b11addab4b338142508471b493f4274b45",
+    "K2Hits320": "32bad63c97d7eb5d21e59e29e23e4787178a9e2505902f17e0f5352b719f29a9",
+    "NexoRest51": "b7bec2a17d007d05a75e8a40c36fd144066290ccd3b86223afdc7d6e882ec551",
+    "NexoOrigin133": "bda4a6ad07b1b64f3871ab363d49a1a47511b018ab349185371b86161e4305e6",
+    "NexoFoldBridge131": "dc0cb303b9d63f95941b2b2046b8deb6b0d5822faf1e9763c2ef48f0a8edf8d8",
+    "NexoPrice52": "d924fd5e98446a7f916630ae66909c348b43fa76bebf7a00c3a3544a8d92ca89",
+    "K2Pending112": "5b25327cf629d70820e604ab92dfe299767daf54ae6a8ddb77e9511227d3eea3",
+    "K2Admit77": "02078946ec6f83eb4a3ccd95dc1f0117b88bf3f76b8695eba5883e3e40ac1c68",
+    "NexoFold75": "0475d3dd296cf634f893e6ea0e557ff5a4adf15fe8319cf5a10711ae9b9bbbc8",
+    "NexoChain45": "20b5c849c30f81e915d4ed98fd680d845c3781710c400d5d9111ad69d6066920",
+    "NexoOrigin46c": "b6a3082ba46c7bc2b1969ccd95b420f1424f3813c56639aee7dd85710d79be21",
+    "NexoMeet48": "fc92754710193b4a39cc5788b69acb9e344c95eb19ba632391b06e30bd3e1ba4",
+    "NexoMatch42": "0de06d9b1faab2a8ce29614f00a10360686a29d5d7bedbc90dbaf74b5e61dbe5",
+    "NexoBase43": "4030939c580e06718d59c6a3882b2b3414f1b5641d4399411ce77b7d8bef3a48",
+    "NexoCorridor50": "87159e16192f0229aabd8c53add234a8d3c6ad0f1d5d920b29a1222ae2712dd3",
+    "NexoChain132": "3a764c38f50cdb43b92385535b85f9292eef81d7897ec0c238f7b191d1006507",
+    "K2Origin112": "1287d8d6c9bd895d096baff8f26e687e00e30c52a3137dae89797a19f75a8abf",
+    "NexoBridge74": "3088fcb49bea9bc4ff15399107811701584e84a94497930a9ec08008a3679ad9",
+    "NexoFold72": "5cb9f7dbf80ec2c2eae0f04ae00ffa2bbd67610c87d259dae2e56b12191bfe47",
+    "NexoPhysical44": "6165dbd9d3f3cac8ba92a9bf47d533db3b1936e8a6554aa8e5fefb09bfc030e3",
+    "JKL": "1492b6cdeb4cda8035273dc94aab25b5629e26446f5ea5732d765fbe8f1b7638",
+    "NexoJ47b": "6bedc145527c3da65bdd861ec2c213b5c9304d5664f532cdd3f96c87558ee343",
+    "K2Paid458": "0ec7a8375a892b483b0dcd52d3d8dcdcc56b8ca4f64225cbbab566e8981c331f",
+    "NexoLedger41": "79fa0e2170db8093236b2b19e0d917120927c416712fb9f79d674361cac0f4c3",
+    "NexoSkip129": "a11e6a7ccda54255ec99f6eca48862ed682d3335da13c89c041732998ef37b83",
+    "NexoPay126": "340b6aaf2257100def97895dcdce318b6a25343d90c15df09565b17ab94e758b",
+    "K2Fine": "2d824203a27e25c8f14194b741361afab71a9efedde727d11cad71209fc0427e",
+    "K2Admit73": "db0b1d2875aa9a842f56d9eb8e1a7f633644fad962edcf009a8216a3b3ccc148",
+    "NexoBridge71": "b6e70ac0582505259c086e84796f8369c51b1113187d8f9f232637c22ae0aa3e",
+    "K2Gate": "16406740263d2cf7a2a09ea7d167a116b208245bb3d191091b3686efbcc24cfd",
+    "K2Band": "9a5b50b0d4771592a9ab3ff8e1174b45c05db180f6d539a365853da3d1858dd6",
+    "K2PaidLive": "6d4c32f42f69da1157460dd95f4bf9e368b95e0713cc13290bbea944bb5afe5f",
+    "WallPaid": "028cec9748cc31ce23d54ffe17ed3867b7e0c498b885a8748fa0283aed7da29c",
+    "CenterRest": "77b77b610c511806cb8d6bfcc1af99a0ac25419a78038a7c74d7c4b34aa0480d",
+    "Center801": "fdb28535eccb1decb01f136177ef72ca296c4b2c10d4cfee82f993df5f77c4ba",
+    "Manual35": "f79b69690d2ede409d19678610f10751adbff3f996054fa224488c59fc013f0f",
+    "K2Book": "6eeafc63fa395b71fd1bff33f25f3eae2d2aadc1a0e23d05811bc23ef3b7ce32",
+    "NexoStable128": "7f3f83682bd3bfc8b1fffdf1a6005719792d080a29d40811441ae582fe5182c6",
+    "NexoLower125": "8479f2f55c881d76e9630e848bcac1ffdfeb15b6698bbe208c38a27710e5bdfe",
+    "K2Admit70": "cf9b4e6543e5858a928c38721b08b4ccf0d9a696cab69863d0bd463c5b2d5418",
+    "K2Labels": "59f8cb6a7cc3506743b42ac41c643feeeb91e0642a6602670dd5a5e988884115",
+    "WallCore": "bc19b1d57f79e3760f5b779adfa5d39f08a4deee930b5b2bd44e2d5cd994d7d6",
+    "Center36": "70b87eecc0f9a9e8f0b044ecdf603ca454adad475518b8db834996eb53483f66",
+    "K2Period": "1d36a60bb31e0d039a70f5f820cf1ea34686d4949a9398c8443f52f1073009d2",
+    "K2LiveBook": "b906738f3196d2e02e2a32443b6f5dbb556267d558ea1ace5a524f4e2625f6e9",
+    "K2Paid57": "bf0a1b88334aec18929f183d3c76d7884c348089d83a5d9034d4485fc9dea8b5"
+  }
+}
