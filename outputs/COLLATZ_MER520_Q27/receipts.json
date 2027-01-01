@@ -1,0 +1,604 @@
+{
+  "modules": [
+    {
+      "module": "Clock63",
+      "source_sha256": "d5570dd22c347af4ae701c7b6e9795713cea0131089fc19594d2552817d0b882"
+    },
+    {
+      "module": "Component159",
+      "source_sha256": "a876835731410622e178f2dcc0b80bc4cdc78d937893e6b1457b0cd5db238a56"
+    },
+    {
+      "module": "Golden149Comp2957",
+      "source_sha256": "29ba9bc046029b5cd92f5ce9fbe764486c2f0b92c0ed97864ecada1f8256056b"
+    },
+    {
+      "module": "MER262Books",
+      "source_sha256": "c745d80a2798f99367026c471ddecd27bd42fd5d9ff06713a7524eca19299502"
+    },
+    {
+      "module": "MemoryRecord",
+      "source_sha256": "4f734579f66fe3e9aa42477aa7fcfabd95dc52a8008795c436ae401389d0d5f0"
+    },
+    {
+      "module": "Mer263Interface",
+      "source_sha256": "17c36efbdb4104c20827155138478cd4093a04312b5faae9760229d1666f0dc5"
+    },
+    {
+      "module": "Mer517",
+      "source_sha256": "106dd59c6938cf7fbc0a79777c24962adc5595ffd73d2bbe425225cfb86a1808"
+    },
+    {
+      "module": "MersenneDigits",
+      "source_sha256": "b406dded41163ac1ffd8f8ae5306d5b5362f870ee7e56f7cf79a7864ff95c2c9"
+    },
+    {
+      "module": "MersenneFirstGate",
+      "source_sha256": "e29265d58d34a7aaa1ffa9088b6b31788814bb02c723aec09ec773e582e51406"
+    },
+    {
+      "module": "MersenneGreedyInverse",
+      "source_sha256": "9ec58a9a5f9813ea20ef49a838c4b6a82692ba70dd322f2e50121e77417a985d"
+    },
+    {
+      "module": "MersenneValleyLift",
+      "source_sha256": "c1b6964dcb5fbd8f75c95472a6cff36ee6e32ee33fd8f8ea95f512e2a718b67f"
+    },
+    {
+      "module": "Min221",
+      "source_sha256": "da9059a354eb817af183735bc7deaa72f537005f0533aeca314e1d4e16cebca8"
+    },
+    {
+      "module": "Min228",
+      "source_sha256": "8bbf1b704f606087f7542ee260a6435e9778b7c0c6fbe7a68ecc2b94e3aaa2dc"
+    },
+    {
+      "module": "NexoInversePositiveShadow",
+      "source_sha256": "ff12d9dd5b3f4af134c6f715bdca9f007b146ca65e532a144339228372f96ab1"
+    },
+    {
+      "module": "Q27EvenDescent",
+      "source_sha256": "ccee8d3f1c7291bfe9dfa0cc73a6b3eedff8419f6d722fdc55fb7164203db6ff"
+    },
+    {
+      "module": "R370GeneralState",
+      "source_sha256": "da8af18179d7e209e52f197d6b0d1bbf7a6d6dd18e61583c2f460f2d3e3844e3"
+    },
+    {
+      "module": "R370RegionEightShort",
+      "source_sha256": "22022cb551be230703c43d53ddd62ed8a858637b53598b4a843bd657b50c4a8c"
+    },
+    {
+      "module": "Core295",
+      "source_sha256": "da2e28b41f8d221a920b3156ddb76a0723527f9f22fab06b27798f3118789fff"
+    },
+    {
+      "module": "CyclePrefix",
+      "source_sha256": "3b6ceb8cf0f1aef229d294a8c269b711808fa1626557cfddde01cea1a1b028c4"
+    },
+    {
+      "module": "MER262Inverse",
+      "source_sha256": "c75f4ced94deb7ffe9955bb86871dbfd5e41e1e7d1b1e5e862a3d7b46b649faa"
+    },
+    {
+      "module": "MER262Parameters",
+      "source_sha256": "daa9e703fd1e75b3feda68faedaf1a41469da4bcd81185e221f55049a1713848"
+    },
+    {
+      "module": "MemoryExcess",
+      "source_sha256": "859ca9d825b6badf1cf60e89a9f5921d2fe568107bfab79195cf405e1162e597"
+    },
+    {
+      "module": "MersenneFreeRank",
+      "source_sha256": "02de2fb0ba68daeca997667b3eadb36d2f0e7015b06dbdda3ef7d58689cf6fa1"
+    },
+    {
+      "module": "MersenneOddBudget",
+      "source_sha256": "5164d2f166ca072b4c820677e3bb7975b483850fff47009a4caf7c37b7350268"
+    },
+    {
+      "module": "MersenneRankedRun",
+      "source_sha256": "ccb440ea375bd4368e9f0fbf350c1861c8d44eee4eba00dac78e312a113b3d04"
+    },
+    {
+      "module": "MersenneRecover",
+      "source_sha256": "4ea018239161d0bc99cc4a5bfe539dc4cd3a734a9069d98d046593680baf0cc4"
+    },
+    {
+      "module": "Min176",
+      "source_sha256": "5826269abcff29d06bea6cd77350ee4398bc8cf60b5e1a4746de91e3b02d12b9"
+    },
+    {
+      "module": "Near163",
+      "source_sha256": "d280de3dfacc71aec5277b3a0f62816d07b6a05ca6866b00fd772e0da6c1ba86"
+    },
+    {
+      "module": "Q27AffineCount",
+      "source_sha256": "e8cab81d4e0628e7119ed5b1024091257e94798fe9687a8ea5c7c7385c8002f5"
+    },
+    {
+      "module": "R370GeneralFrame",
+      "source_sha256": "be4d00b119465f86c91243777f6b4cc743452d164437a5285f3a1c6852eb0d5e"
+    },
+    {
+      "module": "R370RegionEight",
+      "source_sha256": "a280d5a42cd1206c1bb8d1de66098240a33225e528718b431c4d3d0ee69a379f"
+    },
+    {
+      "module": "MER262",
+      "source_sha256": "dc8e8429cc847765acaac0ab8dd9bd731d38a283eec17814f7f307bce75c8c86"
+    },
+    {
+      "module": "MER262Rank",
+      "source_sha256": "f42d4d76b0232b5b1afcdcd32141e70cd9fdb4605dbabbc0d8b5652f6f1a4d36"
+    },
+    {
+      "module": "MemoryControls",
+      "source_sha256": "7dd11b61a86f0a1d96bfbfd91a50552bd7f41b85f0696ca3449fd5e91cf3dd3d"
+    },
+    {
+      "module": "MemoryRatio",
+      "source_sha256": "ce8ac488087731d3bd05ba1cbecdf2ca36b4f9cc3e766e261e1b9f195058ab84"
+    },
+    {
+      "module": "MersenneProjection",
+      "source_sha256": "b519252222c29d18719d47f62f0f24e86d4d3af311ca022549c51e18226d51d2"
+    },
+    {
+      "module": "MersenneValleyRun",
+      "source_sha256": "a9e224ec7d4ff08e0f27a3d2969207dd6062ef746a80dbb570ec53b732ae38ce"
+    },
+    {
+      "module": "Min177",
+      "source_sha256": "db1df53b33bba05c5c579572c76537e14961809cbf084fe275162638cd2fb661"
+    },
+    {
+      "module": "PrefixBank",
+      "source_sha256": "1285072f7eb808b2b48f57ecd43173a0f8db96d75073eeac2539a6cbddb1b5b4"
+    },
+    {
+      "module": "R370IntervalDensity",
+      "source_sha256": "0d8af501c35682f81da15bdad1bed647b0eddfc4dc158a0630ac4a571c1666d6"
+    },
+    {
+      "module": "R370PolynomialHorizon",
+      "source_sha256": "0f605d104c70437471a0ac1555ae1ff4f05f87137bf0dd6c1248ac6d0f2eacd4"
+    },
+    {
+      "module": "MemoryPeriod",
+      "source_sha256": "2047832e2fc2dec1ebda3aedc5a87b1d324729cb34ac9c8d516758a854bca2f1"
+    },
+    {
+      "module": "MersenneNonminimal",
+      "source_sha256": "913097cd4663a790df6cec58f188fefa76a98bc13d70b13b1b5f12d8867284fe"
+    },
+    {
+      "module": "Min222",
+      "source_sha256": "16a2e3cb35b4630eaad92600abdbc7db1e202f3721f9d8db0a50aa1637d49889"
+    },
+    {
+      "module": "Min229",
+      "source_sha256": "85e0ef88b6e432e618893ec4ab91bc3dddfcab3e77f8dadc2d44a3461e86d94b"
+    },
+    {
+      "module": "R370BurninMoments",
+      "source_sha256": "0b7384fbb71145753902c2d1ec8e69d75d7066ea2482dba0bae67b0c2a5c1fe7"
+    },
+    {
+      "module": "R370UniformDensity",
+      "source_sha256": "d1d5175604014f0dcf07ca5dfe48acb278b24736855655720be59ddc55b180ae"
+    },
+    {
+      "module": "ComponentBridge",
+      "source_sha256": "3471c86d4198e418f7f26b0bf8138c2046658c37460777caed8c04f7e1767f2f"
+    },
+    {
+      "module": "Farey",
+      "source_sha256": "360cedb7efa6f687087ebb88d242e6b22ebcb8919d1ad76795da04ecac5ad6bf"
+    },
+    {
+      "module": "MersenneSecondGate",
+      "source_sha256": "9a1523bf58dcd19ed8975afd151b36f3ea8b5ea5e6127398a47ab030c109e317"
+    },
+    {
+      "module": "Min223",
+      "source_sha256": "a77bf52b4cf0dcc81db632ba22c4bb229e096053247f4ef0a2300491a46eccae"
+    },
+    {
+      "module": "Min231",
+      "source_sha256": "768659ca984818c535916e521e74a991d9b347fe3b6f11ee8c4cf6f4eff7872a"
+    },
+    {
+      "module": "R370BurninUniform",
+      "source_sha256": "6babcb7a957885cfb0e2720d12b2319140f29d45c59d067f909982b90f8549ac"
+    },
+    {
+      "module": "Scale",
+      "source_sha256": "8461044a5617c37d30279c5bd06e6c27160f49f85ff3a7669b4d08ea8ca977e0"
+    },
+    {
+      "module": "Arithmetic88",
+      "source_sha256": "01aaf60ec09dd1b8d2344631a44b51c979eab60f641b79c510a4ac5bbc75012e"
+    },
+    {
+      "module": "Gap",
+      "source_sha256": "eb8902ad0743137e0dc9b02d71020d8dfe8133b176142f47367679c72cc135c1"
+    },
+    {
+      "module": "MersenneValleyVeto",
+      "source_sha256": "87fdaa4bdce745f301e25836db7a547e9c8c754e8baad0ca2bdcd5f23939d207"
+    },
+    {
+      "module": "R370DyadicRounding",
+      "source_sha256": "2bb6747470cb8c6166cd138bdc4ee705e61856e6ab781b8565b1b6986f56340d"
+    },
+    {
+      "module": "Arithmetic238",
+      "source_sha256": "94ad451f37e8d2e6cc0fba740f159192e01e9a08ea81baaa835c6e5221c75de1"
+    },
+    {
+      "module": "FirstDeficit",
+      "source_sha256": "7699ad523a9d53fea201fb11295964c1d22dc30cceafeafd70fc3a28c278dd7e"
+    },
+    {
+      "module": "R370RegionClockBudget",
+      "source_sha256": "ef4519a26bdbc9e890904e4fe738aba0bd692e46171ba685b587cc561f973ffa"
+    },
+    {
+      "module": "AffineData245",
+      "source_sha256": "cb9461f54176a2d41f8b5865101081c743010b416623901bee64f5b8ff004132"
+    },
+    {
+      "module": "FirstPure",
+      "source_sha256": "b46c9a29ae79fa2cf753e1f78fbe45e7be6b329c9db873d4258b39341e673ae8"
+    },
+    {
+      "module": "R370ParityMoment",
+      "source_sha256": "ed0a05b92485face85f8067b8ff0d9a1e3385076dac9614e9701cd053cffa808"
+    },
+    {
+      "module": "WindowObstruction",
+      "source_sha256": "c20239e97a2c93b620d25627c266c9924378113dca7aebe8c9cd06d5249dff97"
+    },
+    {
+      "module": "PivotData259",
+      "source_sha256": "9d91f524e574264cf9bb12f93fe5d06df825b32c146abb0f057099181cadd312"
+    },
+    {
+      "module": "R370YArmAdaptiveRegionCount",
+      "source_sha256": "998d77b475f4a1fe61c054c4af54dafdaee491bedc5fd4b595cb71935576f3b8"
+    },
+    {
+      "module": "ShadowShift",
+      "source_sha256": "dd86c3274054cf97d74fd37f9ae5cf638fea5abe40aa2ade18a5332b806d1a07"
+    },
+    {
+      "module": "Mer265NewDown",
+      "source_sha256": "47e49ca5e0db0dfb46d91a1b5caa626ed2246867bf2c403ac23da59c4766985c"
+    },
+    {
+      "module": "PhysicalBook",
+      "source_sha256": "fb50dda83587a08756068f4948a6b84a4b456f9f28a03a2462190a58894b8478"
+    },
+    {
+      "module": "PowerData261",
+      "source_sha256": "5bbed1de46cd454002834799fd9ad51e0f44040ad1b7f963b285b8583688641e"
+    },
+    {
+      "module": "R370YArmTernaryDiscount",
+      "source_sha256": "9cd59cffd0c74aa53e6ee559c1309ff0a258aec6ceacb7e7e7a80fa6feaef6e3"
+    },
+    {
+      "module": "HeightKernel267",
+      "source_sha256": "4d0f0c143815c234e722ce3235f4d19eda54e1a6e1879fcc244a5dbd9e67f956"
+    },
+    {
+      "module": "R370MersenneSecondAnchor",
+      "source_sha256": "00d48a8ab208e451105ac2d38aac8ca0d85f6ea484938e50eeecae0f2ec9fcfa"
+    },
+    {
+      "module": "StemBarrier",
+      "source_sha256": "2bf3a25f31aa68695271359839ae74964fd1e0ecafbc886a6178cba6aeadbb80"
+    },
+    {
+      "module": "ComponentFloor",
+      "source_sha256": "05fbbb39552ed3aa14677cdb6807d7e038f8c4a3afa4d13ffcafd8e17213fdf9"
+    },
+    {
+      "module": "MersenneFreeBridge",
+      "source_sha256": "d7a7c7b4796aab8626faedbb38ec475678bd5eac63021731af98ce13e536ee50"
+    },
+    {
+      "module": "IncomingBase",
+      "source_sha256": "d4c36d67fe0f1b17e2f354d0c31a614b3d15b67f85a03eb0668ff3284449241b"
+    },
+    {
+      "module": "MemoryBridge",
+      "source_sha256": "8e52aa0a2d447a01844229ad1ea712020f1553b627df10f90f859835ee930f27"
+    },
+    {
+      "module": "Canonical",
+      "source_sha256": "8e956a5569d95aa58aab47eb4b5ebba05f4ef03e068c80ebb82c3869bfd623b5"
+    },
+    {
+      "module": "DigitCut",
+      "source_sha256": "cf7d266c80efeb98679b10c38726ec649fc441aabfed005bb8b46636a1d766b3"
+    },
+    {
+      "module": "MemoryFork",
+      "source_sha256": "9dad75d86e72fa7d5bf22b33390417310640e405581b833564e23c572e76e547"
+    },
+    {
+      "module": "CycleBridge",
+      "source_sha256": "c42723c84a327473ad2f2ad7561b623c5941cff51f57164f21e7929159a14980"
+    },
+    {
+      "module": "OddSelection",
+      "source_sha256": "e54637ac56b96c1241a3b4008b97840aed3054d0b3979f56be3093bd96c2f053"
+    },
+    {
+      "module": "OddSize",
+      "source_sha256": "ac604cfa0953ef27788b89350086b506d954cb9012e9e4773ba049ab2b1083b0"
+    },
+    {
+      "module": "TernaryOrder",
+      "source_sha256": "6c4d41c4c995d0a2e33d29bacc940d8fb17ada52ea12af072166716fa6c5d84b"
+    },
+    {
+      "module": "OddCRT",
+      "source_sha256": "4e4e9b5ef26699b6cd6b41aa19a1961fd71cf8eb23363b89be40687524f119c4"
+    },
+    {
+      "module": "OddBarrier",
+      "source_sha256": "f11dcc6b50bc55ff45348b7e353ab9e38f4b1ed2bf6ee30ff6be0e815451584d"
+    },
+    {
+      "module": "EarlyRestriction",
+      "source_sha256": "80666f9d3dd290e76066f34a49da422a2f15cf9d2064ab95fa7f9da09a9603f9"
+    },
+    {
+      "module": "Origin1030",
+      "source_sha256": "c1cfefdda719853210b2205f41ae8e739943dc0daacdb62a94e168ce1b7bbaee"
+    },
+    {
+      "module": "Origin162",
+      "source_sha256": "ed64db20899837698b983d613505f91f085e383d75646ac7ded66e83622651be"
+    },
+    {
+      "module": "Boundary28",
+      "source_sha256": "c1b1b7b04ad6f3a25f70b5218bf512ba07629b04b1f6c716938c75423e8710de"
+    },
+    {
+      "module": "BoundaryPhysical",
+      "source_sha256": "f13e3c11d01d554aa3793b6e8c909278425f7815fbb8b2a4ca99b3817043d7ac"
+    },
+    {
+      "module": "Review88",
+      "source_sha256": "d61d05c08d105d9df4ba5e8343932def0d0768a5974d8f1c429c15d5980fc16d"
+    },
+    {
+      "module": "Review238",
+      "source_sha256": "47244556d206fbb87cc63a82e130dee3109b0ed0d7b403927d84ee19fcc2aa59"
+    },
+    {
+      "module": "Affine238",
+      "source_sha256": "28db603eba4f95db1941f644108f3b602850094b01c2924e2a9574431e2de33c"
+    },
+    {
+      "module": "Pivot259",
+      "source_sha256": "2e88760f8a1cebb88580b60e266fa24be658dc7cef4790be1e3d03c16d66c8da"
+    },
+    {
+      "module": "Power263",
+      "source_sha256": "ebcbb7cfe54ed9a505bd526e481dfe7838a5541d3c903307406f2241741d89ca"
+    },
+    {
+      "module": "Height267",
+      "source_sha256": "200239a598a7d3be7c4317637f25a6138c23b2dda987dd88a3e127e9d75f5f2a"
+    },
+    {
+      "module": "K2Mer262",
+      "source_sha256": "0fcfb77597cf3a36f13b8d80754eac5ec73fba6f20e1a844fa2d5945c97372fa"
+    },
+    {
+      "module": "Mer271",
+      "source_sha256": "9289944eb3d4a5e8a1d620edb9adfbd2cafc853e66e7bd838cf546f36af1908a"
+    },
+    {
+      "module": "Mer273Bridge",
+      "source_sha256": "02f878624e4d840a064ce39ca2b9606ffb29edd0bf8669e08ae593c5dce77df5"
+    },
+    {
+      "module": "Mer273Masks",
+      "source_sha256": "6cac052db3947d9a677a867b805f13edf112300c25c7bebccc042ace10393c82"
+    },
+    {
+      "module": "K2Mer276",
+      "source_sha256": "d507fac5ab97fbab14fe050af270afbe2a251b3d724660040c982c153e9c8c16"
+    },
+    {
+      "module": "Mer272Mask",
+      "source_sha256": "faa49ea188d1ed4ae2435b4f8ab56d28894fb93190bcbf8fc4f7e9309a035a0f"
+    },
+    {
+      "module": "Mer272R",
+      "source_sha256": "4c0d83fac7745432a9006fe5abb2559e0e323ce36f3765fc9e8800ce51f5eb09"
+    },
+    {
+      "module": "Residual63",
+      "source_sha256": "216c64c1f56403fc31f9246bb246f53b98d0e34a4bdd0e788142b99b47055555"
+    },
+    {
+      "module": "Mer283",
+      "source_sha256": "4b9568f76533574d23df0254cd897dc1854cde6584b521020c955db74384dd83"
+    },
+    {
+      "module": "Q27OrbitalInstance",
+      "source_sha256": "91125c670781eeb31aba3bf77b24ec01fb149bca5275d2a14a6002a4a7cea2b0"
+    },
+    {
+      "module": "K2Mer285",
+      "source_sha256": "410d73945c73b09bfa2594e87c5d3c9915a6e1d409d713ff5ca77ebd2c9971d6"
+    },
+    {
+      "module": "Q27OrbitalBound",
+      "source_sha256": "9ec8a2398a9eea27a786ed119f9f2cc81610d093407da830cc58696962a9adb5"
+    },
+    {
+      "module": "Mer288",
+      "source_sha256": "03cfd5b38b43397708d81b08371081f73a70188b4920aa703f83b2408ca8ca30"
+    },
+    {
+      "module": "Q27WindowPopulation",
+      "source_sha256": "a5df3cc6eca756304ef404ad08627647e63333b0527eccbdfa74898da2a3dd19"
+    },
+    {
+      "module": "K2Mer291",
+      "source_sha256": "972d427a52addbc3d6b0a15a0b613ccff4ef4ed957b1325faba3739b38b001d8"
+    },
+    {
+      "module": "Q27WindowDefects",
+      "source_sha256": "1ba61185be1b94480386feeafe40ab94f4dfb389fa48d92d1c7bee0ddf04f220"
+    },
+    {
+      "module": "Mer295",
+      "source_sha256": "c13c2e0140fda3ac2eb57848eff6be0a9cf8fd76a1609975fddc6608c6b94749"
+    },
+    {
+      "module": "Mer297Pin",
+      "source_sha256": "90879c5b172490cb61c0ae48582e7dcf4b14fe3f6293bfd21245b3d2ff050027"
+    },
+    {
+      "module": "Mer297",
+      "source_sha256": "a25a73fceb6e124bf252ef10cd076e6e50159b4a6a41fa80bfd4641e94160fa6"
+    },
+    {
+      "module": "Mer297Direct",
+      "source_sha256": "18be2681ff82abbc9e369e1d29c9d5cc899d36a387f635eb193316f131fe1127"
+    },
+    {
+      "module": "K2Mer300",
+      "source_sha256": "d95fdac58b7352215e6ba1ca18396b0c93f19971be4a8cca541eea076b30e1e7"
+    },
+    {
+      "module": "Mer302",
+      "source_sha256": "30888726dcb1a82f5fad077071e41f7089fe0fa50756fe721a6fffe4635b09a1"
+    },
+    {
+      "module": "K2Mer304",
+      "source_sha256": "57f9abb890df5645bf3df3300cb414fcc8cfcc3a17a4824ed044826367e15326"
+    },
+    {
+      "module": "Mer307",
+      "source_sha256": "90969d801832e778d9a43b14e2c97528689754e845a79371f2ccfc5f793aac15"
+    },
+    {
+      "module": "K2Mer310",
+      "source_sha256": "ef4923a2d2eabc18ac4b18b24182dd280ba2063c496b31ad480700a1e7dd926b"
+    },
+    {
+      "module": "Mer399OE",
+      "source_sha256": "d7b98f9a63299df3b4cb6772a0b0a185915a487565724aee49001215688ea986"
+    },
+    {
+      "module": "Mer399Renew",
+      "source_sha256": "b7b471a83e7c4988b4f5ad757589b3d3848d73ecc3eac05f2e9488abbcaf0cfa"
+    },
+    {
+      "module": "Mer508",
+      "source_sha256": "cfccb0261a3198b6786eb1bcaabac3f1eb9aed666755444477ad34c49ce87989"
+    },
+    {
+      "module": "Mer510",
+      "source_sha256": "9320734cab49f262113e62a432769e7fd299f11d7250f76cb98e903abcbcc8ff"
+    },
+    {
+      "module": "Mer511",
+      "source_sha256": "da271bae9dda3e364e20eb74855a754403a6e0c740d54dc6ff2b4375a1a843fa"
+    },
+    {
+      "module": "Mer512",
+      "source_sha256": "948889c5710cf456b3b4d452d2d6bdab971e3d47b1e3dc2e136ead3fb1d24d14"
+    },
+    {
+      "module": "Mer513",
+      "source_sha256": "310c20352009e6f5422c41a1ecacd1dcfedab17620e7d1c70ac61d640ae32d91"
+    },
+    {
+      "module": "Mer514",
+      "source_sha256": "058b68a6e399decc76d49d8005f303de2f79b783342e5063a3fd979ed5731818"
+    },
+    {
+      "module": "Mer515",
+      "source_sha256": "00d9e050f5bf6c7dcb07029e02365fb7ccf5118908cd60bc49491e2e21894678"
+    },
+    {
+      "module": "Mer516",
+      "source_sha256": "ff9e09c69785f488ebad7090887a64827f19c77eb5ea3882be0c2f43506b9690"
+    },
+    {
+      "module": "Mer519",
+      "source_sha256": "3816430ff73b93c9ec0cfa89009e397d12b5927e4727d35d1487e2a403711bf3"
+    },
+    {
+      "module": "Mer518",
+      "source_sha256": "d002cb7cfd234315cafecdab5d0b9bd4b2a7b552b278053164f81bb01ec9adf9"
+    },
+    {
+      "module": "Mer520",
+      "source_sha256": "ba2ec78aa9bbb4a58327f079fa62f512b0fa70000e9ebf3623a98ba0d22c4359"
+    }
+  ],
+  "lean": "4.21.0",
+  "audits": {
+    "Q27WindowDefects": {
+      "build": "PASS",
+      "reimport": "PASS",
+      "seconds": {
+        "build": 253.39,
+        "reimport": 172.33
+      },
+      "axioms": {
+        "Q27WindowDefects.defectsAt": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Q27WindowDefects.windowDefects": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "Mer520": {
+      "build": "PASS",
+      "reimport": "PASS",
+      "seconds": {
+        "build": 165.8,
+        "reimport": 167.53
+      },
+      "axioms": {
+        "Mer520.evenLine": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Mer520.oddLine": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Mer520.lines": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Mer520.progression": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  }
+}
