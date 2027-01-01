@@ -1,0 +1,189 @@
+[
+  {
+    "module": "Mer315",
+    "receipt_sha256": "013b19935d7e62d3cf8a932ccbf1f132dfe79badec467e3090016fc78245a843",
+    "files": {
+      "Mer315.lean": "6f885d8878464c138bd21909cc5cef1aa75b93226b368bcf55ff647cb7d3d6c7",
+      "Audit315.lean": "0d7d3c57958b9b7b471469e181437faeb597a77d36f3fb10f5898022fda6b8c9"
+    },
+    "result": "Mer315.physicalPair y prefixOrbit para todo cilindro, child/cylinder, split, halves, fair (un único bit por pareja admisible), constantGap, affineStep y transition: 2C'=3^u C+u-3^L' v en orden, empate invertido 2C'=1-3C; tieSign y balanced (desfase firmado centrado). Hijos equiprobables por conteo de bits uniformes, no independencia de brazos. Falta deriva, recurrencia y límite; ni sincronía de densidad uno ni convergencia. Lean 4.21 build 7.68s reimport 3.33s 16/16 estándar.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  },
+  {
+    "module": "Mer316",
+    "receipt_sha256": "c6576b211d210d180d7e4b6f7e59f5ddb98b2825f3cfd498d3769856c7bac560",
+    "files": {
+      "Mer316.lean": "bbfac8c645dd036650e459fc07440417a77300b053b483e322586cee9d9395d0",
+      "Audit316.lean": "8db38545f8ce581f494d650a95649e9c2050bf5c65c9f4b1f647234a74fe7ecb"
+    },
+    "result": "Mer316.mean para todo H M L p: promedio de childW 0,1 <= 62/63 W L (gap H M L) + (63/64)^(L-1) con resta natural, Mer316.tie L=0 +1. Conectado a Mer315.transition y halves, orden segun pendiente y empate invertido con -C. Mayorantes 708/1000 y 1225/1000. No independencia, no absorcion, no convergencia. Lean 4.21 build 18.79s reimport 19.17s 6/6 estándar.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  },
+  {
+    "module": "Mer317",
+    "receipt_sha256": "a25849267fe5c00f083b101d7f588dd20fbb22a6c4262f9faca806052a71a95a",
+    "files": {
+      "Mer317.lean": "bb5316631c3b437b23076dce7dc8fa4e00cb569bba040af6c1e6c3eacfb7c2b4",
+      "Audit317.lean": "40e31c644d49af6abdfa1b8d6a3b6d2f5c43f5b64534f40a74b55a080bab2146"
+    },
+    "result": "Mer317.R L C máximo común truncado a 2L; bounds, strict (<2L si L>=1), descentBook: 2A=C,2B=3C-D L implican ambos R hijos <= R padre y suma+1<=2R. descent para C:Int par incluido cero. physicalBook y physicalDescent vía Mer315.fair/transition/halves, sin independencia. No prueba deriva de V ni absorción. Lean 4.21 build 10.66s reimport 6.30s 7/7 estándar.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  },
+  {
+    "module": "Mer318",
+    "receipt_sha256": "7f5a5fad612a800c708badb5512ba011b6936214406aa758c0787839d7a85928",
+    "files": {
+      "Mer318.lean": "b4c3b3e619c6eeb3db185f3b667682acd65d70ed36bd4f3cecc5c2899cc5e3fa",
+      "Audit318.lean": "d67b503dce29ba320437577275966e930940581e8ebfe9b770baabb9b67228a2"
+    },
+    "result": "Mer318.drift/strictDrift: promedio físico de V en UN paso + λ^(L−1 truncado) ≤ V fuera de L=0,W<132121269. positiveLevel gana además W/63 si L≥1. exceptionalBox: L=0, |C|<132121269². uniform: ε=λ^N para L≤N fuera. Inducción 8192μ^n ≥ (4096+16n)λ^n. Empate reorientado; Mer315/316/317, no independencia. Sin accesibilidad, absorción, convergencia ni activación. Lean 4.21 build 18.30s reimport 12.44s 19/19 estándar.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  },
+  {
+    "module": "Mer319",
+    "receipt_sha256": "86d075bca60b49478c70f406bd444fe0ded0b89b64854de4ac0f82ba3ab68e23",
+    "files": {
+      "Mer319.lean": "1f7c5f9750ddfb3b218c0c0caba6c388178882b3d1aa3c8b250195fe61245a31",
+      "Audit319.lean": "fe775223512dadd6903ea2e7e4bacc22ff17b655dab8f3f790adff716c8bb6ef"
+    },
+    "result": "Mer319.State := Nat × Int, step : State → Fin 2 → State por paridad baja v, upper C v y empate invertido. matchBit, permutation para todo H M L p, physicalValue, sum. realization M=|C| H=3^L M+C p=0; drift y strictDrift para todo s con Mer318.Outside, margen λ^(L−1 truncado). No accesibilidad desde origen ni máximo/absorción/convergencia. Lean 4.21 build 17.76s reimport 12.33s 8/8 estándar.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  },
+  {
+    "module": "Mer320",
+    "receipt_sha256": "2bd96d63a96b47f523bdef1733482dad006db5de99c24fdb9104cdf27a22d441",
+    "files": {
+      "Mer320.lean": "ccb4eeb80fb520f656018f1dd594dc05cbd997d7dd8563f526875825877e689f",
+      "Audit320.lean": "452cf6b6034336cce375cf4c08c60a775ab2ff8190f05d7a728c9b76b8863369"
+    },
+    "result": "Mer320.accessible (s : Mer319.State) : ∃ w : List (Fin 2), w.foldl Mer319.step s = (0,0). Mer320.absorbing para ambos hijos. allStates para predicado Back P heredado desde un hijo y P (0,0). Descenso (L,R), empate firmado por natAbs, excursion con 0<a≤2N (igualdad necesaria en |C|=1). No máximo, ni llegada por toda palabra o casi segura, ni convergencia. Lean 4.21 build 17.02s reimport 9.57s 9/9 estándar.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  },
+  {
+    "module": "Mer321",
+    "receipt_sha256": "b5a6572f9da5baf4cced5509b45be71b05f35b121e2a40020be454353c3e7c44",
+    "files": {
+      "Mer321.lean": "b23f2d5dee3e9f1e4833dc4c11015cc32543046c25721a4c7159142a4ed1d7ec",
+      "Audit321.lean": "54b81b0580ed34a7ebced44d281dfd3aea09789a0a036968e15c5472badacac5"
+    },
+    "result": "Mer321.maximumPrinciple (h : Mer319.State → ℝ) (lo : ∀ s, 0 ≤ h s) (hi : ∀ s, h s ≤ 1) (zero : h (0,0)=0) (sub : ∀ s, h s ≤ (h (step s 0)+h (step s 1))/2) : ∀ s, h s = 0. Máximo finito, penalización εV, Mer319.drift y Mer320.allStates. No densidad, absorción probabilística ni convergencia. Lean 4.21 build 12.66s reimport 16.83s 8/8 estándar.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  },
+  {
+    "module": "Mer322",
+    "receipt_sha256": "fd6770023db0649d6733b25e055a70644515d1a9112c2cf5d59215ec3f694a7d",
+    "files": {
+      "Mer322.lean": "b9de5159bb695c588bfbd8086040420b02ac9a0045eb0da1eda6445b016d1896",
+      "Audit322.lean": "11375bd3fd0dd9c5325ddc1789288c62fc6aa5a40037188d81365f3b30c2a3c3"
+    },
+    "result": "Mer322.count n s : Nat, count_zero/count_succ, count_absorbed, count_le. S n s=(count n s:ℝ)/2^n en [0,1], antitone. survival=inf S, harmonic por paso al límite, survival_zero por Mer321.maximumPrinciple; Mer322.tendsto_zero (s : Mer319.State) : Tendsto (fun n => S n s) atTop (𝓝 0). Puntual en grafo; no enlace a residuos, densidad natural ni convergencia Collatz. Lean 4.21 build 13.68s reimport 15.05s 15/15 estándar.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  },
+  {
+    "module": "Mer323",
+    "receipt_sha256": "a02a57ed36bbedd63b9f5c84884e5dc7738f86902900210dc115388b76b01f19",
+    "files": {
+      "Mer323.lean": "75bdf5e52732455dca7bcba14770e2d2754c0c6d23e46f2d9c5aa205b2374ebd",
+      "Audit323.lean": "062789662db504b429d3a954457640dd48c1abb0738841639e732acb0d83bf7e"
+    },
+    "result": "Mer323.physicalBound k B H M L p: misses en 2^k*B ≤ B*Mer322.count k (L,gap H M L). Mer323.initialBound para q,9q+2; injectBound con 3*N≤2^k*B; indexBound k N para i<N, T^k(3i+2)≠T^k(27i+20) ≤ (3*N/2^k+1)*Mer322.count k (2,2). Paso siguiente N→∞ a k fijo y luego k→∞, no formalizado aquí. Sin convergencia ni activación. Lean 4.21 build 18.73s reimport 9.41s 9/9 estándar.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  },
+  {
+    "module": "Mer324",
+    "receipt_sha256": "e129f2f6593fe3a868de6d16c37c6bfba9b8f432396c11f17c8ec84e95212265",
+    "files": {
+      "Mer324.lean": "fb8bd3ae3d916771ad25e3b0fe716dfa9e237f4bd1d1b426a59d3007e2895529",
+      "Audit324.lean": "66d43dd4a7c5cc4ff08e40fc836501e5bb9b1bdd6d4bf2ee56c2a69c915641ec"
+    },
+    "result": "Mer324.Meet i := ∃ k, TerrasClock.orbit (3*i+2) k = TerrasClock.orbit (27*i+20) k. Mer324.badDensity y goodDensity: densidad natural 0 sin encuentro y 1 con encuentro síncrono en índices i<N. ratioBound ≤4*S k (2,2) para N≥2^k. Definiciones y axiomas reimportados. No llegada a 1, universalidad ni activación. Lean 4.21 build 18.19s reimport 10.47s 9/9 estándar.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  },
+  {
+    "module": "Mer325",
+    "receipt_sha256": "41c8e478f6fea11b9c7c0554a7fcef1fd41e9699f1e6e593a7a981f99b8c557e",
+    "files": {
+      "Mer325.lean": "e92ecba680c0ec0efe5261471394fdb0260cfe2decbe68c968b9215219102812",
+      "Audit325.lean": "8e9ac40f235590f7fd29df8004dcc4d2ab07e8fd95881b8c3605bfc64277a04f"
+    },
+    "result": "Mer325.uniform H M L p: ∀ ε>0 ∃ k ∀ a N, 2^k≤N → misses de val H (p+L),val M p en [a,a+N) al mismo reloj k ≤ εN. ratio ≤2*S k (L,gap H M L). affineBanach, neighborsBanach para cada j fijo (n+j,n), originalBanach (27i+20,3i+2): sup_a fracción sin ningún encuentro síncrono tiende a 0. No uniforme en j, ni llegada a 1 o universalidad. Lean 4.21 build 12.23s reimport 13.81s 12/12 estándar.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  },
+  {
+    "module": "Mer326",
+    "receipt_sha256": "79cb5c3ac93500e43384b83722fb9f4c73714a5f0132188f361796c6d1c18be3",
+    "files": {
+      "Mer326.lean": "fa68aad22a669d5ad8094cd387cfb1c19b9c6e4d6a7293f6540a935db55c438c",
+      "Audit326.lean": "3036c31388749b2f9439338d735acd2ad1c693be9b12382ca505262e7af87d79"
+    },
+    "result": "Mer326.frontierUniform vía neighbors 1; gapBound y gapUniform: #missing ≤ #holes(J)+εN uniformemente. Mer326.criterion para P n ↔ P(shortcut n): sup_a (#no P en [a,a+N))/N → 0 ↔ ∃ J ∀ n ∃ j≤J, P(n+j). worstOne: sin cota de huecos sup=1 para cada N>0. No se presupone ni prueba cota de huecos de convergentes. Lean 4.21 build 18.87s reimport 17.32s 11/11 estándar.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  },
+  {
+    "module": "Mer327",
+    "receipt_sha256": "ac0bd16c80d4a06c2ab1d59668b200e375cedcf63d3dadf92af6406fce23ea8b",
+    "files": {
+      "Mer327.lean": "605227c2b007afe0689ac4b7c503693b101e468876f3a893323d9e8886524230",
+      "Audit327.lean": "463544ba69f65765691e1a85bde71edfa99d35b2888472abe4f38825eeb84408"
+    },
+    "result": "Mer327.block y blockUnit: para todo J existen a<2^k,k,b,p con T^k(a+j+2^k*u)=b+3^p*u para todo j≤J y u natural, y si p>0 entonces 3 no divide b. Sin generación de unidades ni llegada a 1. Lean 4.21 build 17.68s reimport 10.50s 10/10 estándar. Huellas previas intactas.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  },
+  {
+    "module": "Mer328",
+    "receipt_sha256": "d8a2de243f9a18ecb7834fad00810c5d85d5e62836bc8c040d464fdfa942ff5b",
+    "files": {
+      "Mer328.lean": "4f2af7d59385f19d5c3b30438a5a367eb8445662bbe88617b306c40371d15b6b",
+      "Audit328.lean": "3ed6a46c58cc6e5ec6ab872928fd40e7d771be8cd74505a67baa29e58fbb5bb0"
+    },
+    "result": "Mer328.direct: x%3≠0 y (0<p → b%3≠0) implican para todo D existen d≥D y u natural con b+3^p*u=2^d*x. Cubos y ajuste cifra a cifra. Sin aplicación al bloque ni convergencia. Lean 4.21 build 13.75s reimport 13.28s 7/7 propext, Quot.sound. Huellas previas intactas.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  },
+  {
+    "module": "Mer329",
+    "receipt_sha256": "7882b31c097725a51641b9838fc4cacc514388984d233c89ea8296cae7655453",
+    "files": {
+      "Mer329.lean": "c77e506ba0fe3458032c23934499ab65999056dbb67c39fe8ed0dbb43158b06a",
+      "Audit329.lean": "c4d12ee7684a62ef8cef0a25cbd8225c74119d182467e36b87a08b0fd44eeb17"
+    },
+    "result": "Mer329.directedBlock: para x%3≠0 y todo J,A existen n>A,t con T^t(n+j)=x para todo j≤J. blocksToOne x=1. labelBlock replica toda etiqueta invariante de positivos arbitrariamente lejos; gapsIff y hitsGapsIff: huecos acotados equivalen a universalidad en positivos. NO se demuestra cota de huecos ni Collatz. Lean 4.21 build 11.63s reimport 9.11s 8/8 estándar. Huellas previas intactas.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  },
+  {
+    "module": "Mer330",
+    "receipt_sha256": "3bdfc3d2f9e9ff1a80c1e71eac8399efc3139d02a194b7e938b17f35598cd62c",
+    "files": {
+      "Mer330.lean": "e58cb41657aec237ba20da956f204b91f047668c8e8debe729b3220a4f6e6e17",
+      "Audit330.lean": "d3b8184741a3f043140a3f24caffc705d2193d8bffa2d50d89c4a8261a93cf0f"
+    },
+    "result": "Mer330.naturalIff, certifiedFull, uniformIff y especializaciones HitsOne: densidad natural uno equivale a FewHoles desde origen; basta certificado Q dependiente de N con Q→P para x<N+J (incluye N−1+J), J fijo por ε. Peor ventana con defecto tendiendo a cero equivale a universalidad positiva. NO se prueba FewHoles ni Almost-All ni Collatz. Lean 4.21 build 10.73s reimport 11.95s 11/11 estándar. Huellas previas intactas.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  },
+  {
+    "module": "Mer331",
+    "receipt_sha256": "abfd5bddce24e2820d5cd4e006ecf5fd79a3ebb0457cf7eb723744903b15fbd4",
+    "files": {
+      "Mer331.lean": "75433d56aff0b59ee5d5f227356f6bf58722f1c1a6d43655a06af4cac399942c",
+      "Audit331.lean": "966ccb7a2ef2faff7aa77177acba8b0b907fa86c9c3efcfa0f89148526d899dc"
+    },
+    "result": "Mer331.momentBound: pesos reales Supported implican #holes*S₂+S₁²≤N*S₂. Dispersed → FewHoles y con Invariant → NaturalFull; hitsFull para HitsOne. Sin independencia ni indicadores de la meta. NO se demuestra existencia de pesos dispersos, Almost-All ni Collatz. Lean 4.21 build 13.49s reimport 5.70s 5/5 estándar. Huellas previas intactas.",
+    "build": "PASS recorded",
+    "reimport": "PASS recorded"
+  }
+]
