@@ -1,0 +1,12 @@
+Base0Q12H3Inputs.transfer94_96 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (94 + 96 * j)
+'Base0Q12H3Inputs.transfer94_96' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Q12H3Inputs.transfer4546 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (4546 + 27648 * j)
+'Base0Q12H3Inputs.transfer4546' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Q12H3Inputs.evenInputs (clean : Base0Q12H3Even.CleanOdd) : Base0Q12H3Edges.EvenInputs
+'Base0Q12H3Inputs.evenInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Q12H3Inputs.whole (rem : Base0Q12H3Leaves.OutsideQ) {j h u i : Nat}
+  (entry : Base0Q12H3_52.t j + 1 = 2 ^ (h + 3) * u) (odd : u % 2 = 1) (phase : 3 ^ (h + 1) * u = 4 * i + 3) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12H3_52.a j)
+'Base0Q12H3Inputs.whole' depends on axioms: [propext, Classical.choice, Quot.sound]

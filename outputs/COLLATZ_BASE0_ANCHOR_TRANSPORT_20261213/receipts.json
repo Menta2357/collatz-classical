@@ -1,0 +1,60 @@
+{
+  "Base0AnchorM2": {
+    "receipt_sha256": "442028fd61fcbeb81ff791381a525fd42ec10b07ce0c9df2b851b00b2535cd76",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS",
+    "checked_parent_pins": 351,
+    "original_parent_manifest_sha256": "f76874dc527aae9876df8f36f616c59c7bca305079397014287f1a754df3ec05",
+    "original_audit_log_sha256": "a57b60c4abeb5f140e6b4339d36c888efbf7ac68aff81520541f64478819f9a9",
+    "audited_object_sha256": "e05399f4919e69f6e3ea2111202ef5b7b3acdd0849dd85e98a418dd00f407f8c",
+    "published_files": {
+      "lean/Base0AnchorM2.lean": "6c6a374d7518f89dc2c7bc19df8ba68283d918e2bd6fd9214401cd64810e1436",
+      "audit/AuditBase0AnchorM2.lean": "9fa8ff5ecd6e9748253a42023594223c19010d906f3d1a224eba6b7e5422d766",
+      "audit/AuditBase0AnchorM2.txt": "7b4df0463639c18f6cc2d417385cf0b3bb01495932c895f8542859d884b94ecd"
+    },
+    "axioms": {
+      "Base0AnchorM2.anchorI": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0AnchorM2.anchorTransfer": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "Base0Cross163": {
+    "receipt_sha256": "7edaf3c185ed0193cf7c9e4aec559d1304bbdcb753fa51cc24118ff878ea4f34",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS",
+    "checked_parent_pins": 354,
+    "original_parent_manifest_sha256": "141dd9a0fbf1defdb07955c60b6f60480e14b421ee4d807ea3f669bffc0afd20",
+    "original_audit_log_sha256": "d3ab53cdc9b6234376238e90d3cde48ee75c8c48cb3f0069cf8a177b0b5c4e2e",
+    "audited_object_sha256": "b6bcf1c73ca22483f57d6f2508afe40fd3671c44a6eb1fa1d5932d61a6379e61",
+    "published_files": {
+      "lean/Base0Cross163.lean": "73729eb555d6fea130f9435a455f16cb77ef944042c6b65d46cb4e1c5c5312d7",
+      "audit/AuditBase0Cross163.lean": "4632212adf0e31c6aa4e780f22ed15d218d1bb738b046616c5e2836b57eb01a4",
+      "audit/AuditBase0Cross163.txt": "94ac790de15da2c383d131370c72f90534becd63f5de7beb2a69256f048a7a03"
+    },
+    "axioms": {
+      "Base0Cross163.bridge": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Cross163.crossI": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Cross163.crossTransfer": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  }
+}

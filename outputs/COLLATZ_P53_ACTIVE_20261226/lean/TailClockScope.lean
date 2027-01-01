@@ -1,0 +1,368 @@
+import TailClockFixed
+import TailCut34All
+import TailR38Fixed
+import TailP28Uniform
+import Tail1563Early
+import TailExactPoint
+import TailNeedStrict
+import TailStockBranches
+namespace TailClockScope
+open CentralBridge Phase85Unweighted CollatzCharacterBridge.CoberturaInverted Frontier2047HostPartition
+open P53Balance (NewDown newRank weights522)
+open Rest28Triple (Get)
+open TailBudget (Slack Fits)
+set_option maxHeartbeats 1500000
+
+def Handled (B j : Nat) : Prop :=
+    (131072≤B ∧ ∃ t, j=MultiPhaseBooks.r2041_a t) ∨
+    (65536≤B ∧ ∃ t, j=MultiPhaseBooks.r555_a t) ∨
+    (2048≤B ∧ ∃ t, j=MultiPhaseBooks.r1239a_a t) ∨
+    (1024≤B ∧ ∃ t, j=MultiPhaseBooks.r1239b_a t) ∨
+    (16777216≤B ∧ ∃ t, j=MultiPhaseBooks.r405a_a t) ∨
+    (16777216≤B ∧ ∃ t, j=MultiPhaseBooks.r405b_a t) ∨
+    (1073741824≤B ∧ ∃ t, j=Phase1569RouteBooks.r0_a t) ∨
+    (134217728≤B ∧ ∃ t, j=Phase1569RouteBooks.r2_a t) ∨
+    (512≤B ∧ ∃ t, j=Phase51RouteBooks.r0_a t) ∨
+    (16384≤B ∧ ∃ t, j=Phase51RouteBooks.r2_a t)
+
+def AllP28 (i : Nat) : Prop :=
+  ∃ t h d, i=A1563P28Chain119.a t ∧ 3≤h ∧ A1563P28Chain119.B t=2^h*d
+
+def Early1563 (j : Nat) : Prop :=
+  (∃ t, j=A1563Q37.a t) ∨ (∃ t, j=A1563J49.a t) ∨
+  (∃ t, j=P53J33.a t) ∨ (∃ t, j=A1563Cut47.a t)
+
+def Obstruction (B a : Nat) : Prop :=
+  ∃ j, Slack B a j ∧ ¬Transfer j ∧ ¬CollatzResidualBase0Rank0P53Joint73_1107_85.WasPending j ∧ ¬R107Adaptive.Added135 j ∧ (¬ ∃ t, j=Phase829Books.r1_a t) ∧ (131072≤B → ¬ ∃ t, j=Phase829Books.r0_a t) ∧ ¬Handled B j ∧ ¬(P53Weighted.Need j ∧ ¬P53Balance.Live j) ∧ ¬P53Block1365.Block j ∧ ¬AllP28 j ∧ ¬Early1563 j ∧ ¬(TailCut34All.Cut j ∨ A1563R38.Hit j ∨ A1563Clock.Hit j ∨ A797Prelude.Phase797 j)
+
+private theorem restoreFlat (B a j : Nat) (get : Get a) (slack : Slack B a j)
+    (lower : ∀ k, NewDown j k → Transfer k) (h : Handled B j) : Transfer j := by
+  rcases h with ⟨b,t,rfl⟩|⟨b,t,rfl⟩|⟨b,t,rfl⟩|⟨b,t,rfl⟩|⟨b,t,rfl⟩|⟨b,t,rfl⟩|⟨b,t,rfl⟩|⟨b,t,rfl⟩|⟨b,t,rfl⟩|⟨b,t,rfl⟩
+  · exact TailFlattenBudget.restore_multi_r2041 B t a b slack get
+  · exact TailFlattenBudget.restore_multi_r555 B t a b slack get
+  · exact TailFlattenBudget.restore_multi_r1239a B t a b slack get
+  · exact TailFlattenBudget.restore_multi_r1239b B t a b slack get
+  · exact TailFlattenBudget.restore_multi_r405a B t a b slack get
+  · exact TailFlattenBudget.restore_multi_r405b B t a b slack get
+  · exact TailFlattenBudget.restore_n1569_r0 B t a b slack get
+  · exact TailExactPoint.restore1569r2 B t a b slack get
+  · exact TailExactPoint.restore51r0 B t a b slack get lower
+  · exact TailExactPoint.restore51r2 B t a b slack get
+
+private theorem restore (B a i : Nat) (hb : 512≤B) (get : Get a) (slack : Slack B a i)
+    (old : Joint1001.Candidate i) (notEarlier : ¬Full2065.Candidate i) : Transfer i := by
+  rcases old with (((((earlier|⟨t,rfl⟩)|⟨t,rfl⟩)|⟨t,rfl⟩)|⟨t,rfl⟩)|⟨t,rfl⟩|⟨t,rfl⟩)
+  · exact (notEarlier earlier).elim
+  · exact TailJoint1001Outer.restore_c t a (TailSlack48.weaken a _ (TailSlack512.weaken a _ (TailBudget.weaken B a _ hb slack))) get
+  · exact TailJoint1001Outer.restore_k t a (TailSlack48.weaken a _ (TailSlack512.weaken a _ (TailBudget.weaken B a _ hb slack))) get
+  · exact TailJoint1001Outer.restore_p t a (TailSlack48.weaken a _ (TailSlack512.weaken a _ (TailBudget.weaken B a _ hb slack))) get
+  · exact TailJoint1001Outer.restore_q t a (TailSlack48.weaken a _ (TailSlack512.weaken a _ (TailBudget.weaken B a _ hb slack))) get
+  · exact TailJoint1001Outer.restore_u t a (TailSlack48.weaken a _ (TailSlack512.weaken a _ (TailBudget.weaken B a _ hb slack))) get
+  · exact TailJoint1001Outer.restore_v t a (TailSlack48.weaken a _ (TailSlack512.weaken a _ (TailBudget.weaken B a _ hb slack))) get
+
+private theorem phase797 (i : Nat) (h : A797Prelude.Phase797 i)
+    (ih : ∀ j, newRank j<newRank i → Transfer j) : Transfer i := by
+  let q := i/2048
+  have eq : i=A797Restore.a q := by unfold A797Prelude.Phase797 at h; unfold A797Restore.a q; omega
+  rw [eq] at ih ⊢
+  apply A797Restore.transferViaB
+  apply ih
+  have wt := AutoRank.upper weights522 448 1152 q
+  rw [show AutoRank.high weights522 448 1152=1 by decide +kernel] at wt
+  have hi := Nat.mul_le_mul_right (2*A797Restore.b q+1) wt
+  change AutoRank.wt weights522 (A797Restore.b q)*(2*A797Restore.b q+1)≤1*(2*A797Restore.b q+1) at hi
+  rw [Nat.one_mul] at hi
+  have lo := Nat.mul_le_mul_right (2*A797Restore.a q+1)
+    (show 1≤AutoRank.wt weights522 (A797Restore.a q) from AutoRank.baseBound _ _)
+  rw [Nat.one_mul] at lo
+  unfold newRank AutoRank.rank
+  exact Nat.lt_of_le_of_lt hi (Nat.lt_of_lt_of_le (by have g := A797Restore.smaller q; omega) lo)
+
+theorem descend (B a : Nat) (hb : 512≤B) (h34 : 4194304≤B) (get : Get a) :
+    ∀ j, Slack B a j → ¬Transfer j → Obstruction B a := by
+  have aux : ∀ r : Nat, ∀ j, newRank j=r → Slack B a j → ¬Transfer j → Obstruction B a := by
+    intro r
+    refine Nat.strongRecOn r ?_
+    intro r ih j eq slack bad
+    by_cases low34 : TailCut34All.Cut j ∨ A1563R38.Hit j ∨ A1563Clock.Hit j ∨ A797Prelude.Phase797 j
+    · rcases low34 with ⟨t,rfl⟩|⟨t,rfl,ht⟩|clock|h797
+      · apply Classical.byContradiction
+        intro none
+        apply bad
+        have sl : Slack 4194304 a (A1563Cut34.a t) :=
+          Nat.lt_of_le_of_lt (Nat.mul_le_mul_right _ (Nat.mul_le_mul_left 4096 h34)) slack
+        apply TailCut34All.branch t a sl get
+        intro k less
+        exact Classical.byContradiction (fun fail=>none
+          (ih _ (by omega) k rfl
+            (Nat.lt_of_le_of_lt (Nat.mul_le_mul_left (4096*B) (Nat.le_of_lt less)) slack) fail))
+      · apply Classical.byContradiction
+        intro none
+        apply bad
+        apply TailR38Fixed.branch t ht
+        intro k less
+        exact Classical.byContradiction (fun fail=>none
+          (ih _ (by omega) k rfl
+            (Nat.lt_of_le_of_lt (Nat.mul_le_mul_left (4096*B) (Nat.le_of_lt less)) slack) fail))
+      · apply Classical.byContradiction
+        intro none
+        apply bad
+        apply TailClockFixed.branch j clock
+        intro k less
+        exact Classical.byContradiction (fun fail=>none
+          (ih _ (by omega) k rfl
+            (Nat.lt_of_le_of_lt (Nat.mul_le_mul_left (4096*B) (Nat.le_of_lt less)) slack) fail))
+      · apply Classical.byContradiction
+        intro none
+        apply bad
+        apply phase797 j h797
+        intro k less
+        exact Classical.byContradiction (fun fail=>none
+          (ih _ (by omega) k rfl
+            (Nat.lt_of_le_of_lt (Nat.mul_le_mul_left (4096*B) (Nat.le_of_lt less)) slack) fail))
+    · by_cases e1563 : Early1563 j
+      · apply Classical.byContradiction
+        intro none
+        apply bad
+        have lower : ∀ k, NewDown j k → Transfer k := by
+          intro k down
+          exact Classical.byContradiction (fun fail=>none
+            (ih _ (by unfold NewDown at down; omega) k rfl
+              (TailBudget.descend B a _ _ slack down) fail))
+        rcases e1563 with ⟨t,rfl⟩|⟨t,rfl⟩|⟨t,rfl⟩|⟨t,rfl⟩
+        · exact Tail1563Early.q37 t lower
+        · exact Tail1563Early.j49 t lower
+        · exact Tail1563Early.j33 t lower
+        · exact Tail1563Early.cut47 B t a (by omega) slack get lower
+      · by_cases block : P53Block1365.Block j
+        · apply Classical.byContradiction
+          intro none
+          apply bad
+          apply Tail1365Outer.solve B j a (by omega) block slack get
+          intro k down
+          exact Classical.byContradiction (fun fail=>none
+            (ih _ (by unfold NewDown at down; omega) k rfl
+              (TailBudget.descend B a _ _ slack down) fail))
+        · by_cases hp : AllP28 j
+          · obtain ⟨t,h,d,rfl,hh,line⟩ := hp
+            apply Classical.byContradiction
+            intro none
+            apply bad
+            apply TailP28Uniform.branch t h d hh line
+            intro k less
+            exact Classical.byContradiction (fun fail=>none
+              (ih _ (by omega) k rfl
+                (Nat.lt_of_le_of_lt (Nat.mul_le_mul_left (4096*B) (Nat.le_of_lt less)) slack) fail))
+          · by_cases early : P53Weighted.Need j ∧ ¬P53Balance.Live j
+            · apply Classical.byContradiction
+              intro none
+              apply bad
+              apply TailNeedStrict.solve j early.1 early.2
+              intro k down
+              exact Classical.byContradiction (fun fail=>none
+                (ih _ (by unfold NewDown at down; omega) k rfl
+                  (TailBudget.descend B a _ _ slack down) fail))
+            · by_cases live : LiveNow j
+              · by_cases cov : TailGateLiveScope.Covered j
+                · apply Classical.byContradiction
+                  intro none
+                  apply bad
+                  exact TailGateLiveScope.solves j live cov (fun k _ down =>
+                    Classical.byContradiction (fun fail=>none
+                      (ih _ (by unfold NewDown at down; omega) k rfl
+                        (TailBudget.descend B a j k slack down) fail)))
+                · have old : Gate92V7OnMature.Candidate j := by
+                    apply Classical.byContradiction
+                    intro no
+                    exact bad (TailRankRestoreRecent.restore a get j live no
+                      (TailSlack512.down a j (TailBudget.weaken B a _ hb slack)))
+                  have joint := TailGateLiveScope.oldOnly old cov
+                  by_cases earlier : Full2065.Candidate j
+                  · rcases earlier with level|⟨t,rfl⟩
+                    · by_cases b2 : Blind2.Removed j
+                      · rcases b2 with prev|⟨t,rfl⟩
+                        · rcases prev with (old|⟨t,rfl⟩)|⟨t,rfl⟩
+                          · rcases old with (older|⟨k,rfl⟩)|⟨k,rfl⟩
+                            · rcases older with (oldHost|⟨k,rfl⟩)|⟨t,rfl⟩
+                              · by_cases hH : HostAll.Cut j
+                                · obtain ⟨t,rfl⟩ := hH
+                                  apply Classical.byContradiction
+                                  intro none
+                                  apply bad
+                                  exact TailHostAllBridge.solve t a get (TailBudget.weaken B a _ hb slack) (fun k less =>
+                                    Classical.byContradiction (fun fail=>none
+                                      (ih _ (by omega) k rfl
+                                        (Nat.lt_of_le_of_lt (Nat.mul_le_mul_left (4096*B) (Nat.le_of_lt less)) slack) fail)))
+                                · apply Classical.byContradiction
+                                  intro none
+                                  apply bad
+                                  exact TailHostMultiRules.solve j oldHost hH (fun k down =>
+                                    Classical.byContradiction (fun fail=>none
+                                      (ih _ (by unfold NewDown at down; omega) k rfl
+                                        (TailBudget.descend B a _ _ slack down) fail)))
+                              · apply Classical.byContradiction
+                                intro none
+                                apply bad
+                                apply Ports45.bridge k
+                                have down := TailHostPortsDown.allDown k
+                                exact Classical.byContradiction (fun fail=>none
+                                  (ih _ (by unfold NewDown at down; omega) _ rfl
+                                    (TailBudget.descend B a _ _ slack down) fail))
+                              · apply Classical.byContradiction
+                                intro none
+                                apply bad
+                                apply Host61TwoPorts.from_two t
+                                · have down := TailHostPortsDown.down61_167 t
+                                  exact Classical.byContradiction (fun fail=>none
+                                    (ih _ (by unfold NewDown at down; omega) _ rfl
+                                      (TailBudget.descend B a _ _ slack down) fail))
+                                · have down := TailHostPortsDown.down61_1021 t
+                                  exact Classical.byContradiction (fun fail=>none
+                                    (ih _ (by unfold NewDown at down; omega) _ rfl
+                                      (TailBudget.descend B a _ _ slack down) fail))
+                            · exact (bad (TailNetOuter.restore15 k a (TailBudget.weaken B a _ hb slack) get)).elim
+                            · exact (bad (TailNetOuter.restore11 k a (TailBudget.weaken B a _ hb slack) get)).elim
+                          · exact (bad (TailDown273Outer.restoreJ t a (TailBudget.weaken B a _ hb slack) get)).elim
+                          · exact (bad (TailDown273Outer.restoreA t a (TailBudget.weaken B a _ hb slack) get)).elim
+                        · exact (bad (TailBlind2Outer.transferFamily t a (TailSlack512.weaken a _ (TailBudget.weaken B a _ hb slack)) get)).elim
+                      · have lvl := ((CollatzResidualBase0Rank0P53Level41.accumulated j).mp level).resolve_left b2
+                        have nobase : ¬SixGate.Base j := by
+                          intro hb
+                          rcases hb with old|v
+                          · exact b2 old
+                          · exact cov (.inr (.inr v))
+                        apply Classical.byContradiction
+                        intro none
+                        apply bad
+                        exact Level41.joint_base j lvl live nobase (fun k _ _ down =>
+                          Classical.byContradiction (fun fail=>none
+                            (ih _ (by unfold NewDown at down; omega) k rfl
+                              (TailBudget.descend B a j k slack down) fail)))
+                    · exact (bad (TailFull2065Outer.restore_full t a (TailSlack512.weaken a _ (TailBudget.weaken B a _ hb slack)) get)).elim
+                  · exact (bad (restore B a j hb get slack joint earlier)).elim
+              · by_cases was : CollatzResidualBase0Rank0P53Joint73_1107_85.WasPending j
+                · apply Classical.byContradiction
+                  intro none
+                  have lower : ∀ k, NewDown j k → Transfer k := fun k down =>
+                    Classical.byContradiction (fun fail=>none
+                      (ih _ (by unfold NewDown at down; omega) k rfl
+                        (TailBudget.descend B a _ _ slack down) fail))
+                  apply bad
+                  by_cases h73 : j%2048=73
+                  · exact TailPhase73Strict.phase73_all j h73 lower
+                  by_cases h1107 : Phase1107GuardedCandidate.Cut j
+                  · obtain ⟨t,rfl,_⟩ := h1107
+                    apply Phase1107Outside73.transfer t
+                    intro k _ _ _ _ _ down _
+                    exact lower k down
+                  by_cases h85 : Joint73_1107_85.Cut85 j
+                  · exact Joint73_1107_85.direct h85
+                  by_cases hc : Phase1107AdaptiveNet.Cut j
+                  · exact Phase1107AdaptiveNet.direct hc
+                  have pn : Salida545875.Pending j :=
+                    ⟨was,fun h => h.elim h73 (fun z=>z.elim h1107 h85),hc⟩
+                  have hn : NineCRT.Cut j := Classical.byContradiction (fun h => live ⟨pn,h⟩)
+                  apply Nine1107Complete.pay j hn
+                  intro k _ down
+                  exact lower k down
+                · by_cases hf : Handled B j
+                  · apply Classical.byContradiction
+                    intro none
+                    apply bad
+                    apply restoreFlat B a j get slack ?_ hf
+                    intro k down
+                    exact Classical.byContradiction (fun fail => none
+                      (ih _ (by unfold NewDown at down; omega) k rfl
+                        (TailBudget.descend B a _ _ slack down) fail))
+                  · by_cases ra : R107Adaptive.Added135 j
+                    · obtain ⟨t,rfl⟩ := ra
+                      apply Classical.byContradiction
+                      intro none
+                      apply bad
+                      apply R107Adaptive.transport (R107Adaptive.splice t)
+                      have down := R107Adaptive.price (R107Adaptive.parameter t)
+                      exact Classical.byContradiction (fun fail=>none
+                        (ih _ (by unfold NewDown at down; omega) _ rfl
+                          (TailBudget.descend B a _ _ slack down) fail))
+                    · by_cases r1 : ∃ t, j=Phase829Books.r1_a t
+                      · obtain ⟨t,rfl⟩ := r1
+                        exact (bad (TailOld829Budget.r1 B t a hb slack get)).elim
+                      · by_cases big : 131072≤B
+                        · by_cases r0 : ∃ t, j=Phase829Books.r0_a t
+                          · obtain ⟨t,rfl⟩ := r0
+                            exact (bad (TailOld829Budget.r0 B t a big slack get)).elim
+                          · exact ⟨j,slack,bad,was,ra,r1,fun _=>r0,hf,early,block,hp,e1563,low34⟩
+                        · exact ⟨j,slack,bad,was,ra,r1,fun b=>(big b).elim,hf,early,block,hp,e1563,low34⟩
+  exact fun j p b => aux _ j rfl p b
+
+theorem lowerBad (B t H d : Nat) (hb : 512≤B) (h34 : 4194304≤B) (fit : Fits B H) (hh : 200≤H) (even : H%2=0)
+    (hd : 0<d) (line : OriginJ5.RealLine t H d)
+    (get : Get (Q19Second.org t)) (bad : ¬Transfer (Q19Second.org t)) :
+    Obstruction B (Q19Second.org t) := by
+  obtain ⟨j,s,b⟩ := TailBudget.smallBad B t H d hh fit even hd line get bad
+  exact descend B _ hb h34 get j s b
+
+
+theorem nonStock (B a : Nat) (hb : 1073741824≤B) (o : Obstruction B a) :
+    ∃ j, Slack B a j ∧ ¬Transfer j ∧ ¬P53Weighted.Stock j ∧ ¬AllP28 j ∧ ¬Early1563 j ∧ ¬(TailCut34All.Cut j ∨ A1563R38.Hit j ∨ A1563Clock.Hit j ∨ A797Prelude.Phase797 j) := by
+  obtain ⟨j,slack,bad,was,ra,r1,r0,flat,early,block,hp,e1563,low34⟩ := o
+  refine ⟨j,slack,bad,?_,hp,e1563,low34⟩
+  intro stock
+  apply early
+  refine ⟨⟨stock,block⟩,?_⟩
+  intro live
+  have hneed : P53Weighted.Need j := ((P53Local521.liveSpec j).mp live.1).1
+  have hadmitted : A11OrderedRestoration.Admitted j := hneed.1.1
+  have hprior : CollatzResidualBase0Rank0A11Favorable.PriorAdmitted j := hadmitted.1
+  have helig : VecinosResiduals.Eligible0 j := hprior.2.1
+  have h3 : ¬3 ∣ j+1 := helig.1
+  have nt : (j+1)%3≠0 := fun h => h3 (Nat.dvd_of_mod_eq_zero h)
+  apply was
+  refine ⟨live,ra,?_,?_,?_⟩
+  ·
+    intro ph
+    apply flat
+    by_cases h : j%6144=51
+    · exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inl (⟨by omega,j/6144,by unfold Phase51RouteBooks.r0_a; omega⟩)))))))))
+    · exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (⟨by omega,j/6144,by unfold Phase51RouteBooks.r2_a; omega⟩)))))))))
+  ·
+    intro ph
+    apply flat
+    by_cases h : j%6144=1569
+    · exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inl (⟨by omega,j/6144,by unfold Phase1569RouteBooks.r0_a; omega⟩)))))))
+    · exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inl (⟨by omega,j/6144,by unfold Phase1569RouteBooks.r2_a; omega⟩))))))))
+  · intro removed
+    rcases removed with block|ph
+    · rcases block with ph|ph|ph|ph
+      · exact flat (Or.inl ⟨by omega,j/2048,by unfold MultiPhaseBooks.r2041_a; omega⟩)
+      · exact flat (Or.inr (Or.inl ⟨by omega,j/2048,by unfold MultiPhaseBooks.r555_a; omega⟩))
+      ·
+        apply flat
+        by_cases h : j%6144=1239
+        · exact Or.inr (Or.inr (Or.inl (⟨by omega,j/6144,by unfold MultiPhaseBooks.r1239a_a; omega⟩)))
+        · exact Or.inr (Or.inr (Or.inr (Or.inl (⟨by omega,j/6144,by unfold MultiPhaseBooks.r1239b_a; omega⟩))))
+      ·
+        apply flat
+        by_cases h : j%6144=405
+        · exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inl (⟨by omega,j/6144,by unfold MultiPhaseBooks.r405a_a; omega⟩)))))
+        · exact Or.inr (Or.inr (Or.inr (Or.inr (Or.inr (Or.inl (⟨by omega,j/6144,by unfold MultiPhaseBooks.r405b_a; omega⟩))))))
+    · by_cases h : j%6144=829
+      · exact r0 (by omega) ⟨j/6144,by unfold Phase829Books.r0_a; omega⟩
+      · exact r1 ⟨j/6144,by unfold Phase829Books.r1_a; omega⟩
+
+theorem lowerBadNonStock (t H d : Nat) (hh : 224≤H) (even : H%2=0)
+    (hd : 0<d) (line : OriginJ5.RealLine t H d)
+    (get : Get (Q19Second.org t)) (bad : ¬Transfer (Q19Second.org t)) :
+    ∃ j, Slack 1073741824 (Q19Second.org t) j ∧ ¬Transfer j ∧ ¬P53Weighted.Stock j ∧ ¬AllP28 j ∧ ¬Early1563 j ∧ ¬(TailCut34All.Cut j ∨ A1563R38.Hit j ∨ A1563Clock.Hit j ∨ A797Prelude.Phase797 j) := by
+  have mono : 2^224 ≤ 2^H := Nat.pow_le_pow_right (by decide : 0<2) hh
+  have fit : Fits 1073741824 H := Nat.lt_of_lt_of_le
+    (by decide : 4096*1073741824*2^36*342*3^101 < 729*30720*2^224)
+    (Nat.mul_le_mul_left (729*30720) mono)
+  exact nonStock _ _ (by decide) (lowerBad 1073741824 t H d (by decide) (by decide) fit (by omega) even hd line get bad)
+
+#print axioms nonStock
+#print axioms lowerBadNonStock
+
+#print axioms descend
+#print axioms lowerBad
+end TailClockScope

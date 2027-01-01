@@ -1,0 +1,57 @@
+CollatzResidualBase0Rank0A11Favorable.transferRemoved {i : Nat} (hit : Removed i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+CollatzResidualBase0Rank0A11Favorable.restore (rem : Remaining0) : CollatzResidualBase0Rank0Phase117.Remaining0
+CollatzResidualBase0Rank0A11Favorable.remaining_iff : CollatzResidualBase0Rank0Phase117.Remaining0 ↔ Remaining0
+CollatzResidualBase0Rank0A11Favorable.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔ Remaining0
+CollatzResidualBase0Rank0A11Favorable.convergence_iff_exterior :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    ∀ (i : Nat),
+      i % 2 = 1 →
+        VecinosResiduals.Eligible0 i →
+          i % 32 ≠ 15 →
+            ¬Base0Direct27.Direct i →
+              ¬CollatzResidualBase0Rank0Cylinder45.Excluded i →
+                i % 128 ≠ 103 →
+                  ¬Base0K1FirstCut.Retired i →
+                    ¬Base0K1Q0.Removed i →
+                      ¬Base0K1Q3.Removed i →
+                        ¬Base0K1Q6.Removed i →
+                          ¬Base0K1Direct17.Removed i →
+                            ¬Base0K1L15.Removed i →
+                              ¬Base0K1L15Odds.Removed i →
+                                ¬Base0K1L15Even24.Removed i →
+                                  ¬CollatzResidualBase0Rank0K1L15Adaptive.Removed i →
+                                    ¬Base0K1L15Even12.Removed i →
+                                      ¬CollatzResidualBase0Rank0K1L15Exit147.Removed i →
+                                        ¬Base0K1Q9.Removed i →
+                                          ¬Base0Reserve15.Removed i →
+                                            ¬Base0Corte58Q12.Removed58 i →
+                                              ¬Base0Corte58Q12.RemovedQ12 i →
+                                                ¬Base0Q12H5H4R0.Removed i →
+                                                  ¬Base0Q12H4RPos.Removed i →
+                                                    ¬Base0Q12H3_52.Removed i →
+                                                      (∀ (p : Nat), i ≠ Base0Lift59Direct.a59 p) →
+                                                        (∀ (n : Nat), i ≠ Base0Lift1Direct.a1 n) →
+                                                          ¬CollatzResidualBase0Rank0Phase63.Removed i →
+                                                            ¬CollatzResidualBase0Rank0Phase117.Removed i →
+                                                              ¬Removed i →
+                                                                CollatzCharacterBridge.CoberturaInverted.Transfer i
+CollatzResidualBase0Rank0A11Favorable.negative973 : ¬Removed 973
+CollatzResidualBase0Rank0A11Favorable.pending973 : PriorAdmitted 973 ∧ ¬Removed 973
+CollatzResidualBase0Rank0A11Favorable.fresh1387 : PriorAdmitted 1387 ∧ Removed 1387
+A11Favorable.bankTransfer {a0 s h u : Nat} (row : A11Favorable.Bank a0 s) (entry : s + 1 = 2 ^ h * u) (odd : u % 2 = 1)
+  (phase : 3 ^ h * u % 4 = 3) : CollatzCharacterBridge.CoberturaInverted.Transfer a0
+'CollatzResidualBase0Rank0A11Favorable.transferRemoved' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0A11Favorable.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0A11Favorable.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0A11Favorable.convergence_iff_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollatzResidualBase0Rank0A11Favorable.convergence_iff_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollatzResidualBase0Rank0A11Favorable.negative973' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0A11Favorable.pending973' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0A11Favorable.fresh1387' depends on axioms: [propext, Quot.sound]
+'A11Favorable.bankTransfer' depends on axioms: [propext, Quot.sound]

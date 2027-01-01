@@ -1,0 +1,33 @@
+Base0K1FirstCut.Remaining0 : Prop
+Base0K1FirstCut.aX (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0K1FirstCut.a q)) 7 (686 + 729 * q) 2 67
+    "OEEEEEO"
+Base0K1FirstCut.bX (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0K1FirstCut.b q)) 11 (686 + 729 * q) 5 1117
+    "OEOEEOEOOEE"
+Base0K1FirstCut.bY (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0K1FirstCut.b q)) 4
+    (CollatzCharacterBridge.CoberturaInverted.Y (Base0K1FirstCut.a q)) 3 23 "OOEO"
+Base0K1FirstCut.price (q : Nat) : Base0K1FirstCut.b q < Base0K1FirstCut.a q
+Base0K1FirstCut.aEligible (q : Nat) : VecinosResiduals.Eligible0 (Base0K1FirstCut.a q)
+Base0K1FirstCut.bEligible (q : Nat) (nonzero : q % 3 ≠ 0) : VecinosResiduals.Eligible0 (Base0K1FirstCut.b q)
+Base0K1FirstCut.bBlocked (q : Nat) (zero : q % 3 = 0) : ¬VecinosResiduals.Eligible0 (Base0K1FirstCut.b q)
+Base0K1FirstCut.fresh (q : Nat) (nonzero : q % 3 ≠ 0) :
+  Base0K1FirstCut.a q % 2 = 1 ∧
+    VecinosResiduals.Eligible0 (Base0K1FirstCut.a q) ∧
+      Base0K1FirstCut.a q % 32 ≠ 15 ∧
+        ¬Base0Direct27.Direct (Base0K1FirstCut.a q) ∧
+          ¬CollatzResidualBase0Rank0Cylinder45.Excluded (Base0K1FirstCut.a q) ∧
+            Base0K1FirstCut.a q % 128 ≠ 103 ∧ Base0K1FirstCut.Retired (Base0K1FirstCut.a q)
+Base0K1FirstCut.source_transfer (rem : Base0K1FirstCut.Remaining0) (q : Nat) (nonzero : q % 3 ≠ 0) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1FirstCut.b q)
+Base0K1FirstCut.transferFamily (rem : Base0K1FirstCut.Remaining0) (q : Nat) (nonzero : q % 3 ≠ 0) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1FirstCut.a q)
+Base0K1FirstCut.restore (rem : Base0K1FirstCut.Remaining0) : CollatzResidualBase0Rank0Phase103.Remaining0
+'Base0K1FirstCut.aX' depends on axioms: [propext, Quot.sound]
+'Base0K1FirstCut.bX' depends on axioms: [propext, Quot.sound]
+'Base0K1FirstCut.bY' depends on axioms: [propext, Quot.sound]
+'Base0K1FirstCut.fresh' depends on axioms: [propext, Quot.sound]
+'Base0K1FirstCut.bBlocked' depends on axioms: [propext, Quot.sound]
+'Base0K1FirstCut.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1FirstCut.restore' depends on axioms: [propext, Classical.choice, Quot.sound]

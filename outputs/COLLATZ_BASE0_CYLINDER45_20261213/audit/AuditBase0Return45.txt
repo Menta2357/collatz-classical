@@ -1,0 +1,48 @@
+Base0Return45.SmallIH (bound : Nat) : Prop
+Base0Return45.row250 (j : Nat) (small : Base0Return45.SmallIH (45 + 196608 * (250 + 2048 * j))) :
+  Base0Anchor45.I (250 + 2048 * j)
+Base0Return45.shiftedBridge (j : Nat) (target : Base0Anchor45.I (250 + 9895604649984 * j)) :
+  Base0Anchor45.I (7113 + 281474976710656 * j)
+Base0Return45.shiftedDescent (j : Nat) : 250 + 9895604649984 * j < 7113 + 281474976710656 * j
+Base0Return45.shiftedOdd (j : Nat) (small : Base0Return45.SmallIH (45 + 196608 * (7113 + 281474976710656 * j))) :
+  Base0Anchor45.I (7113 + 281474976710656 * j)
+Base0Return45.originalA_to_L (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Return45.originalA t)) 16 (Base0Anchor45.L t)
+    11 437933 "OEOOOEOOOOEOEEOO"
+Base0Return45.originalB_to_S (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Return45.originalB t)) 12 (Base0Anchor45.S t)
+    5 1769 "OEEOEEOOEOEE"
+Base0Return45.originalY_to_B (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Return45.originalA t)) 4
+    (CollatzCharacterBridge.CoberturaInverted.Y (Base0Return45.originalB t)) 2 5 "OOEE"
+Base0Return45.originalB_paid (t : Nat) (small : Base0Return45.SmallIH (Base0Return45.originalA t)) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Return45.originalB t)
+Base0Return45.shiftedOriginal (j : Nat)
+  (small : Base0Return45.SmallIH (Base0Return45.originalA (7113 + 281474976710656 * j))) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Return45.originalA (7113 + 281474976710656 * j))
+Base0Return45.early1Bridge (j : Nat) (target : Base0Anchor45.I (990 + 24576 * j)) : Base0Anchor45.I (1320 + 32768 * j)
+Base0Return45.early2Bridge (j : Nat) (target : Base0Anchor45.I (26379 + 55296 * j)) :
+  Base0Anchor45.I (31264 + 65536 * j)
+Base0Return45.early3Bridge (j : Nat) (target : Base0Anchor45.I (31710 + 49152 * j)) :
+  Base0Anchor45.I (42280 + 65536 * j)
+Base0Return45.early4Bridge (j : Nat) (target : Base0Anchor45.I (22827 + 49152 * j)) :
+  Base0Anchor45.I (30436 + 65536 * j)
+Base0Return45.early5Bridge (j : Nat) (target : Base0Anchor45.I (48024 + 98304 * j)) :
+  Base0Anchor45.I (64032 + 131072 * j)
+Base0Return45.early6Bridge (j : Nat) (target : Base0Anchor45.I (19422 + 98304 * j)) :
+  Base0Anchor45.I (25896 + 131072 * j)
+Base0Return45.early7Bridge (j : Nat) (target : Base0Anchor45.I (8235 + 98304 * j)) :
+  Base0Anchor45.I (10980 + 131072 * j)
+Base0Return45.early8Bridge (j : Nat) (target : Base0Anchor45.I (35115 + 98304 * j)) :
+  Base0Anchor45.I (46820 + 131072 * j)
+'Base0Return45.row250' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Return45.shiftedOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Return45.shiftedOriginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Return45.early1Bridge' depends on axioms: [propext, Quot.sound]
+'Base0Return45.early2Bridge' depends on axioms: [propext, Quot.sound]
+'Base0Return45.early3Bridge' depends on axioms: [propext, Quot.sound]
+'Base0Return45.early4Bridge' depends on axioms: [propext, Quot.sound]
+'Base0Return45.early5Bridge' depends on axioms: [propext, Quot.sound]
+'Base0Return45.early6Bridge' depends on axioms: [propext, Quot.sound]
+'Base0Return45.early7Bridge' depends on axioms: [propext, Quot.sound]
+'Base0Return45.early8Bridge' depends on axioms: [propext, Quot.sound]

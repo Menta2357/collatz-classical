@@ -1,0 +1,20 @@
+import Mer318
+#print axioms Mer318.lamPos
+#print axioms Mer318.lamSmall
+#print axioms Mer318.budget
+#print axioms Mer318.concavity
+#print axioms Mer318.corrNonneg
+#print axioms Mer318.corrBound
+#print axioms Mer318.oddBudget
+#print axioms Mer318.oriented
+#print axioms Mer318.regularExtra
+#print axioms Mer318.pairBits
+#print axioms Mer318.extraMean
+#print axioms Mer318.positiveLevel
+#print axioms Mer318.lowExtra
+#print axioms Mer318.tieExtra
+#print axioms Mer318.zeroLevel
+#print axioms Mer318.drift
+#print axioms Mer318.uniform
+#print axioms Mer318.exceptionalBox
+#print axioms Mer318.strictDrift

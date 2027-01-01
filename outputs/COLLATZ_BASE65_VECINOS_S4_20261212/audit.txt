@@ -1,0 +1,27 @@
+parent directories: 84
+K2VecinosS4.entryX (m : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (v m)) 7
+    (CollatzCharacterBridge.CoberturaInverted.X (a m)) 2 88 "EEEOEEO"
+K2VecinosS4.leftY (m : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (a m)) 4 (terminal m) 0 0 "EEEE"
+K2VecinosS4.rightY (m : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (v m)) 11 (terminal m) 2 1030 "EOEEEEEEEEO"
+K2VecinosS4.source (rem : CollatzResidualBase0W768Complete.Remaining0) (m : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (v m)
+K2VecinosS4.transferFamily (rem : CollatzResidualBase0W768Complete.Remaining0) (m : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (a m)
+K2VecinosS4.row379_iff (m : Nat) : (∃ h, a m = D2Row379LowResidual.index h) ↔ m % 2048 = 77
+K2VecinosS4.fresh_iff (m : Nat) :
+  CollatzResidualK2Early.Former (a m) ∧ ¬CollatzResidualK2Early.Early (a m) ∧ ¬CollatzResidualBase65_956.Added (a m) ↔
+    m % 2048 ≠ 77
+K2VecinosS4.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0W768Complete.Remaining0 ∧ Remaining65
+'K2VecinosS4.entryX' depends on axioms: [propext, Quot.sound]
+'K2VecinosS4.leftY' depends on axioms: [propext, Quot.sound]
+'K2VecinosS4.rightY' depends on axioms: [propext, Quot.sound]
+'K2VecinosS4.source' depends on axioms: [propext, Quot.sound]
+'K2VecinosS4.transferFamily' depends on axioms: [propext, Quot.sound]
+'K2VecinosS4.row379_iff' depends on axioms: [propext, Quot.sound]
+'K2VecinosS4.fresh_iff' depends on axioms: [propext, Quot.sound]
+'K2VecinosS4.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]

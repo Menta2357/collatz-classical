@@ -1,0 +1,5 @@
+import Job89AnchorX50Inv3MaxDelta1021
+#print axioms Job89AnchorX50Inv3MaxDelta1021.witness
+#print axioms Job89AnchorX50Inv3MaxDelta1021.restore
+#print axioms Job89AnchorX50Inv3MaxDelta1021.exact_delta_after_active
+#print axioms Job89AnchorX50Inv3MaxDelta1021.convergence_iff_remaining

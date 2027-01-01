@@ -1,0 +1,18 @@
+import CollatzResidualBase0Rank0P53MultiPhase523
+
+#check CollatzResidualBase0Rank0P53MultiPhase523.remaining_iff
+#print axioms CollatzResidualBase0Rank0P53MultiPhase523.remaining_iff
+#check CollatzResidualBase0Rank0P53MultiPhase523.restore
+#print axioms CollatzResidualBase0Rank0P53MultiPhase523.restore
+#check CollatzResidualBase0Rank0P53MultiPhase523.convergence_iff_remaining
+#print axioms CollatzResidualBase0Rank0P53MultiPhase523.convergence_iff_remaining
+#check CollatzResidualBase0Rank0P53MultiPhase523.exact_delta
+#print axioms CollatzResidualBase0Rank0P53MultiPhase523.exact_delta
+#check MultiPhaseRoutes.remaining_iff_restBlock
+#print axioms MultiPhaseRoutes.remaining_iff_restBlock
+#check MultiPhaseRoutes.payBlock
+#print axioms MultiPhaseRoutes.payBlock
+#check MultiPhase523.pay
+#print axioms MultiPhase523.pay
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

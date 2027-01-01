@@ -1,0 +1,85 @@
+CollatzResidualBase0Rank0K1L15Adaptive.paid_phase {b : Nat} (paid : Base0L15AdaptiveEven.Paid b) : b % 16 = 4
+CollatzResidualBase0Rank0K1L15Adaptive.disjoint {q n d t h δ : Nat} (good : Good q n d t h δ) :
+  ¬Base0K1L15.Removed (a q) ∧ ¬Base0K1L15Odds.Removed (a q) ∧ ¬Base0K1L15Even24.Removed (a q)
+CollatzResidualBase0Rank0K1L15Adaptive.fresh {q n d t h δ : Nat} (good : Good q n d t h δ) :
+  a q % 2 = 1 ∧
+    VecinosResiduals.Eligible0 (a q) ∧
+      a q % 32 ≠ 15 ∧
+        ¬Base0Direct27.Direct (a q) ∧
+          ¬CollatzResidualBase0Rank0Cylinder45.Excluded (a q) ∧
+            a q % 128 ≠ 103 ∧
+              ¬Base0K1FirstCut.Retired (a q) ∧
+                ¬Base0K1Q0.Removed (a q) ∧
+                  ¬Base0K1Q3.Removed (a q) ∧
+                    ¬Base0K1Q6.Removed (a q) ∧
+                      ¬Base0K1Direct17.Removed (a q) ∧
+                        ¬Base0K1L15.Removed (a q) ∧
+                          ¬Base0K1L15Odds.Removed (a q) ∧ ¬Base0K1L15Even24.Removed (a q) ∧ Removed (a q)
+CollatzResidualBase0Rank0K1L15Adaptive.restore (rem : Remaining0) : Base0K1L15Even24.Remaining0
+CollatzResidualBase0Rank0K1L15Adaptive.remaining_iff : Base0K1L15Even24.Remaining0 ↔ Remaining0
+CollatzResidualBase0Rank0K1L15Adaptive.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔ Remaining0
+CollatzResidualBase0Rank0K1L15Adaptive.convergence_iff_exterior :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    ∀ (i : Nat),
+      i % 2 = 1 →
+        VecinosResiduals.Eligible0 i →
+          i % 32 ≠ 15 →
+            ¬Base0Direct27.Direct i →
+              ¬CollatzResidualBase0Rank0Cylinder45.Excluded i →
+                i % 128 ≠ 103 →
+                  ¬Base0K1FirstCut.Retired i →
+                    ¬Base0K1Q0.Removed i →
+                      ¬Base0K1Q3.Removed i →
+                        ¬Base0K1Q6.Removed i →
+                          ¬Base0K1Direct17.Removed i →
+                            ¬Base0K1L15.Removed i →
+                              ¬Base0K1L15Odds.Removed i →
+                                ¬Base0K1L15Even24.Removed i →
+                                  ¬Removed i → CollatzCharacterBridge.CoberturaInverted.Transfer i
+CollatzResidualBase0Rank0K1L15Adaptive.controlGood :
+  Good 631642356929337 0 1756543267065 4748022005169 1 5191962062652435
+CollatzResidualBase0Rank0K1L15Adaptive.fresh2182955985547791921 :
+  let i := 2182955985547791921;
+  i % 2 = 1 ∧
+    VecinosResiduals.Eligible0 i ∧
+      i % 32 ≠ 15 ∧
+        ¬Base0Direct27.Direct i ∧
+          ¬CollatzResidualBase0Rank0Cylinder45.Excluded i ∧
+            i % 128 ≠ 103 ∧
+              ¬Base0K1FirstCut.Retired i ∧
+                ¬Base0K1Q0.Removed i ∧
+                  ¬Base0K1Q3.Removed i ∧
+                    ¬Base0K1Q6.Removed i ∧
+                      ¬Base0K1Direct17.Removed i ∧
+                        ¬Base0K1L15.Removed i ∧ ¬Base0K1L15Odds.Removed i ∧ ¬Base0K1L15Even24.Removed i ∧ Removed i
+CollatzResidualBase0Rank0K1L15Adaptive.pending34353 :
+  34353 % 2 = 1 ∧
+    VecinosResiduals.Eligible0 34353 ∧
+      34353 % 32 ≠ 15 ∧
+        ¬Base0Direct27.Direct 34353 ∧
+          ¬CollatzResidualBase0Rank0Cylinder45.Excluded 34353 ∧
+            34353 % 128 ≠ 103 ∧
+              ¬Base0K1FirstCut.Retired 34353 ∧
+                ¬Base0K1Q0.Removed 34353 ∧
+                  ¬Base0K1Q3.Removed 34353 ∧
+                    ¬Base0K1Q6.Removed 34353 ∧
+                      ¬Base0K1Direct17.Removed 34353 ∧
+                        ¬Base0K1L15.Removed 34353 ∧
+                          ¬Base0K1L15Odds.Removed 34353 ∧ ¬Base0K1L15Even24.Removed 34353 ∧ ¬Removed 34353
+Base0L15AdaptiveEven.reverseThenDirectControl : Base0L15AdaptiveEven.Join 2182955985547791921
+'CollatzResidualBase0Rank0K1L15Adaptive.paid_phase' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0K1L15Adaptive.disjoint' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0K1L15Adaptive.fresh' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0K1L15Adaptive.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0K1L15Adaptive.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0K1L15Adaptive.convergence_iff_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollatzResidualBase0Rank0K1L15Adaptive.convergence_iff_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollatzResidualBase0Rank0K1L15Adaptive.controlGood' does not depend on any axioms
+'CollatzResidualBase0Rank0K1L15Adaptive.fresh2182955985547791921' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0K1L15Adaptive.pending34353' depends on axioms: [propext, Quot.sound]
+'Base0L15AdaptiveEven.reverseThenDirectControl' depends on axioms: [propext, Classical.choice, Quot.sound]

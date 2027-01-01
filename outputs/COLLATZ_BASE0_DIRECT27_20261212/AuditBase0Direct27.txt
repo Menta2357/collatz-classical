@@ -1,0 +1,34 @@
+Base0Direct27.Prefix : Nat → Nat → Bool → Prop
+Base0Direct27.Direct (a : Nat) : Prop
+Base0Direct27.prefixBooks {a s : Nat} {rev : Bool} (pre : Base0Direct27.Prefix a s rev) :
+  ∃ k sx sy Bx By wx wy,
+    Base0Variable620.Path (X a) k (if rev = true then s else 3 * s + 2) sx Bx wx ∧
+      Base0Variable620.Path (Y a) k (if rev = true then 3 * s + 2 else s) sy By wy
+Base0Direct27.suffixBooks {s h c : Nat} (entry : s + 1 = 2 ^ h * c) (odd : c % 2 = 1) (phase : 3 ^ h * c % 4 = 3) :
+  let d := 3 ^ h * c;
+  Base0Direct27.Book (3 * s + 2) (h + 2) ((3 * d - 1) / 4) h (Base0Direct27.oddCost h) ∧
+    Base0Direct27.Book s (h + 2) ((3 * d - 1) / 4) (h + 1) (3 * Base0Direct27.oddCost h + 2 ^ (h + 1))
+Base0Direct27.directBooks {a : Nat} (hit : Base0Direct27.Direct a) :
+  ∃ z j sx sy Bx By, Base0Direct27.Book (X a) j z sx Bx ∧ Base0Direct27.Book (Y a) j z sy By
+Base0Direct27.prefixExterior {a s : Nat} {rev : Bool} (pre : Base0Direct27.Prefix a s rev) :
+  VecinosResiduals.LowRank a ∧
+    ¬8192 ∣ a + 1 ∧ ¬Fusion701Pruned.NeighborGuard a ∧ ¬CollatzResidualBase0W768Complete.Removed a
+Base0Direct27.prefixEligible_iff {a s : Nat} {rev : Bool} (pre : Base0Direct27.Prefix a s rev) :
+  VecinosResiduals.Eligible0 a ↔ ¬3 ∣ a + 1
+Base0Direct27.fresh19 :
+  Base0Direct27.Direct 19 ∧
+    VecinosResiduals.LowRank 19 ∧ VecinosResiduals.Eligible0 19 ∧ ¬CollatzResidualBase0W768Complete.Removed 19
+Base0Direct27.freshFamily (r : Nat) :
+  Base0Direct27.Direct (19 + 384 * r) ∧
+    VecinosResiduals.LowRank (19 + 384 * r) ∧
+      VecinosResiduals.Eligible0 (19 + 384 * r) ∧ ¬CollatzResidualBase0W768Complete.Removed (19 + 384 * r)
+Base0Direct27.transfer : ∀ (a : Nat), Base0Direct27.Direct a → Transfer a
+'Base0Direct27.prefixBooks' depends on axioms: [propext, Quot.sound]
+'Base0Direct27.suffixBooks' depends on axioms: [propext, Quot.sound]
+'Base0Direct27.directBooks' depends on axioms: [propext, Quot.sound]
+'Base0Direct27.prefixEligible_iff' depends on axioms: [propext, Quot.sound]
+'Base0Direct27.freshFamily' depends on axioms: [propext, Quot.sound]
+'Base0Direct27.transfer' depends on axioms: [propext, Quot.sound]
+real 37.06
+user 0.78
+sys 2.79

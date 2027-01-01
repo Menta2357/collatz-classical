@@ -1,0 +1,237 @@
+Base0Q12H5H4R0.h7_0_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.aH7 j)) 66
+    (8164870207128425 + 11118121133111046 * j) 28 40741752315340342523
+    "OEEEEEOEOEEOEOOOOEOEOEOOEEEEEOEEEOEOOEEOOEOEEOEEEOEOEOEOEOEOEEOOEE"
+Base0Q12H5H4R0.h7_0_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bH7_1 j)) 16
+    (8164870207128425 + 11118121133111046 * j) 5 58109 "OEOEEEOEEEEEEOEO"
+Base0Q12H5H4R0.h7_1_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bH7_1 j)) 0
+    (19818256810902533435 + 26986562465909833728 * j) 0 0 ""
+Base0Q12H5H4R0.h7_1_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bH7_2 j)) 23
+    (19818256810902533435 + 26986562465909833728 * j) 11 17547859 "OOOEEOEEEOEOEEEOOEEOOEO"
+Base0Q12H5H4R0.h7_2_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bH7_2 j)) 37
+    (10886493609504566 + 14824161510814728 * j) 11 70865153269 "OEOEEEOOOEOEEEEEOEEEEEEOEOEEEOEEEEEEO"
+Base0Q12H5H4R0.h7_2_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bH7_3 j)) 19
+    (10886493609504566 + 14824161510814728 * j) 7 41479 "OOEOEEOEEEOEOEOEEEE"
+Base0Q12H5H4R0.h7_3_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bH7_3 j)) 15
+    (1567655079768657494 + 2134679257557320832 * j) 7 41257 "OEEEOOEEOOEOEEO"
+Base0Q12H5H4R0.h7_3_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bH7_4 j)) 26
+    (1567655079768657494 + 2134679257557320832 * j) 8 1342409 "OOOEEEOOEEEOEEEEEEOOEEEEEE"
+Base0Q12H5H4R0.h7_4_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bH7_4 j)) 33
+    (241063710430363167611 + 328256967394537077627 * j) 15 13374818917 "OEOEEOEOEEOEEOOOOOEOEEEEOEEEEOOEO"
+Base0Q12H5H4R0.h7_4_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bH7_5 j)) 12
+    (241063710430363167611 + 328256967394537077627 * j) 6 3269 "OOEEOEEOOOEE"
+Base0Q12H5H4R0.h7_5_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bH7_5 j)) 11
+    (4339146787746537016988 + 5908625413101667397286 * j) 6 7483 "OEEOEEOEOOO"
+Base0Q12H5H4R0.h7_5_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.aH7 j)) 66
+    (4339146787746537016988 + 5908625413101667397286 * j) 38 5927484912834604697
+    "OOOOOOEOEEOOEEEOOOOOOEEOOOOOEOEOOOOOOEEOEEOOEOOOOEOOEEEEOEEOEEEEEE"
+Base0Q12H5H4R0.h6_0_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.aH6 j)) 66
+    (2605809640572902 + 11118121133111046 * j) 28 40741752315340342523
+    "OEEEEEOEOEEOEOOOOEOEOEOOEEEEEOEEEOEOOEEOOEOEEOEEEOEOEOEOEOEOEEOOEE"
+Base0Q12H5H4R0.h6_0_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bH6_1 j)) 16
+    (2605809640572902 + 11118121133111046 * j) 5 58109 "OEOEEEOEEEEEEOEO"
+Base0Q12H5H4R0.h6_1_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bH6_1 j)) 0
+    (6324975577947616571 + 26986562465909833728 * j) 0 0 ""
+Base0Q12H5H4R0.h6_1_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bH6_2 j)) 23
+    (6324975577947616571 + 26986562465909833728 * j) 11 17547859 "OOOEEOEEEOEOEEEOOEEOOEO"
+Base0Q12H5H4R0.h6_2_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bH6_2 j)) 37
+    (3474412854097202 + 14824161510814728 * j) 11 70865153269 "OEOEEEOOOEOEEEEEOEEEEEEOEOEEEOEEEEEEO"
+Base0Q12H5H4R0.h6_2_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bH6_3 j)) 19
+    (3474412854097202 + 14824161510814728 * j) 7 41479 "OOEOEEOEEEOEOEOEEEE"
+Base0Q12H5H4R0.h6_3_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bH6_3 j)) 15
+    (500315450989997078 + 2134679257557320832 * j) 7 41257 "OEEEOOEEOOEOEEO"
+Base0Q12H5H4R0.h6_3_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bH6_4 j)) 26
+    (500315450989997078 + 2134679257557320832 * j) 8 1342409 "OOOEEEOOEEEOEEEEEEOOEEEEEE"
+Base0Q12H5H4R0.h6_4_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bH6_4 j)) 33
+    (25645075577698209599 + 109418989131512359209 * j) 14 3026617207 "OEOEEOEOEEOEEOOOOOEOEEEEOEEEEOOEE"
+Base0Q12H5H4R0.h6_4_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bH6_5 j)) 39
+    (25645075577698209599 + 109418989131512359209 * j) 21 386949797755 "OOOEOOOEEEEEOOOOEOOOOEEOOEOOOEEEOEEEEEO"
+Base0Q12H5H4R0.h6_5_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bH6_5 j)) 28
+    (24015141647519859743 + 102464604362751399936 * j) 12 76325615 "OEOEOOEEEOOOEEOEEOEEOEEOEOEE"
+Base0Q12H5H4R0.h6_5_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bH6_6 j)) 0
+    (24015141647519859743 + 102464604362751399936 * j) 0 0 ""
+Base0Q12H5H4R0.h6_6_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bH6_6 j)) 3
+    (243153309181138579901 + 1037454119172857924352 * j) 2 7 "OEO"
+Base0Q12H5H4R0.h6_6_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bH6_7 j)) 4
+    (243153309181138579901 + 1037454119172857924352 * j) 2 5 "OOEE"
+Base0Q12H5H4R0.h6_7_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bH6_7 j)) 11
+    (1384834081195703318345 + 5908625413101667397286 * j) 6 7483 "OEEOEEOEOOO"
+Base0Q12H5H4R0.h6_7_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.aH6 j)) 66
+    (1384834081195703318345 + 5908625413101667397286 * j) 38 5927484912834604697
+    "OOOOOOEOEEOOEEEOOOOOOEEOOOOOEOEOOOOOOEEOEEOOEOOOOEOOEEEEOEEOEEEEEE"
+Base0Q12H5H4R0.h5_0_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.aH5 j)) 14
+    (257622646446706657223 + 265933054396600418304 * j) 5 18449 "OEEEEEOEOEEOEO"
+Base0Q12H5H4R0.h5_0_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bH5_1 j)) 18
+    (257622646446706657223 + 265933054396600418304 * j) 8 257033 "OOOEEEEEEOEOEOOOEE"
+Base0Q12H5H4R0.h5_1_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bH5_1 j)) 58
+    (595575512858492516729 + 614787626176508399616 * j) 32 124860511459462703
+    "OEOEEOOOOEOEOOOEOEEEOOOOOOEEEOOOEOOOOEOEEOEOEEOEEOEOOEEOEE"
+Base0Q12H5H4R0.h5_1_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bH5_2 j)) 12
+    (595575512858492516729 + 614787626176508399616 * j) 7 4691 "OOOEOOEOEEEO"
+Base0Q12H5H4R0.h5_2_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bH5_2 j)) 18
+    (6783977326153766323358 + 7002815304416790989376 * j) 11 898661 "OEOEOOOOOEEEOEOOEO"
+Base0Q12H5H4R0.h5_2_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bH5_3 j)) 4
+    (6783977326153766323358 + 7002815304416790989376 * j) 2 5 "OOEE"
+Base0Q12H5H4R0.h5_3_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bH5_3 j)) 10
+    (8585971303413360503000 + 8862938119652501095929 * j) 4 275 "OEEOOEEOEE"
+Base0Q12H5H4R0.h5_3_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.aH5 j)) 66
+    (8585971303413360503000 + 8862938119652501095929 * j) 39 54675942885922917323
+    "OOOOOOEOEEOOEEEOOOOOOEEOOOOOEOEOOOOOOEEOEEOOEOOOOEOOEEEEOEEOEEEEEO"
+Base0Q12H5H4R0.r14_0_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.aR14 j)) 14
+    (58172855649256343495 + 531866108793200836608 * j) 5 18449 "OEEEEEOEOEEOEO"
+Base0Q12H5H4R0.r14_0_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bR14_1 j)) 18
+    (58172855649256343495 + 531866108793200836608 * j) 8 257033 "OOOEEEEEEOEOEOOOEE"
+Base0Q12H5H4R0.r14_1_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bR14_1 j)) 58
+    (134484793226111217017 + 1229575252353016799232 * j) 32 124860511459462703
+    "OEOEEOOOOEOEOOOEOEEEOOOOOOEEEOOOEOOOOEOEEOEOEEOEEOEOOEEOEE"
+Base0Q12H5H4R0.r14_1_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bR14_2 j)) 12
+    (134484793226111217017 + 1229575252353016799232 * j) 7 4691 "OOOEOOEOEEEO"
+Base0Q12H5H4R0.r14_2_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bR14_2 j)) 18
+    (1531865847841173081326 + 14005630608833581978752 * j) 11 898661 "OEOEOOOOOEEEOEOOEO"
+Base0Q12H5H4R0.r14_2_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bR14_3 j)) 4
+    (1531865847841173081326 + 14005630608833581978752 * j) 2 5 "OOEE"
+Base0Q12H5H4R0.r14_3_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bR14_3 j)) 11
+    (2908151570510977021580 + 26588814358957503287787 * j) 5 1081 "OEEOOEEOOEE"
+Base0Q12H5H4R0.r14_3_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.aR14 j)) 67
+    (2908151570510977021580 + 26588814358957503287787 * j) 40 182474572731478303585
+    "OOOOOOEOEEOOEEEOOOOOOEEOOOOOEOEOOOOOOEEOEEOOEOOOOEOOEEEEOEEOEEEEOEO"
+Base0Q12H5H4R0.r78_0_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.aR78 j)) 34
+    (6083847644264792102 + 9983749980331966464 * j) 14 11127993107 "OEEEEEOEOEEOEOOOOEOEOEOOEEEEEOEEEO"
+Base0Q12H5H4R0.r78_0_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bR78_1 j)) 24
+    (6083847644264792102 + 9983749980331966464 * j) 9 13878353 "OEEEOEEEEOEEOEOEEOOEOOEE"
+Base0Q12H5H4R0.r78_1_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bR78_1 j)) 57
+    (22225732167338448101 + 36472996377170786403 * j) 29 125374148293273795
+    "OOOOEOOOEOOEOEOEEEEOEOEOOOEEOOEEEEOOOOOEOEEEOOEEEEEOEOEEO"
+Base0Q12H5H4R0.r78_1_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H5H4R0.bR78_2 j)) 27
+    (22225732167338448101 + 36472996377170786403 * j) 11 29445949 "OEOOEEEEEEEOOEEOOOOOOEEEEEE"
+Base0Q12H5H4R0.r78_2_0 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.bR78_2 j)) 27
+    (5400852916663242888491 + 8862938119652501095929 * j) 14 166477813 "OOEEEEOOOOOEOEEOEOEOEOOEEEO"
+Base0Q12H5H4R0.r78_2_1 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H5H4R0.aR78 j)) 67
+    (5400852916663242888491 + 8862938119652501095929 * j) 39 36229198812213365707
+    "OOOOOOEOEEOOEEEOOOOOOEEOOOOOEOEOOOOOOEEOEEOOEOOOOEOOEEEEOEEOEEEEOEE"
+Base0Q12H5H4R0.y65 (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Corte58Q12.aQ (14 + 32 * j))) 65
+    (3877535427347969362106 + 8862938119652501095929 * j) 39 36229198812213365707
+    "OOOOOOEOEEOOEEEOOOOOOEEOOOOOEOEOOOOOOEEOEEOOEOOOOEOOEEEEOEEOEEEEO"
+Base0Q12H5H4R0.pricesH7 (j : Nat) :
+  Base0Q12H5H4R0.bH7_1 j < Base0Q12H5H4R0.aH7 j ∧
+    Base0Q12H5H4R0.bH7_2 j < Base0Q12H5H4R0.aH7 j ∧
+      Base0Q12H5H4R0.bH7_3 j < Base0Q12H5H4R0.aH7 j ∧
+        Base0Q12H5H4R0.bH7_4 j < Base0Q12H5H4R0.aH7 j ∧ Base0Q12H5H4R0.bH7_5 j < Base0Q12H5H4R0.aH7 j
+Base0Q12H5H4R0.positiveH7 (j : Nat) :
+  0 < Base0Q12H5H4R0.bH7_1 j ∧
+    0 < Base0Q12H5H4R0.bH7_2 j ∧ 0 < Base0Q12H5H4R0.bH7_3 j ∧ 0 < Base0Q12H5H4R0.bH7_4 j ∧ 0 < Base0Q12H5H4R0.bH7_5 j
+Base0Q12H5H4R0.transferH7 (rem : Base0Q12H5H4R0.Remaining0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12H5H4R0.aH7 j)
+Base0Q12H5H4R0.pricesH6 (j : Nat) :
+  Base0Q12H5H4R0.bH6_1 j < Base0Q12H5H4R0.aH6 j ∧
+    Base0Q12H5H4R0.bH6_2 j < Base0Q12H5H4R0.aH6 j ∧
+      Base0Q12H5H4R0.bH6_3 j < Base0Q12H5H4R0.aH6 j ∧
+        Base0Q12H5H4R0.bH6_4 j < Base0Q12H5H4R0.aH6 j ∧
+          Base0Q12H5H4R0.bH6_5 j < Base0Q12H5H4R0.aH6 j ∧
+            Base0Q12H5H4R0.bH6_6 j < Base0Q12H5H4R0.aH6 j ∧ Base0Q12H5H4R0.bH6_7 j < Base0Q12H5H4R0.aH6 j
+Base0Q12H5H4R0.positiveH6 (j : Nat) :
+  0 < Base0Q12H5H4R0.bH6_1 j ∧
+    0 < Base0Q12H5H4R0.bH6_2 j ∧
+      0 < Base0Q12H5H4R0.bH6_3 j ∧
+        0 < Base0Q12H5H4R0.bH6_4 j ∧
+          0 < Base0Q12H5H4R0.bH6_5 j ∧ 0 < Base0Q12H5H4R0.bH6_6 j ∧ 0 < Base0Q12H5H4R0.bH6_7 j
+Base0Q12H5H4R0.transferH6 (rem : Base0Q12H5H4R0.Remaining0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12H5H4R0.aH6 j)
+Base0Q12H5H4R0.pricesH5 (j : Nat) :
+  Base0Q12H5H4R0.bH5_1 j < Base0Q12H5H4R0.aH5 j ∧
+    Base0Q12H5H4R0.bH5_2 j < Base0Q12H5H4R0.aH5 j ∧ Base0Q12H5H4R0.bH5_3 j < Base0Q12H5H4R0.aH5 j
+Base0Q12H5H4R0.positiveH5 (j : Nat) :
+  0 < Base0Q12H5H4R0.bH5_1 j ∧ 0 < Base0Q12H5H4R0.bH5_2 j ∧ 0 < Base0Q12H5H4R0.bH5_3 j
+Base0Q12H5H4R0.transferH5 (rem : Base0Q12H5H4R0.Remaining0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12H5H4R0.aH5 j)
+Base0Q12H5H4R0.pricesR14 (j : Nat) :
+  Base0Q12H5H4R0.bR14_1 j < Base0Q12H5H4R0.aR14 j ∧
+    Base0Q12H5H4R0.bR14_2 j < Base0Q12H5H4R0.aR14 j ∧ Base0Q12H5H4R0.bR14_3 j < Base0Q12H5H4R0.aR14 j
+Base0Q12H5H4R0.positiveR14 (j : Nat) :
+  0 < Base0Q12H5H4R0.bR14_1 j ∧ 0 < Base0Q12H5H4R0.bR14_2 j ∧ 0 < Base0Q12H5H4R0.bR14_3 j
+Base0Q12H5H4R0.transferR14 (rem : Base0Q12H5H4R0.Remaining0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12H5H4R0.aR14 j)
+Base0Q12H5H4R0.pricesR78 (j : Nat) :
+  Base0Q12H5H4R0.bR78_1 j < Base0Q12H5H4R0.aR78 j ∧ Base0Q12H5H4R0.bR78_2 j < Base0Q12H5H4R0.aR78 j
+Base0Q12H5H4R0.positiveR78 (j : Nat) : 0 < Base0Q12H5H4R0.bR78_1 j ∧ 0 < Base0Q12H5H4R0.bR78_2 j
+Base0Q12H5H4R0.transferR78 (rem : Base0Q12H5H4R0.Remaining0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12H5H4R0.aR78 j)
+Base0Q12H5H4R0.Delta (z : Nat) : Prop
+Base0Q12H5H4R0.Removed (i : Nat) : Prop
+Base0Q12H5H4R0.Remaining0 : Prop
+Base0Q12H5H4R0.sourceTransfer (rem : Base0Q12H5H4R0.Remaining0) (i : Nat) (phase : Base0Q12H5H4R0.SourcePhase i)
+  (ternary : i % 3 ≠ 2) : CollatzCharacterBridge.CoberturaInverted.Transfer i
+Base0Q12H5H4R0.selectorCases (z : Nat) (phase : z % 32 = 30 ∨ z % 64 = 14) :
+  (∃ j, z = 94 + 128 * j) ∨
+    (∃ j, z = 30 + 128 * j) ∨ (∃ j, z = 62 + 64 * j) ∨ (∃ j, z = 14 + 128 * j) ∨ ∃ j, z = 78 + 128 * j
+Base0Q12H5H4R0.selector (rem : Base0Q12H5H4R0.Remaining0) (z : Nat) (phase : z % 32 = 30 ∨ z % 64 = 14) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Corte58Q12.aQ z)
+Base0Q12H5H4R0.transferRemoved (rem : Base0Q12H5H4R0.Remaining0) {i : Nat} (hit : Base0Q12H5H4R0.Removed i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+Base0Q12H5H4R0.restore (rem : Base0Q12H5H4R0.Remaining0) : Base0Corte58Q12.Remaining0
+'Base0Q12H5H4R0.h7_0_0' depends on axioms: [propext, Quot.sound]
+'Base0Q12H5H4R0.h6_7_1' depends on axioms: [propext, Quot.sound]
+'Base0Q12H5H4R0.h5_3_1' depends on axioms: [propext, Quot.sound]
+'Base0Q12H5H4R0.r14_3_1' depends on axioms: [propext, Quot.sound]
+'Base0Q12H5H4R0.r78_2_1' depends on axioms: [propext, Quot.sound]
+'Base0Q12H5H4R0.y65' depends on axioms: [propext, Quot.sound]
+'Base0Q12H5H4R0.sourceTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H5H4R0.transferH7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H5H4R0.transferH6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H5H4R0.transferH5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H5H4R0.transferR14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H5H4R0.transferR78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H5H4R0.selectorCases' depends on axioms: [propext, Quot.sound]
+'Base0Q12H5H4R0.selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H5H4R0.transferRemoved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H5H4R0.restore' depends on axioms: [propext, Classical.choice, Quot.sound]

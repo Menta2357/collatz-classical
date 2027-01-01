@@ -1,0 +1,17 @@
+parent directories: 100
+Base0Exterior6.Outside6 : Prop
+Base0Exterior6.fresh (j : Nat) :
+  VecinosResiduals.LowRank (Base0Exterior6.a j) ∧
+    VecinosResiduals.Eligible0 (Base0Exterior6.a j) ∧
+      ¬CollatzResidualBase0W768Complete.Removed (Base0Exterior6.a j) ∧
+        Base0Exterior6.a j % 32 ≠ 15 ∧
+          ¬Base0Direct27.Direct (Base0Exterior6.a j) ∧
+            ¬CollatzResidualBase0Inversion95.Nexo (Base0Exterior6.a j) ∧
+              ¬CollatzResidualBase0Inversion95.Monks (Base0Exterior6.a j) ∧ ∃ k, Base0Exterior6.a j = 6 + 96 * k
+Base0Exterior6.transfer (rem : Base0Exterior6.Outside6) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Exterior6.a j)
+Base0Exterior6.transfer_class (rem : Base0Exterior6.Outside6) (i : Nat) (member : ∃ j, i = 6 + 96 * j) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'Base0Exterior6.fresh' depends on axioms: [propext, Quot.sound]
+'Base0Exterior6.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Exterior6.transfer_class' depends on axioms: [propext, Classical.choice, Quot.sound]

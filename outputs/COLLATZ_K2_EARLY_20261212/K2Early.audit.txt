@@ -1,0 +1,17 @@
+parent directories: 81
+K2Early.leftX (p : Nat) : Base0Variable620.Path (X (a p)) 2 (A p) 1 2 "EO"
+K2Early.rightX (p : Nat) : Base0Variable620.Path (X (v p)) 4 (A p) 2 5 "OOEE"
+K2Early.leftY (p : Nat) : Base0Variable620.Path (Y (a p)) 8 (B p) 5 908 "EEOOOOEO"
+K2Early.rightY (p : Nat) : Base0Variable620.Path (Y (v p)) 10 (B p) 6 1931 "OEEOOOOOEE"
+K2Early.source (rem : Remaining0) (p : Nat) : Transfer (v p)
+K2Early.originalIndex_eq (t : Nat) : Base65K2.originalIndex t = 632 + 20736 * (18 + 27648 * t)
+K2Early.transferFamily (rem : Remaining0) (p : Nat) : Transfer (632 + 20736 * p)
+K2Early.transferOriginal (rem : Remaining0) (t : Nat) : Transfer (Base65K2.originalIndex t)
+'K2Early.leftX' depends on axioms: [propext, Quot.sound]
+'K2Early.rightX' depends on axioms: [propext, Quot.sound]
+'K2Early.leftY' depends on axioms: [propext, Quot.sound]
+'K2Early.rightY' depends on axioms: [propext, Quot.sound]
+'K2Early.source' depends on axioms: [propext, Quot.sound]
+'K2Early.originalIndex_eq' depends on axioms: [propext, Quot.sound]
+'K2Early.transferFamily' depends on axioms: [propext, Quot.sound]
+'K2Early.transferOriginal' depends on axioms: [propext, Quot.sound]

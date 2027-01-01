@@ -1,0 +1,477 @@
+[
+  {
+    "entrypoint": "R370Y58Residue6.Remaining",
+    "equivalence": "R370Y58Residue6.convergence_iff_remaining",
+    "exact_delta": "R370Y58Residue6.exact_delta",
+    "witness": "R370Y58Residue6.witness",
+    "scope": {
+      "h_min": 1,
+      "terminal_residue_mod2048": 390,
+      "height_one_witness": 24828689834014991711229,
+      "scope": "Cut; h≥1"
+    },
+    "axioms": {
+      "R370Y58Residue6.heightMeet": "propext, Quot.sound",
+      "R370Y58Residue6.originFresh": "propext, Classical.choice, Quot.sound",
+      "R370Y58Residue6.sourceRetained": "propext, Classical.choice, Quot.sound",
+      "R370Y58Residue6.everyHeight": "propext, Classical.choice, Quot.sound",
+      "R370Y58Residue6.remaining_iff": "propext, Classical.choice, Quot.sound",
+      "R370Y58Residue6.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+      "R370Y58Residue6.exact_delta": "propext, Classical.choice, Quot.sound",
+      "R370Y58Residue6.witness": "propext, Classical.choice, Quot.sound"
+    },
+    "rank": 523,
+    "parent": "ff06eddc782b5aa27ff0006a9a6b2bbbb04db4902b57d1410b3b0d8ef5feb974",
+    "reimport": "PASS",
+    "parent_pins": 2710,
+    "certificate_receipt_sha256": "0795377e43e933caf22f072b8b695d141e0717bccbfe3bbaf28da40b92f0fd8a",
+    "parent_manifest_sha256": "c033c4ea5006c65db0eb5511449e9ab7fde4ef12046188d71bc9be4ddbd7f793",
+    "receipt_sha256": "985658d956c2984a8fe17b49c058bf98653648b07118012e55f7a95fdd1f0a95"
+  },
+  {
+    "entrypoint": "R370Y58Return1414.Remaining",
+    "equivalence": "R370Y58Return1414.convergence_iff_remaining",
+    "exact_delta": "R370Y58Return1414.exact_delta",
+    "witness": "R370Y58Return1414.witness",
+    "scope": {
+      "h_min": 1,
+      "l_min": 0,
+      "primary_residue_mod2048": 1414,
+      "primary_residue_mod8192": 5510,
+      "secondary_terminal_residues_mod64": [
+        2,
+        14,
+        18,
+        22,
+        34,
+        50,
+        54
+      ],
+      "height_one_witness": 12974941091668110384036861
+    },
+    "axioms": {
+      "R370Y58Return1414.affineCRT": "propext, Classical.choice, Quot.sound",
+      "R370Y58Return1414.crt": "propext, Classical.choice, Quot.sound",
+      "R370Y58Return1414.returnLow": "propext, Quot.sound",
+      "R370Y58Return1414.returnHigh": "propext, Quot.sound",
+      "R370Y58Return1414.heightMeet": "propext, Quot.sound",
+      "R370Y58Return1414.originFresh": "propext, Classical.choice, Quot.sound",
+      "R370Y58Return1414.sourceRetained": "propext, Classical.choice, Quot.sound",
+      "R370Y58Return1414.everyHeight": "propext, Classical.choice, Quot.sound",
+      "R370Y58Return1414.remaining_iff": "propext, Classical.choice, Quot.sound",
+      "R370Y58Return1414.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+      "R370Y58Return1414.exact_delta": "propext, Classical.choice, Quot.sound",
+      "R370Y58Return1414.witness": "propext, Classical.choice, Quot.sound"
+    },
+    "rank": 523,
+    "parent": "985658d956c2984a8fe17b49c058bf98653648b07118012e55f7a95fdd1f0a95",
+    "reimport": "PASS",
+    "parent_pins": 2724,
+    "certificate_receipt_sha256": "9cfcca6ea87a8fa82e7b856edbd1312a712567b4f08ca388d3dc5f9c26efd8b5",
+    "parent_manifest_sha256": "be243ade6e67dbb07aabcca756124851f257611dd0cf69376ec757badcfa5eea",
+    "receipt_sha256": "0e773db1dd56bce876bd4f74dc38752ddc14f6784a0733ed84d7cd3f82462a87"
+  },
+  {
+    "entrypoint": "R370Y58_7046.Remaining",
+    "equivalence": "R370Y58_7046.convergence_iff_remaining",
+    "exact_delta": "R370Y58_7046.exact_delta",
+    "witness": "R370Y58_7046.witness",
+    "scope": {
+      "h_min": 1,
+      "terminal_residue_mod8192": 7046,
+      "height_one_witness": 85343233767819175787517
+    },
+    "axioms": {
+      "R370Y58_7046.crt": "propext, Classical.choice, Quot.sound",
+      "R370Y58_7046.heightMeet": "propext, Quot.sound",
+      "R370Y58_7046.originFresh": "propext, Classical.choice, Quot.sound",
+      "R370Y58_7046.sourceRetained": "propext, Classical.choice, Quot.sound",
+      "R370Y58_7046.everyHeight": "propext, Classical.choice, Quot.sound",
+      "R370Y58_7046.remaining_iff": "propext, Classical.choice, Quot.sound",
+      "R370Y58_7046.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+      "R370Y58_7046.exact_delta": "propext, Classical.choice, Quot.sound",
+      "R370Y58_7046.witness": "propext, Classical.choice, Quot.sound"
+    },
+    "rank": 523,
+    "parent": "0e773db1dd56bce876bd4f74dc38752ddc14f6784a0733ed84d7cd3f82462a87",
+    "reimport": "PASS",
+    "parent_pins": 2737,
+    "certificate_receipt_sha256": "a8ad0afb4734f7a4c4e14722d3510673bd51a44c7a3b6d6cd79d68d11f5c40ef",
+    "parent_manifest_sha256": "2c0983d02c6767b6ffcf08c7d33300cf6b93d4b73f059652a6676156d8b7fca0",
+    "receipt_sha256": "c83e73725b52c1b5a3b5145302d22e5b3b22c9e5e48af8ebee101841655a1a7f"
+  },
+  {
+    "entrypoint": "R370Anchor7H94.Remaining",
+    "equivalence": "R370Anchor7H94.convergence_iff_remaining",
+    "exact_delta": "R370Anchor7H94.exact_delta",
+    "witness": "R370Anchor7H94.witness",
+    "scope": {
+      "height": 94,
+      "family": "O94.at v; delta exactly LiveNow ∧ ¬Prior ∧ Cut",
+      "eight_leaves": true,
+      "witness": 6739988432263281471253776905529853108108690291318420070956821672957,
+      "witness_parameter": 4
+    },
+    "axioms": {
+      "NexoLegacyConeBridge.getHistorical": "propext, Classical.choice, Quot.sound",
+      "NexoAnchor7H94.anchorPay": "propext, Classical.choice, Quot.sound",
+      "NexoAnchor7H94.transferH94": "propext, Classical.choice, Quot.sound",
+      "NexoAnchor7H94FreshLatest.fresh": "propext, Classical.choice, Quot.sound",
+      "R370Anchor7H94.localPay": "propext, Classical.choice, Quot.sound",
+      "R370Anchor7H94.remaining_iff": "propext, Classical.choice, Quot.sound",
+      "R370Anchor7H94.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+      "R370Anchor7H94.exact_delta": "propext",
+      "R370Anchor7H94.witness": "propext, Classical.choice, Quot.sound"
+    },
+    "rank": 523,
+    "parent": "c83e73725b52c1b5a3b5145302d22e5b3b22c9e5e48af8ebee101841655a1a7f",
+    "reimport": "PASS",
+    "parent_pins": 2781,
+    "certificate_receipt_sha256": "d05c270fc52075cc6d8772ff335676b3adc38be27376a53142dca7bef7d53c0a",
+    "parent_manifest_sha256": "43eb645ded4894975e6d985ff18e53f331bc839a64e21c4cc1bdd63fd4de3bd0",
+    "receipt_sha256": "31b50e665dca19b355b8b8f592f97edbd16f6106d54f15fdb132d3b1a1802cb5"
+  },
+  {
+    "entrypoint": "R370Anchor7Height69.Remaining",
+    "equivalence": "R370Anchor7Height69.convergence_iff_remaining",
+    "exact_delta": "R370Anchor7Height69.exact_delta",
+    "witness": "R370Anchor7Height69.witness",
+    "scope": {
+      "height_min": 69,
+      "family": "v with M(v)=20066+177147v divisible by 4^69; delta exactly LiveNow ∧ ¬Prior ∧ Cut",
+      "no_diadic_filter": true,
+      "raw_support_ratio_vs_h94_fixed": 18446744073709551616,
+      "raw_support_ratio_scope": "affine support only; not net residual coverage; active delta restricted to LiveNow and not Prior",
+      "eight_leaves": true,
+      "witness": 1361275084079742512607540187569564987019541222727376701734639990058467907183645368546301,
+      "witness_height": 95
+    },
+    "axioms": {
+      "NexoAnchor7Height.rawRank": "propext, Classical.choice, Quot.sound",
+      "NexoAnchor7AllHeight.anchorPay": "propext, Classical.choice, Quot.sound",
+      "NexoAnchor7Height69.physical": "propext, Quot.sound",
+      "NexoAnchor7Height69.allTransfer": "propext, Classical.choice, Quot.sound",
+      "NexoAnchor7H95FreshLatest.fresh95": "propext, Classical.choice, Quot.sound",
+      "NexoLegacyConeBridge.getHistorical": "propext, Classical.choice, Quot.sound",
+      "R370Anchor7Height69.localPay": "propext, Classical.choice, Quot.sound",
+      "R370Anchor7Height69.remaining_iff": "propext, Classical.choice, Quot.sound",
+      "R370Anchor7Height69.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+      "R370Anchor7Height69.exact_delta": "propext",
+      "R370Anchor7Height69.cutIff": "propext, Quot.sound",
+      "R370Anchor7Height69.witness": "propext, Classical.choice, Quot.sound"
+    },
+    "rank": 523,
+    "parent": "31b50e665dca19b355b8b8f592f97edbd16f6106d54f15fdb132d3b1a1802cb5",
+    "reimport": "PASS",
+    "parent_pins": 2813,
+    "certificate_receipt_sha256": "92f065c21d2e77e58d77ac835d538536a814dbe91353120c10103772a3a1b5e3",
+    "parent_manifest_sha256": "a24e24695146620b6b45860e3eca93ead2018b6ca081cf35e8c94e4134c4df34",
+    "receipt_sha256": "9b161b05cad58efc961ec84d399fdd9617194c60a25033f589e90cf50f0459e7"
+  },
+  {
+    "entrypoint": "R370Anchor7Height63.Remaining",
+    "equivalence": "R370Anchor7Height63.convergence_iff_remaining",
+    "exact_delta": "R370Anchor7Height63.exact_delta",
+    "witness": "R370Anchor7Height63.witness",
+    "scope": {
+      "height_min": 63,
+      "family": "v with M(v)=20066+177147v divisible by 4^63; delta exactly LiveNow ∧ ¬Prior ∧ Cut",
+      "no_diadic_filter": true,
+      "raw_support_ratio_vs_h69": 4096,
+      "raw_support_ratio_scope": "affine support only; not net residual coverage",
+      "first_leaf_price": "strict newRank decrease; historical NewDown unchanged",
+      "eight_leaves": true,
+      "witness": 293486397146279036140696078708520471532982944203003748592248053855229,
+      "witness_height": 63
+    },
+    "axioms": {
+      "NexoStrictCone.restore": "propext, Classical.choice, Quot.sound",
+      "NexoStrictLegacy.restoreWith": "propext, Classical.choice, Quot.sound",
+      "NexoStrictLegacy.restoreJob100": "propext, Classical.choice, Quot.sound",
+      "NexoStrictLegacyBridge.getHistorical": "propext, Classical.choice, Quot.sound",
+      "NexoQ19Strict.payExactStrict": "propext, Classical.choice, Quot.sound",
+      "NexoAnchor7Height63.anchorPayStrict": "propext, Classical.choice, Quot.sound",
+      "NexoAnchor7Height63.rawStrict": "propext, Classical.choice, Quot.sound",
+      "NexoAnchor7Height63.physical": "propext, Quot.sound",
+      "NexoAnchor7Height63.allTransfer": "propext, Classical.choice, Quot.sound",
+      "NexoAnchor7H63FreshLatest.fresh63": "propext, Classical.choice, Quot.sound",
+      "R370Anchor7Height63.localPay": "propext, Classical.choice, Quot.sound",
+      "R370Anchor7Height63.remaining_iff": "propext, Classical.choice, Quot.sound",
+      "R370Anchor7Height63.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+      "R370Anchor7Height63.exact_delta": "propext",
+      "R370Anchor7Height63.cutIff": "propext, Quot.sound",
+      "R370Anchor7Height63.witness": "propext, Classical.choice, Quot.sound"
+    },
+    "rank": 523,
+    "parent": "9b161b05cad58efc961ec84d399fdd9617194c60a25033f589e90cf50f0459e7",
+    "reimport": "PASS",
+    "parent_pins": 2847,
+    "certificate_receipt_sha256": "0d630e98bdc109fcd69f756074f647ee40ac89abb850283783de0c4120a50fbc",
+    "parent_manifest_sha256": "2fd99d58faf9960cfa75e83de1671fd2f02db90202eb437d6e443f108f37dde2",
+    "receipt_sha256": "51ad0a5b07add4081c08792e11579e0ef4e725a24a07dedf2c7426b34febd4da"
+  },
+  {
+    "entrypoint": "R370BurdaStrictJoint.Remaining",
+    "equivalence": "R370BurdaStrictJoint.convergence_iff_remaining",
+    "exact_delta": "R370BurdaStrictJoint.exact_delta",
+    "witness": [
+      "NexoBurda127Latest.witness",
+      "NexoBurda1067Latest.witness"
+    ],
+    "scope": {
+      "family": "StrictLowNet.Guard or BurdaStrict127Delta.Added; exact delta LiveNow ∧ ¬Prior ∧ Cut",
+      "strict_rank": true,
+      "witnesses": [
+        808537545470724223,
+        1254864632875
+      ],
+      "witness_scope": "confirmed q8 phase127 and q6 phase1067; other 41 q6/q7 cells not individually novelty-audited"
+    },
+    "axioms": {
+      "NexoStrictLegacyBridge.getHistorical": "propext, Classical.choice, Quot.sound",
+      "BurdaStrict127Delta.paid": "propext, Classical.choice, Quot.sound",
+      "ShadowBurdaRational13StrictLowNet.net": "propext, Classical.choice, Quot.sound",
+      "R370BurdaStrictJoint.localPay": "propext, Classical.choice, Quot.sound",
+      "R370BurdaStrictJoint.remaining_iff": "propext, Classical.choice, Quot.sound",
+      "R370BurdaStrictJoint.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+      "R370BurdaStrictJoint.exact_delta": "propext",
+      "NexoBurda127Middle.beforeMiddle": "propext, Quot.sound",
+      "NexoBurda127Latest.fresh127": "propext, Classical.choice, Quot.sound",
+      "NexoBurda127Latest.witness": "propext, Classical.choice, Quot.sound",
+      "NexoBurda1067Middle.beforeMiddle": "propext, Quot.sound",
+      "NexoBurda1067Latest.fresh1067": "propext, Classical.choice, Quot.sound",
+      "NexoBurda1067Latest.witness": "propext, Classical.choice, Quot.sound"
+    },
+    "rank": 523,
+    "parent": "51ad0a5b07add4081c08792e11579e0ef4e725a24a07dedf2c7426b34febd4da",
+    "reimport": "PASS",
+    "parent_pins": 6272,
+    "certificate_receipt_sha256": "054217471874947a337466d689c218b9e0d7e488b8dcdd866e07989ea75bed24",
+    "parent_manifest_sha256": "ce514432e36258f0b606eebcc8cc5ae53a85dc8a184e51770679412b885a8ec3",
+    "receipt_sha256": "dc76ffb533f9d023de892c4bc4795291d5460cec3ad3eb6e0231d2e19b319b21"
+  },
+  {
+    "entrypoint": "R370BurdaQ5.Remaining",
+    "equivalence": "R370BurdaQ5.convergence_iff_remaining",
+    "exact_delta": "R370BurdaQ5.exact_delta",
+    "witness": [
+      "R370BurdaQ5.witness"
+    ],
+    "scope": {
+      "family": "rational13 q5 with three good rows and w=19+243l, l%3=2; exact delta LiveNow ∧ ¬Prior ∧ Cut",
+      "strict_rank": true,
+      "witness": 3504286957149349,
+      "witness_scope": "confirmed phase1189; phases421/657 arithmetic only; novelty not individually claimed"
+    },
+    "axioms": {
+      "NexoBurdaQ5.transfer": "propext, Classical.choice, Quot.sound",
+      "NexoBurda1189Middle.beforeMiddle": "propext, Quot.sound",
+      "NexoBurda1189Latest.fresh1189": "propext, Classical.choice, Quot.sound",
+      "R370BurdaQ5.localPay": "propext, Classical.choice, Quot.sound",
+      "R370BurdaQ5.remaining_iff": "propext, Classical.choice, Quot.sound",
+      "R370BurdaQ5.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+      "R370BurdaQ5.exact_delta": "propext",
+      "R370BurdaQ5.witness": "propext, Classical.choice, Quot.sound",
+      "NexoBurdaQ5.census": ""
+    },
+    "rank": 523,
+    "parent": "dc76ffb533f9d023de892c4bc4795291d5460cec3ad3eb6e0231d2e19b319b21",
+    "reimport": "PASS",
+    "parent_pins": 6299,
+    "certificate_receipt_sha256": "e2dd867254f329778daa07047298ce8030fbe163c22675a6102618f579dad6c6",
+    "parent_manifest_sha256": "a8d873a71d0a99c29b3cc3d1da62b91ecc8d649bb727e5c10efc621d586dbdcd",
+    "receipt_sha256": "71538ee55a07564cec2ef89e727ee0a7c9dc759350b7972ff8cd8f0565b34636"
+  },
+  {
+    "entrypoint": "R370232Direct33Active.Remaining",
+    "equivalence": "R370232Direct33Active.convergence_iff_remaining",
+    "exact_delta": "R370232Direct33Active.exact_delta",
+    "witness": [
+      "R370232Direct33Witness.witness"
+    ],
+    "scope": {
+      "family": "R370 reduced row232, target centre -7787, phase695 ->1905; exact delta LiveNow ∧ ¬Prior ∧ Cut",
+      "strict_rank": true,
+      "witness": 15863524604983164030494231223,
+      "witness_scope": "confirmed v=0 phase695 outside active parent, all family paid conditionally by strict Get"
+    },
+    "axioms": {
+      "K2R370Phase695BaseFresh.fresh": "propext, Classical.choice, Quot.sound",
+      "NexoBurda695Middle.beforeMiddle": "propext, Quot.sound",
+      "NexoBurda695Fresh.after102": "propext, Classical.choice, Quot.sound",
+      "NexoBurda695Latest.freshQ5": "propext, Classical.choice, Quot.sound",
+      "NexoR370232Direct33.price": "propext, Quot.sound",
+      "NexoR370232Direct33.physical": "propext, Quot.sound",
+      "NexoR370232Direct33.pay": "propext, Classical.choice, Quot.sound",
+      "R370232Direct33Active.localPay": "propext, Classical.choice, Quot.sound",
+      "R370232Direct33Active.remaining_iff": "propext, Classical.choice, Quot.sound",
+      "R370232Direct33Active.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+      "R370232Direct33Active.exact_delta": "propext",
+      "R370232Direct33Witness.witness": "propext, Classical.choice, Quot.sound"
+    },
+    "rank": 523,
+    "parent": "71538ee55a07564cec2ef89e727ee0a7c9dc759350b7972ff8cd8f0565b34636",
+    "reimport": "PASS",
+    "parent_pins": 6334,
+    "certificate_receipt_sha256": "877fe6186c22ada5893d8478d1ad465fc9863e69a0a8a67699b5e29bad8383b1",
+    "parent_manifest_sha256": "49e698d96bdf46aa7bd434aaa8e84ca025b0f0094eeeceb6218efdb4377a198f",
+    "receipt_sha256": "68aab8dc0c73d224a67d511a934cff3cbef0c35c3d5b9506a67ed39ca9e78a2c"
+  },
+  {
+    "entrypoint": "R370Scale2RouterActive.Remaining",
+    "equivalence": "R370Scale2RouterActive.convergence_iff_remaining",
+    "exact_delta": "R370Scale2RouterActive.exact_delta",
+    "witness": [
+      "R370Scale2RouterWitness.witness"
+    ],
+    "scope": {
+      "family": "Scale2 router of 94 disjoint dyadic branches: Good checks exact source rank, Q19, and both physical joins; 1581 candidate guards arithmetically corroborated, not individual Lean novelty; exact delta LiveNow ∧ ¬Prior ∧ Cut",
+      "strict_rank": true,
+      "witness": 24026085,
+      "witness_scope": "confirmed u=27 phase997 outside active parent; no individual novelty asserted for other branches; exact conditional union cut"
+    },
+    "axioms": {
+      "K2R370Phase997BaseFresh.fresh": "propext, Classical.choice, Quot.sound",
+      "NexoBurda997Middle.beforeMiddle": "propext, Quot.sound",
+      "NexoBurda997Fresh.after102": "propext, Classical.choice, Quot.sound",
+      "NexoBurda997Latest.freshDirect33": "propext, Classical.choice, Quot.sound",
+      "NexoR370ProjectedSevenLocal.leaf": "propext, Classical.choice, Quot.sound",
+      "NexoR370Scale2Router.pay": "propext, Classical.choice, Quot.sound",
+      "NexoR370Scale2Router.firstMem": "propext",
+      "NexoR370Scale2Router.firstGood": "propext",
+      "R370Scale2RouterActive.localPay": "propext, Classical.choice, Quot.sound",
+      "R370Scale2RouterActive.remaining_iff": "propext, Classical.choice, Quot.sound",
+      "R370Scale2RouterActive.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+      "R370Scale2RouterActive.exact_delta": "propext",
+      "R370Scale2RouterWitness.witness": "propext, Classical.choice, Quot.sound"
+    },
+    "rank": 523,
+    "parent": "68aab8dc0c73d224a67d511a934cff3cbef0c35c3d5b9506a67ed39ca9e78a2c",
+    "reimport": "PASS",
+    "parent_pins": 6511,
+    "certificate_receipt_sha256": "eabb919a39f015e0dbfb0086548560cb894548e31cb00905fcfeba6c443ff86e",
+    "parent_manifest_sha256": "9e447f5dd41a6a4766af4dd1a1c3804a4d578ee6c0fdf1de9ec582832c4865d9",
+    "receipt_sha256": "8fd279126978f01665226f96aae000f783d37f9dcccdd31ffd67d57a22ab9265"
+  },
+  {
+    "entrypoint": "R370OddTernaryInverseActive.Remaining",
+    "equivalence": "R370OddTernaryInverseActive.convergence_iff_remaining",
+    "exact_delta": "R370OddTernaryInverseActive.exact_delta",
+    "witness": [
+      "R370OddTernaryInverseWitness.witness"
+    ],
+    "scope": {
+      "family": "Bounded parametric odd ternary inverse grammar; Good checks Q19, source rank, and both physical joins; 31101 candidate guards arithmetically corroborated with overlaps removed, not individual Lean novelty; exact delta LiveNow ∧ ¬Prior ∧ Cut",
+      "strict_rank": true,
+      "witness": 4155,
+      "witness_scope": "confirmed v=0 phase59 outside active parent; no individual novelty asserted for other branches; exact conditional union cut"
+    },
+    "axioms": {
+      "K2R370TernaryBaseFresh.fresh": "propext, Classical.choice, Quot.sound",
+      "NexoTernary59Middle.beforeMiddle": "propext, Quot.sound",
+      "NexoTernary59Fresh.after102": "propext, Classical.choice, Quot.sound",
+      "NexoTernary59Latest.freshScale2": "propext, Classical.choice, Quot.sound",
+      "NexoOddTernaryInverseRouter.pay": "propext, Classical.choice, Quot.sound",
+      "NexoOddTernaryInverseRouter.firstGood": "propext",
+      "NexoOddTernaryInverseRouter.secondGood": "propext",
+      "NexoOddTernaryInverseRouter.thirdGood": "propext",
+      "R370OddTernaryInverseActive.localPay": "propext, Classical.choice, Quot.sound",
+      "R370OddTernaryInverseActive.remaining_iff": "propext, Classical.choice, Quot.sound",
+      "R370OddTernaryInverseActive.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+      "R370OddTernaryInverseActive.exact_delta": "propext",
+      "R370OddTernaryInverseWitness.witness": "propext, Classical.choice, Quot.sound"
+    },
+    "rank": 523,
+    "parent": "8fd279126978f01665226f96aae000f783d37f9dcccdd31ffd67d57a22ab9265",
+    "reimport": "PASS",
+    "parent_pins": 6549,
+    "certificate_receipt_sha256": "3c3bbc6c4fd9be2057f20ddd58f4fbdb7c3d852849683e2ff8aa4bc8d7a8d73b",
+    "parent_manifest_sha256": "b160954d355ef7c227974e2008727989304fe755f3efe839ca9bd675c28ebdf0",
+    "receipt_sha256": "386521455536df406780f4ab88bc337678de517a8477bdcac1d44f25842a1778",
+    "arithmetic_diagnostic": {
+      "rows": 31101,
+      "unique_AP": 30653,
+      "union_density": "517045/143327232",
+      "sha256": "3852dca0bdcdee3b20270614b887dc458b68ef544b051b6a8a3a568130705e9d",
+      "file": "BOX2_odd_ternary_union.log",
+      "scope": "raw arithmetic support only"
+    }
+  },
+  {
+    "entrypoint": "R370MidHeightRouterActive.Remaining",
+    "equivalence": "R370MidHeightRouterActive.convergence_iff_remaining",
+    "exact_delta": "R370MidHeightRouterActive.exact_delta",
+    "witness": [
+      "R370MidHeightRouterWitness.witness"
+    ],
+    "scope": {
+      "family": "Parametric inverse-height grammar r=7..12; Good checks Q19, source rank, and physical joins; 60877 disjoint arithmetic guards r7..12 independently corroborated by BOX2 (365262 physical contacts); not individual Lean novelty; exact delta LiveNow ∧ ¬Prior ∧ Cut",
+      "strict_rank": true,
+      "witness": 49258347,
+      "witness_scope": "confirmed v=0 phase1899 outside active parent by finite complete refutation of prior grammar; no individual novelty asserted for other branches; exact conditional union cut"
+    },
+    "axioms": {
+      "K2R370Phase1899BaseFresh.fresh": "propext, Classical.choice, Quot.sound",
+      "NexoR71899Middle.beforeMiddle": "propext, Quot.sound",
+      "NexoR71899Fresh.after102": "propext, Classical.choice, Quot.sound",
+      "NexoR71899Latest.freshOdd": "propext, Classical.choice, Quot.sound",
+      "NexoOddTernaryNoCut.sourceEq": "propext, Quot.sound",
+      "NexoOddTernaryNoCut.sound": "propext, Quot.sound",
+      "NexoR7Point1899NoOldGrammar.noCut": "propext, Quot.sound",
+      "NexoTernaryMidHeightAdmission.pay": "propext, Classical.choice, Quot.sound",
+      "NexoTernaryMidHeightRouter.pay": "propext, Classical.choice, Quot.sound",
+      "NexoTernaryMidHeightRouter.firstGood": "propext",
+      "R370MidHeightRouterActive.localPay": "propext, Classical.choice, Quot.sound",
+      "R370MidHeightRouterActive.remaining_iff": "propext, Classical.choice, Quot.sound",
+      "R370MidHeightRouterActive.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+      "R370MidHeightRouterActive.exact_delta": "propext",
+      "R370MidHeightRouterWitness.witness": "propext, Classical.choice, Quot.sound"
+    },
+    "rank": 523,
+    "parent": "386521455536df406780f4ab88bc337678de517a8477bdcac1d44f25842a1778",
+    "reimport": "PASS",
+    "parent_pins": 6598,
+    "certificate_receipt_sha256": "32969dc3344f1f4fd2c4f429dbd69af0cc01391683fc020218c2b64fe17212bf",
+    "parent_manifest_sha256": "a90732cac16ae11408da23baefcd5b00eb1ee69c11b1f029f1c42833db2df59b",
+    "receipt_sha256": "2de04e179d0d398f834c7f8502de2e4163c4f1ad9807ec22fac88b5f02706995"
+  },
+  {
+    "entrypoint": "R370ReserveShiftedSeedActive.Remaining",
+    "equivalence": "R370ReserveShiftedSeedActive.convergence_iff_remaining",
+    "exact_delta": "R370ReserveShiftedSeedActive.exact_delta",
+    "witness": [
+      "R370ReserveShiftedSeedWitness.witness"
+    ],
+    "scope": {
+      "family": "Independent shifted seeds with unconditional historical reserve, Route Guard requires p.u<8, positive source and target increments, all clocks≤133, exact two physical contacts; 449 arithmetic routes independently corroborated (2694 contacts, 898 exact affine identities); 225 minimal APs, raw union density 3951903565876111489/107164445249677308421593638369271899297415168 not net; exact delta LiveNow ∧ ¬Prior ∧ Cut",
+      "strict_rank": true,
+      "rank_note": "No smaller-source or Get assumption: source historically paid unconditionally; frozen rank unchanged",
+      "witness": 381,
+      "witness_scope": "381 phase381 formally fresh across all prior cuts including MidHeight; no assertion of individual freshness for others"
+    },
+    "axioms": {
+      "NexoReserveShiftedSeedRouter.source": "propext, Quot.sound",
+      "NexoReserveShiftedSeedRouter.pay": "propext, Quot.sound",
+      "NexoReserveShiftedSeedExamples.pay0": "propext, Quot.sound",
+      "NexoReserveShiftedSeedExamples.pay1": "propext, Quot.sound",
+      "NexoReserveShiftedSeedExamples.pay2": "propext, Quot.sound",
+      "NexoReserveShiftedSeedExamples.pay3": "propext, Quot.sound",
+      "R370ReserveShiftedSeedActive.payCut": "propext, Quot.sound",
+      "R370ReserveShiftedSeedActive.localPay": "propext, Quot.sound",
+      "R370ReserveShiftedSeedActive.remaining_iff": "propext, Classical.choice, Quot.sound",
+      "R370ReserveShiftedSeedActive.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+      "R370ReserveShiftedSeedActive.exact_delta": "propext",
+      "K2K13Base.fresh": "propext, Classical.choice, Quot.sound",
+      "K2K13Final.fresh": "propext, Classical.choice, Quot.sound",
+      "R370ReserveShiftedSeedWitness.witness": "propext, Classical.choice, Quot.sound",
+      "R370ReserveShiftedSeedWitness.guard": ""
+    },
+    "rank": 523,
+    "parent": "2de04e179d0d398f834c7f8502de2e4163c4f1ad9807ec22fac88b5f02706995",
+    "reimport": "PASS",
+    "parent_pins": 6639,
+    "certificate_receipt_sha256": "31f079dd265b9049699377c909a986ce9929f8d1cb6a1d4efa4e0442cec98804",
+    "parent_manifest_sha256": "993801c089de6646411b7a43d8496dcf6b50d67e813f9c0a381c4aa6158331d2",
+    "receipt_sha256": "bedc9b786003c3c875a01ba4566be36e85e8304dee69d65a846872dd46fa29f1"
+  }
+]

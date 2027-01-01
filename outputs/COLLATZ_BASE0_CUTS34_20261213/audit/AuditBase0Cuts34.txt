@@ -1,0 +1,47 @@
+Base0Cuts34.cut3L (j : Nat) :
+  Base0Variable620.Path (Base0Anchor45.L (3 + 649037107316853453566312041152512 * j)) 109
+    (314 + 67585198634817523235520443624317923 * j) 60 1026074326369658204535761047618222
+    "EOEOOEOOOEEOOEOEEOEOOOOEOOEOOOEEOOEOOOEOOOOEOEOEEEEOOEEOEOEOEOEEOEOOOEOEEOEOOOOOEOEOEOEOOEEOEEEOEEEOOOEEOOEEO"
+Base0Cuts34.cut3X (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (2463 + 532291557638234438606071662750203904 * j))
+    106 (314 + 67585198634817523235520443624317923 * j) 64 96349346404538278371584996360225
+    "OOOOOEEOEOEEOOEOEOOEEEOEOOOOOOEOEOOOOOOEOOEOEOOOEEOEEEOOOOEOOOOOEOOOEOOOEEOEOEEOOOEOOOOEEEEOOOOOEEEOEOEEEE"
+Base0Cuts34.cut3S (j : Nat) :
+  Base0Variable620.Path (Base0Anchor45.S (3 + 649037107316853453566312041152512 * j)) 51
+    (1 + 178032235349827354746712718573568 * j) 22 398622719535362 "EOOOEEEOEOOOOOOOEOEOEEOOEEOEEEEEEEEEOEEEOOOEOEEOEEE"
+Base0Cuts34.cut3Y (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (2463 + 532291557638234438606071662750203904 * j))
+    48 (1 + 178032235349827354746712718573568 * j) 20 49530591571735 "OEOOEEEEEEEOEEOEOOOEEOEOEEOOEOOEEEOOEEOOEOEEOEEE"
+Base0Cuts34.cut4L (j : Nat) :
+  Base0Variable620.Path (Base0Anchor45.L (4 + 1152921504606846976 * j)) 60 (380 + 109418989131512359209 * j) 29
+    408341572285853153 "OEEEOEEEOOOEEEOOOOOOOEEEEEEOEEEOOOOOOOEOOEOEEOEEOEOEOEOEEOEE"
+Base0Cuts34.cut4X (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (435 + 126214320739011526656 * j)) 43
+    (380 + 109418989131512359209 * j) 26 20296710813037 "OOEOOOOOOEOOOOOOEOEEEOEOOEOOEEEOEEOEEOOEOEO"
+Base0Cuts34.cut4S (j : Nat) :
+  Base0Variable620.Path (Base0Anchor45.S (4 + 1152921504606846976 * j)) 53 (1 + 237186584173035648 * j) 23
+    1594647783439493 "OEOEEOEOEOEOOOOOOOEOEOEEOOEEOEEEEEEEEEOEEEOOOEOEEOEEE"
+Base0Cuts34.cut4Y (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (435 + 126214320739011526656 * j)) 36
+    (1 + 237186584173035648 * j) 14 12447846451 "OEEEEOOOOEEOEEEEOOEEEOEEEOOOEOEEOEEE"
+Base0Cuts34.payU3 (j : Nat)
+  (small : Base0Return45.SmallIH (Base0Return45.originalA (3 + 649037107316853453566312041152512 * j))) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (2463 + 532291557638234438606071662750203904 * j)
+Base0Cuts34.payU4 (j : Nat) (small : Base0Return45.SmallIH (Base0Return45.originalA (4 + 1152921504606846976 * j))) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (435 + 126214320739011526656 * j)
+Base0Cuts34.cut3I (j : Nat)
+  (small : Base0Return45.SmallIH (Base0Return45.originalA (3 + 649037107316853453566312041152512 * j))) :
+  Base0Anchor45.I (3 + 649037107316853453566312041152512 * j)
+Base0Cuts34.cut4I (j : Nat) (small : Base0Return45.SmallIH (Base0Return45.originalA (4 + 1152921504606846976 * j))) :
+  Base0Anchor45.I (4 + 1152921504606846976 * j)
+Base0Cuts34.cut3Transfer (j : Nat)
+  (small : Base0Return45.SmallIH (Base0Return45.originalA (3 + 649037107316853453566312041152512 * j))) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer
+    (Base0Return45.originalA (3 + 649037107316853453566312041152512 * j))
+Base0Cuts34.cut4Transfer (j : Nat)
+  (small : Base0Return45.SmallIH (Base0Return45.originalA (4 + 1152921504606846976 * j))) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Return45.originalA (4 + 1152921504606846976 * j))
+'Base0Cuts34.cut3I' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Cuts34.cut4I' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Cuts34.cut3Transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Cuts34.cut4Transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

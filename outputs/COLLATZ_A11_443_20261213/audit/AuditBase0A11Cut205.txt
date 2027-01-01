@@ -1,0 +1,30 @@
+Base0A11Cut205.support_iff (i : Nat) : Base0A11Cut205.Removed205 i ↔ i % 256 = 205
+Base0A11Cut205.price (t : Nat) : 0 < Base0A11Cut205.b t ∧ Base0A11Cut205.b t < Base0A11Cut205.a t
+Base0A11Cut205.aX (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0A11Cut205.a t)) 8 (587 + 729 * t) 5 341
+    "OEOOOOEE"
+Base0A11Cut205.bX (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0A11Cut205.b t)) 4 (587 + 729 * t) 3 23 "OOEO"
+Base0A11Cut205.aY (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0A11Cut205.a t)) 4 (3125 + 3888 * t) 2 5 "OOEE"
+Base0A11Cut205.bY (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0A11Cut205.b t)) 0 (3125 + 3888 * t) 0 0 ""
+Base0A11Cut205.transferViaB (t : Nat) (pb : CollatzCharacterBridge.CoberturaInverted.Transfer (Base0A11Cut205.b t)) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0A11Cut205.a t)
+Base0A11Cut205.payB (rem : Base0A11Cut205.Remaining0) (t : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0A11Cut205.b t)
+Base0A11Cut205.transferFamily (rem : Base0A11Cut205.Remaining0) (t : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0A11Cut205.a t)
+Base0A11Cut205.restore (rem : Base0A11Cut205.Remaining0) : CollatzResidualBase0Rank0A11443.Remaining0
+Base0A11Cut205.fresh973 :
+  CollatzResidualBase0Rank0A11Favorable.PriorAdmitted 973 ∧
+    ¬CollatzResidualBase0Rank0A11Favorable.Removed 973 ∧ 973 % 2048 ≠ 443 ∧ Base0A11Cut205.Removed205 973
+'Base0A11Cut205.support_iff' depends on axioms: [propext, Quot.sound]
+'Base0A11Cut205.aX' depends on axioms: [propext, Quot.sound]
+'Base0A11Cut205.bX' depends on axioms: [propext, Quot.sound]
+'Base0A11Cut205.aY' depends on axioms: [propext, Quot.sound]
+'Base0A11Cut205.bY' depends on axioms: [propext, Quot.sound]
+'Base0A11Cut205.payB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0A11Cut205.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0A11Cut205.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0A11Cut205.fresh973' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,421 @@
+{
+  "remote": "18b38e7ccd5ddc80ec542c747268686866f99e26",
+  "stages": [
+    {
+      "receipt": "9771c483eb69e9f6b35b46feecb3d1af80a02e759c6586bcf2275e6469d343be",
+      "parent": "3d9b6833b9abfed5b79426462664794ff26d99e6fc08e69994a630deb232119c",
+      "entrypoint": "R370ReverseM5ApJDirect64.Remaining",
+      "scope": null,
+      "parent_manifest": "a5bb6f82976e45de36f2876dda60093f62ef26970fbc784eaeb08dd604b824f7"
+    },
+    {
+      "receipt": "982595b61808ff7c3707b00b29375f1aaa77438d1195f2603ee8fdaae4725d1c",
+      "parent": "9771c483eb69e9f6b35b46feecb3d1af80a02e759c6586bcf2275e6469d343be",
+      "entrypoint": "R370ApJDirect64Cylinder.Remaining",
+      "scope": null,
+      "parent_manifest": "4b674dc4e8f1cefc39922b83e73b832f735348be1791e137f9ce352dfe9576a7"
+    },
+    {
+      "receipt": "7ee72086a48affe153be610038cb90f707b38cdeb4e5ea92f93fe5302065916d",
+      "parent": "982595b61808ff7c3707b00b29375f1aaa77438d1195f2603ee8fdaae4725d1c",
+      "entrypoint": "R370Direct64SwapDelta.Remaining",
+      "scope": null,
+      "parent_manifest": "93408def410e736d151c03fe8182d98a9e35527f20aaa1b8c89c4b0f85e0f854"
+    },
+    {
+      "receipt": "480bad8d7cd1e01f2dfcab188ea7dde7ac2c1f1f4c6afb6505fcb1eeedaa4a56",
+      "parent": "7ee72086a48affe153be610038cb90f707b38cdeb4e5ea92f93fe5302065916d",
+      "entrypoint": "R370ShortDelta.Remaining",
+      "scope": null,
+      "parent_manifest": "6c40e7ba87c590eb267587829e61f226fa7a8548df035de9b7c5c38ab30777e8"
+    },
+    {
+      "receipt": "1074ea4935cf1a81b2e5c7d387e3c5d88ee2ef4d161fa575870b4b95fcea2da1",
+      "parent": "480bad8d7cd1e01f2dfcab188ea7dde7ac2c1f1f4c6afb6505fcb1eeedaa4a56",
+      "entrypoint": "R370O2Short232.Remaining",
+      "scope": null,
+      "parent_manifest": "d5bcd247bea221553564ff58fcf5d168c351c06087560eac3e3fc75d4d1948b2"
+    },
+    {
+      "receipt": "bb334541fabc9a86b8a2828514ed2e380f3ff97c2a83e415317ba235f1513277",
+      "parent": "1074ea4935cf1a81b2e5c7d387e3c5d88ee2ef4d161fa575870b4b95fcea2da1",
+      "entrypoint": "R370O2Bits86.Remaining",
+      "scope": null,
+      "parent_manifest": "7a89ec343e0d18baa13b7bd5eea9e843ee4d163afe494ad4138293ff8c3f19bf"
+    },
+    {
+      "receipt": "5f200c6b04055cda5d384e13f877f4f3f6e49dccde201f482e29d1dc3ac11511",
+      "parent": "bb334541fabc9a86b8a2828514ed2e380f3ff97c2a83e415317ba235f1513277",
+      "entrypoint": "R370O2Band85.Remaining",
+      "scope": null,
+      "parent_manifest": "b001c264564b2fb2cd9def3dddd56cc3ddb87e91112c7cc9d0f7704e80983b2d"
+    },
+    {
+      "receipt": "b1dc84d0d963c946f9cce8e31587bdc8d9e3da6eca1a770aea8a86e8b924e101",
+      "parent": "5f200c6b04055cda5d384e13f877f4f3f6e49dccde201f482e29d1dc3ac11511",
+      "entrypoint": "R370Direct142.Remaining",
+      "scope": "Exclusivamente w=2^94(382+512r), r natural, sin otros deltas.",
+      "parent_manifest": "31964912d0c18eae71f53303d13224f3327c430b23dd87b445bcc81fe7e8200b"
+    },
+    {
+      "receipt": "00131b9899c99baf9f4dd782484a3e40727fdfc077d14ef0d416433dc916bced",
+      "parent": "b1dc84d0d963c946f9cce8e31587bdc8d9e3da6eca1a770aea8a86e8b924e101",
+      "entrypoint": "R370Cut149.Remaining",
+      "scope": "S\u00f3lo J(2^94 v) con sync a 149, diferencia de impares 2 y v%512\u2260382.",
+      "parent_manifest": "4d0f8ecc6332e2c0c30f823e7c4d34ec3b6d754011c583707e89baa4aa4e00d8"
+    },
+    {
+      "receipt": "9f6756b00394b9c18ffa387254e4895cc9ff81e012c4b41e834fe90daae99fe8",
+      "parent": "00131b9899c99baf9f4dd782484a3e40727fdfc077d14ef0d416433dc916bced",
+      "entrypoint": "R370GlobalSync160.Remaining",
+      "scope": "S\u00f3lo encuentro a 160 pasos en \u00edndices vivos fuera de Cut149.",
+      "parent_manifest": "ed825fc2cef4204e8d75a3ede7752db13a4228b0dc90dbcd19b99037abc43657"
+    },
+    {
+      "receipt": "aa98314215e87ac5cbba9ed3518aebf1d70942eea866e67080c64f1fc19f6294",
+      "parent": "9f6756b00394b9c18ffa387254e4895cc9ff81e012c4b41e834fe90daae99fe8",
+      "entrypoint": "R370Async360.Remaining",
+      "scope": "S\u00f3lo encuentro con relojes independientes de hasta 360 pasos en \u00edndices vivos fuera de GlobalSync160.",
+      "parent_manifest": "8ba2b07a79bf49d8f5db57f1c1249014e12c1ee64a5a04ffa8355c33d63cbcad"
+    },
+    {
+      "receipt": "3b44847e13e8169c4604fb9174793ffd018236d91c2c9085193857b5b646dca7",
+      "parent": "aa98314215e87ac5cbba9ed3518aebf1d70942eea866e67080c64f1fc19f6294",
+      "entrypoint": "K2Composite.Residual",
+      "scope": "Added = LiveNow i \u2227 \u00acAsync360.Updated i \u2227 \u2203 v r, i=I v \u2227 Meet360(w v) \u2227 Meet360(j_r v). S\u00f3lo se usa el encuentro f\u00edsico de cada hoja, sin Get, Exterior ni hip\u00f3tesis de admisi\u00f3n hist\u00f3rica de las hojas. Filtros y rango 523 intactos.",
+      "parent_manifest": "8129dd253889ae17d05df8e4911b4e70b15c4a1e8784c35e8a13c810279e5266"
+    }
+  ],
+  "new_modules": {
+    "R370ReverseM5ApJDirect64": {
+      "sha256": "a6c433ff426aa78326bcf69c82ca42fd5a419d7800fc46ae2d3a4c05cb620ac6"
+    },
+    "R370ApJDirect64Cylinder": {
+      "sha256": "b38b8cfacbac7e3d2489b8114415e0212f11d9297578c7c288b8c8cf09a583ef"
+    },
+    "R370Direct64SwapDelta": {
+      "sha256": "931af8796649d878c9be7d5247f34d14240c48391fb6d26a695782e2d91d8de0"
+    },
+    "R370ShortDelta": {
+      "sha256": "4a117931fdbb8f2caad85130d568a0d7877eee820f147af8d3742d4e56a33700"
+    },
+    "R370O2Short232": {
+      "sha256": "84f1e7572d3fbac40cff399396db71fafcad14266807e4bdbe5a0ff5072b9269"
+    },
+    "R370O2Bits86": {
+      "sha256": "eade687f1cc80d507b9e7cfbc8bf4324d9d24cee80ab78446b8707fb8b78478d"
+    },
+    "R370O2Band85": {
+      "sha256": "5e3d84987e7610aade5e44d777340495af14fdd5d32b84e2c4321d5fc8e09cc5"
+    },
+    "R370Direct142": {
+      "sha256": "5ad5f6a7ae6341cef1eaad08570a5535666555fb797d539ce3b98d4f17aba84a"
+    },
+    "R370Cut149": {
+      "sha256": "9ffe25ba294b2ac4d46ba49fb592590f90e81ed78d56013f70e1d4ad6792d3ab"
+    },
+    "R370GlobalSync160": {
+      "sha256": "3693253cb9b58f7d6a53f79d9806079595a318cf96dbc3ed6d6706e1e326bd26"
+    },
+    "R370Async360": {
+      "sha256": "a517cf05eb1dbe153c5a9b4f48bdb8afd7e652f1da8c0cdfdf382ba0cd358837"
+    },
+    "K2Composite": {
+      "sha256": "b9f139dffeb8e21227da010375a38a72a2eab459d081b28ce4108f0964d04f96"
+    },
+    "R370Direct64Tower": {
+      "sha256": "83fb1ff2fc42dc33921137c8e34f786f7960ae2b164e28d788e16289900169a6"
+    },
+    "R370Direct64Guards": {
+      "sha256": "58828cb73b8d3ac89d055dc94d3123ad5c6334ba9ac2c0a59f1bda84450d624b"
+    },
+    "R370ShortLift": {
+      "sha256": "e49afa8b910d37588a679bef0fdb2dc700f19e772f401c0615e2d0707eace19b"
+    },
+    "R370O2Row232": {
+      "sha256": "a5f1d32b0b230797b432ef610a0efd1f3ecd10211dd55c3af1830a465a5a2766"
+    },
+    "O2Class86": {
+      "sha256": "fd6c6c08a76754455d90dd82fd99ca7d5f15b905e3b68466ea335170c87c289d"
+    },
+    "O2Class85": {
+      "sha256": "9cd055ae9541514de1d184e14db34c4450e1a10915071321641aa83d0072de44"
+    },
+    "Coarse": {
+      "sha256": "d95c45c8d51d43fdbe36dd55698a0e886c3b7e1f3dcca8b3be6ad1a3f4b46670"
+    },
+    "K2Delayed": {
+      "sha256": "9bf35a024f29012070d6d36d33edc6b7dc00f6404390acbe4fcdab0a5c9d352f"
+    },
+    "R370Direct64Classes": {
+      "sha256": "0a38215e5858e647cb91e2238b0e81f1a6239ed03d734c940489ef5c21a04648"
+    },
+    "R370ShortSeeds": {
+      "sha256": "4005d52adcb81537c87517fd6180270d3f277045fa32925fc4aaac85eeaedc42"
+    },
+    "R370ShortFamilies": {
+      "sha256": "5c2327cd572d01f444a2880eb60b5211dd28a622372b6e23542ff4e6cdbf9ef6"
+    },
+    "O2Physical232": {
+      "sha256": "986663547ce5bb0bbf57a1772213dec67654b3bc5ecbbfc64227daaa6b123175"
+    },
+    "O2History232": {
+      "sha256": "704a8b3ad3aea0d8a79359aea2aac8438d2108c21fcac34d4f342b3d72b20ae6"
+    },
+    "O2Odd232": {
+      "sha256": "8b387de805250a162d9870cad6557b099c1e0bcd55085dc556ea95da11f770fa"
+    },
+    "O2Reserve232": {
+      "sha256": "48c8aed78cf4b09237620c032b4a2e9ab972d37905113740d9207e2ceb9a77a2"
+    },
+    "O2Gap86": {
+      "sha256": "b6b2182addaaff84f02e6b7d0ac8f975ac9cf35483680519da0f385c84fa32be"
+    },
+    "O2Gap85": {
+      "sha256": "10478189e68a65b06723588c4a8e87dcb36dd603df75c32512f2320d699362fd"
+    },
+    "Composition": {
+      "sha256": "ebfed908e55b4f6c183548c67428e7dd8ebaf6df451413d251b1c7cecce5192a"
+    },
+    "SeedBlock": {
+      "sha256": "0cf47183c4f5dc074d1e5da00abc4165a4ce1ebdd53af31d5fbdd241f969c185"
+    },
+    "R370ShortExchange": {
+      "sha256": "06e5eb02fe107860dc19eca1b47ad0229575481c50bd8f9e4e8d7165f6e54867"
+    },
+    "R370O2Bridge127": {
+      "sha256": "25d740212cad583b3fd465cba3011f35348ac6b2e9861ef0aa261e532d97e5fb"
+    },
+    "Towers": {
+      "sha256": "eabbf1f138b00fab458b4870f333919a921416c393835606db3b83894c2d5661"
+    },
+    "R370LocalDensity": {
+      "sha256": "05f8a239b856baa842f013057a768bde05bfb3d25a449d8545204569dde9dd9b"
+    },
+    "NexoR370CommonRouter": {
+      "sha256": "a02581911ef9765767095819e14bfca30737971b77f8936d6d6c2fdde012efac"
+    },
+    "Core": {
+      "sha256": "6d60997cd6b37eac358447e3cdce78a7190578dfbd53d738e8a5dbed3c185b11"
+    },
+    "K2LocalHistory": {
+      "sha256": "da9ed41e0dcf49593105a5e690f805580c8d7d8314976bf7e1b83b63010c4c5d"
+    },
+    "R370UnboundedIndex": {
+      "sha256": "4f8e9ce11e1f5e68dd7771fb2d0a5bfadcd058c992d0d523c68109a2e4f10b77"
+    },
+    "NexoR370Q27Offset2Q3": {
+      "sha256": "11e94183d884c0642ec805ce09a6977da571c43501e4fd5065d0462a4a505808"
+    },
+    "R370CycleIteration": {
+      "sha256": "fd7bfb893d3f6cd053397c6cbb4f8a3a4d36b1173143b962a3e9752e4f8f4866"
+    },
+    "R370MultistateTransfer": {
+      "sha256": "8de8632cb04aa33ce637958f4dc039fb3edc775a2da153326760853d547dd334"
+    },
+    "NexoR370Q27ReturnQ3": {
+      "sha256": "dd838f3be3d59f578c5995680aee3f462f7a71652cf967cbc2ae014a79882125"
+    },
+    "R370CycleLabels": {
+      "sha256": "9610ccfacf65aee020d28856621498bd04a8775a17920c06e01dd524078e8855"
+    },
+    "R370Starts": {
+      "sha256": "1fc9479f0c14ed524efcd151aca739609bc02e16d486d6042c28d873e32af131"
+    },
+    "NexoR370Q3Recursive": {
+      "sha256": "5db48cfced1528aa6bc71288149142d867d349a57ca8345ca6a33f8ccf7c29a1"
+    },
+    "R370PrefixMass": {
+      "sha256": "8842b07385a9e305cc070e53dfb20c9cdc82d4a5efe3644dee2b2e9f6a04a3ca"
+    },
+    "R370Input": {
+      "sha256": "bd6a3cc4a175dded30da5fb61444a18c6878f5ebdeaafb563a202b70dabb815e"
+    },
+    "NexoR370Q27Return3z2": {
+      "sha256": "00a4b1a8496fd5c764a1ae16c215ca9e5b7cdcea2a6b80d60613f05bdbc2269c"
+    },
+    "R370PhysicalPrefix": {
+      "sha256": "c98ead36c2bcbcd46a4813a83472d9d6b0a55ca9c79050ab800384db9727e134"
+    },
+    "R370Words": {
+      "sha256": "9ea14cc3fd93f955b50249ed5e9b0878852140b2b94eddcbd68efe23806a6b75"
+    },
+    "NexoR370Dominant326Adaptive": {
+      "sha256": "af2c3023968454b55c1a249124435251a983ad04f3333291fb5be073a3a2cc70"
+    },
+    "R370PrefixTree": {
+      "sha256": "426346c56233c48e8d2d4df0d604c12cbccf43e103884fd3887c6f70244fb88e"
+    },
+    "R370Columns": {
+      "sha256": "0517ec9ad0487df6857620cc395c82c1d900396d3005e3ba4face42138daf32a"
+    },
+    "NexoR370Dominant47": {
+      "sha256": "54d2fdb453022df99480c41a319e7bf4602fd0406bc9d37da25f9d28061be022"
+    },
+    "R370RenewalScalar": {
+      "sha256": "2f4340ec861c801dc0c15f182afef102c06c00297484a27ccc61dffb64863118"
+    },
+    "R370State": {
+      "sha256": "7ce431913b9f5b5cb5bb7ba23c427f68ab199230cc202b187bc13951f5374ba9"
+    },
+    "NexoR370OccurrencePaidClosure": {
+      "sha256": "707fbd0630c0931ad3f14b4ab659db13d5f5afdc4a4aecd87ffe10f0228e6584"
+    },
+    "R370MeetingRoute": {
+      "sha256": "d2ef8ae458d855d5674d09b47ab85e40de1abfc3775d36b55586fe8c51418b5f"
+    },
+    "NexoR370OccurrenceColorPay": {
+      "sha256": "677e5e90441d516805dfbdebd417d2d3b8e54b7fdb684a86169393243d40ba22"
+    },
+    "NexoR370OccurrenceCheck": {
+      "sha256": "ba55da7a3dd2a38e323f30f4fc6e04153117169a13d5e294750ef557554cb264"
+    },
+    "R370ReturnTail": {
+      "sha256": "e0ca2ea33bcfe0c5566e534b120fe3856c2a008282c6ca6ae531ba6241bd7a18"
+    },
+    "NexoR370ParameterClosure": {
+      "sha256": "24dfdab8b08c28ecf201cc2cf2ebe9080c528cf60c3061eaaf2027db10681825"
+    },
+    "NexoR370OccurrenceExpansion": {
+      "sha256": "bdb2c5f4b9dd46ff84b1300d53dec4baab131ee8cc7cec10eadc97f4756c5cf0"
+    },
+    "R370UnboundedExcursion": {
+      "sha256": "5a81a308f035cc71e0c53cfd12a38344588a4ff17903f9409c87e3d23de2b9a7"
+    },
+    "NexoR370ParameterProjection": {
+      "sha256": "bff23b7fce40689e09565c7d17b6a0df8fc788f945646a5cb9936b51d471c0f6"
+    },
+    "R370RemProjectionCompose": {
+      "sha256": "43acfad1f4fdde3bc062c4f882085599bc5747506e1334d99246ff3ec967c8a7"
+    },
+    "NexoR370ImageExpansion": {
+      "sha256": "34f975a5f1fb7f21f4264b1b754603ff902812c93c53dcb7043034584d4d0b9c"
+    },
+    "R370OccupationBridge": {
+      "sha256": "2fc6bbc0c763a05ef86dbae5995127fa7064f089ed5090bc737f032d61d1c5eb"
+    },
+    "R370RemProjection": {
+      "sha256": "e1389f29073b147bb8211ae58571e928968269453a4a02406a6eec7b30801658"
+    },
+    "NexoRootMinimumRefine2": {
+      "sha256": "8e5a60443eeef460cc23a19a9ff6efb3c9205f12691b32661b774be2f9e8db77"
+    },
+    "R370PotentialTree": {
+      "sha256": "0ad83391357cddfd27bf651db697ee0ada73031b63b7452aa4dfd6b6eed343e4"
+    },
+    "R370RemProjectionCore": {
+      "sha256": "81b55f823cc292e1a1172f8fabf3dffb8d1a314cd5b631b2ee96fa8621da0686"
+    },
+    "NexoRootMinimumCombined": {
+      "sha256": "a2d5ae596d621bed9347813acfe07869858bbb8a1d6fba5d244fc36091d2cb37"
+    },
+    "R370PotentialDrift": {
+      "sha256": "3126cdbaf9039801b45622f84e27bb853cb68c9c39b3763ded4b1a493fb5d528"
+    },
+    "R370RationalTelescope": {
+      "sha256": "2f1e1827169f965a21287d7436d7397f9dc1d18d8764b30f7562c95f6b4e190f"
+    },
+    "NexoRootMinimumPartition": {
+      "sha256": "2582d697f9a38d40a452af68d207e8a1be7177ee64f163bd8fdb0c56e23df7b9"
+    },
+    "NexoMinimumTernaryPartition": {
+      "sha256": "622eeb8fcfbddfc834ba960642c32259f478498066220de704746274b8fea6e1"
+    },
+    "R370PhysicalMajorant": {
+      "sha256": "0a8c276d8895020adc0c111aaa5f3c373fb659a4c9c52d1561158644aecbd128"
+    },
+    "R370Occupation": {
+      "sha256": "95b801d2b25e995624a75dfa2b145fdd2f75bb9d7a7f59a6f85ab1f67150e298"
+    },
+    "NexoRootMinimumPartitionCore": {
+      "sha256": "824fa33bc462b23321acd988176f997a96c6481d457da7a6f4f487bdeb21051c"
+    },
+    "NexoInverseMinimumFilter": {
+      "sha256": "385a9cf0758f2f310535511560f862067f4da2ef86ef9b85a8c5817e6eb99902"
+    },
+    "R370RationalMajorant": {
+      "sha256": "a6def94fd5bd643ff27efbfbc9070b8c18ab703f78fcb8f54d63b75d3e51c1b8"
+    },
+    "R370StateClock": {
+      "sha256": "7b0badd7177b4d7d9b539f13e7aa5622bed88d12f4aa9cec2a8d4acfb465d8a2"
+    },
+    "NexoRootInverseFullLeaf": {
+      "sha256": "b4f33c437eee6bdc1ebc61859023f8e7428f342415ca9c7c4b14d74803d35874"
+    },
+    "NexoR370BoundedWitness": {
+      "sha256": "1d7410b2e30bdadf5163d08dd66f753edf84ad957ac375736e75af26648a848c"
+    },
+    "NexoReserveMinimalOneArm": {
+      "sha256": "310c5a8c217f97cad17557d50ba8dfb2e11153a443f2ec6a7239d3163e3e6814"
+    },
+    "R370FrameWait": {
+      "sha256": "6b30859af202fa2df3e7fb82d1eda0e47b706f068761739796d6027e4a46e672"
+    },
+    "R370DyadicBounds": {
+      "sha256": "f70c4c03d971122787fb7518c5f8fddf2ac8af486803572db5e7e75c59aba4dd"
+    },
+    "R370JumpGreen": {
+      "sha256": "90987ee82cbfe0b8c983aa7f14308c2998a926666cad05705be9c755f9406bc7"
+    },
+    "NexoR370Local411Inverse": {
+      "sha256": "e8706c90f89d1f75f7e1f2f6dc1dd0b14b2322bb5ee362acd6e0327a0221493f"
+    },
+    "NexoR370BoundedExtractor": {
+      "sha256": "409d3b5fb6d82a3f7d49ba1b2550b3e518f062b81c6b2a313611910dca3b321e"
+    },
+    "NexoReserveTerminalClosure": {
+      "sha256": "654fe9dfc724988271cc90a48d97eb1a3441a88a0fe4f3355a1da02adf4a0efc"
+    },
+    "R370FirstSign": {
+      "sha256": "dd712237419c990867e2600957d030d33af1162644bf7ef886f69ff8935f1282"
+    },
+    "R370ValuationThree": {
+      "sha256": "8558c47f6d5ddeae8d855859051e47b97ad735f38deeaea5c681e4906a96b6a4"
+    },
+    "NexoR370ComponentExtractor": {
+      "sha256": "3cba5be41d3b78672ed449608ee08b0ca6394378d3e43e50818f98fcb09cdfbc"
+    },
+    "NexoReserveMinimalGate": {
+      "sha256": "be095278fb8126d2ae7ef9c9dc954c28300c35663bd00f1a7d4969d0ae5f8595"
+    },
+    "NexoReserveInverseShortExamples": {
+      "sha256": "d9d65bdd11bcc8c699171b30cdb7ea830cb4ab01fc7be922b6a4218ab31c9777"
+    },
+    "R370FiniteWalk": {
+      "sha256": "d850bdb82f36cce819524dff9602b7af66c92535e2e3e9dafe24c5809dd8693f"
+    },
+    "R370ParityCount": {
+      "sha256": "e8743e036689b87fe108c5142779070ad8613cb02fc24244a6319c1b4da80720"
+    },
+    "NexoR370InvariantColor": {
+      "sha256": "dc8bae39503648e2c1947fdea12127a56c5c5a3001a7d77aab277d591e62eed4"
+    },
+    "NexoReserveMinimalAfterArm": {
+      "sha256": "3f3adebb703c1a1dedee82c431bf3102c6ed72bd3681d8a4f4c2a40383e8b039"
+    },
+    "R370GreenExit": {
+      "sha256": "b6ea7f177655a1d9c031eb9a56d287ff93cc3c6bf61a76e9dabdc48130eaf1fb"
+    },
+    "R370ParityPrefix": {
+      "sha256": "9dd3e74d6fbcad08fbac1c62ce73656afb607033736fc1f6fe919e33348e0dba"
+    }
+  },
+  "mathlib_revision": "308445d7985027f538e281e18df29ca16ede2ba3",
+  "external_imports": [
+    "Mathlib.Algebra.BigOperators.Group.List.Basic",
+    "Mathlib.Algebra.Order.Archimedean.Basic",
+    "Mathlib.Algebra.Order.Field.Basic",
+    "Mathlib.Algebra.Order.Field.Rat",
+    "Mathlib.Data.Finset.Card",
+    "Mathlib.Data.List.Nodup",
+    "Mathlib.Data.List.Perm.Basic",
+    "Mathlib.Data.Nat.ModEq",
+    "Mathlib.Data.Rat.Cast.Order",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.LinearCombination",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.Ring"
+  ]
+}

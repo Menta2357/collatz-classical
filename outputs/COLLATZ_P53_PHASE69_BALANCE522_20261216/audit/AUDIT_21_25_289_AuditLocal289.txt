@@ -1,0 +1,56 @@
+def SelectorAudit289.Valid : (Nat → Nat) → Prop :=
+fun w =>
+  (∀ (i : Nat), 0 < w i) ∧
+    (∀ (i : Nat), w i = w (i % 2048)) ∧
+      ∀ (j i : Nat), AutoRank.Edge P53Rank289.rows j i → 4096 * (w j * (2 * j + 1)) < 729 * (w i * (2 * i + 1))
+def P53Phase25.Allowed : Nat → Prop :=
+fun j => Phase13.Allowed j ∧ j % 2048 ≠ 21 ∧ j % 2048 ≠ 25
+def P53Rank289.weights : List AutoRank.Sector :=
+{ m := 2048, r := 25, w := 558428 } ::
+  { m := 2048, r := 21, w := 72311 } :: { m := 2048, r := 341, w := 75305992 } :: Phase13.weights
+P53Rank289.checked : P53Rank289.rows.all (AutoRank.check P53Rank289.weights) = true
+P53Rank289.size : P53Rank289.rows.length = 289
+P53Rank289.noCycle (i : Nat) : ¬Relation.TransGen (AutoRank.Edge P53Rank289.rows) i i
+P53Rank289.wf : WellFounded (AutoRank.Edge P53Rank289.rows)
+Phase21.localTransfer (i : Nat) (phase : i % 2048 = 21) (ih : Phase21.IH i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+P53Phase25.localTransfer (i : Nat) (phase : i % 2048 = 25) (ih : P53Phase25.IH i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+SelectorAudit289.lowerBounds {w : Nat → Nat} (hw : SelectorAudit289.Valid w) :
+  72311 ≤ w 21 ∧ 558428 ≤ w 25 ∧ 75305992 ≤ w 341
+'SelectorAudit289.lowerBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+SelectorAudit289.attained :
+  SelectorAudit289.Valid (AutoRank.wt P53Rank289.weights) ∧
+    AutoRank.wt P53Rank289.weights 21 = 72311 ∧
+      AutoRank.wt P53Rank289.weights 25 = 558428 ∧ AutoRank.wt P53Rank289.weights 341 = 75305992
+'SelectorAudit289.attained' depends on axioms: [propext, Quot.sound]
+SelectorAudit289.optimalThree :
+  SelectorAudit289.Valid (AutoRank.wt P53Rank289.weights) ∧
+    ∀ (w : Nat → Nat),
+      SelectorAudit289.Valid w →
+        AutoRank.wt P53Rank289.weights 21 ≤ w 21 ∧
+          AutoRank.wt P53Rank289.weights 25 ≤ w 25 ∧ AutoRank.wt P53Rank289.weights 341 ≤ w 341
+'SelectorAudit289.optimalThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+SelectorAudit289.sameRows : Phase21.newRows = P53Rank289.rows21
+'SelectorAudit289.sameRows' does not depend on any axioms
+SelectorAudit289.sameDomain (j : Nat) : Phase21.Allowed j ↔ P53Phase25.Allowed j
+'SelectorAudit289.sameDomain' does not depend on any axioms
+SelectorAudit289.compatible (i : Nat) (n25 : i % 2048 ≠ 25) (n341 : i % 2048 ≠ 341) : P53Rank289.rank i = Phase21.rank i
+'SelectorAudit289.compatible' depends on axioms: [propext, Quot.sound]
+SelectorAudit289.localCalls (a : Nat) (phase : a % 2048 = 21 ∨ a % 2048 = 25)
+  (ih :
+    ∀ (j : Nat),
+      P53Phase25.Allowed j →
+        4096 * P53Rank289.rank j < 729 * P53Rank289.rank a → CollatzCharacterBridge.CoberturaInverted.Transfer j) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer a
+'SelectorAudit289.localCalls' depends on axioms: [propext, Classical.choice, Quot.sound]
+SelectorAudit289.fromPointwise
+  (ext :
+    ∀ (j : Nat),
+      Phase13.Allowed j → j % 2048 ≠ 21 → j % 2048 ≠ 25 → CollatzCharacterBridge.CoberturaInverted.Transfer j)
+  (a : Nat) (phase : a % 2048 = 21 ∨ a % 2048 = 25) : CollatzCharacterBridge.CoberturaInverted.Transfer a
+'SelectorAudit289.fromPointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+SelectorAudit289.ceilingOne {w : Nat → Nat} (hw : SelectorAudit289.Valid w) (h7 : w 7 = 108914) : w 1 ≤ 91896
+'SelectorAudit289.ceilingOne' depends on axioms: [propext, Quot.sound]
+SelectorAudit289.baseOne (j : Nat) : ¬4096 * P53Rank289.rank j < 729 * P53Rank289.rank 1
+'SelectorAudit289.baseOne' depends on axioms: [propext, Quot.sound]

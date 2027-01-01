@@ -1,0 +1,27 @@
+parent directories: 88
+Base65ZeroAdmission.u_admission (j : Nat) (guard : ¬4096 ∣ a j + 1) :
+  VecinosResiduals.LowRank (u j) ∧ VecinosResiduals.Eligible0 (u j) ∧ u j % 32 = 30
+Base65ZeroAdmission.v_admission (j : Nat) :
+  VecinosResiduals.LowRank (v j) ∧ VecinosResiduals.Eligible0 (v j) ∧ v j % 32 = 20
+Base65ZeroAdmission.sources (rem : CollatzResidualBase0W768Complete.Remaining0) (j : Nat)
+  (guard : ¬4096 ∣ 63 + 64 * j + 1) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (6 * (63 + 64 * j) + 4) ∧
+    CollatzCharacterBridge.CoberturaInverted.Transfer (54 * (63 + 64 * j) + 42)
+Base65ZeroAdmission.guard_iff (i : Nat) (eligible : VecinosResiduals.Eligible65 i) :
+  Guard i ↔ i % 5184 = 2495 ∧ ¬4096 ∣ i + 1
+Base65ZeroAdmission.existed_iff (i : Nat) (guard : Guard i) :
+  CollatzResidualBase65RankOne.LiveBefore i ∧ ¬CollatzResidualBase65RankOne.Covered i ↔
+    VecinosResiduals.Eligible65 i ∧ OddClear i
+Base65ZeroAdmission.original_odd_clear (t : Nat) (phase : t % 128 ≠ 0) : OddClear (DescensoPosterior.originalIndex t)
+Base65ZeroAdmission.witness_fresh (r : Nat) :
+  Guard (witness r) ∧
+    CollatzResidualBase65RankOne.LiveBefore (witness r) ∧ ¬CollatzResidualBase65RankOne.Covered (witness r)
+Base65ZeroAdmission.witness_injective {r s : Nat} (eq : witness r = witness s) : r = s
+'Base65ZeroAdmission.u_admission' depends on axioms: [propext, Quot.sound]
+'Base65ZeroAdmission.v_admission' depends on axioms: [propext, Quot.sound]
+'Base65ZeroAdmission.sources' depends on axioms: [propext, Quot.sound]
+'Base65ZeroAdmission.guard_iff' depends on axioms: [propext, Quot.sound]
+'Base65ZeroAdmission.existed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base65ZeroAdmission.original_odd_clear' depends on axioms: [propext, Quot.sound]
+'Base65ZeroAdmission.witness_fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base65ZeroAdmission.witness_injective' depends on axioms: [propext, Quot.sound]

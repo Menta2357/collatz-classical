@@ -1,0 +1,101 @@
+import K16Rest28Q19ThreeRepairUnion
+#check K16Rest28Q19ThreeRepairUnion.fresh
+#print axioms K16Rest28Q19ThreeRepairUnion.fresh
+#check K16Rest28Q19ThreeRepairUnion.retained
+#print axioms K16Rest28Q19ThreeRepairUnion.retained
+#check K16Rest28Q19ThreeRepairUnion.retained_first
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_first
+#check K16Rest28Q19ThreeRepairUnion.retained_mid
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_mid
+#check K16Rest28Q19ThreeRepairUnion.retained_source
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_source
+#check K16Rest28Q19ThreeRepairUnion.retained_rule
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_rule
+#check K16Rest28Q19ThreeRepairUnion.retained_pair
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_pair
+#check K16Rest28Q19ThreeRepairUnion.retained_restore
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_restore
+#check K16Rest28Q19ThreeRepairUnion.retained_gap
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_gap
+#check K16Rest28Q19ThreeRepairUnion.retained_small
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_small
+#check K16Rest28Q19ThreeRepairUnion.retained_neighbor
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_neighbor
+#check K16Rest28Q19ThreeRepairUnion.retained_third29
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_third29
+#check K16Rest28Q19ThreeRepairUnion.transfer
+#print axioms K16Rest28Q19ThreeRepairUnion.transfer
+#check K16Rest28Q19ThreeRepairUnion.restore
+#print axioms K16Rest28Q19ThreeRepairUnion.restore
+#check K16Rest28Q19ThreeRepairUnion.after_previous
+#print axioms K16Rest28Q19ThreeRepairUnion.after_previous
+#check K16Rest28Q19ThreeRepairUnion.remaining_iff
+#print axioms K16Rest28Q19ThreeRepairUnion.remaining_iff
+#check K16Rest28Q19ThreeRepairUnion.convergence_iff_remaining
+#print axioms K16Rest28Q19ThreeRepairUnion.convergence_iff_remaining
+#check K16Rest28Q19ThreeRepairUnion.exact_delta_after_previous
+#print axioms K16Rest28Q19ThreeRepairUnion.exact_delta_after_previous
+#check K16Rest28Q19ThreeRepairUnion.after_active
+#print axioms K16Rest28Q19ThreeRepairUnion.after_active
+#check K16Rest28Q19ThreeRepairUnion.exact_delta_after_active
+#print axioms K16Rest28Q19ThreeRepairUnion.exact_delta_after_active
+#check K16Rest28Q19ThreeRepairUnion.overlap
+#print axioms K16Rest28Q19ThreeRepairUnion.overlap
+#check K16Rest28Q19ThreeRepairUnion.retained_full
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_full
+#check K16Rest28Q19ThreeRepairUnion.retained_All28_J
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_All28_J
+#check K16Rest28Q19ThreeRepairUnion.retained_All28_K
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_All28_K
+#check K16Rest28Q19ThreeRepairUnion.retained_All28_L
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_All28_L
+#check K16Rest28Q19ThreeRepairUnion.retained_One29_J
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_One29_J
+#check K16Rest28Q19ThreeRepairUnion.retained_One29_K
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_One29_K
+#check K16Rest28Q19ThreeRepairUnion.retained_One29_L
+#print axioms K16Rest28Q19ThreeRepairUnion.retained_One29_L
+#check K16Rest28Q19ThreeRepairUnion.repair3_witness_delta
+#print axioms K16Rest28Q19ThreeRepairUnion.repair3_witness_delta
+#check K16Rest28Q19ThreeRepairUnion.repair4_witness_delta
+#print axioms K16Rest28Q19ThreeRepairUnion.repair4_witness_delta
+#check K16Rest28Q19ThreeRepairUnion.repair5_witness_delta
+#print axioms K16Rest28Q19ThreeRepairUnion.repair5_witness_delta
+#check K16Rest28Q19ThreeRepairUnion.full3_witness_delta
+#print axioms K16Rest28Q19ThreeRepairUnion.full3_witness_delta
+#check K16Rest28Q19ThreeRepairUnion.full4_witness_delta
+#print axioms K16Rest28Q19ThreeRepairUnion.full4_witness_delta
+#check K16Rest28Q19ThreeRepairUnion.full5_witness_delta
+#print axioms K16Rest28Q19ThreeRepairUnion.full5_witness_delta
+#check NexoQ19ThreeRepairH3.result
+#print axioms NexoQ19ThreeRepairH3.result
+#check NexoQ19ThreeRepairH4.result
+#print axioms NexoQ19ThreeRepairH4.result
+#check NexoQ19ThreeRepairH5.result
+#print axioms NexoQ19ThreeRepairH5.result
+#check NexoQ19ThreeFullH3.result
+#print axioms NexoQ19ThreeFullH3.result
+#check NexoQ19ThreeFullH4.result
+#print axioms NexoQ19ThreeFullH4.result
+#check NexoQ19ThreeFullH5.result
+#print axioms NexoQ19ThreeFullH5.result
+#check NexoQ19Third29H3.budget
+#print axioms NexoQ19Third29H3.budget
+#check NexoQ19Third29H4.budget
+#print axioms NexoQ19Third29H4.budget
+#check NexoQ19Third29H5.budget
+#print axioms NexoQ19Third29H5.budget
+#check Third29.bridge
+#print axioms Third29.bridge
+#check NexoThird29Fresh.witness3
+#print axioms NexoThird29Fresh.witness3
+#check NexoThird29Fresh.witness4
+#print axioms NexoThird29Fresh.witness4
+#check NexoThird29Fresh.witness5
+#print axioms NexoThird29Fresh.witness5
+#check Q19AsyncRestore.down
+#print axioms Q19AsyncRestore.down
+#check Q19PairHeight.down
+#print axioms Q19PairHeight.down
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

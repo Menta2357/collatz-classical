@@ -1,0 +1,33 @@
+Base0Q12H3EvenStage1.transfer12_96 (clean : Base0Q12H3Even.CleanOdd) (j : Nat)
+  (noQ0 : ∀ (q : Nat), 9 + 72 * j ≠ Base0Corte58Q12.aQ q) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (12 + 96 * j)
+Base0Q12H3EvenStage1.transfer24_96 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (24 + 96 * j)
+Base0Q12H3EvenStage1.transfer40_96 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (40 + 96 * j)
+Base0Q12H3EvenStage1.transfer52_96 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (52 + 96 * j)
+Base0Q12H3EvenStage1.transfer76_96 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (76 + 96 * j)
+Base0Q12H3EvenStage1.transfer84_96 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (84 + 96 * j)
+Base0Q12H3EvenStage1.transfer88_96 (clean : Base0Q12H3Even.CleanOdd) (j : Nat)
+  (noQ0 : ∀ (q : Nat), 177 + 192 * j ≠ Base0Corte58Q12.aQ q) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (88 + 96 * j)
+Base0Q12H3EvenStage1.row12Collision (j : Nat) :
+  (∃ q, 9 + 72 * j = Base0Corte58Q12.aQ q) ↔ ∃ q, j = 621 + 1297036692682702848 * q
+Base0Q12H3EvenStage1.row88Collision (j : Nat) :
+  (∃ q, 177 + 192 * j = Base0Corte58Q12.aQ q) ↔ ∃ q, j = 232 + 486388759756013568 * q
+Base0Q12H3EvenStage1.transfer12_guard (clean : Base0Q12H3Even.CleanOdd) (j : Nat)
+  (phase : j % 1297036692682702848 ≠ 621) : CollatzCharacterBridge.CoberturaInverted.Transfer (12 + 96 * j)
+Base0Q12H3EvenStage1.transfer88_guard (clean : Base0Q12H3Even.CleanOdd) (j : Nat)
+  (phase : j % 486388759756013568 ≠ 232) : CollatzCharacterBridge.CoberturaInverted.Transfer (88 + 96 * j)
+'Base0Q12H3EvenStage1.transfer12_96' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenStage1.transfer24_96' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenStage1.transfer40_96' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenStage1.transfer52_96' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenStage1.transfer76_96' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenStage1.transfer84_96' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenStage1.transfer88_96' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenStage1.row12Collision' depends on axioms: [propext, Quot.sound]
+'Base0Q12H3EvenStage1.row88Collision' depends on axioms: [propext, Quot.sound]

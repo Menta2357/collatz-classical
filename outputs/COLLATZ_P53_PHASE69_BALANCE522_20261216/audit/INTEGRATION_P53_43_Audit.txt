@@ -1,0 +1,29 @@
+CollatzResidualBase0Rank0P53Phase43.exterior (rem : CollatzResidualBase0Rank0P53Phase43.Remaining0) :
+  P53Local43.Exterior
+'CollatzResidualBase0Rank0P53Phase43.exterior' does not depend on any axioms
+CollatzResidualBase0Rank0P53Phase43.restore (rem : CollatzResidualBase0Rank0P53Phase43.Remaining0) :
+  CollatzResidualBase0Rank0P53Phase217_1557.Remaining0
+'CollatzResidualBase0Rank0P53Phase43.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Rank0P53Phase43.remaining_iff :
+  CollatzResidualBase0Rank0P53Phase217_1557.Remaining0 ↔ CollatzResidualBase0Rank0P53Phase43.Remaining0
+'CollatzResidualBase0Rank0P53Phase43.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Rank0P53Phase43.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0Rank0P53Phase43.Remaining0
+'CollatzResidualBase0Rank0P53Phase43.convergence_iff_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CollatzResidualBase0Rank0P53Phase43.exact_delta (i : Nat) :
+  P53Weighted.Need i ∧
+      ¬CollatzResidualBase0Rank0P53Phase43.Prior i ∧
+        (CollatzResidualBase0Rank0P53Phase43.Prior i ∨ P53Local43.Target i) ↔
+    P53Local43.Live i ∧ P53Local43.Target i
+'CollatzResidualBase0Rank0P53Phase43.exact_delta' does not depend on any axioms
+CollatzResidualBase0Rank0P53Phase43.fresh43 (t : Nat) :
+  P53Local43.Live (43 + 55296 * t) ∧ P53Local43.Target (43 + 55296 * t)
+'CollatzResidualBase0Rank0P53Phase43.fresh43' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Rank0P53Phase43.fresh2091 (t : Nat) :
+  P53Local43.Live (2091 + 55296 * t) ∧ P53Local43.Target (2091 + 55296 * t)
+'CollatzResidualBase0Rank0P53Phase43.fresh2091' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Rank0P53Phase43.pending49 : P53Local43.Live 49 ∧ ¬P53Local43.Target 49
+'CollatzResidualBase0Rank0P53Phase43.pending49' depends on axioms: [propext, Quot.sound]

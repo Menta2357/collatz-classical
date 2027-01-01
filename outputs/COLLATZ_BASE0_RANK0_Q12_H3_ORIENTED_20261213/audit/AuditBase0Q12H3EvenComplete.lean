@@ -1,0 +1,6 @@
+import Base0Q12H3EvenComplete
+
+#check Base0Q12H3EvenComplete.transferEvenDiv3
+#check Base0Q12H3EvenComplete.transferEven09
+#print axioms Base0Q12H3EvenComplete.transferEvenDiv3
+#print axioms Base0Q12H3EvenComplete.transferEven09

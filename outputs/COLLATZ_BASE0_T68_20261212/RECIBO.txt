@@ -1,0 +1,57 @@
+Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)
+Main and separate import exit 0. -j1 -s65536 -DwarningAsError=true -DElab.async=false. Parent objects reused.
+'CollatzResidualBase0T68.disjoint' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.first' does not depend on any axioms
+'CollatzResidualBase0T68.support32' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.support' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.cut' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.feedPath' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.liftPair' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.row29' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.row677' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.row1406' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.row2135' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.row6509' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.row4322' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.row10883' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.row17444' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.row56810' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.row37127' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.row191' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.row434' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.auxiliary' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.applyPair' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T68.selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T68.phase29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T68.indirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T68.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T68.first_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T68.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T68.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0T68.disjoint {x : Nat} (h : CollatzResidualBase0T68.Added x) : ¬CollatzResidualBase0T56.Removed x
+CollatzResidualBase0T68.selector (rem : CollatzResidualBase0T68.Remaining0) (x : Nat) (r : x % 81 = 29)
+  (feed :
+    CollatzCharacterBridge.CoberturaInverted.Converges (CollatzCharacterBridge.CoberturaInverted.X x) →
+      CollatzCharacterBridge.CoberturaInverted.Converges (9 * x + 8)) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer x
+CollatzResidualBase0T68.phase29 (rem : CollatzResidualBase0T68.Remaining0) (x : Nat) (phase : x % 32 = 2)
+  (r : x % 81 = 29) : CollatzCharacterBridge.CoberturaInverted.Transfer x
+CollatzResidualBase0T68.indirect (rem : CollatzResidualBase0T68.Remaining0) (q : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (CollatzResidualBase0W768.c (CollatzResidualBase0T68.t q))
+CollatzResidualBase0T68.transfer (rem : CollatzResidualBase0T68.Remaining0) (q : Nat)
+  (g : CollatzResidualBase0T68.Guard q) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (CollatzResidualBase0W768.u (CollatzResidualBase0T68.t q))
+CollatzResidualBase0T68.first_transfer (rem : CollatzResidualBase0T68.Remaining0) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer 52732
+CollatzResidualBase0T68.remaining_iff : CollatzResidualBase0T56.Remaining0 ↔ CollatzResidualBase0T68.Remaining0
+CollatzResidualBase0T68.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0T68.Remaining0 ∧ CollatzResidualP2H0.Remaining65
+5d7b69db9e767c7248ad2017f7f9149df29a3f36af229d4becaf1b8ffc6ccc39  CollatzResidualBase0T68.lean
+e7465437a3e3e1f8173a4a08953e83f8843c5777b75577d80f0ea8140e63310a  CollatzResidualBase0T68.olean
+91371181418efec34e63a46020163cbda94f05b1bcaedf5c89e8c296df9ad74a  AuditT68.lean
+9ad5fc0ca44b85506ce359c396563cf36001a59dada963653d2fc793c4f1408c  check.py
+54d805ae4edcfc2f3d0e13b7882889bda3b5b1174091eb97553e7d63525f31e3  CollatzResidualBase0T56.lean
+045d631ab57b845379abdbca9f29e6cabb180c878763a5f7b76401c0fc1ffb33  CollatzResidualBase0T56.olean
+994f983bc95049f93ecead02692b7509c4d2480a43042bfebd97d4223a65387d  ElevenBridges29.lean
+de82330d599d4522790ef8fd34f435875b0e2d3f9d891418672f1eda878cfcd9  ElevenBridges29.olean

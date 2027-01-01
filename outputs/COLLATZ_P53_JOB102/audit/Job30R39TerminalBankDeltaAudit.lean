@@ -1,0 +1,7 @@
+import Job30R39TerminalBankDelta
+#check R107Adaptive.checked523
+#print axioms Job30R39TerminalBankDelta.witness
+#print axioms Job30R39TerminalBankDelta.each
+#print axioms Job30R39TerminalBankDelta.restore_local
+#print axioms Job30R39TerminalBankDelta.exact_delta_after_active
+#print axioms Job30R39TerminalBankDelta.convergence_iff_remaining

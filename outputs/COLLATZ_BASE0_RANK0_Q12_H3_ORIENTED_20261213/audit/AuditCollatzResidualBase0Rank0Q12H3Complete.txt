@@ -1,0 +1,75 @@
+CollatzResidualBase0Rank0Q12H3Complete.outsideQ (rem : Remaining0) : Base0Q12H3Leaves.OutsideQ
+CollatzResidualBase0Rank0Q12H3Complete.transferRemoved (rem : Base0Q12H3Leaves.OutsideQ) {index : Nat}
+  (hit : Removed index) : CollatzCharacterBridge.CoberturaInverted.Transfer index
+CollatzResidualBase0Rank0Q12H3Complete.restore (rem : Remaining0) : CollatzResidualBase0Rank0Q12H3Odd.Remaining0
+CollatzResidualBase0Rank0Q12H3Complete.remaining_iff : CollatzResidualBase0Rank0Q12H3Odd.Remaining0 ↔ Remaining0
+CollatzResidualBase0Rank0Q12H3Complete.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔ Remaining0
+CollatzResidualBase0Rank0Q12H3Complete.convergence_iff_exterior :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    ∀ (i : Nat),
+      i % 2 = 1 →
+        VecinosResiduals.Eligible0 i →
+          i % 32 ≠ 15 →
+            ¬Base0Direct27.Direct i →
+              ¬CollatzResidualBase0Rank0Cylinder45.Excluded i →
+                i % 128 ≠ 103 →
+                  ¬Base0K1FirstCut.Retired i →
+                    ¬Base0K1Q0.Removed i →
+                      ¬Base0K1Q3.Removed i →
+                        ¬Base0K1Q6.Removed i →
+                          ¬Base0K1Direct17.Removed i →
+                            ¬Base0K1L15.Removed i →
+                              ¬Base0K1L15Odds.Removed i →
+                                ¬Base0K1L15Even24.Removed i →
+                                  ¬CollatzResidualBase0Rank0K1L15Adaptive.Removed i →
+                                    ¬Base0K1L15Even12.Removed i →
+                                      ¬CollatzResidualBase0Rank0K1L15Exit147.Removed i →
+                                        ¬Base0K1Q9.Removed i →
+                                          ¬Base0Reserve15.Removed i →
+                                            ¬Base0Corte58Q12.Removed58 i →
+                                              ¬Base0Corte58Q12.RemovedQ12 i →
+                                                ¬Base0Q12H5H4R0.Removed i →
+                                                  ¬Base0Q12H4RPos.Removed i →
+                                                    ¬Base0Q12H3_52.Removed i →
+                                                      ¬CollatzResidualBase0Rank0Q12H3Odd.Removed i →
+                                                        ¬Removed i → CollatzCharacterBridge.CoberturaInverted.Transfer i
+CollatzResidualBase0Rank0Q12H3Complete.phases_exhaustive (i : Nat) :
+  Base0Q12H3_52.G i ∨ CollatzResidualBase0Rank0Q12H3Odd.Phase i ∨ LastPhase i
+CollatzResidualBase0Rank0Q12H3Complete.phases_disjoint {i : Nat} (last : LastPhase i) :
+  ¬Base0Q12H3_52.G i ∧ ¬CollatzResidualBase0Rank0Q12H3Odd.Phase i
+CollatzResidualBase0Rank0Q12H3Complete.disjoint {index : Nat} (hit : Removed index) :
+  ¬Base0Q12H3_52.Removed index ∧ ¬CollatzResidualBase0Rank0Q12H3Odd.Removed index
+CollatzResidualBase0Rank0Q12H3Complete.removed_union_iff (index : Nat) :
+  Base0Q12H3_52.Removed index ∨ CollatzResidualBase0Rank0Q12H3Odd.Removed index ∨ Removed index ↔
+    ∃ j h u i, Oriented index j h u i
+CollatzResidualBase0Rank0Q12H3Complete.fresh {index : Nat} (hit : Removed index) :
+  Base0Corte58Q12.PriorFresh index ∧
+    ¬Base0Corte58Q12.Removed58 index ∧
+      ¬Base0Corte58Q12.RemovedQ12 index ∧
+        ¬Base0Q12H5H4R0.Removed index ∧
+          ¬Base0Q12H4RPos.Removed index ∧
+            ¬Base0Q12H3_52.Removed index ∧ ¬CollatzResidualBase0Rank0Q12H3Odd.Removed index ∧ Removed index
+CollatzResidualBase0Rank0Q12H3Complete.pending44721 :
+  Base0Corte58Q12.PriorFresh 44721 ∧
+    ¬Base0Corte58Q12.Removed58 44721 ∧
+      ¬Base0Corte58Q12.RemovedQ12 44721 ∧
+        ¬Base0Q12H5H4R0.Removed 44721 ∧
+          ¬Base0Q12H4RPos.Removed 44721 ∧
+            ¬Base0Q12H3_52.Removed 44721 ∧ ¬CollatzResidualBase0Rank0Q12H3Odd.Removed 44721 ∧ ¬Removed 44721
+'CollatzResidualBase0Rank0Q12H3Complete.outsideQ' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0Q12H3Complete.transferRemoved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Q12H3Complete.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Q12H3Complete.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Q12H3Complete.convergence_iff_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollatzResidualBase0Rank0Q12H3Complete.convergence_iff_exterior' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollatzResidualBase0Rank0Q12H3Complete.phases_exhaustive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Q12H3Complete.phases_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Q12H3Complete.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Q12H3Complete.removed_union_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Q12H3Complete.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Q12H3Complete.pending44721' depends on axioms: [propext, Quot.sound]

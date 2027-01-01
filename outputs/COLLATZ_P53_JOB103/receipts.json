@@ -1,0 +1,78 @@
+{
+  "status": "PASS cotejo de solo lectura",
+  "rank": 523,
+  "active_chain": {
+    "job103": {
+      "receipt_sha256": "49ee4225be762db5a8a944251f425e1098dc0c9b770fb9de46164b39726f9fd4",
+      "activated_at": "2026-12-28T21:36:41.249484+00:00"
+    },
+    "parent": {
+      "receipt_sha256": "ac1ce0278c3053e20dea59cf7735130d459ca8e8e8c3d4048d76c7df031530cf",
+      "activated_at": "2026-12-28T20:48:24.600742+00:00"
+    }
+  },
+  "published_job102_commit": "18baace915a9c7d7600c03deff5680f56b71749b",
+  "scope": {
+    "exact_delta": "Job103Phase1021Gap15Delta.exact_delta_after_active",
+    "index": "29693 + 262144*v",
+    "guard": "exists a,z,q : Nat, 20066 + 177147*v = 4^a*z and 3^a*z = 474 + 1024*q",
+    "additional_filters": [
+      "LiveNow",
+      "not Job102Phase1021SignedGap6Delta.Updated"
+    ],
+    "witness": 329282557,
+    "clock": "28+2*a on each arm",
+    "terminal": "38+81*q",
+    "remaining": "open"
+  },
+  "equivalence": "Job103Phase1021Gap15Delta.convergence_iff_remaining",
+  "recorded_reimport": "PASS",
+  "axioms": {
+    "Job103Phase1021Gap15Delta.witness": "propext, Classical.choice, Quot.sound",
+    "Job103Phase1021Gap15Delta.restore": "propext, Classical.choice, Quot.sound",
+    "Job103Phase1021Gap15Delta.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+    "Job103Phase1021Gap15Delta.exact_delta_after_active": "propext"
+  },
+  "checks": {
+    "active_files": {
+      "RECIBO.json": "49ee4225be762db5a8a944251f425e1098dc0c9b770fb9de46164b39726f9fd4",
+      "HUELLAS.sha256": "ee3a688744e432be4fe76273675a57714980348f3a4f1e83f01e946d0fbb02bb",
+      "Job103Phase1021Gap15Delta_hp_audit.log": "af38da9ba23e46b810f6c7d91c6468a773bb0f215591ae875f4c7d53c5b5312f",
+      "Job103Phase1021Gap15DeltaAudit.lean": "557e702b423a9ceba7967da92b8038b0b80232cd00655510d02990263d7ff9a7",
+      "PADRES.sha256": "cca8d7284d6a8a420c9b7d30929c0f5c6fce044349b43f5132aa5bc16073180c",
+      "Job103Phase1021Gap15Delta.lean": "89270848b0e4284b1c081e2f8d627bdf6ebc72cb46c59d7e0c63174f340c5572",
+      "Job103Phase1021Gap15Delta_hp_build.log": "b8f700ccb0ea56f57068caeb39dcad6dca5cd5bab6273969bd95eee6c0f05f0e",
+      "Job103Phase1021Gap15Delta.olean": "4b67d680a059e9fbc1692bd2c4be3a5a09f499bcd4326930334ed851a18beca5"
+    },
+    "hp_transfer_sha256": "cf56aa49ca12f898616d96b305bb2c364e093de763609bbdfd76d8fdd971fcd6",
+    "hp_transfer_entries": 21,
+    "hp_manifest_sha256": "c42fcf8facb1de13c3537faa075c8dc178f91c216d1913af1b39d7d263d95e47",
+    "parent_pins": 9722,
+    "parent_current_matches": 9721,
+    "parent_pointer_archive": {
+      "file": "REMAINING0_ACTIVO_ANTES_49ee4225.json",
+      "sha256": "2a92cdee575f4d347e840f40218590779bb7d893c1faf1d564cecc44240fcc7f"
+    },
+    "job102_source_and_object": {
+      "Job102Phase1021SignedGap6Delta.lean": "6dfcbe50e08ac1f56a4a276e310c812799f081554d9c4a8fda30bd19a1625776",
+      "Job102Phase1021SignedGap6Delta.olean": "c40dcb139e8bfdf7bf0913d1f7499c6e9488808f71ff940d2d5b1a66b7968615"
+    },
+    "job103_closure_artifacts": {
+      "Job103Phase1021Gap15Delta.lean": "89270848b0e4284b1c081e2f8d627bdf6ebc72cb46c59d7e0c63174f340c5572",
+      "Job103Phase1021Gap15Delta.olean": "4b67d680a059e9fbc1692bd2c4be3a5a09f499bcd4326930334ed851a18beca5",
+      "NexoPhase1021Gap15Direct.lean": "1a3a6432fb99285ba61879504cede45541a1402b18ef8df3b8c50ea853426bc1",
+      "NexoPhase1021Gap15Direct.olean": "48f97b7ab29574ce5cc449a7980a586e5a8df180efa157c02f04cf035af18d29",
+      "NexoPhase1021Gap15Fresh102.lean": "4b8154cec59d9a2d5781e2ebaacde5f15209a648e79fea23753dbddd2a065abb",
+      "NexoPhase1021Gap15Fresh102.olean": "fba7a46431703eb074605ae0d310fb827d3c8bc07ec0b5cf59e300b3617a6d91",
+      "NexoPhase1021Gap15FreshBase1.lean": "c2e05c1a286629b5bc3fdbb7e28e8032dbb6922d2b5d4ecc88f5ee5777708998",
+      "NexoPhase1021Gap15FreshBase1.olean": "655de69a62d9b663d51a38d8dbfa7c1f2c4ab310eafb283a0be69a0d16805c42"
+    },
+    "new_modules": [
+      "Job103Phase1021Gap15Delta",
+      "NexoPhase1021Gap15Direct",
+      "NexoPhase1021Gap15FreshBase1",
+      "NexoPhase1021Gap15Fresh102"
+    ]
+  },
+  "compiled": false
+}

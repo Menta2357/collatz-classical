@@ -1,0 +1,80 @@
+[
+  {
+    "case": "minus2",
+    "books": [
+      [
+        "OOEEOOOEOEEEOEEOEOOOEEEEEEEEEEEOEOOEOOEE",
+        40,
+        16,
+        "905084271725"
+      ],
+      [
+        "OEOOOEOEOOEEOEEEEEO",
+        19,
+        9,
+        "316165"
+      ],
+      [
+        "OOOOOOEEEEOOEOEEOOEEOOOEOEEOEOEEOEOEOO",
+        38,
+        21,
+        "787491542003"
+      ],
+      [
+        "OOEEOOOOOEEEOEEEE",
+        17,
+        8,
+        "17869"
+      ]
+    ],
+    "targets": [
+      [
+        "68630377364759",
+        "68630377364883"
+      ],
+      [
+        "823564528377101",
+        "823564528378596"
+      ]
+    ]
+  },
+  {
+    "case": "cross163",
+    "books": [
+      [
+        "EEEEEOEOEEOEEOEOOEOEOEOEOEEOEEEOOEEEOOEEOEOEOEEOEEEEOEEOOOEOOOEE",
+        64,
+        26,
+        "33376233152551096544"
+      ],
+      [
+        "OOEEOOOEOEEEOEEOEOOOEEEEEEEEEEEOEOOEOOEEEEOEOEOOOOEOOOEE",
+        56,
+        25,
+        "251425810250674343"
+      ],
+      [
+        "EEOOOOOEEOEEEEOOOOOEEEOEOEEEOEOEEOEOEEOEEOOEOEEEOEOOOEOOEOEOOEEEOEEOOEE",
+        71,
+        33,
+        "1306984743089923525516"
+      ],
+      [
+        "OOOOOOEEEEOOEOEEOOEEOOOEOEEOEOEEOEOEOOOEOOOOOEOOEEEEEOEEEEEEOEO",
+        63,
+        32,
+        "8373123395413882945"
+      ]
+    ],
+    "targets": [
+      [
+        "518727059586428962142",
+        "518727059586428962176"
+      ],
+      [
+        "109418989131512359202",
+        "109418989131512359209"
+      ]
+    ]
+  }
+]

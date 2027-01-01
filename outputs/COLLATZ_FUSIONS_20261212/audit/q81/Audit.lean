@@ -1,0 +1,15 @@
+import Q81R5PartitionPair
+
+#check CollatzCharacterBridge.Q81R5PairDeficient.whole
+#check CollatzCharacterBridge.Q81R5PairDeficient.meeting
+#check CollatzCharacterBridge.Q81R5PairDeficient.same_next
+#check CollatzCharacterBridge.Q81R5PairDeficient.paid
+#check CollatzCharacterBridge.Q81R5PartitionPair.physical_pending
+#check CollatzCharacterBridge.Q81R5PartitionPair.disjoint
+#check CollatzCharacterBridge.Q81R5PartitionPair.partition
+
+#print axioms CollatzCharacterBridge.Q81R5PairDeficient.paid
+#print axioms CollatzCharacterBridge.Q81R5PairDeficient.same_next
+#print axioms CollatzCharacterBridge.Q81R5PartitionPair.physical_pending
+#print axioms CollatzCharacterBridge.Q81R5PartitionPair.disjoint
+#print axioms CollatzCharacterBridge.Q81R5PartitionPair.partition

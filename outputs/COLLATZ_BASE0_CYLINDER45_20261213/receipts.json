@@ -1,0 +1,169 @@
+{
+  "Base0Anchor45": {
+    "receipt_sha256": "96205049965ca22f591c0a79ace514c32648ebf0cd45ee16052b2347f01525e2",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS",
+    "checked_parent_pins": 339,
+    "original_parent_manifest_sha256": "0a50b36ca74671f75794857132408c736d670afa537e4ec2da66661bdd86088b",
+    "original_audit_log_sha256": "437ea2556d91f27786bc35ae93d29b1fed90adddb1e35bccc5c6cb03be56c67c",
+    "audited_object_sha256": "a87844f8e57e7db9367c620427cc68146b9943e318b54721b93be51448e6a814",
+    "published_files": {
+      "lean/Base0Anchor45.lean": "5da756d43ff01e6755debde3d887a17c0e361da9f2e8c72651053b841d21d5f3",
+      "audit/AuditBase0Anchor45.lean": "560a6beb2d953bda4d08e194974b32873efe0dea9b8ab5f21da0951a6f7f08c5",
+      "audit/AuditBase0Anchor45.txt": "90188db0133a5e7548c6298501dc424693e89d4e3746dd64e7df37121ab3d575"
+    },
+    "axioms": {
+      "Base0Anchor45.L0_base": [],
+      "Base0Anchor45.S0_base": [],
+      "Base0Anchor45.L121_base": [],
+      "Base0Anchor45.S121_base": [],
+      "Base0Anchor45.anchor_two": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Anchor45.L0_lift": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Anchor45.S0_lift": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Anchor45.L121_lift": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Anchor45.S121_lift": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Anchor45.both0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Anchor45.both121": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Anchor45.I0_equiv": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Anchor45.I121_equiv": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Anchor45.descent0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Anchor45.descent121": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Anchor45.reduce0": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Anchor45.reduce121": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "input_sha256": {
+      "CILINDRO45_ADAPTATIVO.md": "97fea7ed58ef3eb504c34438b2229579155ae1358f5ab201421d0ef483dd6d88"
+    },
+    "open_base_families": [
+      "I (2^41*q), q odd",
+      "I (2^42*q), q odd",
+      "I (121+2^52*q), q odd",
+      "I (121+2^53*q), q odd"
+    ]
+  },
+  "Base0Return45": {
+    "receipt_sha256": "1ef357dc756267881ea1947b3b074b719034267aef752a5bb40e69f83c41ca57",
+    "lean_version": "4.21.0",
+    "independent_import": true,
+    "scope_status": "PASS",
+    "checked_parent_pins": 344,
+    "original_parent_manifest_sha256": "0c1f3834e073019aa945f107f1e95ddc2a9c16167235fa6767f19c9719233595",
+    "original_audit_log_sha256": "768fd6c49972547e2331ada5db8f0fdac7989a8f1f835b0c9fcbdc0b7ca1195f",
+    "audited_object_sha256": "38d75d332f59afcab3067d50ebf5d83d73585f89ecea2e8b90735616c58707e7",
+    "published_files": {
+      "lean/Base0Return45.lean": "550bae712ef844c5a65658d7f04e57a5461ac1999ba0b3bf33dec4fa4ee0577b",
+      "audit/AuditBase0Return45.lean": "b5721c34d5c3f74466a4db28517dff8cc5466544f690465978a04dd7e6a8e666",
+      "audit/AuditBase0Return45.txt": "8a77a002c6e4c74ffd329091e4fb6384bda8d6357a809c93142f9f63dc56bfa2"
+    },
+    "axioms": {
+      "Base0Return45.row250": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Return45.shiftedOdd": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Return45.shiftedOriginal": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Base0Return45.early1Bridge": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Return45.early2Bridge": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Return45.early3Bridge": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Return45.early4Bridge": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Return45.early5Bridge": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Return45.early6Bridge": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Return45.early7Bridge": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Return45.early8Bridge": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "scope": {
+      "early_returns": "Eight conditional I(t') -> I(t) bridges, with I(t') still explicit",
+      "global_closure": false,
+      "low_row": "250 mod 2048 only, four meetings and three smaller auxiliary transfers",
+      "result": "I(t) and Transfer(45+196608*t) on the shifted source under SmallIH(45+196608*t)",
+      "shifted_source": "t=7113+2^48*j",
+      "shifted_target": "t'=250+9*2^40*j<t",
+      "small_ih": "Only odd eligible indices i<a(t), phase i%32!=15, Direct27 discharged separately"
+    },
+    "physical_books": {
+      "early_returns": 32,
+      "low_row": 8,
+      "original": 3,
+      "shifted_return": 4,
+      "total": 47
+    },
+    "input_sha256": {
+      "CILINDRO45_IMPAR_DESPLAZADO.json": "8250f2a2cbedacea1fa412f5089ff7605513f4828fb27e3ba521ad5fb689ee8c",
+      "CILINDRO45_RETORNOS_TEMPRANOS.json": "a10e1a98f6c3abc80ef4f766d06c952f78a34d4cdfee434a24856bfc0121a9e9",
+      "CILINDRO45_TRAMO_BAJO.json": "00b0979706d69098d40b00dc2118c2ff256da8a3f229400294c3c5d9f6420063"
+    }
+  }
+}

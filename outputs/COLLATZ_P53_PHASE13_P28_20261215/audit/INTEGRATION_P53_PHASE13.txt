@@ -1,0 +1,31 @@
+CollatzResidualBase0Rank0P53Phase13.exterior (rem : CollatzResidualBase0Rank0P53Phase13.Remaining0) : Phase13.Exterior
+'CollatzResidualBase0Rank0P53Phase13.exterior' does not depend on any axioms
+CollatzResidualBase0Rank0P53Phase13.restore (rem : CollatzResidualBase0Rank0P53Phase13.Remaining0) :
+  CollatzResidualBase0Rank0P53SevenE199.Remaining0
+'CollatzResidualBase0Rank0P53Phase13.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Rank0P53Phase13.remaining_iff :
+  CollatzResidualBase0Rank0P53SevenE199.Remaining0 ↔ CollatzResidualBase0Rank0P53Phase13.Remaining0
+'CollatzResidualBase0Rank0P53Phase13.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Rank0P53Phase13.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0Rank0P53Phase13.Remaining0
+'CollatzResidualBase0Rank0P53Phase13.convergence_iff_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CollatzResidualBase0Rank0P53Phase13.exact_delta (i : Nat) :
+  P53Weighted.Need i ∧
+      ¬CollatzResidualBase0Rank0P53Phase13.Prior i ∧ (CollatzResidualBase0Rank0P53Phase13.Prior i ∨ i % 2048 = 13) ↔
+    P53Weighted.Need i ∧ ¬CollatzResidualBase0Rank0P53Phase13.Prior i ∧ i % 2048 = 13
+'CollatzResidualBase0Rank0P53Phase13.exact_delta' does not depend on any axioms
+CollatzResidualBase0Rank0P53Phase13.fresh (t : Nat) :
+  P53Weighted.Need (13 + 6144 * t) ∧
+    ¬CollatzResidualBase0Rank0P53Phase13.Prior (13 + 6144 * t) ∧ (13 + 6144 * t) % 2048 = 13
+'CollatzResidualBase0Rank0P53Phase13.fresh' depends on axioms: [propext, Quot.sound]
+CollatzResidualBase0Rank0P53Phase13.pending21 :
+  P53Weighted.Need 21 ∧ ¬(CollatzResidualBase0Rank0P53Phase13.Prior 21 ∨ 21 % 2048 = 13)
+'CollatzResidualBase0Rank0P53Phase13.pending21' depends on axioms: [propext, Quot.sound]
+CollatzResidualBase0Rank0P53Phase13.p28_19_to_31 (rem : CollatzResidualBase0Rank0P53Phase13.Remaining0) (k : Nat)
+  (hk : 0 < k) :
+  CollatzCharacterBridge.CoberturaInverted.Converges (3 ^ 19 * (2 ^ 110 * k - 1) - 1) →
+    CollatzCharacterBridge.CoberturaInverted.Converges (3 ^ 31 * (2 ^ 110 * k - 1) - 1)
+'CollatzResidualBase0Rank0P53Phase13.p28_19_to_31' depends on axioms: [propext, Classical.choice, Quot.sound]

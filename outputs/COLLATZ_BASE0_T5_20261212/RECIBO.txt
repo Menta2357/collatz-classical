@@ -1,0 +1,33 @@
+Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)
+Main and separate import exit 0. -j1 -s65536 -DwarningAsError=true -DElab.async=false. Parent objects reused.
+'CollatzResidualBase0T5.disjoint' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T5.first' does not depend on any axioms
+'CollatzResidualBase0T5.failed_direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T5.cut' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T5.bridge' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T5.back' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T5.support' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T5.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T5.indirect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T5.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T5.first_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T5.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T5.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0T5.disjoint {x : Nat} (h : CollatzResidualBase0T5.Added x) :
+  ¬CollatzResidualBase0Ternary81.Removed x
+CollatzResidualBase0T5.indirect (rem : CollatzResidualBase0T5.Remaining0) (q : Nat) (ok : q % 3 ≠ 2) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (CollatzResidualBase0W768.c (CollatzResidualBase0T5.t q))
+CollatzResidualBase0T5.transfer (rem : CollatzResidualBase0T5.Remaining0) (q : Nat)
+  (g : CollatzResidualBase0T5.Guard q) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (CollatzResidualBase0W768.u (CollatzResidualBase0T5.t q))
+CollatzResidualBase0T5.first_transfer (rem : CollatzResidualBase0T5.Remaining0) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer 4348
+CollatzResidualBase0T5.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0T5.Remaining0 ∧ CollatzResidualP2H0.Remaining65
+4a2808bbb94e097f11569fca54fa593b29e968b7d52589c8fafcd6cac560d994  CollatzResidualBase0T5.lean
+7fde07e532c92c880ca18d13ff4b410daa5cac1c9f11a4ad626269b57e55a63f  CollatzResidualBase0T5.olean
+2cf629c394c9e54caaef5d32de322f85094f77b40e960dbc0a84df33db55eebe  AuditT5.lean
+e07e59abf54dfc37c6cd5c414d8f22db4ec775e7fe4fb97ab2a8e268adc5ddfa  check.py
+9f91dac51b469eeb3100f8a623d7d44d3d9289889d3457f11193b775d3b4d0c0  CollatzResidualBase0Ternary81.lean
+322af375e27a386c954331117f08c5050ab3dabcc65dfc4b2ef85e5a0f81dca0  CollatzResidualBase0Ternary81.olean

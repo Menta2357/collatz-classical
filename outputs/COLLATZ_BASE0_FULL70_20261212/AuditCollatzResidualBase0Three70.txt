@@ -1,0 +1,30 @@
+parent directories: 104
+CollatzResidualBase0Three70.families_disjoint (t u : Nat) :
+  Base0SeventyThree.A t ≠ Base0SeventyThree.B u ∧
+    Base0SeventyThree.A t ≠ Base0SeventyThree.D u ∧ Base0SeventyThree.B t ≠ Base0SeventyThree.D u
+CollatzResidualBase0Three70.restore (rem : Remaining0) : CollatzResidualBase0Six84.Remaining0
+CollatzResidualBase0Three70.remaining_iff : CollatzResidualBase0Six84.Remaining0 ↔ Remaining0
+CollatzResidualBase0Three70.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔ Remaining0
+CollatzResidualBase0Three70.convergence_iff_outside70 :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔ Base0SeventyThree.Outside70
+Base0SeventyThree.fresh70 (j : Nat) :
+  VecinosResiduals.LowRank (70 + 96 * j) ∧
+    VecinosResiduals.Eligible0 (70 + 96 * j) ∧
+      ¬CollatzResidualBase0W768Complete.Removed (70 + 96 * j) ∧
+        (70 + 96 * j) % 32 ≠ 15 ∧
+          ¬Base0Direct27.Direct (70 + 96 * j) ∧
+            ¬CollatzResidualBase0Inversion95.Nexo (70 + 96 * j) ∧
+              ¬CollatzResidualBase0Inversion95.Monks (70 + 96 * j) ∧
+                (¬∃ k, 70 + 96 * j = 6 + 96 * k) ∧ (70 + 96 * j) % 128 ≠ 84
+Base0SeventyThree.phase15_dependencies (m : Nat) :
+  Base0Outside15.u m % 32 = 30 ∧
+    Base0Outside15.v m % 32 = 2 ∧
+      ¬Base0SeventyThree.Excluded (Base0Outside15.u m) ∧ ¬Base0SeventyThree.Excluded (Base0Outside15.v m)
+'CollatzResidualBase0Three70.families_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Three70.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Three70.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Three70.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Three70.convergence_iff_outside70' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0SeventyThree.fresh70' depends on axioms: [propext, Quot.sound]
+'Base0SeventyThree.phase15_dependencies' depends on axioms: [propext, Quot.sound]

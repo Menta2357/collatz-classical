@@ -1,0 +1,41 @@
+Base0Lift59Paths.aEq (n : Nat) : Base0Lift59Paths.a n = 44721 + 81 * 2 ^ 59 * (1 + 2 * n)
+Base0Lift59Paths.ax (n : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Lift59Paths.a n)) 14
+    (2077601987473442759 + 4155203974946881536 * n) 5 18449 "OEEEEEOEOEEOEO"
+Base0Lift59Paths.bx (n : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Lift59Paths.b n)) 18
+    (2077601987473442759 + 4155203974946881536 * n) 8 257033 "OOOEEEEEEOEOEOOOEE"
+Base0Lift59Paths.byPath (n : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Lift59Paths.b n)) 58
+    (4803028329503976473 + 9606056659007943744 * n) 32 124860511459462703
+    "OEOEEOOOOEOEOOOEOEEEOOOOOOEEEOOOEOOOOEOEEOEOEEOEEOEOOEEOEE"
+Base0Lift59Paths.rx (n : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Lift59Paths.r n)) 20
+    (4803028329503976473 + 9606056659007943744 * n) 7 813797 "OEOEEEOEEEEEOOEOEEEO"
+Base0Lift59Paths.ry (n : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Lift59Paths.r n)) 20
+    (389045294689822094252 + 778090589379643443264 * n) 9 1915055 "OOEOOEEEEEEOEOEEOOEO"
+Base0Lift59Paths.ux (n : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Lift59Paths.u n)) 8
+    (389045294689822094252 + 778090589379643443264 * n) 4 179 "OEEOOOEE"
+Base0Lift59Paths.uy (n : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Lift59Paths.u n)) 0
+    (11066177271177161792039 + 22132354542354302386176 * n) 0 0 ""
+Base0Lift59Paths.ay (n : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Lift59Paths.a n)) 46
+    (11066177271177161792039 + 22132354542354302386176 * n) 31 2275211881719275
+    "OOOOOOEOEEOOEEEOOOOOOEEOOOOOEOEOOOOOOEEOEEOOEO"
+Base0Lift59Direct.Exterior59 : Prop
+Base0Lift59Direct.Removed59 (i : Nat) : Prop
+Base0Lift59Direct.transferEven (rem : Base0Lift59Direct.Exterior59) (z : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Lift59Direct.a59 (2 * z))
+Base0Lift59Direct.transferOdd (rem : Base0Lift59Direct.Exterior59) (n : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Lift59Direct.a59 (1 + 2 * n))
+Base0Lift59Direct.transferFamily (rem : Base0Lift59Direct.Exterior59) (p : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Lift59Direct.a59 p)
+Base0Lift59Direct.oneNotOldQ (z : Nat) : Base0Lift59Direct.a59 1 ≠ Base0Corte58Q12.aQ z
+'Base0Lift59Paths.ay' depends on axioms: [propext, Quot.sound]
+'Base0Lift59Direct.transferEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Lift59Direct.transferOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Lift59Direct.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Lift59Direct.oneNotOldQ' depends on axioms: [propext, Quot.sound]

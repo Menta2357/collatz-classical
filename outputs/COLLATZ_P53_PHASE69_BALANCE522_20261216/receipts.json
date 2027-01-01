@@ -1,0 +1,5505 @@
+{
+  "baseline_receipt_sha256": "427d8ddca6816467e81a1bbc40e3dfa9d9e367e4bf82c994549ce3a7b33d8bd9",
+  "receipts": {
+    "AUDIT_21_25_289": {
+      "receipt_sha256": "63a2ae240b5e95cecac63ccc71cb3c820dba027868f01e3c18ed566bf34429ee",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "aa1b1066367dce7043cf3b69f1f9afb58e69a55132ea2e39731f74badef1d9af",
+      "parent_entries": 940,
+      "sources": [
+        "WeightBounds289",
+        "LocalCalls289"
+      ]
+    },
+    "INTEGRATION_P53_1_27_31": {
+      "receipt_sha256": "d1166da4b6bc7a19e0faca7fc57f3babb376536ee3f6087991f84f603cce46c5",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "37fb22894ce1e9fbafa0ba04150c91f3f0f379c0f8534a6ac88584095d70154a",
+      "parent_entries": 884,
+      "scope": {
+        "new_filter": "Adds only i%2048 in {1,27,31}.",
+        "fresh_witnesses": [
+          1,
+          27,
+          31
+        ],
+        "residual_open": true
+      },
+      "sources": [
+        "CollatzResidualBase0Rank0P53Phase1_27_31"
+      ],
+      "parent_receipts_sha256": {
+        "INTEGRATION_P53_21_25": "f9e84eb4e0fe677fbab25835658c66eb9f39ba4476d19380adaa02aee61f0e7d",
+        "P53_1_27_31_RANK322": "5fb2ed6aa188a29431a5f33c82b194a1a292fda0061b000ff70ee1b55f677be2"
+      }
+    },
+    "INTEGRATION_P53_217_1557": {
+      "receipt_sha256": "89570be1db1336ab5e2841f1d180a79de0e27f05923660e3667a66a2518aed7b",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "3820e69ee2622ada6cf4bbe6953747347e0ad0fa54d61c831556b8c04b59341c",
+      "parent_entries": 940,
+      "scope": {
+        "new_filter": "Adds only i%2048 in {217,1557}.",
+        "fresh_witnesses": [
+          217,
+          1557
+        ],
+        "pending_witness": 43,
+        "residual_open": true
+      },
+      "sources": [
+        "CollatzResidualBase0Rank0P53Phase217_1557"
+      ],
+      "parent_receipts_sha256": {
+        "INTEGRATION_P53_29": "79f7e1b061daf3a1af43581bd95de66dc290c0263a9c7c5615940d94e7b14dbd",
+        "P53_217_1557_RANK376": "ff23e14c31c844118e8acf0b1bda59233a7cbab937a54f8f82b6785a73c7ce39"
+      }
+    },
+    "INTEGRATION_P53_21_25": {
+      "receipt_sha256": "f9e84eb4e0fe677fbab25835658c66eb9f39ba4476d19380adaa02aee61f0e7d",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "29e0c19b18e95e5907d094b143fe0acbe4c087b227fc150ca925002a8eea6153",
+      "parent_entries": 874,
+      "scope": {
+        "new_filter": "Adds only i%2048=21 or i%2048=25.",
+        "fresh_witnesses": [
+          21,
+          25
+        ],
+        "pending_witness": 1,
+        "residual_open": true
+      },
+      "sources": [
+        "CollatzResidualBase0Rank0P53Phase21_25"
+      ],
+      "parent_receipts_sha256": {
+        "INTEGRATION_P53_PHASE13": "427d8ddca6816467e81a1bbc40e3dfa9d9e367e4bf82c994549ce3a7b33d8bd9",
+        "P53_21_TOTAL_LEAN": "5a8efe3335d137c116d31c90bd1161a75074c4c36aa9691aabe9fb5cee0558e0",
+        "P53_25_289_LEAN": "7c8a74b9a13dd277e296277a48495cf3f530ffe9a891ca2e1a5274611eea72fe",
+        "AUDIT_21_25_289": "63a2ae240b5e95cecac63ccc71cb3c820dba027868f01e3c18ed566bf34429ee"
+      }
+    },
+    "INTEGRATION_P53_29": {
+      "receipt_sha256": "79f7e1b061daf3a1af43581bd95de66dc290c0263a9c7c5615940d94e7b14dbd",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "5a09a4ccefa67a9d808b1af2eae90499c9b0292c509d2f3b18f3c9a264d494ad",
+      "parent_entries": 920,
+      "scope": {
+        "new_filter": "Adds only i%2048=29.",
+        "fresh_witnesses": [
+          2077,
+          4125
+        ],
+        "pending_witness": 217,
+        "residual_open": true
+      },
+      "sources": [
+        "CollatzResidualBase0Rank0P53Phase29"
+      ],
+      "parent_receipts_sha256": {
+        "INTEGRATION_P53_39_677": "82f48d4d41297f63a6ac1c62bbbdb5c4374cdfc8078de67c2c57d3579272f0e1",
+        "P53_PHASE29_RANK330": "7ca439e9de52c24cf20e05d3c5e6e4d671e22a41d0e62d6cdf6cb40350282c12"
+      }
+    },
+    "INTEGRATION_P53_33_37": {
+      "receipt_sha256": "2695cbb59a2d79ef807cefea757c89638770a1ac9eb18b2ffa995a04f456602d",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "a9d8ebf339c21398d26fee2be82ae998f0c6060f1ba43ca704c49a4444b6f9a6",
+      "parent_entries": 904,
+      "scope": {
+        "new_filter": "Adds only i%2048 in {33,37}.",
+        "fresh_witnesses": [
+          33,
+          37
+        ],
+        "residual_open": true
+      },
+      "sources": [
+        "CollatzResidualBase0Rank0P53Phase33_37"
+      ],
+      "parent_receipts_sha256": {
+        "INTEGRATION_P53_1_27_31": "d1166da4b6bc7a19e0faca7fc57f3babb376536ee3f6087991f84f603cce46c5",
+        "P53_33_37_RANK345": "f4326d8437cfba63031e5109b4d15dc265d8784979a594559d53e0ec6f961346"
+      }
+    },
+    "INTEGRATION_P53_39_677": {
+      "receipt_sha256": "82f48d4d41297f63a6ac1c62bbbdb5c4374cdfc8078de67c2c57d3579272f0e1",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "585c63b1ba9db7326f3dd6a0e7ad92e76edff7b013e93f455bd863e30853f0f0",
+      "parent_entries": 912,
+      "scope": {
+        "new_filter": "Adds only i%2048 in {39,677}.",
+        "fresh_witnesses": [
+          39,
+          2725,
+          4773
+        ],
+        "residual_open": true
+      },
+      "sources": [
+        "CollatzResidualBase0Rank0P53Phase39_677"
+      ],
+      "parent_receipts_sha256": {
+        "INTEGRATION_P53_33_37": "2695cbb59a2d79ef807cefea757c89638770a1ac9eb18b2ffa995a04f456602d",
+        "P53_39_RANK353": "9b32293de9c07db56a94e1419ecd3014d366881141fc54af94c83e92e405ce82",
+        "NEXO_P53_677_REPLACE": "b3c970b6a512c40eaaa6f30c946602fc7184e894bc7efea6ee3fd6a9fadc90d6"
+      }
+    },
+    "INTEGRATION_P53_43": {
+      "receipt_sha256": "784154d907483641370bbffc21d3dfbab765084d02d42776e7516b6767cf2ea6",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "8630c423bd5426604cda2d249b954422f8725b6a3469ae156c358f8da33438f3",
+      "parent_entries": 946,
+      "scope": {
+        "new_filter": "Adds only i%2048=43.",
+        "fresh_witnesses": [
+          43,
+          2091
+        ],
+        "pending_witness": 49,
+        "residual_open": true
+      },
+      "sources": [
+        "CollatzResidualBase0Rank0P53Phase43"
+      ],
+      "parent_receipts_sha256": {
+        "INTEGRATION_P53_217_1557": "89570be1db1336ab5e2841f1d180a79de0e27f05923660e3667a66a2518aed7b",
+        "P53_PHASE43": "aa0261c749c417767fa2c30e5b927d7e720fd83b2480b2b433c64001ed4f1958"
+      }
+    },
+    "INTEGRATION_P53_49": {
+      "receipt_sha256": "631c72acbe5a9194f24c9b1bc917ed310aa1b7520d43175d8398e6d8e9c2424c",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "3ab67d28c0db2509b3b01d5ec6bd73061e59319b1ea63f8e78c59c24048ddd85",
+      "parent_entries": 954,
+      "scope": {
+        "new_filter": "Adds only i%2048=49.",
+        "fresh_witnesses": [
+          49,
+          2097
+        ],
+        "pending_witness": 55,
+        "residual_open": true
+      },
+      "sources": [
+        "CollatzResidualBase0Rank0P53Phase49"
+      ],
+      "parent_receipts_sha256": {
+        "INTEGRATION_P53_43": "784154d907483641370bbffc21d3dfbab765084d02d42776e7516b6767cf2ea6",
+        "P53_PHASE49": "015ba6ab9aab56f3fbedf2e669aef6a2fc54346e84b57f7460a0bf17784f0c06"
+      }
+    },
+    "INTEGRATION_P53_55_57_69": {
+      "receipt_sha256": "a12b902214fe3489632b812af554b083f016108d96087b31e9258066061e31df",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "46b4ff18536404af1d657bf5225077a40f9733cbeea89f2a72e051a42c5878a0",
+      "parent_entries": 962,
+      "scope": {
+        "new_filter": "Adds only i%2048 in {55,57,69}.",
+        "fresh_witnesses": [
+          55,
+          57,
+          69
+        ],
+        "pending_witness": 73,
+        "residual_open": true
+      },
+      "sources": [
+        "CollatzResidualBase0Rank0P53Phase55_57_69"
+      ],
+      "parent_receipts_sha256": {
+        "INTEGRATION_P53_49": "631c72acbe5a9194f24c9b1bc917ed310aa1b7520d43175d8398e6d8e9c2424c",
+        "P53_55_57_69_RANK521": "46795e854dd5ad7bebaea0d0e42bbadf9b486282d85ae133ba45099c52093d45"
+      }
+    },
+    "NEXO_P53_29_REPLACE": {
+      "receipt_sha256": "543a97569bdadaa17675d3ea9cd67d8e083969e356296e343beb469a1b1d9adf",
+      "status": "PASS_LEAN_4.21_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "fbe59a016546098f796cf26b4c3541d07a5083bb23b617f296127c29b647aa60",
+      "parent_entries": 1076,
+      "sources": [
+        "P53Replace29"
+      ]
+    },
+    "NEXO_P53_37_HOLDOUT": {
+      "receipt_sha256": "7df04f8f02cd6ee52c132b82bbb1e60422501ae587d927c15f87dfd9c3d89abb",
+      "status": "PASS_LEAN_4.21_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "03aa91786514f964e9110e42c4e9637b56ab3566114b0546014bcc4784c8397b",
+      "parent_entries": 1030,
+      "sources": [
+        "P53Holdout37",
+        "P53Full37"
+      ]
+    },
+    "NEXO_P53_677_REPLACE": {
+      "receipt_sha256": "b3c970b6a512c40eaaa6f30c946602fc7184e894bc7efea6ee3fd6a9fadc90d6",
+      "status": "PASS_LEAN_4.21_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "fbe59a016546098f796cf26b4c3541d07a5083bb23b617f296127c29b647aa60",
+      "parent_entries": 1076,
+      "sources": [
+        "P53Repair677"
+      ]
+    },
+    "P53_1_27_31_RANK322": {
+      "receipt_sha256": "5fb2ed6aa188a29431a5f33c82b194a1a292fda0061b000ff70ee1b55f677be2",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "d75ffed617497af4b610e84c72b3e3596fa98cb5b963cbf903991869d92ac0d9",
+      "parent_entries": 982,
+      "sources": [
+        "P53Books322",
+        "P53Rank322",
+        "P53Calls322",
+        "P53Scope322",
+        "P53Bounds322"
+      ]
+    },
+    "P53_217_1557_RANK376": {
+      "receipt_sha256": "ff23e14c31c844118e8acf0b1bda59233a7cbab937a54f8f82b6785a73c7ce39",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "ded7ade4b260bed0180f3361cbecbc7f308c71b70a11f4b72b9c4198b1cb55ba",
+      "parent_entries": 1222,
+      "sources": [
+        "P53Rank376",
+        "P53Use376",
+        "P53Repairs376",
+        "P53Targets376"
+      ],
+      "parent_receipts_sha256": {
+        "INTEGRATION_P53_29": "79f7e1b061daf3a1af43581bd95de66dc290c0263a9c7c5615940d94e7b14dbd",
+        "P53_29_SELECTOR_TREE": "e6d6e6d06d2488f118de3971859801a6d78559a82a9ba227f36ebc68e21cff69",
+        "NEXO_P53_29_REPLACE": "543a97569bdadaa17675d3ea9cd67d8e083969e356296e343beb469a1b1d9adf"
+      }
+    },
+    "P53_21_TOTAL_LEAN": {
+      "receipt_sha256": "5a8efe3335d137c116d31c90bd1161a75074c4c36aa9691aabe9fb5cee0558e0",
+      "status": "PASS",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "9e90f88a297a5df12539e3fe559e3cb72953a0e8d6f7f4cd5bafff67483318bd",
+      "parent_entries": 977,
+      "sources": [
+        "Books21",
+        "Rank21",
+        "Phase21"
+      ]
+    },
+    "P53_25_289_LEAN": {
+      "receipt_sha256": "7c8a74b9a13dd277e296277a48495cf3f530ffe9a891ca2e1a5274611eea72fe",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "9c7a9e2bb75f0b0d01b8827dad4efd54d89fb8a2b6b3a56a4e440ea0e73d2143",
+      "parent_entries": 9,
+      "sources": [
+        "P53Phase25Books",
+        "P53Rank289",
+        "P53Phase25"
+      ]
+    },
+    "P53_29_SELECTOR_TREE": {
+      "receipt_sha256": "e6d6e6d06d2488f118de3971859801a6d78559a82a9ba227f36ebc68e21cff69",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "97c4f97083a2a829a9dd7235fd859ddbbf6dc04598279ee42e9441d6d8c25a63",
+      "parent_entries": 1189,
+      "sources": [
+        "P53RealTree",
+        "P53Join29"
+      ]
+    },
+    "P53_33_37_RANK345": {
+      "receipt_sha256": "f4326d8437cfba63031e5109b4d15dc265d8784979a594559d53e0ec6f961346",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "9b0159f7d31c33eeae8e8118fae215a2d040eb539b430257dc5bca75e401ad9c",
+      "parent_entries": 1033,
+      "sources": [
+        "P53Books345",
+        "P53Rank345",
+        "P53Calls345",
+        "LastSplice",
+        "P53Limit37",
+        "P53Compare37",
+        "P53Extended37"
+      ]
+    },
+    "P53_39_RANK353": {
+      "receipt_sha256": "9b32293de9c07db56a94e1419ecd3014d366881141fc54af94c83e92e405ce82",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "e94aca4d1c0d3c566690820c5f9a4d0a6c20e2c48607fa466e71989405bf16ef",
+      "parent_entries": 1102,
+      "sources": [
+        "P53Rank353",
+        "P53Phase39"
+      ]
+    },
+    "P53_55_57_69_RANK521": {
+      "receipt_sha256": "46795e854dd5ad7bebaea0d0e42bbadf9b486282d85ae133ba45099c52093d45",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "c2e4325f925003292035b851235c870dc5bbb7cf47b1299972353ec368f9c389",
+      "parent_entries": 1341,
+      "scope": {
+        "rows": 521,
+        "paths": 244,
+        "meetings": 122,
+        "source_uses": 107,
+        "new_live_classes": 51
+      },
+      "sources": [
+        "P53Rank521",
+        "P53Routes521",
+        "P53Phase521"
+      ],
+      "parent_receipts_sha256": {
+        "INTEGRATION_P53_49": "631c72acbe5a9194f24c9b1bc917ed310aa1b7520d43175d8398e6d8e9c2424c",
+        "P53_PHASE49": "015ba6ab9aab56f3fbedf2e669aef6a2fc54346e84b57f7460a0bf17784f0c06"
+      }
+    },
+    "P53_PHASE29_RANK330": {
+      "receipt_sha256": "7ca439e9de52c24cf20e05d3c5e6e4d671e22a41d0e62d6cdf6cb40350282c12",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "684db4d413771d2c4ae9d6b9cae7b7f0d56c7622b77ea2c4c8ec7e8ce5fa61c9",
+      "parent_entries": 1147,
+      "sources": [
+        "P53Clean330",
+        "P53Rank29",
+        "P53Phase29"
+      ]
+    },
+    "P53_PHASE43": {
+      "receipt_sha256": "aa0261c749c417767fa2c30e5b927d7e720fd83b2480b2b433c64001ed4f1958",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "46b72dfc588d7692b7de11a263b04d960962d6eefc45e566c1bc594108d0a224",
+      "parent_entries": 1265,
+      "sources": [
+        "P53Rank43",
+        "P53Phase43"
+      ],
+      "parent_receipts_sha256": {
+        "INTEGRATION_P53_217_1557": "89570be1db1336ab5e2841f1d180a79de0e27f05923660e3667a66a2518aed7b",
+        "P53_217_1557_RANK376": "ff23e14c31c844118e8acf0b1bda59233a7cbab937a54f8f82b6785a73c7ce39"
+      }
+    },
+    "P53_PHASE49": {
+      "receipt_sha256": "015ba6ab9aab56f3fbedf2e669aef6a2fc54346e84b57f7460a0bf17784f0c06",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "11ca59d91a62293f11313f1bd801ef8c73ea261d9695f08e3655492eff62291a",
+      "parent_entries": 1300,
+      "sources": [
+        "P53Rank49",
+        "P53Routes49",
+        "P53Phase49"
+      ],
+      "parent_receipts_sha256": {
+        "INTEGRATION_P53_43": "784154d907483641370bbffc21d3dfbab765084d02d42776e7516b6767cf2ea6",
+        "P53_PHASE43": "aa0261c749c417767fa2c30e5b927d7e720fd83b2480b2b433c64001ed4f1958"
+      }
+    },
+    "P53_SELECTOR_BALANCE_521": {
+      "receipt_sha256": "3c5a29fe0aaa22151de393041cbf94bdaf00a9d2dcb4b3ca87f5876dadfb736c",
+      "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+      "object_policy": "Audited using Lean 4.21.0",
+      "parent_manifest_sha256": "3798450e541023982cdd4a09b18c1c873ff5eae997883901f1c4cbf925c08cd5",
+      "parent_entries": 1377,
+      "scope": {
+        "integrated": false,
+        "rows": 522,
+        "lower_weight_failure": 16385,
+        "covered_family": "73 + 1048576*t under Restricted or the exterior excluding phase 73",
+        "remaining_method_obstruction": 85
+      },
+      "sources": [
+        "P53Balance",
+        "P53Obstruction",
+        "P53Terminal",
+        "P53Bridge73",
+        "AuditBalance",
+        "P53Next"
+      ],
+      "parent_receipts_sha256": {
+        "P53_55_57_69_RANK521": "46795e854dd5ad7bebaea0d0e42bbadf9b486282d85ae133ba45099c52093d45",
+        "INTEGRATION_P53_55_57_69": "a12b902214fe3489632b812af554b083f016108d96087b31e9258066061e31df"
+      }
+    }
+  },
+  "audits": [
+    {
+      "dossier": "AUDIT_21_25_289",
+      "source": "audit/AUDIT_21_25_289_AuditLocal289.lean",
+      "transcript": "audit/AUDIT_21_25_289_AuditLocal289.txt",
+      "original_log_sha256": "c27601173e1f2111f66bd6060f27e740adbe5069f7edffd7c00f97e97b769738",
+      "axioms": {
+        "SelectorAudit289.lowerBounds": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SelectorAudit289.attained": [
+          "propext",
+          "Quot.sound"
+        ],
+        "SelectorAudit289.optimalThree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SelectorAudit289.sameRows": [],
+        "SelectorAudit289.sameDomain": [],
+        "SelectorAudit289.compatible": [
+          "propext",
+          "Quot.sound"
+        ],
+        "SelectorAudit289.localCalls": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SelectorAudit289.fromPointwise": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SelectorAudit289.ceilingOne": [
+          "propext",
+          "Quot.sound"
+        ],
+        "SelectorAudit289.baseOne": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "INTEGRATION_P53_1_27_31",
+      "source": "audit/INTEGRATION_P53_1_27_31_Audit.lean",
+      "transcript": "audit/INTEGRATION_P53_1_27_31_Audit.txt",
+      "original_log_sha256": "729ccdc2199fd2e7e9ead4327f475b5228f81272b6412e65dcfb05e03e2dde4e",
+      "axioms": {
+        "CollatzResidualBase0Rank0P53Phase1_27_31.exterior": [],
+        "CollatzResidualBase0Rank0P53Phase1_27_31.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase1_27_31.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase1_27_31.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase1_27_31.exact_delta": [],
+        "CollatzResidualBase0Rank0P53Phase1_27_31.fresh": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "INTEGRATION_P53_217_1557",
+      "source": "audit/INTEGRATION_P53_217_1557_Audit.lean",
+      "transcript": "audit/INTEGRATION_P53_217_1557_Audit.txt",
+      "original_log_sha256": "e6fa48e380c35702b5084de75da0846c28245a1a91ef8e187e30587dd8bebe66",
+      "axioms": {
+        "CollatzResidualBase0Rank0P53Phase217_1557.exterior": [],
+        "CollatzResidualBase0Rank0P53Phase217_1557.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase217_1557.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase217_1557.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase217_1557.exact_delta": [],
+        "CollatzResidualBase0Rank0P53Phase217_1557.fresh217": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase217_1557.fresh1557": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase217_1557.pending43": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "INTEGRATION_P53_21_25",
+      "source": "audit/INTEGRATION_P53_21_25_Audit.lean",
+      "transcript": "audit/INTEGRATION_P53_21_25_Audit.txt",
+      "original_log_sha256": "e194a3ab99000e6f0a23b9a8ed957b672332c75de8b6a7f3a3c7c08d121bacde",
+      "axioms": {
+        "CollatzResidualBase0Rank0P53Phase21_25.exterior": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase21_25.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase21_25.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase21_25.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase21_25.exact_delta": [],
+        "CollatzResidualBase0Rank0P53Phase21_25.fresh21": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase21_25.fresh25": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase21_25.pending1": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "INTEGRATION_P53_29",
+      "source": "audit/INTEGRATION_P53_29_Audit.lean",
+      "transcript": "audit/INTEGRATION_P53_29_Audit.txt",
+      "original_log_sha256": "9371feabb54cb9b7786827076c79c9732f78c6073ce688ef8953c2056d85980c",
+      "axioms": {
+        "CollatzResidualBase0Rank0P53Phase29.exterior": [],
+        "CollatzResidualBase0Rank0P53Phase29.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase29.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase29.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase29.exact_delta": [],
+        "CollatzResidualBase0Rank0P53Phase29.fresh2077": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase29.fresh4125": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase29.pending217": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "INTEGRATION_P53_33_37",
+      "source": "audit/INTEGRATION_P53_33_37_Audit.lean",
+      "transcript": "audit/INTEGRATION_P53_33_37_Audit.txt",
+      "original_log_sha256": "c03716dfc1eb50db9123a1af615f9304255accf58e26b6825b9180138d9439e7",
+      "axioms": {
+        "CollatzResidualBase0Rank0P53Phase33_37.exterior": [],
+        "CollatzResidualBase0Rank0P53Phase33_37.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase33_37.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase33_37.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase33_37.exact_delta": [],
+        "CollatzResidualBase0Rank0P53Phase33_37.fresh": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase33_37.pending39": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "INTEGRATION_P53_39_677",
+      "source": "audit/INTEGRATION_P53_39_677_Audit.lean",
+      "transcript": "audit/INTEGRATION_P53_39_677_Audit.txt",
+      "original_log_sha256": "b602e405ad118e33885b0fdca947f57e90bd7deb538d2f189defcb376f00e595",
+      "axioms": {
+        "CollatzResidualBase0Rank0P53Phase39_677.exterior": [],
+        "CollatzResidualBase0Rank0P53Phase39_677.pay677": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase39_677.exterior39": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase39_677.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase39_677.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase39_677.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase39_677.exact_delta": [],
+        "CollatzResidualBase0Rank0P53Phase39_677.fresh39": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase39_677.fresh2725": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase39_677.fresh4773": [
+          "propext",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase39_677.outsideNeed29": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "INTEGRATION_P53_43",
+      "source": "audit/INTEGRATION_P53_43_Audit.lean",
+      "transcript": "audit/INTEGRATION_P53_43_Audit.txt",
+      "original_log_sha256": "96d501e13573ff99e99580271faac178936a4edf2169ac0472422cb070c930a9",
+      "axioms": {
+        "CollatzResidualBase0Rank0P53Phase43.exterior": [],
+        "CollatzResidualBase0Rank0P53Phase43.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase43.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase43.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase43.exact_delta": [],
+        "CollatzResidualBase0Rank0P53Phase43.fresh43": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase43.fresh2091": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase43.pending49": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "INTEGRATION_P53_49",
+      "source": "audit/INTEGRATION_P53_49_Audit.lean",
+      "transcript": "audit/INTEGRATION_P53_49_Audit.txt",
+      "original_log_sha256": "a6e1a7bb9eeaf4f901c0d94483b1bcbe4d6a1b64fc4703c3ebffa330c69ba433",
+      "axioms": {
+        "CollatzResidualBase0Rank0P53Phase49.exterior": [],
+        "CollatzResidualBase0Rank0P53Phase49.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase49.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase49.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase49.exact_delta": [],
+        "CollatzResidualBase0Rank0P53Phase49.fresh49": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase49.fresh2097": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase49.pending55": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "INTEGRATION_P53_55_57_69",
+      "source": "audit/INTEGRATION_P53_55_57_69_Audit.lean",
+      "transcript": "audit/INTEGRATION_P53_55_57_69_Audit.txt",
+      "original_log_sha256": "6af50ab5162ae7ab0e35ac554eecd713bcd4075146d132f92e9e0436b1617793",
+      "axioms": {
+        "CollatzResidualBase0Rank0P53Phase55_57_69.exterior": [],
+        "CollatzResidualBase0Rank0P53Phase55_57_69.restore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase55_57_69.remaining_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase55_57_69.convergence_iff_remaining": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase55_57_69.exact_delta": [],
+        "CollatzResidualBase0Rank0P53Phase55_57_69.fresh55": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase55_57_69.fresh57": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase55_57_69.fresh69": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "CollatzResidualBase0Rank0P53Phase55_57_69.pending73": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "NEXO_P53_29_REPLACE",
+      "source": "audit/NEXO_P53_29_REPLACE_AuditReplace29.lean",
+      "transcript": "audit/NEXO_P53_29_REPLACE_AuditReplace29.txt",
+      "original_log_sha256": "1e1a036e306f343cb94880e7b8d6695943aa52b1a5b0018cd1aa5241c489a0ed",
+      "axioms": {
+        "P53Replace29.replacement": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Replace29.splice": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Replace29.wf": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "NEXO_P53_37_HOLDOUT",
+      "source": "audit/NEXO_P53_37_HOLDOUT_AuditHoldout37.lean",
+      "transcript": "audit/NEXO_P53_37_HOLDOUT_AuditHoldout37.txt",
+      "original_log_sha256": "7250d8047f691236fa1f6a2003125505e22ea5f1813138da40a9a789470d1473",
+      "axioms": {
+        "Holdout37.holdout": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Holdout37.liveSplit": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Holdout37.wf": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "NEXO_P53_37_HOLDOUT/JOINT",
+      "source": "audit/NEXO_P53_37_HOLDOUT_JOINT_AuditFull37.lean",
+      "transcript": "audit/NEXO_P53_37_HOLDOUT_JOINT_AuditFull37.txt",
+      "original_log_sha256": "c4d3332028b1e5b6b00271eccb1e882e1a093e9f3e0ee727f78d0daa8707d36e",
+      "axioms": {
+        "Holdout37.phase37": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Holdout37.fromExterior": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Holdout37.wf": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "NEXO_P53_677_REPLACE",
+      "source": "audit/NEXO_P53_677_REPLACE_AuditRepair677.lean",
+      "transcript": "audit/NEXO_P53_677_REPLACE_AuditRepair677.txt",
+      "original_log_sha256": "2915dee0e9c94ea645377329f3c70880881aad67013dad27873e1497955baaa5",
+      "axioms": {
+        "P53Repair677.active677": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Repair677.branch0": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Repair677.wf": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "NEXO_P53_SELECTOR_CIERRE",
+      "source": "audit/NEXO_P53_SELECTOR_CIERRE_Audit.lean",
+      "transcript": "audit/NEXO_P53_SELECTOR_CIERRE_Audit.txt",
+      "original_log_sha256": "8d643c8bc336c32b826f96da5ceaaf261359ff425a1be974cb8689765b8891a1",
+      "axioms": {
+        "SelectorCierre.close_all": [
+          "propext",
+          "Quot.sound"
+        ],
+        "SelectorCierre.failed_leaf": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "SelectorCierre.every_input": [
+          "propext",
+          "Quot.sound"
+        ],
+        "SelectorCierre.no_cutoff": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "NEXO_P53_SELECTOR_CIERRE",
+      "source": "audit/NEXO_P53_SELECTOR_CIERRE_AuditActual.lean",
+      "transcript": "audit/NEXO_P53_SELECTOR_CIERRE_AuditActual.txt",
+      "original_log_sha256": "4ce6e1c55d5750fc03d6ed6ffe6781fff035dc2874035ac445ceb52ab0544613",
+      "axioms": {
+        "SelectorCierre.collatz_iff_selector": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "P53_1_27_31_RANK322",
+      "source": "audit/P53_1_27_31_RANK322_AuditP53Local322.lean",
+      "transcript": "audit/P53_1_27_31_RANK322_AuditP53Local322.txt",
+      "original_log_sha256": "dda074e6d1361bdeef6013950b1d3bb76a98ace6220a9ffd46f9e208b899b28d",
+      "axioms": {
+        "P53Local322.size": [
+          "propext"
+        ],
+        "P53Local322.priorChecked": [
+          "propext"
+        ],
+        "P53Local322.newChecked": [
+          "propext"
+        ],
+        "P53Local322.checked": [
+          "propext"
+        ],
+        "P53Local322.contraction": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.strict": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.wf": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.noCycle": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.edgeNew": [],
+        "P53Local322.path0_00": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_01": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_02": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_03": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_04": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_05": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_06": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_07": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_08": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_09": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_14": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_15": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_16": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_17": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_18": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_19": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_20": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_21": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_22": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_23": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_24": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_25": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_26": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_27": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_28": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_29": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_30": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_31": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_32": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_33": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_34": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path0_35": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path1_00": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path1_01": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path1_02": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path1_03": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path1_04": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path1_05": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path1_06": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path1_07": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path1_08": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path1_09": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_00": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_01": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_02": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_03": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_04": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_05": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_06": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_07": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_08": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_09": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_14": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_15": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_16": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path2_17": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path3_00": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path3_01": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path3_02": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path3_03": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path3_04": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path3_05": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path3_06": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path3_07": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path3_08": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.path3_09": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.admissible": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.pay": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local322.source": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local322.chain1": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local322.chain2049": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local322.chain27": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local322.chain31": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local322.splitOne": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.needTernary": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.phase1": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local322.phase27": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local322.odd31": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.phase31": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local322.localCalls": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local322.fromPointwise": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local322.strictCalls": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local322.attained": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.forced1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.forced27": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.forced31": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.forced7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.forced341": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.forced1075": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.optimalSix": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.unchangedSevenImpossible": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.live1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.live27": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.live31": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.excludedOne": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local322.rowsMatch": []
+      }
+    },
+    {
+      "dossier": "P53_217_1557_RANK376",
+      "source": "audit/P53_217_1557_RANK376_Audit376.lean",
+      "transcript": "audit/P53_217_1557_RANK376_Audit376.txt",
+      "original_log_sha256": "3db0e489762ec6942ae0f876968d9cc30e14e8f622fd283c30ae6ff52fe2319b",
+      "axioms": {
+        "P53Local376.parentLedger": [],
+        "P53Local376.counts": [],
+        "P53Local376.obstruction": [],
+        "P53Local376.checked": [
+          "propext"
+        ],
+        "P53Local376.contraction": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.strict": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.wf376": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.noCycle376": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.avoidBoth": [
+          "propext"
+        ],
+        "P53Local376.noReentry": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.pay": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.runRoute": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.source": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local376.joinPaths": [],
+        "P53Local376.path21_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path21_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path21_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path21_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path21_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path21_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path21_29": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path21_30": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path21_31": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path21_32": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path21_33": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.route21": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local376.phase21": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local376.path31_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path31_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path31_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path31_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path31_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path31_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path31_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path31_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path31_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path31_14": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path31_15": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.route31": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local376.phase31": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_14": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_15": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_16": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path217_17": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.route217": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local376.phase217": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_14": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_15": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_16": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_17": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_18": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_19": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_20": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_21": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_22": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_23": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_24": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_25": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_26": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_27": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_28": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_29": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_30": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_31": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_32": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_33": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_34": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_35": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_36": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_37": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_38": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_39": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_40": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.path1557_41": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local376.route1557": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local376.phase1557": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local376.phaseBoth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local376.strictCalls": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local376.fromExterior": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local376.repaired": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local376.liveSpec": [],
+        "P53Local376.freshOfSafe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local376.fresh217": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local376.fresh1557": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local376.rowsMatch": [],
+        "P53Local376.weightsMatch": []
+      }
+    },
+    {
+      "dossier": "P53_21_TOTAL_LEAN",
+      "source": "audit/P53_21_TOTAL_LEAN_Audit21.lean",
+      "transcript": "audit/P53_21_TOTAL_LEAN_Audit21.txt",
+      "original_log_sha256": "0a0b1e6c61aba7eee1b101d2cc9ffaeb038c1933d33bf77229f762a85348145c",
+      "axioms": {
+        "Phase21.source": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Phase21.oneChain": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Phase21.transferFamily": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Phase21.fresh21": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Phase21.checked": [
+          "propext"
+        ],
+        "Phase21.wf": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "P53_29_SELECTOR_TREE",
+      "source": "audit/P53_29_SELECTOR_TREE_AuditTree.lean",
+      "transcript": "audit/P53_29_SELECTOR_TREE_AuditTree.txt",
+      "original_log_sha256": "797226443007b8bce5511a6061214422035f67887705b18e7281e420f1963e2a",
+      "axioms": {
+        "P53Real.propagate": [
+          "propext"
+        ],
+        "P53Real.drain": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Real.zeroCriterion": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Real.noTrapOnServed": [
+          "propext"
+        ],
+        "P53Real.concreteBranch": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Real.byFuel": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Real.reachLeaf": [],
+        "P53Real.selector": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Real.sufficient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Real.size341": [],
+        "P53Real.sameTen": [],
+        "P53Real.noRoot": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Real.noOld29": [
+          "propext"
+        ],
+        "P53Real.transferEdge": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Real.noCycle341": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Real.pay341": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Real.run341": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Real.phase29alt": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Real.step29": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Real.reduceLeaves": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Real.gap43": [
+          "propext"
+        ],
+        "P53Real.noCall43": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Real.active43": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Real.witness43": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "P53_33_37_RANK345",
+      "source": "audit/P53_33_37_RANK345_Audit345.lean",
+      "transcript": "audit/P53_33_37_RANK345_Audit345.txt",
+      "original_log_sha256": "8ef21952359029ea9eefc57371a269f11b165680cfbb801a1cdbbdd7e3e068bb",
+      "axioms": {
+        "P53Local345.size": [
+          "propext"
+        ],
+        "P53Local345.priorChecked": [
+          "propext"
+        ],
+        "P53Local345.newChecked": [
+          "propext"
+        ],
+        "P53Local345.checked": [
+          "propext"
+        ],
+        "P53Local345.contraction": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.strict": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.wf": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.noCycle": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.edgeNew": [],
+        "P53Local345.path0_00": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_01": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_02": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_03": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_04": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_05": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_06": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_07": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_08": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_09": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_14": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_15": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_16": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_17": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_18": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_19": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_20": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_21": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_22": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_23": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_24": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_25": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_26": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_27": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_28": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_29": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_30": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_31": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_32": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path0_33": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path1_00": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path1_01": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path1_02": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path1_03": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path1_04": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path1_05": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path1_06": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path1_07": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path1_08": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path1_09": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path1_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path1_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path1_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path1_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path1_14": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.path1_15": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.admissible": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.pay": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.move": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.runRoute": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.source": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local345.route33": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local345.route37": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local345.phase33": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local345.branch37": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local345.localCalls": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local345.fromPointwise": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local345.strictCalls": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local345.forward": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.envelope": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.screenSound": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.prefixChecked": [],
+        "P53Local345.separateChecked": [],
+        "P53Local345.rootsChecked": [
+          "propext"
+        ],
+        "P53Local345.prefixOK": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.apartXY": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.apartYY": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.fresh33": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local345.fresh37": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local345.seedForm": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.seedClass": [
+          "propext"
+        ],
+        "P53Local345.seedLive": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local345.noDirect": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.noSmallerLast": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.final37": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.comparison37": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local345.secondPrefixChecked": [],
+        "P53Local345.secondSeparateChecked": [],
+        "P53Local345.secondRootsChecked": [
+          "propext"
+        ],
+        "P53Local345.secondPrefixOK": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.secondApartXY": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.secondApartYY": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.secondSeedForm": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.secondSeedClass": [
+          "propext"
+        ],
+        "P53Local345.secondSeedLive": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local345.secondNoDirect": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.secondNoSmallerLast": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.compareHoldout": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local345.size349": [
+          "propext"
+        ],
+        "P53Local345.contraction349": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.noCycle349": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local345.full33and37": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local345.rowsMatch": [],
+        "P53Local345.holdoutMatch": []
+      }
+    },
+    {
+      "dossier": "P53_39_RANK353",
+      "source": "audit/P53_39_RANK353_Audit353.lean",
+      "transcript": "audit/P53_39_RANK353_Audit353.txt",
+      "original_log_sha256": "888eade59b8e5967728e5a32b6b16ed41e018a836f900f90f7279146d886b3f9",
+      "axioms": {
+        "P53Local353.size353": [
+          "propext"
+        ],
+        "P53Local353.worstChecked": [
+          "propext"
+        ],
+        "P53Local353.envelope": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.splitR": [
+          "propext"
+        ],
+        "P53Local353.mono": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.within": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.edgeNew": [],
+        "P53Local353.criticalOut": [
+          "propext"
+        ],
+        "P53Local353.criticalIn": [
+          "propext"
+        ],
+        "P53Local353.interval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local353.checked": [
+          "propext"
+        ],
+        "P53Local353.contraction": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.strict": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.wf": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.noCycle353": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.pay": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.runRoute": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.path0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.path1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.path2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.path3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.path4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.path5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.path6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.path7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.path8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.path9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local353.source": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local353.route39": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local353.phase39": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local353.strictCalls": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local353.fromExterior": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local353.freshOfSafe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local353.fresh": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local353.rowsMatch": [],
+        "P53Local353.weightsMatch": []
+      }
+    },
+    {
+      "dossier": "P53_55_57_69_RANK521",
+      "source": "audit/P53_55_57_69_RANK521_Audit521.lean",
+      "transcript": "audit/P53_55_57_69_RANK521_Audit521.txt",
+      "original_log_sha256": "fff87971c14cabcd3fcbcd24fc82f19879b42bd52a875c0614677aaa243d7bdd",
+      "axioms": {
+        "P53Local521.counts": [],
+        "P53Local521.before": [],
+        "P53Local521.after": [],
+        "P53Local521.newCall": [],
+        "P53Local521.retains": [
+          "propext"
+        ],
+        "P53Local521.includes": [
+          "propext"
+        ],
+        "P53Local521.oldFails": [
+          "propext"
+        ],
+        "P53Local521.repaired": [
+          "propext"
+        ],
+        "P53Local521.entry69": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.cap69": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.price69": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.checked": [
+          "propext"
+        ],
+        "P53Local521.contraction": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.strict": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.wf521": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.noCycle521": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.awayNew": [
+          "propext"
+        ],
+        "P53Local521.noReentry": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.roots": [],
+        "P53Local521.leaves": [
+          "propext"
+        ],
+        "P53Local521.noFollow": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.liveSpec": [],
+        "P53Local521.pay": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.runRoute": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.source": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_14": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_15": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_16": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_17": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_18": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_19": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_20": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_21": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_22": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_23": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_24": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_25": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_26": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_27": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_28": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_29": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_30": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_31": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_32": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_33": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_34": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_35": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_36": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path451_37": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.route451": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.path55_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path55_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path55_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path55_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path55_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path55_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path55_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path55_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path55_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path55_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path55_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path55_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path55_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path55_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path55_14": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path55_15": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.route55": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_14": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_15": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_16": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_17": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_18": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path45111_19": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.route45111": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.path2103_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path2103_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path2103_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path2103_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path2103_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path2103_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path2103_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path2103_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path2103_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path2103_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path2103_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path2103_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path2103_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path2103_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.route2103": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.path8247_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path8247_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path8247_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path8247_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path8247_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path8247_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path8247_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path8247_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path8247_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path8247_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path8247_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path8247_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path8247_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path8247_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.route8247": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.path14391_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path14391_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path14391_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path14391_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path14391_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path14391_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path14391_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path14391_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path14391_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path14391_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path14391_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path14391_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path14391_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path14391_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.route14391": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.path20535_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path20535_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path20535_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path20535_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path20535_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path20535_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path20535_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path20535_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path20535_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path20535_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path20535_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path20535_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path20535_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path20535_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.route20535": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.path26679_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path26679_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path26679_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path26679_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path26679_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path26679_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path26679_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path26679_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path26679_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path26679_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path26679_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path26679_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path26679_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path26679_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.route26679": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.path32823_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path32823_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path32823_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path32823_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path32823_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path32823_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path32823_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path32823_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path32823_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path32823_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path32823_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path32823_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path32823_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path32823_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.route32823": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.path38967_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path38967_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path38967_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path38967_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path38967_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path38967_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path38967_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path38967_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path38967_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path38967_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path38967_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path38967_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path38967_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path38967_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.route38967": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.path51255_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path51255_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path51255_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path51255_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path51255_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path51255_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path51255_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path51255_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path51255_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path51255_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path51255_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path51255_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path51255_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path51255_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.route51255": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_14": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_15": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_16": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_17": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_18": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_19": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_20": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path57_21": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.route57": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.path4153_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4153_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4153_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4153_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4153_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4153_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4153_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4153_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4153_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4153_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4153_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4153_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4153_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4153_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4153_14": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4153_15": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.route4153": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.path69_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path69_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path69_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path69_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path69_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path69_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path69_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path69_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.route69": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.path4165_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4165_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4165_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4165_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4165_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4165_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4165_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4165_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4165_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4165_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4165_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.path4165_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.route4165": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.blockCount": [],
+        "P53Local521.matchingMod": [
+          "propext"
+        ],
+        "P53Local521.grid": [],
+        "P53Local521.multiplicity": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.dispatch": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.phase": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.phase55": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.phase57": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.phase69": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.strictCalls": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.fromExterior": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.repair451": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.repairFromExterior": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.joint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.pendingWitness": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.noNine": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.liveIff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.gridCount": [],
+        "P53Local521.livePeriodic": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.fresh55": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.fresh57": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.fresh69": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.fresh4153": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.fresh4165": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.fresh45111": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local521.rowsMatch": [],
+        "P53Local521.weightsMatch": [],
+        "P53Local521.historicalFailure": [],
+        "P53Local521.historicalCap": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local521.sourcePrice": [],
+        "P53Local521.destination69": [
+          "propext"
+        ]
+      }
+    },
+    {
+      "dossier": "P53_PHASE29_RANK330",
+      "source": "audit/P53_PHASE29_RANK330_Audit29.lean",
+      "transcript": "audit/P53_PHASE29_RANK330_Audit29.txt",
+      "original_log_sha256": "9a94a2795e41dc4cfa0a41b7b1f43b6dc4b38c456ee7166f9517ef23b2fc211e",
+      "axioms": {
+        "P53Local29.decomposition": [],
+        "P53Local29.counts": [],
+        "P53Local29.preserve13": [],
+        "P53Local29.checked330": [
+          "propext"
+        ],
+        "P53Local29.contraction330": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.wf330": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.noCycle330": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.fourOnly": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.incoming1": [
+          "propext"
+        ],
+        "P53Local29.frozenLimit": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.size340": [
+          "propext"
+        ],
+        "P53Local29.checked": [
+          "propext"
+        ],
+        "P53Local29.contraction": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.strict": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.wf340": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.noCycle340": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.oldEdge": [],
+        "P53Local29.paidIncoming": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.edgeNew": [],
+        "P53Local29.critical": [
+          "propext"
+        ],
+        "P53Local29.newMinimum": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.incompatibleFrozen": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.pay": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.runRoute": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.source": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_14": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_15": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_16": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_17": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_18": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path0_19": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.route2077": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local29.path1_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path1_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path1_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.path1_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.route4125": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local29.liveSplit": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local29.phase29": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local29.strictCalls": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local29.fromExterior": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local29.freshOfSafe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local29.fresh2077": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local29.fresh4125": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local29.cleanMatch": [],
+        "P53Local29.removedMatch": [],
+        "P53Local29.oldWeightsMatch": [],
+        "P53Local29.newMatch": [],
+        "P53Local29.weightsMatch": []
+      }
+    },
+    {
+      "dossier": "P53_PHASE43",
+      "source": "audit/P53_PHASE43_Audit43.lean",
+      "transcript": "audit/P53_PHASE43_Audit43.txt",
+      "original_log_sha256": "ae901df16b2a01ef5ef54f2d4e6351f10822acb810a824f4c66cb8fcb9a6b002",
+      "axioms": {
+        "P53Local43.counts": [],
+        "P53Local43.retains": [],
+        "P53Local43.includes": [],
+        "P53Local43.p28": [
+          "propext"
+        ],
+        "P53Local43.one": [
+          "propext"
+        ],
+        "P53Local43.bottleneck": [
+          "propext"
+        ],
+        "P53Local43.necessary": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local43.ceiling": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.checked": [
+          "propext"
+        ],
+        "P53Local43.contraction": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.strict": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.wf391": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.noCycle391": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.awayNew": [
+          "propext"
+        ],
+        "P53Local43.noReentry": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.roots": [],
+        "P53Local43.leaves": [
+          "propext"
+        ],
+        "P53Local43.noFollow": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.liveSpec": [],
+        "P53Local43.pay": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.runRoute": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.source": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_14": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_15": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_16": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_17": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_18": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_19": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_20": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_21": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_22": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path43_23": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.route43": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local43.path2091_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path2091_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path2091_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path2091_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path2091_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path2091_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path2091_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path2091_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path2091_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.path2091_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.route2091": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local43.liveSplit": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.thirdExcluded": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.phase43": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local43.strictCalls": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local43.fromExterior": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local43.pendingWitness": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local43.freshOfSafe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local43.fresh43": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local43.fresh2091": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local43.rowsMatch": [],
+        "P53Local43.weightsMatch": []
+      }
+    },
+    {
+      "dossier": "P53_PHASE49",
+      "source": "audit/P53_PHASE49_Audit49.lean",
+      "transcript": "audit/P53_PHASE49_Audit49.txt",
+      "original_log_sha256": "b722cc6e29741236c6440b9192182e4621aae24f430b98a6930804b8dad8449f",
+      "axioms": {
+        "P53Local49.counts": [],
+        "P53Local49.retains": [],
+        "P53Local49.includes": [],
+        "P53Local49.p28": [
+          "propext"
+        ],
+        "P53Local49.p28Support": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.p28Price": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.critical": [
+          "propext"
+        ],
+        "P53Local49.incompatible": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.required": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.paidPrice": [],
+        "P53Local49.checked": [
+          "propext"
+        ],
+        "P53Local49.contraction": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.strict": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.wf432": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.noCycle432": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.awayNew": [
+          "propext"
+        ],
+        "P53Local49.noReentry": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.roots": [],
+        "P53Local49.leaves": [
+          "propext"
+        ],
+        "P53Local49.noFollow": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.liveSpec": [],
+        "P53Local49.pay": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.runRoute": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.source": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.path2097_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path2097_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path2097_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path2097_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path2097_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path2097_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path2097_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path2097_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path2097_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path2097_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path2097_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path2097_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.route2097": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.path98353_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path98353_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path98353_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path98353_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path98353_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path98353_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.route98353": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_8": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_9": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_10": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_11": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_12": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_13": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_14": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_15": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_16": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_17": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_18": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_19": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_20": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_21": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_22": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_23": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_24": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_25": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_26": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_27": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_28": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_29": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_30": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path49_31": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.route49": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.path12337_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path12337_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path12337_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path12337_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path12337_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path12337_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path12337_6": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path12337_7": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.route12337": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.path6193_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path6193_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path6193_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path6193_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path6193_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path6193_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.route6193": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.path24625_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path24625_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path24625_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path24625_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path24625_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path24625_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.route24625": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.path43057_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path43057_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path43057_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path43057_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path43057_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path43057_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.route43057": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.path61489_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path61489_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path61489_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path61489_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path61489_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path61489_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.route61489": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.path79921_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path79921_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path79921_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path79921_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path79921_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path79921_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.route79921": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.path116785_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path116785_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path116785_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path116785_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path116785_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path116785_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.route116785": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.path135217_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path135217_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path135217_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path135217_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path135217_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path135217_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.route135217": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.path153649_0": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path153649_1": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path153649_2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path153649_3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path153649_4": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.path153649_5": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.route153649": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.matchingMod": [
+          "propext"
+        ],
+        "P53Local49.grid": [],
+        "P53Local49.gridCount": [],
+        "P53Local49.multiplicity": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.dispatch": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.phase49": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.strictCalls": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.fromExterior": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.pendingWitness": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Local49.freshOfSafe": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.fresh2097": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.fresh98353": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.fresh49": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.fresh12337": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.fresh6193": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.fresh24625": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.fresh43057": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.fresh61489": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.fresh79921": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.fresh116785": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.fresh135217": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.fresh153649": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Local49.rowsMatch": [],
+        "P53Local49.weightsMatch": []
+      }
+    },
+    {
+      "dossier": "P53_SELECTOR_BALANCE_521",
+      "source": "lean/AuditBalance.lean",
+      "transcript": "audit/P53_SELECTOR_BALANCE_521_AuditBalance.txt",
+      "original_log_sha256": "929a2dcefc7e1a09fd95bdbfc5f7809f74f9de486005836c0738a79392cb4653",
+      "axioms": {
+        "P53Balance.plus": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.loop": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.same": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.unique": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.backward": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.forward": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.v2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.v3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.vp2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.vp3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.shift": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.fromBooks": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.invariant": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.gap": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.sumChain": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.additiveRule": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.nonnegChain": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.compose": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.pending73": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.x73": [],
+        "P53Balance.y73": [],
+        "P53Balance.point73": [],
+        "P53Balance.neg73": [],
+        "P53Balance.charge73": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.negativeExcludes": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.certify": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.smallOdd": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.weightFloor": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.exactPrice73": [],
+        "P53Balance.ceiling73": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.obstruction73": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.noCoverage521": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.goodBase": [
+          "propext"
+        ],
+        "P53Balance.needsNegativeBase": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Balance.noPureAffineDescent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Balance.pending91": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.x91": [],
+        "P53Balance.y91": [],
+        "P53Balance.liftChain": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.reachSpan": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.bothUnits": [],
+        "P53Balance.generate": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.terminalTest": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.calibrated": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.size522": [],
+        "P53Balance.verified522": [
+          "propext"
+        ],
+        "P53Balance.wf522": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.noCycle522": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.scaleFloor": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.switchDown": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.leftA": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.leftB": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.rightA": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.rightB": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.switch": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.pricedExample": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.leaf73": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Balance.bridge73": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Balance.bridgeExterior": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Balance.live73": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.fresh": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.oldGraphGap": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "dossier": "P53_SELECTOR_BALANCE_521",
+      "source": "audit/P53_SELECTOR_BALANCE_521_AuditFull.lean",
+      "transcript": "audit/P53_SELECTOR_BALANCE_521_AuditFull.txt",
+      "original_log_sha256": "9f149530eae68b9164b4a4e130bb3f683d2c7ba2ec0d376ed1926cef349890fe",
+      "axioms": {
+        "P53Balance.plus": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.loop": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.same": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.unique": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.backward": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.forward": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.v2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.v3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.vp2": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.vp3": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.shift": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.fromBooks": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.invariant": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.gap": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.sumChain": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.additiveRule": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.nonnegChain": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.compose": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.pending73": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.x73": [],
+        "P53Balance.y73": [],
+        "P53Balance.point73": [],
+        "P53Balance.neg73": [],
+        "P53Balance.charge73": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.negativeExcludes": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.certify": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.smallOdd": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.weightFloor": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.exactPrice73": [],
+        "P53Balance.ceiling73": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.obstruction73": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.noCoverage521": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.goodBase": [
+          "propext"
+        ],
+        "P53Balance.needsNegativeBase": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Balance.noPureAffineDescent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Balance.pending91": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.x91": [],
+        "P53Balance.y91": [],
+        "P53Balance.liftChain": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.reachSpan": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.bothUnits": [],
+        "P53Balance.generate": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.terminalTest": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.calibrated": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.size522": [],
+        "P53Balance.verified522": [
+          "propext"
+        ],
+        "P53Balance.wf522": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.noCycle522": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.scaleFloor": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.switchDown": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.leftA": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.leftB": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.rightA": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.rightB": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.switch": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.pricedExample": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.leaf73": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Balance.bridge73": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Balance.bridgeExterior": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "P53Balance.live73": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.fresh": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.oldGraphGap": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.pending85": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.x85": [],
+        "P53Balance.y85": [],
+        "P53Balance.neg85": [],
+        "P53Balance.ceiling85": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.obstruction85": [
+          "propext",
+          "Quot.sound"
+        ],
+        "P53Balance.noCoverage522": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "dossier": "P53_55_57_69_RANK521",
+      "path": "evidence/rank521.json",
+      "original_sha256": "a0aa7a7f65e99e96575701cfc8d3890addda0ed12e02ee7b6da0c46b26ac45a0"
+    },
+    {
+      "dossier": "P53_SELECTOR_BALANCE_521",
+      "path": "evidence/balance522.json",
+      "original_sha256": "b8d6940fe4bc482a031cc9831efa5372e52e8bbb77a338e0bba8818a551be0a9"
+    }
+  ]
+}

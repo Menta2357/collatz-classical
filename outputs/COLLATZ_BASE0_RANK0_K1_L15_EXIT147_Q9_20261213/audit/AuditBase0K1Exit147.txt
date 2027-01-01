@@ -1,0 +1,34 @@
+Base0K1Exit147.bridgeX (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0K1Exit147.c z)) 7 (Base0K1Exit147.terminal z)
+    4 85 "OOEOOEE"
+Base0K1Exit147.bridgeY (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0K1Exit147.c z)) 7 (Base0K1Exit147.terminal z)
+    2 67 "OEEEEEO"
+Base0K1Exit147.Exit147 : Nat → Prop
+Base0K1Exit147.phase16 {b : Nat} (ex : Base0K1Exit147.Exit147 b) : b % 16 = 4
+Base0K1Exit147.join {b : Nat} (ex : Base0K1Exit147.Exit147 b) : Base0L15AdaptiveEven.Join b
+Base0K1Exit147.originalJoin {q n d t h δ : Nat} (reserve : Base0K1L15.Reserve q n d t) (large : 1 ≤ h)
+  (entry : Base0K1L15.e t + 1 = 2 ^ h * δ) (odd : δ % 2 = 1) (phase : Base0K1L15.R h δ % 4 = 1)
+  (ex : Base0K1Exit147.Exit147 (Base0K1L15.b h δ)) : Base0L15AdaptiveEven.Join (Base0K1L15.a q)
+Base0K1Exit147.transferFamily {q n d t h δ : Nat} (reserve : Base0K1L15.Reserve q n d t) (large : 1 ≤ h)
+  (entry : Base0K1L15.e t + 1 = 2 ^ h * δ) (odd : δ % 2 = 1) (phase : Base0K1L15.R h δ % 4 = 1)
+  (ex : Base0K1Exit147.Exit147 (Base0K1L15.b h δ)) : CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1L15.a q)
+Base0K1Exit147.disjoint {b : Nat} (ex : Base0K1Exit147.Exit147 b) : ¬Base0L15AdaptiveEven.Paid b
+Base0K1Exit147.controlTerminal :
+  TerrasClock.orbit (CollatzCharacterBridge.CoberturaInverted.X 18758172939108191793) 62 = 22611647685846710 ∧
+    TerrasClock.orbit (CollatzCharacterBridge.CoberturaInverted.Y 18758172939108191793) 62 = 22611647685846710
+Base0K1Exit147.controlXBook :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X 18758172939108191793) 62 22611647685846710 32
+    8995351880607069419 "OEEEEEOOOOOOOOOOOOOOOOOOOEEEEEEEEEEEEEEEEOEEEOOOOOOOOEOOEEEEEO"
+Base0K1Exit147.controlYBook :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y 18758172939108191793) 62 22611647685846710 30
+    8994940098342880121 "OOOOOOEEOEEOOEEOEEOEEEEEEEOEOEEOEOEOOOEEOOEOEEEEOOOOOEEOOEOOEE"
+Base0K1Exit147.controlTransfer : CollatzCharacterBridge.CoberturaInverted.Transfer 18758172939108191793
+'Base0K1Exit147.bridgeX' depends on axioms: [propext, Quot.sound]
+'Base0K1Exit147.bridgeY' depends on axioms: [propext, Quot.sound]
+'Base0K1Exit147.join' depends on axioms: [propext, Quot.sound]
+'Base0K1Exit147.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1Exit147.disjoint' depends on axioms: [propext, Quot.sound]
+'Base0K1Exit147.controlXBook' does not depend on any axioms
+'Base0K1Exit147.controlYBook' does not depend on any axioms
+'Base0K1Exit147.controlTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]

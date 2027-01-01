@@ -1,0 +1,68 @@
+Base0K1Q9.aX (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0K1Q9.a z)) 13 (9173 + 185752092672 * z) 6
+    13747 "OEEEEEOOOOOEE"
+Base0K1Q9.bX (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0K1Q9.b z)) 10 (9173 + 185752092672 * z) 6 2903
+    "OEOEEOOOEO"
+Base0K1Q9.aY (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0K1Q9.a z)) 33 (1550 + 31381059609 * z) 15
+    5055580843 "OOOOOOEEOEEEOEEEEEOOOOEOEEOEEEEEO"
+Base0K1Q9.bY (z : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0K1Q9.b z)) 30 (1550 + 31381059609 * z) 15
+    816689783 "OOEOOOEEOEEOOEEOEEOEOEOEOEOOEE"
+Base0K1Q9.price (z : Nat) : Base0K1Q9.b z < Base0K1Q9.a z
+Base0K1Q9.bEquation (z : Nat) : Base0K1Q9.a z = 8 * Base0K1Q9.b z + 9
+Base0K1Q9.qH4 (z : Nat) : (687 + 729 * Base0K1Q9.q z) % 32 = 16
+Base0K1Q9.bEligible (z : Nat) : VecinosResiduals.Eligible0 (Base0K1Q9.b z)
+Base0K1Q9.sourceTransfer (rem : Base0K1Q9.Remaining0) (z : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1Q9.b z)
+Base0K1Q9.fresh (z : Nat) :
+  Base0K1Q9.a z % 2 = 1 ∧
+    VecinosResiduals.Eligible0 (Base0K1Q9.a z) ∧
+      Base0K1Q9.a z % 32 ≠ 15 ∧
+        ¬Base0Direct27.Direct (Base0K1Q9.a z) ∧
+          ¬CollatzResidualBase0Rank0Cylinder45.Excluded (Base0K1Q9.a z) ∧
+            Base0K1Q9.a z % 128 ≠ 103 ∧
+              ¬Base0K1FirstCut.Retired (Base0K1Q9.a z) ∧
+                ¬Base0K1Q0.Removed (Base0K1Q9.a z) ∧
+                  ¬Base0K1Q3.Removed (Base0K1Q9.a z) ∧
+                    ¬Base0K1Q6.Removed (Base0K1Q9.a z) ∧
+                      ¬Base0K1Direct17.Removed (Base0K1Q9.a z) ∧
+                        ¬Base0K1L15.Removed (Base0K1Q9.a z) ∧
+                          ¬Base0K1L15Odds.Removed (Base0K1Q9.a z) ∧
+                            ¬Base0K1L15Even24.Removed (Base0K1Q9.a z) ∧
+                              ¬CollatzResidualBase0Rank0K1L15Adaptive.Removed (Base0K1Q9.a z) ∧
+                                ¬Base0K1L15Even12.Removed (Base0K1Q9.a z) ∧
+                                  ¬CollatzResidualBase0Rank0K1L15Exit147.Removed (Base0K1Q9.a z) ∧
+                                    Base0K1Q9.Removed (Base0K1Q9.a z)
+Base0K1Q9.transferFamily (rem : Base0K1Q9.Remaining0) (z : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0K1Q9.a z)
+Base0K1Q9.restore (rem : Base0K1Q9.Remaining0) : CollatzResidualBase0Rank0K1L15Exit147.Remaining0
+Base0K1Q9.fresh34353 :
+  34353 % 2 = 1 ∧
+    VecinosResiduals.Eligible0 34353 ∧
+      34353 % 32 ≠ 15 ∧
+        ¬Base0Direct27.Direct 34353 ∧
+          ¬CollatzResidualBase0Rank0Cylinder45.Excluded 34353 ∧
+            34353 % 128 ≠ 103 ∧
+              ¬Base0K1FirstCut.Retired 34353 ∧
+                ¬Base0K1Q0.Removed 34353 ∧
+                  ¬Base0K1Q3.Removed 34353 ∧
+                    ¬Base0K1Q6.Removed 34353 ∧
+                      ¬Base0K1Direct17.Removed 34353 ∧
+                        ¬Base0K1L15.Removed 34353 ∧
+                          ¬Base0K1L15Odds.Removed 34353 ∧
+                            ¬Base0K1L15Even24.Removed 34353 ∧
+                              ¬CollatzResidualBase0Rank0K1L15Adaptive.Removed 34353 ∧
+                                ¬Base0K1L15Even12.Removed 34353 ∧
+                                  ¬CollatzResidualBase0Rank0K1L15Exit147.Removed 34353 ∧ Base0K1Q9.Removed 34353
+Base0K1Q9.transfer34353 (rem : Base0K1Q9.Remaining0) : CollatzCharacterBridge.CoberturaInverted.Transfer 34353
+'Base0K1Q9.aX' depends on axioms: [propext, Quot.sound]
+'Base0K1Q9.bX' depends on axioms: [propext, Quot.sound]
+'Base0K1Q9.aY' depends on axioms: [propext, Quot.sound]
+'Base0K1Q9.bY' depends on axioms: [propext, Quot.sound]
+'Base0K1Q9.sourceTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1Q9.fresh' depends on axioms: [propext, Quot.sound]
+'Base0K1Q9.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1Q9.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0K1Q9.fresh34353' depends on axioms: [propext, Quot.sound]

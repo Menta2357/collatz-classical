@@ -1,0 +1,29 @@
+import Base0Q12H3EvenRank2S0
+
+#check Base0Q12H3EvenRank2S0.transfer66_96
+#check Base0Q12H3EvenRank2S0.transfer34_192
+#check Base0Q12H3EvenRank2S0.transfer58_288
+#check Base0Q12H3EvenRank2S0.transfer154_288
+#check Base0Q12H3EvenRank2S0.transfer250_288
+#check Base0Q12H3EvenRank2S0.transfer82_288
+#check Base0Q12H3EvenRank2S0.transfer274_288
+#check Base0Q12H3EvenRank2S0.transfer394_768
+#check Base0Q12H3EvenRank2S0.transfer178_1152
+#check Base0Q12H3EvenRank2S0.transfer466_1152
+#check Base0Q12H3EvenRank2S0.transfer754_1152
+#check Base0Q12H3EvenRank2S0.transfer1042_1152
+#check Base0Q12H3EvenRank2S0.transfer66Collision
+
+#print axioms Base0Q12H3EvenRank2S0.transfer66_96
+#print axioms Base0Q12H3EvenRank2S0.transfer34_192
+#print axioms Base0Q12H3EvenRank2S0.transfer58_288
+#print axioms Base0Q12H3EvenRank2S0.transfer154_288
+#print axioms Base0Q12H3EvenRank2S0.transfer250_288
+#print axioms Base0Q12H3EvenRank2S0.transfer82_288
+#print axioms Base0Q12H3EvenRank2S0.transfer274_288
+#print axioms Base0Q12H3EvenRank2S0.transfer394_768
+#print axioms Base0Q12H3EvenRank2S0.transfer178_1152
+#print axioms Base0Q12H3EvenRank2S0.transfer466_1152
+#print axioms Base0Q12H3EvenRank2S0.transfer754_1152
+#print axioms Base0Q12H3EvenRank2S0.transfer1042_1152
+#print axioms Base0Q12H3EvenRank2S0.transfer66Collision

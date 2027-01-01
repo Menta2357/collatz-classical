@@ -1,0 +1,34 @@
+{
+  "parent_commit": "da14ed7a9a90782e6a57e5051345e7b8badf7e56",
+  "active_receipt": "bb8168952cb3ba438ba593a4d7ab8eea35f14ec73d1ed278229dae702e7a5eb8",
+  "new_modules": {
+    "R370Y58HeightBase": {
+      "source_sha256": "53f8ffcb36feee8eb8fae0492a4912fd29b595a2fed236fbfb205fdf216c3ed2",
+      "audited_object_sha256": "47b3634724b3ac54881987a615ae9bb370ab9ec0be10da37f350271792aa341a"
+    },
+    "R370Y58HeightCRT": {
+      "source_sha256": "e0be61684b55d0476594ec797263bf0cce341492ad2b36ea7a327530a781dfeb",
+      "audited_object_sha256": "71225503e344598e669372dfda018b260ed09d3eb01ada27ee4347bf21bd6bb9"
+    },
+    "R370Y58HeightPhysical": {
+      "source_sha256": "32b421d4da6db561b105d7f398be114b48f83bbd7b06689ee7907b40dd589d10",
+      "audited_object_sha256": "7b204b511fa4eef93ed41cd2a4ca863ad339c6ee3b0b99c23356841a0a81dc9a"
+    },
+    "R370Y58HeightLastCuts": {
+      "source_sha256": "cda4e174763c23b84da257d44c9fd581260892124efb6a16357d971ca42befac",
+      "audited_object_sha256": "0c7eb0eb73a9f681691d1788efcb6c8dd6cbeaf2be9e1502fd563f439116150f"
+    },
+    "R370Y58HeightOriginHistory": {
+      "source_sha256": "28597a5335aa8b1bca2e6ea84ffd548b31667578dc2b6d613bb1c454f35f10a5",
+      "audited_object_sha256": "340eef88388a955a6b3da4aeb7ade8ca704d0a117418f66b138b901ac8ce7c62"
+    },
+    "R370Y58HeightSourceHistory": {
+      "source_sha256": "cbec57fdef3691f3fe73f268f9450e6a9e71a6e748d4865e5efdd406336dcf6c",
+      "audited_object_sha256": "ce1e5abb8c9a651d6669d4a407665ea84beb4abf6cbbc5553244dc91cb9539fc"
+    },
+    "R370Y58HeightActive": {
+      "source_sha256": "d91e057f288443794cd31019dc21af3650a1708f98947bab6d73170beb51e8d4",
+      "audited_object_sha256": "e856ee69ae7a072d79bce9210b24173b5c1013d3fd503d8581535c3d7e74443d"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+import GapSkewFast103
+namespace GapFiveCover
+open CollatzCharacterBridge.CoberturaInverted
+open Phase85Unweighted
+open GapSkewFast103 (paid)
+set_option maxHeartbeats 150000000
+set_option maxRecDepth 16384
+
+theorem middle (t : Nat) (hj : Transfer (6313148232349927+20822964865671168*t)) :
+    Converges (606062230305593066+1999004627104432128*t) → Converges (7482249756859175+24679069470425088*t) := by
+  have l := shift_meet ⟨606062230305593066,1999004627104432128⟩ 6 (xp ⟨6313148232349927,20822964865671168⟩) 1 (by decide +kernel) t
+  rw [xp_at] at l
+  change Converges (606062230305593066+1999004627104432128*t) → _ at l
+  have r := shift_meet (yp ⟨6313148232349927,20822964865671168⟩) 13 ⟨7482249756859175,24679069470425088⟩ 18 (by decide +kernel) t
+  rw [yp_at] at r
+  change _ → Converges (7482249756859175+24679069470425088*t) at r
+  intro hc
+  exact r (hj (l hc))
+#print axioms middle
+
+theorem cover3 (t : Nat)
+    (ih : Salida545875.Restricted (74370834942451536979+126214320739011526656*t)) : Transfer (74370834942451536979+126214320739011526656*t) := by
+  have hp := paid 74370834942451536979 126214320739011526656 55213986280352883 93703341895520256 t ih
+    (by decide +kernel) (by intro w; omega) (by intro w; omega)
+    (by intro w; omega) (by intro w; omega)
+  have hj : Transfer (110427972560705767+187406683791040512*t) := by
+    have hc := GapSevenExit103.collapse (862718535630513+1464114717117504*t)
+    have hL : 51+64*(862718535630513+1464114717117504*t)=55213986280352883+93703341895520256*t := by omega
+    have hR : 103+128*(862718535630513+1464114717117504*t)=110427972560705767+187406683791040512*t := by omega
+    rw [hL,hR] at hc
+    exact hc hp
+  let k : Nat := 5+9*t
+  have heJ : 6313148232349927+20822964865671168*k=110427972560705767+187406683791040512*t := by unfold k; omega
+  rw [←heJ] at hj
+  have hc := middle k hj
+  let v : Nat := 154466+262144*t
+  have ea : 178863074726995+481469424205824*v=74370834942451536979+126214320739011526656*t := by unfold v; omega
+  rw [←ea] at ih ⊢
+  apply Entrada545875Between.reduce3 v _ ih
+  have hL : 25495783736228+68630377364883*v=606062230305593066+1999004627104432128*k := by unfold v k; omega
+  have hR : 314762762177+847288609443*v=7482249756859175+24679069470425088*k := by unfold v k; omega
+  rwa [hL,hR]
+#print axioms cover3
+
+theorem cover26 (t : Nat)
+    (ih : Salida545875.Restricted (144489902019680162899+378642962217034579968*t)) : Transfer (144489902019680162899+378642962217034579968*t) := by
+  have hp := paid 144489902019680162899 378642962217034579968 107271398444530803 281110025686560768 t ih
+    (by decide +kernel) (by intro w; omega) (by intro w; omega)
+    (by intro w; omega) (by intro w; omega)
+  have hj : Transfer (214542796889061607+562220051373121536*t) := by
+    have hc := GapSevenExit103.collapse (1676115600695793+4392344151352512*t)
+    have hL : 51+64*(1676115600695793+4392344151352512*t)=107271398444530803+281110025686560768*t := by omega
+    have hR : 103+128*(1676115600695793+4392344151352512*t)=214542796889061607+562220051373121536*t := by omega
+    rw [hL,hR] at hc
+    exact hc hp
+  let k : Nat := 10+27*t
+  have heJ : 6313148232349927+20822964865671168*k=214542796889061607+562220051373121536*t := by unfold k; omega
+  rw [←heJ] at hj
+  have hc := middle k hj
+  let v : Nat := 100033+262144*t
+  have ea : 1409284936586323+1444408272617472*v=144489902019680162899+378642962217034579968*t := by unfold v; omega
+  rw [←ea] at ih ⊢
+  apply Entrada545875Between.reduce26 v _ ih
+  have hL : 200884525890929+205891132094649*v=606062230305593066+1999004627104432128*k := by unfold v k; omega
+  have hR : 2480055875198+2541865828329*v=7482249756859175+24679069470425088*k := by unfold v k; omega
+  rwa [hL,hR]
+#print axioms cover26
+
+theorem cover60 (t : Nat)
+    (ih : Salida545875.Restricted (999942520361869399123+1135928886651103739904*t)) : Transfer (999942520361869399123+1135928886651103739904*t) := by
+  have hp := paid 999942520361869399123 1135928886651103739904 742371826847501427 843330077059682304 t ih
+    (by decide +kernel) (by intro w; omega) (by intro w; omega)
+    (by intro w; omega) (by intro w; omega)
+  have hj : Transfer (1484743653695002855+1686660154119364608*t) := by
+    have hc := GapSevenExit103.collapse (11599559794492209+13177032454057536*t)
+    have hL : 51+64*(11599559794492209+13177032454057536*t)=742371826847501427+843330077059682304*t := by omega
+    have hR : 103+128*(11599559794492209+13177032454057536*t)=1484743653695002855+1686660154119364608*t := by omega
+    rw [hL,hR] at hc
+    exact hc hp
+  let k : Nat := 71+81*t
+  have heJ : 6313148232349927+20822964865671168*k=1484743653695002855+1686660154119364608*t := by unfold k; omega
+  rw [←heJ] at hj
+  have hc := middle k hj
+  let v : Nat := 230761+262144*t
+  have ea : 3228169428030547+4333224817852416*v=999942520361869399123+1135928886651103739904*t := by unfold v; omega
+  rw [←ea] at ih ⊢
+  apply Entrada545875Between.reduce60 v _ ih
+  have hL : 460154840380487+617673396283947*v=606062230305593066+1999004627104432128*k := by unfold v k; omega
+  have hR : 5680923955316+7625597484987*v=7482249756859175+24679069470425088*k := by unfold v k; omega
+  rwa [hL,hR]
+#print axioms cover60
+end GapFiveCover

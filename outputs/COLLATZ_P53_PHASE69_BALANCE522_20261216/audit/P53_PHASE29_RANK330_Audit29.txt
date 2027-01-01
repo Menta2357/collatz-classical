@@ -1,0 +1,673 @@
+CollatzResidualBase0Rank0P53Phase39_677.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0Rank0P53Phase39_677.Remaining0
+CollatzResidualBase0Rank0P53Phase39_677.outsideNeed29 : ¬P53Weighted.Need 29
+def P53Local29.Live : Nat → Prop :=
+fun i =>
+  P53Weighted.Need i ∧
+    ¬(CollatzResidualBase0Rank0P53Phase39_677.Prior i ∨ CollatzResidualBase0Rank0P53Phase39_677.Added i)
+def P53Local29.Exterior : Prop :=
+∀ (j : Nat), P53Local29.Live j → ¬P53Local29.Target j → CollatzCharacterBridge.CoberturaInverted.Transfer j
+def P53Local29.Target : Nat → Prop :=
+fun i => i % 2048 = 29
+def P53Local29.Use : Nat → Nat → Prop :=
+fun a j =>
+  AutoRank.Edge P53Local29.rows j a ∧
+    ¬P53Local29.Target j ∧ (P53Repair677.Allowed j ∨ CollatzCharacterBridge.CoberturaInverted.Transfer j)
+def P53Local29.IH : Nat → Prop :=
+fun a =>
+  ∀ (j : Nat),
+    P53Local29.Live j →
+      ¬P53Local29.Target j →
+        4096 * P53Local29.rank j < 729 * P53Local29.rank a → CollatzCharacterBridge.CoberturaInverted.Transfer j
+inductive P53Local29.Route : Nat → Nat → Nat → Nat → Prop
+number of parameters: 2
+constructors:
+P53Local29.Route.finish : ∀ {a lim x : Nat},
+  P53Local345.Meet lim x (CollatzCharacterBridge.CoberturaInverted.Y a) → P53Local29.Route a lim x 0
+P53Local29.Route.step : ∀ {a lim x j n : Nat},
+  P53Local345.Meet lim x (CollatzCharacterBridge.CoberturaInverted.X j) →
+    P53Local29.Use a j →
+      P53Local29.Route a lim (CollatzCharacterBridge.CoberturaInverted.Y j) n → P53Local29.Route a lim x (n + 1)
+def P53Local345.Meet : Nat → Nat → Nat → Prop :=
+fun limit x y =>
+  ∃ k l z o p b e w v, k ≤ limit ∧ l ≤ limit ∧ Base0Variable620.Path x k z o b w ∧ Base0Variable620.Path y l z p e v
+P53Local29.decomposition : P53Repair677.rows = P53Local29.front ++ (P53Local29.trials ++ P53Local29.back)
+'P53Local29.decomposition' does not depend on any axioms
+P53Local29.counts : P53Local29.trials.length = 32 ∧ P53Local29.clean.length = 330
+'P53Local29.counts' does not depend on any axioms
+P53Local29.preserve13 : P53Local29.back = Phase13.uniformRows ++ List.drop 4 P53Local29.back
+'P53Local29.preserve13' does not depend on any axioms
+P53Local29.checked330 : P53Local29.clean.all (AutoRank.check P53Repair677.weights) = true
+'P53Local29.checked330' depends on axioms: [propext]
+P53Local29.contraction330 {i j : Nat} (e : AutoRank.Edge P53Local29.clean j i) :
+  4096 * P53Local29.rank330 j < 729 * P53Local29.rank330 i
+'P53Local29.contraction330' depends on axioms: [propext, Quot.sound]
+P53Local29.wf330 : WellFounded (AutoRank.Edge P53Local29.clean)
+'P53Local29.wf330' depends on axioms: [propext, Quot.sound]
+P53Local29.noCycle330 (i : Nat) : ¬Relation.TransGen (AutoRank.Edge P53Local29.clean) i i
+'P53Local29.noCycle330' depends on axioms: [propext, Quot.sound]
+P53Local29.fourOnly (t : Nat)
+  (ih :
+    ∀ (j : Nat),
+      AutoRank.Edge P53Local29.clean j (13 + 2048 * t) →
+        4096 * P53Local29.rank330 j < 729 * P53Local29.rank330 (13 + 2048 * t) →
+          CollatzCharacterBridge.CoberturaInverted.Transfer j) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (13 + 2048 * t)
+'P53Local29.fourOnly' depends on axioms: [propext, Quot.sound]
+P53Local29.incoming1 (t : Nat) : AutoRank.Edge P53Local29.clean (3727389 + 10871635968 * t) (1 + 6144 * t)
+'P53Local29.incoming1' depends on axioms: [propext]
+P53Local29.frozenLimit (w : Nat) (h : 4096 * (w * (2 * 3727389 + 1)) < 729 * P53Local29.rank330 1) : w ≤ 1
+'P53Local29.frozenLimit' depends on axioms: [propext, Quot.sound]
+P53Local29.size340 : P53Local29.rows.length = 340
+'P53Local29.size340' depends on axioms: [propext]
+P53Local29.checked : P53Local29.rows.all (AutoRank.check P53Local29.weights) = true
+'P53Local29.checked' depends on axioms: [propext]
+P53Local29.contraction {i j : Nat} (e : AutoRank.Edge P53Local29.rows j i) :
+  4096 * P53Local29.rank j < 729 * P53Local29.rank i
+'P53Local29.contraction' depends on axioms: [propext, Quot.sound]
+P53Local29.strict {i j : Nat} (e : AutoRank.Edge P53Local29.rows j i) : P53Local29.rank j < P53Local29.rank i
+'P53Local29.strict' depends on axioms: [propext, Quot.sound]
+P53Local29.wf340 : WellFounded (AutoRank.Edge P53Local29.rows)
+'P53Local29.wf340' depends on axioms: [propext, Quot.sound]
+P53Local29.noCycle340 (i : Nat) : ¬Relation.TransGen (AutoRank.Edge P53Local29.rows) i i
+'P53Local29.noCycle340' depends on axioms: [propext, Quot.sound]
+P53Local29.oldEdge {i j : Nat} (e : AutoRank.Edge P53Local29.clean j i) : AutoRank.Edge P53Local29.rows j i
+'P53Local29.oldEdge' does not depend on any axioms
+P53Local29.paidIncoming (t : Nat) :
+  4096 * P53Local29.rank (3727389 + 10871635968 * t) < 729 * P53Local29.rank (1 + 6144 * t)
+'P53Local29.paidIncoming' depends on axioms: [propext, Quot.sound]
+P53Local29.edgeNew (r : Four.Row) (mem : r ∈ P53Local29.extra) (t : Nat) :
+  AutoRank.Edge P53Local29.rows (r.b + r.s * t) (r.a + r.d * t)
+'P53Local29.edgeNew' does not depend on any axioms
+P53Local29.critical : AutoRank.Edge P53Local29.rows 34043479 2077
+'P53Local29.critical' depends on axioms: [propext]
+P53Local29.newMinimum (w : Nat) (h : 4096 * (2 * 34043479 + 1) < 729 * (w * (2 * 2077 + 1))) : 92072 ≤ w
+'P53Local29.newMinimum' depends on axioms: [propext, Quot.sound]
+P53Local29.incompatibleFrozen (w : Nat) (h : 4096 * (w * (2 * 3727389 + 1)) < 729 * P53Local29.rank330 1)
+  (g : 4096 * (2 * 34043479 + 1) < 729 * (w * (2 * 2077 + 1))) : False
+'P53Local29.incompatibleFrozen' depends on axioms: [propext, Quot.sound]
+P53Local29.pay {a j : Nat} (ih : P53Local29.IH a) (ok : P53Local29.Use a j) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer j
+'P53Local29.pay' depends on axioms: [propext, Quot.sound]
+P53Local29.runRoute {a lim x n : Nat} (ih : P53Local29.IH a) (route : P53Local29.Route a lim x n) :
+  CollatzCharacterBridge.CoberturaInverted.Converges x →
+    CollatzCharacterBridge.CoberturaInverted.Converges (CollatzCharacterBridge.CoberturaInverted.Y a)
+'P53Local29.runRoute' depends on axioms: [propext, Quot.sound]
+P53Local29.source (a p t b d : Nat) (ok : P53N17.Allowed b d) (n1075 : b % d.gcd 2048 ≠ 1075 % d.gcd 2048)
+  (n199 : b % d.gcd 256 ≠ 199 % d.gcd 256) (n7 : b % d.gcd 2048 ≠ 7 % d.gcd 2048)
+  (n941 : b % d.gcd 2048 ≠ 941 % d.gcd 2048) (n283 : b % d.gcd 2048 ≠ 283 % d.gcd 2048)
+  (n13 : b % d.gcd 2048 ≠ 13 % d.gcd 2048) (n21 : b % d.gcd 2048 ≠ 21 % d.gcd 2048)
+  (n25 : b % d.gcd 2048 ≠ 25 % d.gcd 2048) (n1 : b % d.gcd 2048 ≠ 1 % d.gcd 2048)
+  (n27 : b % d.gcd 2048 ≠ 27 % d.gcd 2048) (n31 : b % d.gcd 2048 ≠ 31 % d.gcd 2048)
+  (n33 : b % d.gcd 2048 ≠ 33 % d.gcd 2048) (n37 : b % d.gcd 2048 ≠ 37 % d.gcd 2048)
+  (n39 : b % d.gcd 2048 ≠ 39 % d.gcd 2048) (n677 : b % d.gcd 2048 ≠ 677 % d.gcd 2048)
+  (n29 : b % d.gcd 2048 ≠ 29 % d.gcd 2048) (mem : { a := a, d := p, b := b, s := d } ∈ P53Local29.extra) :
+  P53Local29.Use (a + p * t) (b + d * t)
+'P53Local29.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local29.path0_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (2077 + 6144 * t)) 3 (7013 + 20736 * t) 2 7 "OEO"
+'P53Local29.path0_0' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (265969 + 786432 * t)) 10 (7013 + 20736 * t) 2 131
+    "OEEEEEEOEE"
+'P53Local29.path0_1' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (265969 + 786432 * t)) 9 (30674315 + 90699264 * t) 7
+    2059 "OOOOOOOEE"
+'P53Local29.path0_2' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (1196863 + 3538944 * t)) 8 (30674315 + 90699264 * t)
+    7 2123 "OOOOOOEO"
+'P53Local29.path0_3' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_4 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (1196863 + 3538944 * t)) 0 (32315321 + 95551488 * t)
+    0 0 ""
+'P53Local29.path0_4' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_5 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (19149819 + 56623104 * t)) 4
+    (32315321 + 95551488 * t) 2 5 "OOEE"
+'P53Local29.path0_5' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_6 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (19149819 + 56623104 * t)) 12
+    (3408257 + 10077696 * t) 3 2081 "OEEOEEEEEEEO"
+'P53Local29.path0_6' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_7 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (598431 + 1769472 * t)) 7 (3408257 + 10077696 * t) 5
+    211 "OOOOOEE"
+'P53Local29.path0_7' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_8 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (598431 + 1769472 * t)) 12 (106508 + 314928 * t) 3
+    29 "OEOOEEEEEEEE"
+'P53Local29.path0_8' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_9 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (149605 + 442368 * t)) 10 (106508 + 314928 * t) 5
+    1661 "OEOEEEOOEO"
+'P53Local29.path0_9' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_10 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (149605 + 442368 * t)) 7 (2556155 + 7558272 * t) 4
+    85 "OOEOOEE"
+'P53Local29.path0_10' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_11 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (852051 + 2519424 * t)) 0 (2556155 + 7558272 * t) 0
+    0 ""
+'P53Local29.path0_11' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_12 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (852051 + 2519424 * t)) 7 (539189 + 1594323 * t) 1 1
+    "OEEEEEE"
+'P53Local29.path0_12' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_13 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (224407 + 663552 * t)) 13 (539189 + 1594323 * t) 8
+    20185 "OOOEOEOEOEEOO"
+'P53Local29.path0_13' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_14 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (224407 + 663552 * t)) 0 (6059009 + 17915904 * t) 0
+    0 ""
+'P53Local29.path0_14' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_15 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (12766305 + 37748736 * t)) 9
+    (6059009 + 17915904 * t) 4 331 "OEEEOOOEE"
+'P53Local29.path0_15' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_16 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (12766305 + 37748736 * t)) 18
+    (25880960 + 76527504 * t) 9 89075 "OOOOEEOEEOOEOEEOEE"
+'P53Local29.path0_16' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_17 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (34043479 + 100663296 * t)) 21
+    (25880960 + 76527504 * t) 12 4393321 "OOOEOEEOOEOEOEOEOEOEO"
+'P53Local29.path0_17' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_18 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (34043479 + 100663296 * t)) 21 (11834 + 34992 * t) 3
+    37 "OEOEOEEEEEEEEEEEEEEEE"
+'P53Local29.path0_18' depends on axioms: [propext, Quot.sound]
+P53Local29.path0_19 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (2077 + 6144 * t)) 7 (11834 + 34992 * t) 3 79
+    "OOEEEEO"
+'P53Local29.path0_19' depends on axioms: [propext, Quot.sound]
+P53Local29.route2077 (t : Nat) :
+  P53Local29.Route (2077 + 6144 * t) 21 (CollatzCharacterBridge.CoberturaInverted.X (2077 + 6144 * t)) 9
+'P53Local29.route2077' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local29.path1_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (4125 + 6144 * t)) 3 (13925 + 20736 * t) 2 7 "OEO"
+'P53Local29.path1_0' depends on axioms: [propext, Quot.sound]
+P53Local29.path1_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (8251 + 12288 * t)) 4 (13925 + 20736 * t) 2 5 "OOEE"
+'P53Local29.path1_1' depends on axioms: [propext, Quot.sound]
+P53Local29.path1_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (8251 + 12288 * t)) 10 (17624 + 26244 * t) 4 419
+    "OEEOEEOOEE"
+'P53Local29.path1_2' depends on axioms: [propext, Quot.sound]
+P53Local29.path1_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (4125 + 6144 * t)) 9 (17624 + 26244 * t) 4 493
+    "OOEEEEOEO"
+'P53Local29.path1_3' depends on axioms: [propext, Quot.sound]
+P53Local29.route4125 (t : Nat) :
+  P53Local29.Route (4125 + 6144 * t) 10 (CollatzCharacterBridge.CoberturaInverted.X (4125 + 6144 * t)) 1
+'P53Local29.route4125' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local29.liveSplit {i : Nat} (h : P53Local29.Target i) (hn : P53Weighted.Need i) :
+  (∃ t, i = 2077 + 6144 * t) ∨ ∃ t, i = 4125 + 6144 * t
+'P53Local29.liveSplit' depends on axioms: [propext, Quot.sound]
+P53Local29.phase29 (i : Nat) (p : P53Local29.Target i) (need : P53Weighted.Need i) (ih : P53Local29.IH i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'P53Local29.phase29' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local29.strictCalls (i : Nat) (p : P53Local29.Target i) (need : P53Weighted.Need i)
+  (ih :
+    ∀ (j : Nat),
+      P53Local29.Live j →
+        ¬P53Local29.Target j →
+          P53Local29.rank j < P53Local29.rank i → CollatzCharacterBridge.CoberturaInverted.Transfer j) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'P53Local29.strictCalls' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local29.fromExterior (ext : P53Local29.Exterior) (i : Nat) (p : P53Local29.Target i) (need : P53Weighted.Need i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'P53Local29.fromExterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local29.freshOfSafe {i : Nat} (p : i % 2048 = 29) (hs : P53Three.Safe i) : P53Local29.Live i ∧ P53Local29.Target i
+'P53Local29.freshOfSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local29.fresh2077 (t : Nat) : P53Local29.Live (2077 + 55296 * t) ∧ P53Local29.Target (2077 + 55296 * t)
+'P53Local29.fresh2077' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local29.fresh4125 (t : Nat) : P53Local29.Live (4125 + 55296 * t) ∧ P53Local29.Target (4125 + 55296 * t)
+'P53Local29.fresh4125' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local29.cleanMatch :
+  P53Local29.clean =
+    let y :=
+      let y :=
+        let y :=
+          let y :=
+            let y :=
+              let y :=
+                [{ a := 2725, d := 6144, b := 2093473, s := 4718592 },
+                  { a := 2725, d := 6144, b := 2791291, s := 6291456 },
+                  { a := 2725, d := 6144, b := 147193, s := 331776 }, { a := 4773, d := 6144, b := 9547, s := 12288 },
+                  { a := 4773, d := 6144, b := 76381, s := 98304 }, { a := 4773, d := 6144, b := 229141, s := 294912 }];
+              { a := 7, d := 2048, b := 2269, s := 589824 } ::
+                { a := 2725, d := 6144, b := 348913, s := 786432 } ::
+                  { a := 2725, d := 6144, b := 1570111, s := 3538944 } ::
+                    { a := 2725, d := 6144, b := 7065501, s := 15925248 } ::
+                      { a := 2725, d := 6144, b := 33495649, s := 75497472 } :: y;
+            let y :=
+              { a := 7, d := 2048, b := 1137, s := 294912 } ::
+                { a := 7, d := 2048, b := 48541, s := 12582912 } ::
+                  { a := 7, d := 2048, b := 46075, s := 11943936 } ::
+                    { a := 7, d := 2048, b := 319, s := 82944 } ::
+                      { a := 7, d := 2048, b := 145381, s := 37748736 } :: y;
+            { a := 2085, d := 6144, b := 100117, s := 294912 } ::
+              { a := 39, d := 2048, b := 2881, s := 147456 } ::
+                { a := 39, d := 2048, b := 23053, s := 1179648 } ::
+                  { a := 39, d := 2048, b := 2877, s := 147456 } ::
+                    { a := 39, d := 2048, b := 61369, s := 3145728 } :: y;
+          let y :=
+            let y :=
+              { a := 37, d := 6144, b := 907, s := 147456 } ::
+                { a := 37, d := 6144, b := 7261, s := 1179648 } ::
+                  { a := 37, d := 6144, b := 2721, s := 442368 } ::
+                    { a := 2085, d := 6144, b := 4171, s := 12288 } ::
+                      { a := 2085, d := 6144, b := 14079, s := 41472 } ::
+                        { a := 2085, d := 6144, b := 4271893, s := 12582912 } :: y;
+            { a := 33, d := 2048, b := 19477, s := 1179648 } ::
+              { a := 37, d := 6144, b := 19417, s := 3145728 } ::
+                { a := 37, d := 6144, b := 331771, s := 53747712 } ::
+                  { a := 37, d := 6144, b := 1819, s := 294912 } ::
+                    { a := 37, d := 6144, b := 12283, s := 1990656 } :: y;
+          let y :=
+            { a := 33, d := 2048, b := 2449, s := 147456 } ::
+              { a := 33, d := 2048, b := 4233189, s := 254803968 } ::
+                { a := 33, d := 2048, b := 418087, s := 25165824 } ::
+                  { a := 33, d := 2048, b := 811, s := 49152 } :: { a := 33, d := 2048, b := 2739, s := 165888 } :: y;
+          { a := 33, d := 2048, b := 2811, s := 165888 } ::
+            { a := 33, d := 2048, b := 3745, s := 221184 } ::
+              { a := 33, d := 2048, b := 415, s := 24576 } ::
+                { a := 33, d := 2048, b := 4953, s := 294912 } :: { a := 33, d := 2048, b := 115, s := 6912 } :: y;
+        let y :=
+          let y :=
+            let y :=
+              { a := 31, d := 4096, b := 763, s := 98304 } ::
+                { a := 33, d := 2048, b := 625, s := 36864 } ::
+                  { a := 33, d := 2048, b := 213589, s := 12582912 } ::
+                    { a := 33, d := 2048, b := 351, s := 20736 } ::
+                      { a := 33, d := 2048, b := 1875, s := 110592 } ::
+                        { a := 33, d := 2048, b := 22501, s := 1327104 } :: y;
+            { a := 27, d := 2048, b := 435289, s := 31850496 } ::
+              { a := 27, d := 2048, b := 2751451, s := 201326592 } ::
+                { a := 31, d := 4096, b := 9177, s := 1179648 } ::
+                  { a := 31, d := 4096, b := 69693, s := 8957952 } ::
+                    { a := 31, d := 4096, b := 1566229, s := 201326592 } :: y;
+          let y :=
+            { a := 27, d := 2048, b := 2756167, s := 201326592 } ::
+              { a := 27, d := 2048, b := 3027, s := 221184 } ::
+                { a := 27, d := 2048, b := 4033, s := 294912 } ::
+                  { a := 27, d := 2048, b := 6045, s := 442368 } ::
+                    { a := 27, d := 2048, b := 687865, s := 50331648 } :: y;
+          { a := 2049, d := 6144, b := 131185, s := 393216 } ::
+            { a := 2049, d := 6144, b := 1049485, s := 3145728 } ::
+              { a := 2049, d := 6144, b := 33583525, s := 100663296 } ::
+                { a := 2049, d := 6144, b := 3542011, s := 10616832 } ::
+                  { a := 27, d := 2048, b := 1345, s := 98304 } :: y;
+        let y :=
+          let y :=
+            { a := 1, d := 6144, b := 38497, s := 113246208 } ::
+              { a := 1, d := 6144, b := 1597, s := 4718592 } ::
+                { a := 1, d := 6144, b := 43, s := 147456 } ::
+                  { a := 1, d := 6144, b := 349, s := 1179648 } :: { a := 1, d := 6144, b := 85, s := 294912 } :: y;
+          { a := 1, d := 6144, b := 4953, s := 14155776 } ::
+            { a := 1, d := 6144, b := 1081, s := 3145728 } ::
+              { a := 1, d := 6144, b := 1617, s := 4718592 } ::
+                { a := 1, d := 6144, b := 3727389, s := 10871635968 } ::
+                  { a := 1, d := 6144, b := 601, s := 1769472 } :: y;
+        let y :=
+          { a := 1, d := 6144, b := 73, s := 196608 } ::
+            { a := 1, d := 6144, b := 14203, s := 37748736 } ::
+              { a := 1, d := 6144, b := 93, s := 248832 } ::
+                { a := 1, d := 6144, b := 61, s := 165888 } :: { a := 1, d := 6144, b := 139, s := 393216 } :: y;
+        { a := 25, d := 2048, b := 1857, s := 147456 } ::
+          { a := 25, d := 2048, b := 9907, s := 786432 } ::
+            { a := 25, d := 2048, b := 4179, s := 331776 } ::
+              { a := 1, d := 6144, b := 37, s := 98304 } :: { a := 1, d := 6144, b := 339, s := 884736 } :: y;
+      let y :=
+        let y :=
+          let y :=
+            let y :=
+              { a := 25, d := 2048, b := 265, s := 20736 } ::
+                { a := 25, d := 2048, b := 20155, s := 1572864 } ::
+                  { a := 25, d := 2048, b := 5035, s := 393216 } ::
+                    { a := 25, d := 2048, b := 322225, s := 25165824 } ::
+                      { a := 25, d := 2048, b := 50973, s := 3981312 } ::
+                        { a := 25, d := 2048, b := 60411, s := 4718592 } :: y;
+            { a := 25, d := 2048, b := 166873, s := 12582912 } ::
+              { a := 25, d := 2048, b := 2534395, s := 191102976 } ::
+                { a := 25, d := 2048, b := 26397, s := 1990656 } ::
+                  { a := 25, d := 2048, b := 11731, s := 884736 } :: { a := 25, d := 2048, b := 157, s := 12288 } :: y;
+          let y :=
+            { a := 21, d := 2048, b := 153109, s := 14155776 } ::
+              { a := 21, d := 2048, b := 17011, s := 1572864 } ::
+                { a := 25, d := 2048, b := 985, s := 73728 } ::
+                  { a := 25, d := 2048, b := 4435, s := 331776 } ::
+                    { a := 25, d := 2048, b := 10507, s := 786432 } :: y;
+          { a := 21, d := 2048, b := 9693, s := 884736 } ::
+            { a := 21, d := 2048, b := 1813, s := 165888 } ::
+              { a := 21, d := 2048, b := 339, s := 31104 } ::
+                { a := 21, d := 2048, b := 265, s := 24576 } :: { a := 21, d := 2048, b := 16149, s := 1492992 } :: y;
+        let y :=
+          let y :=
+            { a := 21, d := 2048, b := 32829, s := 2985984 } ::
+              { a := 21, d := 2048, b := 12967, s := 1179648 } ::
+                { a := 21, d := 2048, b := 1617, s := 147456 } ::
+                  { a := 21, d := 2048, b := 14559, s := 1327104 } :: { a := 21, d := 2048, b := 807, s := 73728 } :: y;
+          { a := 13, d := 2048, b := 93, s := 13824 } ::
+            { a := 125725136747920421460999702454947064454061, d := 125725136747920421460999702454947161309184,
+                b := 48442178143512370807781249982185205043359, s := 48442178143512370807781249982185242361856 } ::
+              { a := 125725136747920421460999702454947064454061, d := 125725136747920421460999702454947161309184,
+                  b := 5040368888782875344934003960956932374571, s := 5040368888782875344934003960956936257536 } ::
+                { a := 21, d := 2048, b := 2161, s := 196608 } ::
+                  { a := 21, d := 2048, b := 276697, s := 25165824 } :: y;
+        let y :=
+          { a := 9223372036757920685, d := 9223372036854775808, b := 369768517786189873, s := 369768517790072832 } ::
+            { a := 125725136747920421460999702454947064454061, d := 125725136747920421460999702454947161309184,
+                b := 8621666959624149980193489071536380487453, s := 8621666959624149980193489071536387129344 } ::
+              { a := 13, d := 2048, b := 1345, s := 196608 } ::
+                { a := 13, d := 2048, b := 24223, s := 3538944 } :: { a := 13, d := 2048, b := 2269, s := 331776 } :: y;
+        { a := 7, d := 262144, b := 31, s := 995328 } ::
+          { a := 6151, d := 131072, b := 1297, s := 27648 } ::
+            { a := 6151, d := 131072, b := 11679, s := 248832 } ::
+              { a := 8199, d := 32768, b := 1729, s := 6912 } :: { a := 8199, d := 32768, b := 13837, s := 55296 } :: y;
+      let y :=
+        let y :=
+          let y :=
+            { a := 547, d := 576, b := 3786525, s := 3981312 } ::
+              { a := 547, d := 576, b := 1682899, s := 1769472 } ::
+                { a := 199, d := 256, b := 99, s := 128 } ::
+                  { a := 2503, d := 6912, b := 53413, s := 147456 } ::
+                    { a := 2503, d := 6912, b := 480723, s := 1327104 } ::
+                      { a := 7, d := 262144, b := 1, s := 55296 } :: y;
+          { a := 547, d := 576, b := 631123, s := 663552 } ::
+            { a := 547, d := 576, b := 70123, s := 73728 } ::
+              { a := 547, d := 576, b := 420741, s := 442368 } ::
+                { a := 547, d := 576, b := 2243955, s := 2359296 } ::
+                  { a := 547, d := 576, b := 140241, s := 147456 } :: y;
+        let y :=
+          { a := 483, d := 576, b := 1486293, s := 1769472 } ::
+            { a := 483, d := 576, b := 3344157, s := 3981312 } ::
+              { a := 483, d := 576, b := 1486291, s := 1769472 } ::
+                { a := 547, d := 576, b := 93499, s := 98304 } ::
+                  { a := 547, d := 576, b := 4487995, s := 4718592 } :: y;
+        { a := 483, d := 576, b := 123859, s := 147456 } ::
+          { a := 483, d := 576, b := 247717, s := 294912 } ::
+            { a := 483, d := 576, b := 1114725, s := 1327104 } ::
+              { a := 483, d := 576, b := 5945203, s := 7077888 } ::
+                { a := 483, d := 576, b := 1981725, s := 2359296 } :: y;
+      let y :=
+        let y :=
+          { a := 355, d := 576, b := 1093075, s := 1769472 } ::
+            { a := 483, d := 576, b := 10321, s := 12288 } ::
+              { a := 483, d := 576, b := 185791, s := 221184 } ::
+                { a := 483, d := 576, b := 2972667, s := 3538944 } ::
+                  { a := 483, d := 576, b := 23223, s := 27648 } :: y;
+        { a := 355, d := 576, b := 15181, s := 24576 } ::
+          { a := 355, d := 576, b := 409905, s := 663552 } ::
+            { a := 355, d := 576, b := 5829769, s := 9437184 } ::
+              { a := 355, d := 576, b := 2914873, s := 4718592 } ::
+                { a := 355, d := 576, b := 2459421, s := 3981312 } :: y;
+      let y :=
+        { a := 291, d := 576, b := 99607, s := 196608 } ::
+          { a := 291, d := 576, b := 896469, s := 1769472 } ::
+            { a := 291, d := 576, b := 2017053, s := 3981312 } ::
+              { a := 291, d := 576, b := 896467, s := 1769472 } :: { a := 355, d := 576, b := 1897, s := 3072 } :: y;
+      { a := 291, d := 576, b := 28017, s := 55296 } ::
+        { a := 291, d := 576, b := 398473, s := 786432 } ::
+          { a := 291, d := 576, b := 796939, s := 1572864 } ::
+            { a := 291, d := 576, b := 149413, s := 294912 } :: { a := 291, d := 576, b := 1792953, s := 3538944 } :: y;
+    let y :=
+      let y :=
+        let y :=
+          let y :=
+            let y :=
+              { a := 163, d := 576, b := 318519, s := 1119744 } ::
+                { a := 163, d := 576, b := 1698771, s := 5971968 } ::
+                  { a := 163, d := 576, b := 47187, s := 165888 } ::
+                    { a := 163, d := 576, b := 41937, s := 147456 } ::
+                      { a := 163, d := 576, b := 1132317, s := 3981312 } ::
+                        { a := 163, d := 576, b := 503251, s := 1769472 } :: y;
+            { a := 163, d := 576, b := 13981, s := 49152 } ::
+              { a := 163, d := 576, b := 566257, s := 1990656 } ::
+                { a := 163, d := 576, b := 9060123, s := 31850496 } ::
+                  { a := 163, d := 576, b := 1274079, s := 4478976 } ::
+                    { a := 163, d := 576, b := 6795091, s := 23887872 } :: y;
+          let y :=
+            { a := 99, d := 576, b := 1035219, s := 5971968 } ::
+              { a := 99, d := 576, b := 28755, s := 165888 } ::
+                { a := 99, d := 576, b := 17035, s := 98304 } ::
+                  { a := 99, d := 576, b := 57495, s := 331776 } ::
+                    { a := 99, d := 576, b := 306643, s := 1769472 } :: y;
+          { a := 99, d := 576, b := 460095, s := 2654208 } ::
+            { a := 99, d := 576, b := 817945, s := 4718592 } ::
+              { a := 99, d := 576, b := 655095, s := 3779136 } ::
+                { a := 99, d := 576, b := 1635891, s := 9437184 } ::
+                  { a := 99, d := 576, b := 6211321, s := 35831808 } :: y;
+        let y :=
+          let y :=
+            { a := 451, d := 576, b := 115132712733, s := 146767085568 } ::
+              { a := 451, d := 576, b := 51170094547, s := 65229815808 } ::
+                { a := 451, d := 576, b := 115665, s := 147456 } ::
+                  { a := 451, d := 576, b := 3122973, s := 3981312 } ::
+                    { a := 451, d := 576, b := 1387987, s := 1769472 } ::
+                      { a := 99, d := 576, b := 51121, s := 294912 } :: y;
+          { a := 451, d := 576, b := 690796277587, s := 880602513408 } ::
+            { a := 451, d := 576, b := 32381075511, s := 41278242816 } ::
+              { a := 451, d := 576, b := 172699069395, s := 220150628352 } ::
+                { a := 451, d := 576, b := 4797196371, s := 6115295232 } ::
+                  { a := 451, d := 576, b := 4264174545, s := 5435817984 } :: y;
+        let y :=
+          { a := 451, d := 576, b := 12492699, s := 15925248 } ::
+            { a := 451, d := 576, b := 1421391517, s := 1811939328 } ::
+              { a := 451, d := 576, b := 57566356465, s := 73383542784 } ::
+                { a := 451, d := 576, b := 921061703451, s := 1174136684544 } ::
+                  { a := 451, d := 576, b := 129524302047, s := 165112971264 } :: y;
+        { a := 259, d := 576, b := 88699, s := 196608 } ::
+          { a := 259, d := 576, b := 1419193, s := 3145728 } ::
+            { a := 451, d := 576, b := 38557, s := 49152 } ::
+              { a := 451, d := 576, b := 173509, s := 221184 } ::
+                { a := 451, d := 576, b := 1388077, s := 1769472 } :: y;
+      let y :=
+        let y :=
+          let y :=
+            { a := 67, d := 576, b := 1447, s := 12288 } ::
+              { a := 67, d := 576, b := 11581, s := 98304 } ::
+                { a := 259, d := 576, b := 519, s := 1152 } ::
+                  { a := 259, d := 576, b := 9355, s := 20736 } ::
+                    { a := 259, d := 576, b := 7185241, s := 15925248 } ::
+                      { a := 259, d := 576, b := 168403, s := 373248 } :: y;
+          { a := 3, d := 192, b := 61, s := 3072 } ::
+            { a := 67, d := 576, b := 92689, s := 786432 } ::
+              { a := 67, d := 576, b := 104275, s := 884736 } ::
+                { a := 67, d := 576, b := 4887, s := 41472 } :: { a := 67, d := 576, b := 26067, s := 221184 } :: y;
+        let y :=
+          { a := 379221, d := 589824, b := 35551, s := 55296 } ::
+            { a := 379221, d := 589824, b := 284413, s := 442368 } ::
+              { a := 379221, d := 589824, b := 94803, s := 147456 } ::
+                { a := 575829, d := 589824, b := 1535545, s := 1572864 } :: { a := 3, d := 192, b := 7, s := 384 } :: y;
+        { a := 182613, d := 589824, b := 136957, s := 442368 } ::
+          { a := 182613, d := 589824, b := 45651, s := 147456 } ::
+            { a := 379221, d := 589824, b := 426625, s := 663552 } ::
+              { a := 379221, d := 589824, b := 18202641, s := 28311552 } ::
+                { a := 379221, d := 589824, b := 8639143, s := 13436928 } :: y;
+      let y :=
+        let y :=
+          { a := 117077, d := 196608, b := 234151, s := 393216 } ::
+            { a := 182613, d := 589824, b := 205441, s := 663552 } ::
+              { a := 182613, d := 589824, b := 8765457, s := 28311552 } ::
+                { a := 182613, d := 589824, b := 4160167, s := 13436928 } ::
+                  { a := 182613, d := 589824, b := 17119, s := 55296 } :: y;
+        { a := 117077, d := 196608, b := 131713, s := 221184 } ::
+          { a := 117077, d := 196608, b := 5619729, s := 9437184 } ::
+            { a := 117077, d := 196608, b := 2667175, s := 4478976 } ::
+              { a := 117077, d := 196608, b := 8429541, s := 14155776 } ::
+                { a := 117077, d := 196608, b := 296349, s := 497664 } :: y;
+      let y :=
+        { a := 51541, d := 196608, b := 824665, s := 3145728 } ::
+          { a := 51541, d := 196608, b := 7421991, s := 28311552 } ::
+            { a := 51541, d := 196608, b := 4831, s := 18432 } ::
+              { a := 51541, d := 196608, b := 38653, s := 147456 } ::
+                { a := 51541, d := 196608, b := 12883, s := 49152 } :: y;
+      { a := 149845, d := 196608, b := 38360497, s := 50331648 } ::
+        { a := 149845, d := 196608, b := 61446099, s := 80621568 } ::
+          { a := 149845, d := 196608, b := 1706835, s := 2239488 } ::
+            { a := 149845, d := 196608, b := 19180243, s := 25165824 } ::
+              { a := 51541, d := 196608, b := 57985, s := 221184 } :: y;
+    let y :=
+      let y :=
+        let y :=
+          let y :=
+            { a := 18773, d := 196608, b := 47517, s := 497664 } ::
+              { a := 18773, d := 196608, b := 37543, s := 393216 } ::
+                { a := 84309, d := 196608, b := 1011763, s := 2359296 } ::
+                  { a := 84309, d := 196608, b := 21584347, s := 50331648 } ::
+                    { a := 84309, d := 196608, b := 8094163, s := 18874368 } ::
+                      { a := 149845, d := 196608, b := 168577, s := 221184 } :: y;
+          { a := 18773, d := 196608, b := 21121, s := 221184 } ::
+            { a := 18773, d := 196608, b := 112641, s := 1179648 } ::
+              { a := 18773, d := 196608, b := 2027551, s := 21233664 } ::
+                { a := 18773, d := 196608, b := 2703399, s := 28311552 } ::
+                  { a := 18773, d := 196608, b := 1351653, s := 14155776 } :: y;
+        let y :=
+          { a := 10581, d := 16384, b := 35719, s := 55296 } ::
+            { a := 10581, d := 16384, b := 1285909, s := 1990656 } ::
+              { a := 10581, d := 16384, b := 241107, s := 373248 } ::
+                { a := 10581, d := 16384, b := 47623, s := 73728 } ::
+                  { a := 10581, d := 16384, b := 380989, s := 589824 } :: y;
+        { a := 6485, d := 8192, b := 8209, s := 10368 } ::
+          { a := 6485, d := 8192, b := 131355, s := 165888 } ::
+            { a := 6485, d := 8192, b := 1401127, s := 1769472 } ::
+              { a := 6485, d := 8192, b := 58377, s := 73728 } ::
+                { a := 6485, d := 8192, b := 311347, s := 393216 } :: y;
+      let y :=
+        let y :=
+          { a := 20821, d := 24576, b := 79059, s := 93312 } ::
+            { a := 341, d := 12288, b := 769, s := 27648 } ::
+              { a := 341, d := 12288, b := 65685, s := 2359296 } ::
+                { a := 4437, d := 12288, b := 9985, s := 27648 } ::
+                  { a := 4437, d := 12288, b := 852117, s := 2359296 } :: y;
+        { a := 8533, d := 24576, b := 656133, s := 1889568 } ::
+          { a := 8533, d := 24576, b := 1638483, s := 4718592 } ::
+            { a := 20821, d := 24576, b := 124935, s := 147456 } ::
+              { a := 20821, d := 24576, b := 316243, s := 373248 } ::
+                { a := 20821, d := 24576, b := 499737, s := 589824 } :: y;
+      let y :=
+        { a := 8533, d := 24576, b := 1843467, s := 5308416 } ::
+          { a := 8533, d := 24576, b := 4369675, s := 12582912 } ::
+            { a := 8533, d := 24576, b := 38401, s := 110592 } ::
+              { a := 8533, d := 24576, b := 3276949, s := 9437184 } ::
+                { a := 8533, d := 24576, b := 4915453, s := 14155776 } :: y;
+      { a := 66611, d := 165888, b := 710523, s := 1769472 } ::
+        { a := 121907, d := 165888, b := 81271, s := 110592 } ::
+          { a := 121907, d := 165888, b := 1300347, s := 1769472 } ::
+            { a := 8533, d := 24576, b := 51207, s := 147456 } ::
+              { a := 8533, d := 24576, b := 129619, s := 373248 } :: y;
+    let y :=
+      let y :=
+        let y :=
+          { a := 29747, d := 55296, b := 317307, s := 589824 } ::
+            { a := 48179, d := 55296, b := 32119, s := 36864 } ::
+              { a := 48179, d := 55296, b := 513915, s := 589824 } ::
+                { a := 11315, d := 165888, b := 40233, s := 589824 } ::
+                  { a := 11315, d := 165888, b := 214579, s := 3145728 } ::
+                    { a := 66611, d := 165888, b := 44407, s := 110592 } :: y;
+        { a := 17459, d := 18432, b := 10056927, s := 10616832 } ::
+          { a := 17459, d := 18432, b := 2828509, s := 2985984 } ::
+            { a := 17459, d := 18432, b := 117853, s := 124416 } ::
+              { a := 17459, d := 18432, b := 186235, s := 196608 } ::
+                { a := 29747, d := 55296, b := 19831, s := 36864 } :: y;
+      let y :=
+        { a := 5171, d := 18432, b := 1765051, s := 6291456 } ::
+          { a := 5171, d := 18432, b := 496417, s := 1769472 } ::
+            { a := 5171, d := 18432, b := 220627, s := 786432 } ::
+              { a := 17459, d := 18432, b := 11919367, s := 12582912 } ::
+                { a := 17459, d := 18432, b := 4469745, s := 4718592 } :: y;
+      { a := 5171, d := 18432, b := 3530713, s := 12582912 } ::
+        { a := 5171, d := 18432, b := 837853, s := 2985984 } ::
+          { a := 5171, d := 18432, b := 34909, s := 124416 } ::
+            { a := 5171, d := 18432, b := 62059, s := 221184 } ::
+              { a := 5171, d := 18432, b := 23269, s := 82944 } :: y;
+    let y :=
+      let y :=
+        { a := 31795, d := 55296, b := 254367, s := 442368 } ::
+          { a := 50227, d := 55296, b := 1428697, s := 1572864 } ::
+            { a := 50227, d := 55296, b := 1017109, s := 1119744 } ::
+              { a := 50227, d := 55296, b := 1607283, s := 1769472 } ::
+                { a := 5171, d := 18432, b := 1765387, s := 6291456 } :: y;
+      { a := 13363, d := 55296, b := 1710601, s := 7077888 } ::
+        { a := 13363, d := 55296, b := 962209, s := 3981312 } ::
+          { a := 13363, d := 55296, b := 106911, s := 442368 } ::
+            { a := 31795, d := 55296, b := 4069897, s := 7077888 } ::
+              { a := 31795, d := 55296, b := 2289313, s := 3981312 } :: y;
+    let y :=
+      { a := 1075, d := 18432, b := 77473, s := 1327104 } ::
+        { a := 1075, d := 18432, b := 8607, s := 147456 } ::
+          { a := 7219, d := 18432, b := 924169, s := 2359296 } ::
+            { a := 7219, d := 18432, b := 519841, s := 1327104 } ::
+              { a := 7219, d := 18432, b := 57759, s := 147456 } :: y;
+    { a := 3123, d := 6144, b := 1349605, s := 2654208 } ::
+      { a := 3123, d := 6144, b := 168699, s := 331776 } ::
+        { a := 3123, d := 6144, b := 224929, s := 442368 } ::
+          { a := 3123, d := 6144, b := 24991, s := 49152 } :: { a := 1075, d := 18432, b := 137737, s := 2359296 } :: y
+'P53Local29.cleanMatch' does not depend on any axioms
+P53Local29.removedMatch :
+  P53Local29.trials =
+    [{ a := 25159693, d := 50331648, b := 1889107, s := 3779136 },
+      { a := 50325517, d := 100663296, b := 3778675, s := 7558272 },
+      { a := 100657165, d := 201326592, b := 7557811, s := 15116544 },
+      { a := 201320461, d := 402653184, b := 15116083, s := 30233088 },
+      { a := 805300237, d := 805306368, b := 60465715, s := 60466176 },
+      { a := 402647053, d := 1610612736, b := 30232627, s := 120932352 },
+      { a := 1207953421, d := 1610612736, b := 11609446921, s := 15479341056 },
+      { a := 1207953421, d := 1610612736, b := 6530313889, s := 8707129344 },
+      { a := 1207953421, d := 1610612736, b := 725590431, s := 967458816 },
+      { a := 12576781, d := 100663296, b := 1888647, s := 15116544 },
+      { a := 163571725, d := 201326592, b := 24563463, s := 30233088 },
+      { a := 62908429, d := 402653184, b := 9446919, s := 60466176 },
+      { a := 666888205, d := 805306368, b := 100146183, s := 120932352 },
+      { a := 264235021, d := 805306368, b := 5713921137, s := 17414258688 },
+      { a := 264235021, d := 805306368, b := 231413806075, s := 705277476864 },
+      { a := 264235021, d := 805306368, b := 1607040319, s := 4897760256 },
+      { a := 264235021, d := 805306368, b := 731381905381, s := 2229025112064 },
+      { a := 264235021, d := 805306368, b := 11427842269, s := 34828517376 },
+      { a := 12576781, d := 50331648, b := 33995659, s := 136048896 },
+      { a := 12576781, d := 50331648, b := 26108666713, s := 104485552128 },
+      { a := 12576781, d := 50331648, b := 611921875, s := 2448880128 },
+      { a := 12576781, d := 50331648, b := 322329211, s := 1289945088 },
+      { a := 12576781, d := 50331648, b := 5157267385, s := 20639121408 },
+      { a := 37742605, d := 50331648, b := 483650875, s := 644972544 },
+      { a := 37742605, d := 50331648, b := 23215242043, s := 30958682112 },
+      { a := 37742605, d := 50331648, b := 3264643411, s := 4353564672 },
+      { a := 37742605, d := 50331648, b := 362738155, s := 483729408 },
+      { a := 37742605, d := 50331648, b := 2176428933, s := 2902376448 },
+      { a := 37742605, d := 50331648, b := 11607620979, s := 15479341056 },
+      { a := 37742605, d := 50331648, b := 725476305, s := 967458816 },
+      { a := 37742605, d := 50331648, b := 19587860253, s := 26121388032 },
+      { a := 37742605, d := 50331648, b := 8705715667, s := 11609505792 }]
+'P53Local29.removedMatch' does not depend on any axioms
+P53Local29.oldWeightsMatch :
+  P53Repair677.weights =
+    [{ m := 32, r := 3, w := 17179869184 }, { m := 256, r := 199, w := 68719476736 },
+      { m := 2048, r := 341, w := 557918780 }, { m := 2048, r := 1075, w := 63472558907 },
+      { m := 2048, r := 7, w := 16547492 }, { m := 2048, r := 13, w := 15553 }, { m := 2048, r := 941, w := 3 },
+      { m := 2048, r := 21, w := 72311 }, { m := 2048, r := 25, w := 558428 }, { m := 2048, r := 1, w := 13961946 },
+      { m := 2048, r := 27, w := 563126 }, { m := 2048, r := 31, w := 279369 }, { m := 2048, r := 33, w := 709996 },
+      { m := 2048, r := 37, w := 49710 }, { m := 2048, r := 39, w := 8730 }, { m := 2048, r := 677, w := 69052 }]
+'P53Local29.oldWeightsMatch' does not depend on any axioms
+P53Local29.newMatch :
+  P53Local29.extra =
+    [{ a := 2077, d := 6144, b := 265969, s := 786432 }, { a := 2077, d := 6144, b := 1196863, s := 3538944 },
+      { a := 2077, d := 6144, b := 19149819, s := 56623104 }, { a := 2077, d := 6144, b := 598431, s := 1769472 },
+      { a := 2077, d := 6144, b := 149605, s := 442368 }, { a := 2077, d := 6144, b := 852051, s := 2519424 },
+      { a := 2077, d := 6144, b := 224407, s := 663552 }, { a := 2077, d := 6144, b := 12766305, s := 37748736 },
+      { a := 2077, d := 6144, b := 34043479, s := 100663296 }, { a := 4125, d := 6144, b := 8251, s := 12288 }]
+'P53Local29.newMatch' does not depend on any axioms
+P53Local29.weightsMatch :
+  P53Local29.weights =
+    [{ m := 32, r := 3, w := 18343633636700 }, { m := 256, r := 199, w := 51533280779097 },
+      { m := 2048, r := 341, w := 51368694643925 }, { m := 2048, r := 1075, w := 5844045072723609 },
+      { m := 2048, r := 7, w := 1523560586720 }, { m := 2048, r := 13, w := 15553 }, { m := 2048, r := 941, w := 3 },
+      { m := 2048, r := 21, w := 72311 }, { m := 2048, r := 25, w := 558428 },
+      { m := 2048, r := 1, w := 1285504245045 }, { m := 2048, r := 27, w := 563126 },
+      { m := 2048, r := 31, w := 279369 }, { m := 2048, r := 33, w := 709996 }, { m := 2048, r := 37, w := 49710 },
+      { m := 2048, r := 39, w := 8730 }, { m := 2048, r := 677, w := 69052 }, { m := 2048, r := 29, w := 92072 }]
+'P53Local29.weightsMatch' does not depend on any axioms

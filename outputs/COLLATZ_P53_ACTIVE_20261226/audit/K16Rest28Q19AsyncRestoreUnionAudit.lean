@@ -1,0 +1,53 @@
+import K16Rest28Q19AsyncRestoreUnion
+#check K16Rest28Q19AsyncRestoreUnion.fresh
+#print axioms K16Rest28Q19AsyncRestoreUnion.fresh
+#check K16Rest28Q19AsyncRestoreUnion.retained
+#print axioms K16Rest28Q19AsyncRestoreUnion.retained
+#check K16Rest28Q19AsyncRestoreUnion.retained_first
+#print axioms K16Rest28Q19AsyncRestoreUnion.retained_first
+#check K16Rest28Q19AsyncRestoreUnion.retained_mid
+#print axioms K16Rest28Q19AsyncRestoreUnion.retained_mid
+#check K16Rest28Q19AsyncRestoreUnion.retained_source
+#print axioms K16Rest28Q19AsyncRestoreUnion.retained_source
+#check K16Rest28Q19AsyncRestoreUnion.retained_rule
+#print axioms K16Rest28Q19AsyncRestoreUnion.retained_rule
+#check K16Rest28Q19AsyncRestoreUnion.retained_pair
+#print axioms K16Rest28Q19AsyncRestoreUnion.retained_pair
+#check K16Rest28Q19AsyncRestoreUnion.retained_restore
+#print axioms K16Rest28Q19AsyncRestoreUnion.retained_restore
+#check K16Rest28Q19AsyncRestoreUnion.retained_terminal
+#print axioms K16Rest28Q19AsyncRestoreUnion.retained_terminal
+#check K16Rest28Q19AsyncRestoreUnion.transfer
+#print axioms K16Rest28Q19AsyncRestoreUnion.transfer
+#check K16Rest28Q19AsyncRestoreUnion.restore
+#print axioms K16Rest28Q19AsyncRestoreUnion.restore
+#check K16Rest28Q19AsyncRestoreUnion.after_previous
+#print axioms K16Rest28Q19AsyncRestoreUnion.after_previous
+#check K16Rest28Q19AsyncRestoreUnion.remaining_iff
+#print axioms K16Rest28Q19AsyncRestoreUnion.remaining_iff
+#check K16Rest28Q19AsyncRestoreUnion.convergence_iff_remaining
+#print axioms K16Rest28Q19AsyncRestoreUnion.convergence_iff_remaining
+#check K16Rest28Q19AsyncRestoreUnion.exact_delta_after_previous
+#print axioms K16Rest28Q19AsyncRestoreUnion.exact_delta_after_previous
+#check K16Rest28Q19AsyncRestoreUnion.family322_witness_delta
+#print axioms K16Rest28Q19AsyncRestoreUnion.family322_witness_delta
+#check K16Rest28Q19AsyncRestoreUnion.family90_witness_delta
+#print axioms K16Rest28Q19AsyncRestoreUnion.family90_witness_delta
+#check K16Rest28Q19AsyncRestoreUnion.family282_witness_delta
+#print axioms K16Rest28Q19AsyncRestoreUnion.family282_witness_delta
+#check Q19AsyncRestore.controls
+#print axioms Q19AsyncRestore.controls
+#check Q19AsyncRestore.down
+#print axioms Q19AsyncRestore.down
+#check Q19AsyncRestore.restore
+#print axioms Q19AsyncRestore.restore
+#check Q19AsyncRestore.core40
+#print axioms Q19AsyncRestore.core40
+#check Q19AsyncRestore.core11
+#print axioms Q19AsyncRestore.core11
+#check Q19AsyncRestore.core35
+#print axioms Q19AsyncRestore.core35
+#check Q19PairHeight.down
+#print axioms Q19PairHeight.down
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

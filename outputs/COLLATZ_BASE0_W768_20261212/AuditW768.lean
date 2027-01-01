@@ -1,0 +1,21 @@
+import CollatzResidualBase0W768
+#print axioms CollatzResidualBase0W768.start
+#print axioms CollatzResidualBase0W768.between
+#print axioms CollatzResidualBase0W768.left
+#print axioms CollatzResidualBase0W768.right
+#print axioms CollatzResidualBase0W768.finish
+#print axioms CollatzResidualBase0W768.paths
+#print axioms CollatzResidualBase0W768.rigid
+#print axioms CollatzResidualBase0W768.dyadic
+#print axioms CollatzResidualBase0W768.ternary
+#print axioms CollatzResidualBase0W768.admissible
+#print axioms CollatzResidualBase0W768.exact_domain
+#print axioms CollatzResidualBase0W768.historical
+#print axioms CollatzResidualBase0W768.transfer
+#print axioms CollatzResidualBase0W768.remaining_iff
+#print axioms CollatzResidualBase0W768.convergence_iff_remaining
+#check CollatzResidualBase0W768.rigid
+#check CollatzResidualBase0W768.exact_domain
+#check CollatzResidualBase0W768.historical
+#check CollatzResidualBase0W768.transfer
+#check CollatzResidualBase0W768.convergence_iff_remaining

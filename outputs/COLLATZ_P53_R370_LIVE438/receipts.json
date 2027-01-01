@@ -1,0 +1,123 @@
+{
+  "remote": "bc3a699505d1e9927d6fe82d7f7cf46a40de0b55",
+  "stages": [
+    {
+      "receipt": "6d6fc594b38ba6f470fd0733831fe72587dc1272281931e0d40afefbc4940639",
+      "parent": "3b44847e13e8169c4604fb9174793ffd018236d91c2c9085193857b5b646dca7",
+      "entrypoint": "K2Live438.Remaining",
+      "scope": "Sólo n=268591935800872+2^48 t, t natural, fase 1925.",
+      "parent_manifest": "04d068eb28bdd46c2f8d45b2afdceb11f3d8026cbebb5df1469ddbef8b16f69d"
+    }
+  ],
+  "new_modules": {
+    "K2Live438": {
+      "sha256": "31fc95123ac4ac776250794d8b617b117563f6de0f6b186b4720e4719d5b5048"
+    },
+    "R370Live322Sync438": {
+      "sha256": "b8870e8d1b96154ede8c2cf44a8f8b5cc707cfa8764aeafb51acfc570331e547"
+    },
+    "K2Live322Fresh": {
+      "sha256": "d8ebd41c62a0e4fd15c9f1665d6eb33814e3e5dd2f680419b5c5e802e5ee17d7"
+    }
+  },
+  "unresolved": {},
+  "delta": {
+    "id": "K2-R370-LIVE322-438-01",
+    "status": "active_local",
+    "rank": 523,
+    "parent_receipt_sha256": "3b44847e13e8169c4604fb9174793ffd018236d91c2c9085193857b5b646dca7",
+    "parent_pointer_sha256": "facc010ca27256e054db9641dbd224201d6ac8a5d2d45bad8f5840098f8a6ad5",
+    "entrypoint": "K2Live438.Remaining",
+    "exact_delta": "K2Live438.exact_delta",
+    "equivalence": "K2Live438.convergence_iff_remaining",
+    "witness": "1079860336127555740141774554295541972077065402972671636801773221328153201286175862156354047335778649380372548063141865575464192429013335941",
+    "result": "Toda la imagen de R370Live322Sync438.I es fresca y se paga por encuentro físico a 438 pasos. Restauración sin Get.",
+    "scope": "Sólo n=268591935800872+2^48 t, t natural, fase 1925.",
+    "nexo_receipt_sha256": "eb7ae28ab41a642872fdd9a17f70252a353ecf9afef10b6b9f64d574316e03fa",
+    "axioms": {
+      "K2Live322Fresh.fresh": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "R370Live322Sync438.sync": [
+        "propext",
+        "Quot.sound"
+      ],
+      "R370Live322Sync438.transfer": [
+        "propext",
+        "Quot.sound"
+      ],
+      "K2Live438.everyFresh": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "K2Live438.pay": [
+        "propext",
+        "Quot.sound"
+      ],
+      "K2Live438.preserve_all_cuts": [
+        "propext"
+      ],
+      "K2Live438.exact_delta": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "K2Live438.residual_iff": [
+        "propext"
+      ],
+      "K2Live438.restore": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "K2Live438.remaining_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "K2Live438.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "K2Live438.witness": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "build": "PASS",
+    "independent_reimport": "PASS",
+    "activated": true,
+    "published": false,
+    "parents_recompiled": 0,
+    "activated_at": "2026-12-30T17:31:06.568889+00:00",
+    "weights": "P53Balance.weights522",
+    "K1": "STOP",
+    "request_id": "NEXO-K2-LIVE322-438-LOCAL",
+    "nexo_audit": {
+      "origen": "NEXO",
+      "destino": "K2",
+      "estado": "LEAN_PASS_INDEPENDENT_REIMPORT_EXACT_NET_FAMILY",
+      "recibo_sha256": "eb7ae28ab41a642872fdd9a17f70252a353ecf9afef10b6b9f64d574316e03fa",
+      "padre_activo": "3b44847e13e8169c4604fb9174793ffd018236d91c2c9085193857b5b646dca7",
+      "rango": 523,
+      "resultado": "Nexo certificó frescura y transferencia. K2 añadió y reimportó la extensión exacta."
+    },
+    "parent_entrypoint": "K2Composite.Residual",
+    "parent_manifest_sha256": "8129dd253889ae17d05df8e4911b4e70b15c4a1e8784c35e8a13c810279e5266",
+    "parent_equivalence": "K2Live438.remaining_iff",
+    "exact_delta_scope": "LiveNow i ∧ ¬K2Composite.Next i ∧ K2Live438.Updated i ↔ ∃ t : ℕ, i=R370Live322Sync438.I t",
+    "all_cuts": "K2Live438.preserve_all_cuts",
+    "residual": "K2Live438.Remaining",
+    "count": "Delta no vacío. Sin estimación de masa ni cobertura universal.",
+    "candidate_receipt_path": "R370_LIVE322_438_K2/RECIBO.json",
+    "candidate_receipt_sha256": "df4337a151add5dbe3d5fe27010ed90bda77ab968ef958df877f6b7a4e4c358e",
+    "candidate_manifest_sha256": "f884c0de457e05f94468f61b4d034b2f0bfb4690cd2b868e3c7aa3c41555ac63",
+    "pins_checked": 11256,
+    "backup_path": "REMAINING0_ACTIVO_ANTES_LIVE322_438_df4337a1.json"
+  }
+}

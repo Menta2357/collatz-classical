@@ -1,0 +1,25 @@
+Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)
+'Base0SisterPhases.H10S1.transfer' depends on axioms: [propext, Quot.sound]
+'Base0SisterPhases.H11S1.transfer' depends on axioms: [propext, Quot.sound]
+'Base0SisterPhases.H11S3.transfer' depends on axioms: [propext, Quot.sound]
+'Base0SisterPhases.H12S1.transfer' depends on axioms: [propext, Quot.sound]
+'Base0SisterPhases.H12S3.transfer' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0SisterPhases.six_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0SisterPhases.high_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0SisterPhases.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0SisterPhases.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0SisterPhases.Remaining0 ∧ CollatzResidualP2H0.Remaining65
+Reimportación independiente PASS
+H10S1 6 libros PASS
+H11S1 6 libros PASS
+H11S3 5 libros PASS
+H12S1 6 libros PASS
+H12S3 5 libros PASS
+a688631e9569901416ccc2223be1783b00a4a9c0ecdbd14f1100a593713281bf  Base0SisterPhases.lean
+5c2141ef134fbb28f0470de01ee67c6981be417efe79f635407e29829b3dc0a8  Base0SisterPhases.olean
+16bae9734bc237ac9bb52224174d50a02ae94ca84e1e421d6126cf48c4b7c430  CollatzResidualBase0SisterPhases.lean
+a38c51fc78780f07ecd860af6bc171e6d8c7deac2319c7ec4bd3fc55ad9517df  CollatzResidualBase0SisterPhases.olean
+3c29352f30a654d93e91a5b3f69eb9eee44abfc475113f42a37e4e25bcbc8a53  libros.json
+bcc5d6c98e155689afb8605cca9f2a97a4a4805d5c797ab76cdaa13275dad982  ../BASE0_RESERVA15_AMPLIA/Base0Reserve15Whole.olean
+bbe886e0512d19af825ec041f6c5a080f91ee7d0afa2881ddd4de6535fd8bf02  ../BASE0_RESERVA15_AMPLIA/CollatzResidualBase0Reserve15Whole.olean

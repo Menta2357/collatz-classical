@@ -1,0 +1,19 @@
+import CollatzResidualBase0Rank0P53J61
+#check CollatzResidualBase0Rank0P53J61.remaining_iff
+#print axioms CollatzResidualBase0Rank0P53J61.remaining_iff
+#check CollatzResidualBase0Rank0P53J61.restore
+#print axioms CollatzResidualBase0Rank0P53J61.restore
+#check CollatzResidualBase0Rank0P53J61.convergence_iff_remaining
+#print axioms CollatzResidualBase0Rank0P53J61.convergence_iff_remaining
+#check CollatzResidualBase0Rank0P53J61.exact_delta
+#print axioms CollatzResidualBase0Rank0P53J61.exact_delta
+#check Host61Compose.remaining_iff
+#print axioms Host61Compose.remaining_iff
+#check HostMulti.separate61
+#print axioms HostMulti.separate61
+#check Host61TwoPorts.no_return_B
+#print axioms Host61TwoPorts.no_return_B
+#check Host61TwoPorts.no_return_C
+#print axioms Host61TwoPorts.no_return_C
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "lean": "4.21.0",
+  "rank": 523,
+  "K1": "STOP",
+  "parent_receipt_sha256": "bb8168952cb3ba438ba593a4d7ab8eea35f14ec73d1ed278229dae702e7a5eb8",
+  "parent_pointer_sha256": "f100829392d9929cb55ae057522f2776295a0a4e036d2aa0e009136eafea4027",
+  "parent_manifest_sha256": "3539319da6129b21bd419026e889c67d9d8624a6f684be1ba2cdc4f53ae9b36a",
+  "parent_pins_checked": 2645,
+  "parents_recompiled": 0,
+  "independent_reimport": "PASS",
+  "axioms": {
+    "R370Y58Complement.crt_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R370Y58Complement.crt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R370Y58Complement.heightMeet": [
+      "propext",
+      "Quot.sound"
+    ],
+    "R370Y58Complement.heightUnique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "R370Y58Complement.notGood": [
+      "propext",
+      "Quot.sound"
+    ],
+    "R370Y58Complement.sourceRetained": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R370Y58Complement.originFresh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R370Y58Complement.everyHeight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R370Y58Complement.remaining_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R370Y58Complement.exact_delta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "R370Y58Complement.witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "entrypoint": "R370Y58Complement.Remaining",
+  "equivalence": "R370Y58Complement.remaining_iff",
+  "exact_delta": "R370Y58Complement.exact_delta",
+  "delta": {
+    "h_min": 1,
+    "terminal_residues_mod64": [
+      14,
+      18,
+      22,
+      34,
+      50,
+      54
+    ],
+    "height_one_witness": 3081275607804113058813
+  },
+  "active_successor_observed": "7ea4fad6c5f3c25cb1fa8daf925cb7302bd1520c9ddfeac5f3a956cc9651ebb8",
+  "activated": false,
+  "published": false,
+  "sha256": {
+    "R370Y58Complement.lean": "c620b32106549a641e96202938bca669fb4bae8091102f2766bc580a2c1d89fc",
+    "R370Y58Complement.olean": "45e9fc1609a792a5a3deea44c6ced6566f0fabfb0e381a26142c421ca7eb8fa8",
+    "Audit.lean": "e86b3152f3ec7bf6b5bcf04dcc75374d89e62133c4d15f98f78f7e60645f33ba",
+    "BUILD3.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "AUDIT.log": "af99430a08b4fffc4062ad354542057ccb977b4a5082786986667d466edc4d49",
+    "PADRES_CHECK.log": "3a7e6a2881cf8677d8a2c0e954704d62809179d999bfb2394169d7113a11ef12",
+    "generate.py": "c9bc372e1b452b7d3e8712622cc940bd3be8be0174245289b5eb8a0cfa5e6421",
+    "closure.inc": "7d8ce57caf12c14e7b2680c87385f7c29c7f3933807ae73d7fa09398eb87174e",
+    "run.sh": "730f822285103bc709120915ac4269b1fd14b05d35b03ae1244051fc3d6b6426",
+    "seal.py": "8f59b30e24f99cee9b61dcd5110d4409811cbd59aee6be675b925fe70873d576"
+  }
+}

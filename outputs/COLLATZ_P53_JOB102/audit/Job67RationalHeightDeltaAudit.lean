@@ -1,0 +1,4 @@
+import Job67RationalHeightDelta
+#print axioms Job67RationalHeightDelta.witness
+#print axioms Job67RationalHeightDelta.convergence_iff_remaining
+#print axioms Job67RationalHeightDelta.exact_delta_after_active

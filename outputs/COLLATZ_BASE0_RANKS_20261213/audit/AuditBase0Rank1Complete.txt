@@ -1,0 +1,66 @@
+Base0Rank1Complete.transfer76_96 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (76 + 96 * j)
+Base0Rank1Complete.transfer16_96 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (16 + 96 * j)
+Base0Rank1Complete.transfer28_96 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (28 + 96 * j)
+Base0Rank1Complete.transfer48_96 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (48 + 96 * j)
+Base0Rank1Complete.transfer60_96 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (60 + 96 * j)
+Base0Rank1Complete.transfer160_384 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (160 + 384 * j)
+Base0Rank1Complete.transfer352_384 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (352 + 384 * j)
+Base0Rank1Complete.transfer4_288 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (4 + 288 * j)
+Base0Rank1Complete.transfer196_288 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (196 + 288 * j)
+Base0Rank1Complete.transfer36_288 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (36 + 288 * j)
+Base0Rank1Complete.transfer228_288 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (228 + 288 * j)
+Base0Rank1Complete.transfer100_192 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (100 + 192 * j)
+Base0Rank1Complete.transfer36_192 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (36 + 192 * j)
+Base0Rank1Complete.transfer388_1728 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (388 + 1728 * j)
+Base0Rank1Complete.transfer964_1728 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (964 + 1728 * j)
+Base0Rank1Complete.transfer1540_1728 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (1540 + 1728 * j)
+Base0Rank1Complete.transfer132_1728 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (132 + 1728 * j)
+Base0Rank1Complete.transfer708_1728 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (708 + 1728 * j)
+Base0Rank1Complete.transfer1284_1728 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (1284 + 1728 * j)
+Base0Rank1Complete.transfer64_1152 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (64 + 1152 * j)
+Base0Rank1Complete.transfer448_1152 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (448 + 1152 * j)
+Base0Rank1Complete.transfer832_1152 (rem : Base0Rank1_128.Outside0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (832 + 1152 * j)
+'Base0Rank1Complete.transfer76_96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer16_96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer28_96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer48_96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer60_96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer160_384' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer352_384' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer4_288' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer196_288' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer36_288' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer228_288' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer100_192' depends on axioms: [propext, Quot.sound]
+'Base0Rank1Complete.transfer36_192' depends on axioms: [propext, Quot.sound]
+'Base0Rank1Complete.transfer388_1728' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer964_1728' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer1540_1728' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer132_1728' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer708_1728' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer1284_1728' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer64_1152' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer448_1152' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank1Complete.transfer832_1152' depends on axioms: [propext, Classical.choice, Quot.sound]

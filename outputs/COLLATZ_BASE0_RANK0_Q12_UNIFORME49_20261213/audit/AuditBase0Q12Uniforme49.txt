@@ -1,0 +1,46 @@
+Base0Q12Uniforme49.path_Xa (n : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12Uniforme49.a n)) 14
+    (Base0Q12Uniforme49.e0 n) 5 18449 "OEEEEEOEOEEOEO"
+'Base0Q12Uniforme49.path_Xa' depends on axioms: [propext, Quot.sound]
+Base0Q12Uniforme49.path_Xb (n : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12Uniforme49.b n)) 18
+    (Base0Q12Uniforme49.e0 n) 8 257033 "OOOEEEEEEOEOEOOOEE"
+'Base0Q12Uniforme49.path_Xb' depends on axioms: [propext, Quot.sound]
+Base0Q12Uniforme49.path_Yb (n : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12Uniforme49.b n)) 58
+    (Base0Q12Uniforme49.e1 n) 32 124860511459462703 "OEOEEOOOOEOEOOOEOEEEOOOOOOEEEOOOEOOOOEOEEOEOEEOEEOEOOEEOEE"
+'Base0Q12Uniforme49.path_Yb' depends on axioms: [propext, Quot.sound]
+Base0Q12Uniforme49.path_Xc (n : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12Uniforme49.c n)) 12
+    (Base0Q12Uniforme49.e1 n) 7 4691 "OOOEOOEOEEEO"
+'Base0Q12Uniforme49.path_Xc' depends on axioms: [propext, Quot.sound]
+Base0Q12Uniforme49.path_Yc (n : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12Uniforme49.c n)) 18
+    (Base0Q12Uniforme49.e2 n) 11 898661 "OEOEOOOOOEEEOEOOEO"
+'Base0Q12Uniforme49.path_Yc' depends on axioms: [propext, Quot.sound]
+Base0Q12Uniforme49.path_Xu (n : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12Uniforme49.u n)) 14
+    (Base0Q12Uniforme49.e2 n) 6 6731 "OEEOOOEEEEOOEE"
+'Base0Q12Uniforme49.path_Xu' depends on axioms: [propext, Quot.sound]
+Base0Q12Uniforme49.path_Yu (n : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12Uniforme49.u n)) 3
+    (Base0Q12Uniforme49.e3 n) 3 19 "OOO"
+'Base0Q12Uniforme49.path_Yu' depends on axioms: [propext, Quot.sound]
+Base0Q12Uniforme49.path_Ya (n : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12Uniforme49.a n)) 49
+    (Base0Q12Uniforme49.e3 n) 34 62767726945796041 "OOOOOOEOEEOOEEEOOOOOOEEOOOOOEOEOOOOOOEEOEEOOEOOOO"
+'Base0Q12Uniforme49.path_Ya' depends on axioms: [propext, Quot.sound]
+Base0Q12Uniforme49.pay_b (clean : Base0Q12H3Leaves.CleanOdd) (n : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12Uniforme49.b n)
+'Base0Q12Uniforme49.pay_b' depends on axioms: [propext, Quot.sound]
+Base0Q12Uniforme49.pay_c (clean : Base0Q12H3Leaves.CleanOdd) (n : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12Uniforme49.c n)
+'Base0Q12Uniforme49.pay_c' depends on axioms: [propext, Quot.sound]
+Base0Q12Uniforme49.pay_u (clean : Base0Q12H3Leaves.CleanOdd) (n : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12Uniforme49.u n)
+'Base0Q12Uniforme49.pay_u' depends on axioms: [propext, Quot.sound]
+Base0Q12Uniforme49.aEq (n : Nat) : Base0Q12Uniforme49.a n = Base0Corte58Q12.aQ n
+'Base0Q12Uniforme49.aEq' depends on axioms: [propext, Quot.sound]
+Base0Q12Uniforme49.transferFamily (rem : Base0Q12H3Leaves.OutsideQ) (n : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Corte58Q12.aQ n)
+'Base0Q12Uniforme49.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]

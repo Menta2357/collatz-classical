@@ -1,0 +1,20 @@
+import CompressionDelta
+#print axioms CompressionEntry.entry
+#print axioms CompressionEntry.available
+#print axioms CompressionEntry.crt
+#print axioms CompressionWitness.point
+#print axioms CompressionWitness.excluded
+#print axioms CompressionWitness.fresh
+#print axioms CompressionDelta.all_heights
+#print axioms CompressionDelta.outside_repair
+#print axioms CompressionDelta.transfer
+#print axioms CompressionDelta.each_height
+#print axioms CompressionDelta.paid
+#print axioms CompressionDelta.inclusion
+#print axioms CompressionDelta.restore_local
+#print axioms CompressionDelta.after_active
+#print axioms CompressionDelta.convergence_iff_remaining
+#print axioms CompressionDelta.exact_delta_after_active
+#print axioms CompressionDelta.retain
+#print axioms CompressionDelta.height116
+#print axioms CompressionDelta.net116

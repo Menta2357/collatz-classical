@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "rank": 523,
+  "K1": "STOP",
+  "parent_receipt_sha256": "7ea4fad6c5f3c25cb1fa8daf925cb7302bd1520c9ddfeac5f3a956cc9651ebb8",
+  "parent_pointer_sha256": "609fb0a8bb0155e074979f048e9d97799ce7b33f2f7ddb954e9a6c61143ebeca",
+  "certificate_manifests_sha256": {
+    "R370_Y58_COMPLEMENTO_LEAN": "9523d5e0f8669e65b6d9eae081012e45b9004b22da3ef196d3a5766c2c12db04"
+  },
+  "entrypoint": "R370Y58ComplementRebase.Remaining",
+  "equivalence": "R370Y58ComplementRebase.convergence_iff_remaining",
+  "exact_delta": "R370Y58ComplementRebase.exact_delta",
+  "guard": "R370 Y58 Complement",
+  "witness": "R370Y58ComplementRebase.witness",
+  "independent_reimport": "PASS",
+  "parents_recompiled": 0,
+  "pins_checked": 2695,
+  "axioms": {
+    "R370Y58ComplementRebase.supportResidue": "propext, Quot.sound",
+    "R370Y58ComplementRebase.originFresh": "propext, Classical.choice, Quot.sound",
+    "R370Y58ComplementRebase.sourceRetained": "propext, Classical.choice, Quot.sound",
+    "R370Y58ComplementRebase.remaining_iff": "propext, Classical.choice, Quot.sound",
+    "R370Y58ComplementRebase.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+    "R370Y58ComplementRebase.exact_delta": "propext, Classical.choice, Quot.sound",
+    "R370Y58ComplementRebase.witness": "propext, Classical.choice, Quot.sound"
+  },
+  "delta": {
+    "h_min": 1,
+    "terminal_residues_mod64": [
+      14,
+      18,
+      22,
+      34,
+      50,
+      54
+    ],
+    "height_one_witness": 3081275607804113058813
+  },
+  "sha256": {
+    "PADRES.sha256": "68b5ce340fdd7d880f825042e10b9106b68574107c23574da755076763370a77",
+    "AUDIT.log": "0ac6bd4e0f353792aae8ee91763065015aa4f46702428d83bf55eb93fecd63bd"
+  }
+}

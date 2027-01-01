@@ -1,0 +1,7 @@
+import Job40HighShadow13Delta
+#print axioms Job40HighShadow13Delta.witness
+#print axioms Job40HighShadow13Delta.each
+#print axioms Job40HighShadow13Delta.restore_local
+#print axioms Job40HighShadow13Delta.exact_delta_after_active
+#print axioms Job40HighShadow13Delta.convergence_iff_remaining
+#print axioms R107Adaptive.checked523

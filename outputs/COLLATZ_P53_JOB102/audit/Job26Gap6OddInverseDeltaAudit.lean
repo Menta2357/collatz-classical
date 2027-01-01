@@ -1,0 +1,7 @@
+import Job26Gap6OddInverseDelta
+#check R107Adaptive.checked523
+#print axioms Job26Gap6OddInverseDelta.witness
+#print axioms Job26Gap6OddInverseDelta.each
+#print axioms Job26Gap6OddInverseDelta.restore_local
+#print axioms Job26Gap6OddInverseDelta.exact_delta_after_active
+#print axioms Job26Gap6OddInverseDelta.convergence_iff_remaining

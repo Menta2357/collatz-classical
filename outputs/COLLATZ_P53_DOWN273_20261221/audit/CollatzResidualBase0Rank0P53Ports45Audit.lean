@@ -1,0 +1,19 @@
+import CollatzResidualBase0Rank0P53Ports45
+#check CollatzResidualBase0Rank0P53Ports45.remaining_iff
+#print axioms CollatzResidualBase0Rank0P53Ports45.remaining_iff
+#check CollatzResidualBase0Rank0P53Ports45.restore
+#print axioms CollatzResidualBase0Rank0P53Ports45.restore
+#check CollatzResidualBase0Rank0P53Ports45.convergence_iff_remaining
+#print axioms CollatzResidualBase0Rank0P53Ports45.convergence_iff_remaining
+#check CollatzResidualBase0Rank0P53Ports45.exact_delta
+#print axioms CollatzResidualBase0Rank0P53Ports45.exact_delta
+#check HostPorts61Joint.remaining_iff_from61
+#print axioms HostPorts61Joint.remaining_iff_from61
+#check HostPorts61Joint.source_cases
+#print axioms HostPorts61Joint.source_cases
+#check HostPorts61Joint.external167
+#print axioms HostPorts61Joint.external167
+#check HostPorts61Joint.external1021
+#print axioms HostPorts61Joint.external1021
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

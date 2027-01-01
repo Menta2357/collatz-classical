@@ -1,0 +1,93 @@
+import ShadowBurdaDyadicMultiOdd
+namespace ShadowBurdaDyadicMultiOddNetV2
+open CentralBridge Phase85Unweighted CollatzCharacterBridge.CoberturaInverted
+open ShadowBurdaGenericGroup ShadowBurdaGenericCheck ShadowBurdaDyadicAdjacent
+open ShadowBurdaDyadicAdjacentNet (phase outsideThree offAdj offRational)
+open ShadowBurdaDyadicEvenNet (uniqueRows)
+open ShadowBurdaDyadicSingleOddNet (notOdd notEven notPort notOne)
+set_option maxHeartbeats 5000000
+set_option maxRecDepth 32768
+private theorem valuationLower (j k u v : Nat) (lt : j<k) (odd : u%2=1)
+    (E : 2^j*u=2^k*v) : False := by
+  have P : (2:Nat)^k=2^j*(2*2^(k-j-1)) := by
+    rw [Nat.mul_comm 2,←Nat.pow_succ,←Nat.pow_add]; congr 1; omega
+  rw [P,Nat.mul_assoc] at E
+  have G := Nat.eq_of_mul_eq_mul_left (Nat.pow_pos (by decide : 0<2)) E
+  rw [Nat.mul_assoc] at G
+  omega
+theorem notSingleCore (r f : Row) (rm : r∈entries) (fm : f∈entries)
+    (n s j k b u v u' p' : Nat) (hl : j+1+b<r.sep)
+    (E : r.e.base.at n+1=2^j*u) (ou : u%2=1) (ov : v%2=1) (F : 3*u+1=2^(1+b)*v)
+    (E' : f.e.base.at s+1=2^k*u') (ou' : u'%2=1) (F' : 3*u'+1=2^(f.sep-k)*p')
+    (eq : r.e.root.at n=f.e.root.at s) : False := by
+  have ep := congrArg (fun x : Nat=>x%2048) eq
+  change r.e.root.at n%2048=f.e.root.at s%2048 at ep
+  rw [phase r rm n,phase f fm s] at ep
+  have H := of_decide_eq_true (List.all_eq_true.mp (List.all_eq_true.mp uniqueRows r rm) f fm)
+  obtain ⟨S,A,D⟩ := H.resolve_left (by omega)
+  have Hr := List.all_eq_true.mp entryOK r rm
+  have Hf := List.all_eq_true.mp entryOK f fm
+  simp only [Bool.and_eq_true] at Hr Hf
+  have dr := (of_decide_eq_true Hr.1.2).2.1
+  have df := (of_decide_eq_true Hf.1.2).2.1
+  simp only [Prog.at] at eq
+  rw [dr,df,ep] at eq
+  have ns : n=s := by omega
+  have ex : r.e.base.at n=f.e.base.at s := by simp [Prog.at,A,D,ns]
+  rw [←ex,E] at E'
+  have jk : j=k := by
+    rcases Nat.lt_trichotomy j k with lt|eq|gt
+    · exact (valuationLower j k u u' lt ou E').elim
+    · exact eq
+    · exact (valuationLower k j u' u gt ou' E'.symm).elim
+  rw [←jk] at E'
+  have uv := Nat.eq_of_mul_eq_mul_left (Nat.pow_pos (by decide : 0<2)) E'
+  rw [←uv,←jk,←S,F] at F'
+  exact valuationLower (1+b) (r.sep-j) v p' (by omega) ov F'
+def Guard (i : Nat) : Prop :=
+  i%3≠2 ∧ i%54≠9 ∧ ∃ r : Row, r∈entries ∧ ∃ n j b u v t : Nat,
+    i=r.e.root.at n ∧ j+1+b<r.sep ∧ r.e.base.at n+1=2^j*u ∧ u%2=1 ∧ v%2=1 ∧
+    3*u+1=2^(1+b)*v ∧ 3*v+1=2^(r.sep-j-1-b)*(16*t+12) ∧
+    ∃ f : PairRow, f∈ShadowBurdaDyadicOddPort.rows ∧ ∃ s : Nat,3*t+2=f.root.at s
+theorem net (i : Nat) (g : Guard i) :
+    LiveNow i ∧ ¬CompressionDelta.Updated i ∧
+    i%2048≠1037 ∧ i%2048≠1663 ∧ i%2048≠471 ∧ i%2048≠1175 ∧
+    ¬ShadowBurdaThreeBank.Guard i ∧ ¬ShadowBurdaAdjacentAdaptiveV3.Guard i ∧
+    ¬ShadowBurdaAdjacentEvenV2.Guard i ∧
+    ¬ShadowBurdaRational13NetV2.Guard i ∧ ¬ShadowBurdaRational13CheapNet.Guard i ∧
+    ¬ShadowBurdaRational13LowNetV2.Guard i ∧ ¬ShadowBurdaDirectLowV2.Guard i ∧ ¬ShadowBurdaDyadicAdjacentNet.Guard i ∧ ¬ShadowBurdaDyadicEvenNet.Guard i ∧ ¬ShadowBurdaDyadicOddNet.Guard i ∧ ¬ShadowBurdaDyadicOddOneNet.Guard i ∧
+    ¬ShadowBurdaDyadicSingleOddNet.Guard i ∧ ¬ShadowBurdaDyadicSingleOddEvenEndNet.Guard i ∧ Transfer i := by
+  obtain ⟨h3,h54,r,rm,n,j,b,u,v,t,rfl,hl,E,ou,ov,F,G,f,fm,s,P⟩ := g
+  have H := List.all_eq_true.mp entryOK r rm
+  simp only [Bool.and_eq_true] at H
+  have ed := (of_decide_eq_true H.1.2).2.1
+  have safe := sound r.e.root.a H.2
+  have eq : r.e.root.at n=ShadowBurdaGenericFreshV2.a r.e.root.a n := by unfold Prog.at ShadowBurdaGenericFreshV2.a; rw [ed]
+  rw [eq] at h3 h54
+  obtain ⟨l,cc,x,y,z,w⟩ := ShadowBurdaGenericFreshV2.net _ _ safe h3 h54
+  rw [←eq] at l cc x y z w
+  have hj : j+1<r.sep := by omega
+  refine ⟨l,cc,x,y,z,w,outsideThree r rm n,?_,?_,?_,?_,?_,?_,notOdd r rm n j u hj E ou,notEven r rm n j u hj E ou,notPort r rm n j u hj E ou,notOne r rm n j u hj E ou,?_,?_,?_⟩
+  · rintro ⟨_,_,f,fm,s,p,h,b,eq,_,_,_,_,_⟩
+    exact offAdj r rm n f fm s eq
+  · rintro ⟨_,_,f,fm,s,h,b,eq,_,_,_,_⟩
+    exact offAdj r rm n f fm s eq
+  · rintro ⟨_,_,f,fm,s,p,v,b,eq,_⟩
+    exact offRational r rm n f fm s eq
+  · rintro ⟨_,_,f,fm,s,p,v,b,eq,_⟩
+    exact offRational r rm n f fm s eq
+  · rintro ⟨_,_,f,fm,s,p,v,b,eq,_⟩
+    exact offRational r rm n f fm s eq
+  · rintro ⟨_,_,f,fm,s,p,v,b,eq,_⟩
+    exact offRational r rm n f fm s eq
+  · rintro ⟨_,_,f',fm',s',k,u',t',eq,_,E',ou',F',_,_,_,_⟩
+    exact notSingleCore r f' rm fm' n s' j k b u v u' (2*t'+1) hl E ou ov F E' ou' F' eq
+  · rintro ⟨_,_,f',fm',s',k,u',p',eq,_,E',ou',F',_⟩
+    exact notSingleCore r f' rm fm' n s' j k b u v u' p' hl E ou ov F E' ou' F' eq
+  · apply ShadowBurdaDyadicMultiOdd.transfer r rm n j (j+1) b u v (16*t+12) (by omega) hl E ou ov
+    · rw [show j+1-j=1 by omega,F,Nat.pow_add,Nat.mul_assoc]
+    · rw [show r.sep-(j+1)-b=r.sep-j-1-b by omega]
+      exact G
+    · rw [show 16*t+12+9=16*t+21 by omega]
+      exact (ShadowBurdaDyadicMultiOdd.gapThreeOdd t f fm s P).mp
+end ShadowBurdaDyadicMultiOddNetV2

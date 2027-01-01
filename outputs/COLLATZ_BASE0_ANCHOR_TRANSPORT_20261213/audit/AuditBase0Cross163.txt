@@ -1,0 +1,30 @@
+Base0Cross163.t163 (j : Nat) : Nat
+Base0Cross163.target163 (j : Nat) : Nat
+Base0Cross163.m2Index (j : Nat) : Nat
+Base0Cross163.LFrom (j : Nat) :
+  Base0Variable620.Path (Base0Anchor45.L (Base0Cross163.t163 j)) 64 (518727059586428962142 + 518727059586428962176 * j)
+    26 33376233152551096544 "EEEEEOEOEEOEEOEOOEOEOEOEOEEOEEEOOEEEOOEEOEOEOEEOEEEEOEEOOOEOOOEE"
+Base0Cross163.LTo (j : Nat) :
+  Base0Variable620.Path (Base0Anchor45.L (Base0Cross163.target163 j)) 56
+    (518727059586428962142 + 518727059586428962176 * j) 25 251425810250674343
+    "OOEEOOOEOEEEOEEOEOOOEEEEEEEEEEEOEOOEOOEEEEOEOEOOOOEOOOEE"
+Base0Cross163.SFrom (j : Nat) :
+  Base0Variable620.Path (Base0Anchor45.S (Base0Cross163.t163 j)) 71 (109418989131512359202 + 109418989131512359209 * j)
+    33 1306984743089923525516 "EEOOOOOEEOEEEEOOOOOEEEOEOEEEOEOEEOEOEEOEEOOEOEEEOEOOOEOOEOEOOEEEOEEOOEE"
+Base0Cross163.STo (j : Nat) :
+  Base0Variable620.Path (Base0Anchor45.S (Base0Cross163.target163 j)) 63
+    (109418989131512359202 + 109418989131512359209 * j) 32 8373123395413882945
+    "OOOOOOEEEEOOEOEEOOEEOOOEOEEOEOEEOEOEOOOEOOOOOEOOEEEEEOEEEEEEOEO"
+Base0Cross163.targetSmaller (j : Nat) : Base0Cross163.target163 j < Base0Cross163.t163 j
+Base0Cross163.targetIsM2 (j : Nat) : Base0Cross163.target163 j = Base0AnchorM2.tM2 (Base0Cross163.m2Index j)
+Base0Cross163.priceSmaller (j : Nat) :
+  Base0Return45.originalA (Base0Cross163.target163 j) < Base0Return45.originalA (Base0Cross163.t163 j)
+Base0Cross163.bridge (j : Nat) (target : Base0Anchor45.I (Base0Cross163.target163 j)) :
+  Base0Anchor45.I (Base0Cross163.t163 j)
+Base0Cross163.crossI (j : Nat) (small : Base0Return45.SmallIH (Base0Return45.originalA (Base0Cross163.t163 j))) :
+  Base0Anchor45.I (Base0Cross163.t163 j)
+Base0Cross163.crossTransfer (j : Nat) (small : Base0Return45.SmallIH (Base0Return45.originalA (Base0Cross163.t163 j))) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Return45.originalA (Base0Cross163.t163 j))
+'Base0Cross163.bridge' depends on axioms: [propext, Quot.sound]
+'Base0Cross163.crossI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Cross163.crossTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]

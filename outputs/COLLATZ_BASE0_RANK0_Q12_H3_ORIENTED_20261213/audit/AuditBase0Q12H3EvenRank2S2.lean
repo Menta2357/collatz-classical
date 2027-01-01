@@ -1,0 +1,9 @@
+import Base0Q12H3EvenRank2S2
+
+#check Base0Q12H3EvenRank2S2.transfer378_1152
+#check Base0Q12H3EvenRank2S2.transfer762_1152
+#check Base0Q12H3EvenRank2S2.transfer1146_1152
+
+#print axioms Base0Q12H3EvenRank2S2.transfer378_1152
+#print axioms Base0Q12H3EvenRank2S2.transfer762_1152
+#print axioms Base0Q12H3EvenRank2S2.transfer1146_1152

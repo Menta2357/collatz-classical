@@ -1,0 +1,5 @@
+import Job105Phase1021Gap3ProjectionDelta
+#print axioms Job105Phase1021Gap3ProjectionDelta.witness
+#print axioms Job105Phase1021Gap3ProjectionDelta.restore
+#print axioms Job105Phase1021Gap3ProjectionDelta.convergence_iff_remaining
+#print axioms Job105Phase1021Gap3ProjectionDelta.exact_delta_after_active

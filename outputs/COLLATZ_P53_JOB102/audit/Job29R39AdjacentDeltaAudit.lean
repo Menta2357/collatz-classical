@@ -1,0 +1,7 @@
+import Job29R39AdjacentDelta
+#check R107Adaptive.checked523
+#print axioms Job29R39AdjacentDelta.witness
+#print axioms Job29R39AdjacentDelta.each
+#print axioms Job29R39AdjacentDelta.restore_local
+#print axioms Job29R39AdjacentDelta.exact_delta_after_active
+#print axioms Job29R39AdjacentDelta.convergence_iff_remaining

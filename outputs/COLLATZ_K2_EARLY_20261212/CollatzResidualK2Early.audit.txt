@@ -1,0 +1,19 @@
+CollatzResidualK2Early.former_iff :
+  CollatzResidualP2H0.Remaining65 ↔ ∀ (i : Nat), Former i → CollatzCharacterBridge.CoberturaInverted.Transfer i
+CollatzResidualK2Early.early_transfer (rem : CollatzResidualBase0W768Complete.Remaining0) {i : Nat} (h : Early i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+CollatzResidualK2Early.remaining_iff (rem : CollatzResidualBase0W768Complete.Remaining0) :
+  CollatzResidualP2H0.Remaining65 ↔ Remaining65
+CollatzResidualK2Early.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0W768Complete.Remaining0 ∧ Remaining65
+CollatzResidualK2Early.fresh_exact (p : Nat) : Fresh (632 + 20736 * p) ↔ ¬∃ t, p = 18 + 27648 * t ∧ Duplicate t
+CollatzResidualK2Early.fresh_original (t : Nat) : Fresh (Base65K2.originalIndex t) ↔ ¬Duplicate t
+CollatzResidualK2Early.fresh_R25 (z : Nat) : Fresh (Base65K2.originalIndex (7437170461 + 2 ^ 34 * (8 + 2 ^ 23 * z)))
+'CollatzResidualK2Early.former_iff' does not depend on any axioms
+'CollatzResidualK2Early.early_transfer' depends on axioms: [propext, Quot.sound]
+'CollatzResidualK2Early.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualK2Early.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualK2Early.fresh_exact' depends on axioms: [propext, Quot.sound]
+'CollatzResidualK2Early.fresh_original' depends on axioms: [propext, Quot.sound]
+'CollatzResidualK2Early.fresh_R25' depends on axioms: [propext, Quot.sound]

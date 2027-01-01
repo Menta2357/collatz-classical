@@ -1,0 +1,83 @@
+CollatzResidualBase0Rank0Q12Lift59.old_included (z : Nat) : Base0Corte58Q12.aQ z = Base0Lift59Direct.a59 (2 * z)
+CollatzResidualBase0Rank0Q12Lift59.restrict (old : CollatzResidualBase0Rank0Q12Uniforme.Remaining0) : Remaining0
+CollatzResidualBase0Rank0Q12Lift59.restore (rem : Remaining0) : CollatzResidualBase0Rank0Q12Uniforme.Remaining0
+CollatzResidualBase0Rank0Q12Lift59.remaining_iff : CollatzResidualBase0Rank0Q12Uniforme.Remaining0 ↔ Remaining0
+CollatzResidualBase0Rank0Q12Lift59.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔ Remaining0
+CollatzResidualBase0Rank0Q12Lift59.convergence_iff_exterior :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    ∀ (i : Nat),
+      i % 2 = 1 →
+        VecinosResiduals.Eligible0 i →
+          i % 32 ≠ 15 →
+            ¬Base0Direct27.Direct i →
+              ¬CollatzResidualBase0Rank0Cylinder45.Excluded i →
+                i % 128 ≠ 103 →
+                  ¬Base0K1FirstCut.Retired i →
+                    ¬Base0K1Q0.Removed i →
+                      ¬Base0K1Q3.Removed i →
+                        ¬Base0K1Q6.Removed i →
+                          ¬Base0K1Direct17.Removed i →
+                            ¬Base0K1L15.Removed i →
+                              ¬Base0K1L15Odds.Removed i →
+                                ¬Base0K1L15Even24.Removed i →
+                                  ¬CollatzResidualBase0Rank0K1L15Adaptive.Removed i →
+                                    ¬Base0K1L15Even12.Removed i →
+                                      ¬CollatzResidualBase0Rank0K1L15Exit147.Removed i →
+                                        ¬Base0K1Q9.Removed i →
+                                          ¬Base0Reserve15.Removed i →
+                                            ¬Base0Corte58Q12.Removed58 i →
+                                              ¬Base0Corte58Q12.RemovedQ12 i →
+                                                ¬Base0Q12H5H4R0.Removed i →
+                                                  ¬Base0Q12H4RPos.Removed i →
+                                                    ¬Base0Q12H3_52.Removed i →
+                                                      (∀ (p : Nat), i ≠ Base0Lift59Direct.a59 p) →
+                                                        CollatzCharacterBridge.CoberturaInverted.Transfer i
+CollatzResidualBase0Rank0Q12Lift59.freshOne :
+  Base0Corte58Q12.PriorFresh (Base0Lift59Direct.a59 1) ∧
+    ¬Base0Corte58Q12.Removed58 (Base0Lift59Direct.a59 1) ∧
+      ¬Base0Corte58Q12.RemovedQ12 (Base0Lift59Direct.a59 1) ∧
+        ¬Base0Q12H5H4R0.Removed (Base0Lift59Direct.a59 1) ∧
+          ¬Base0Q12H4RPos.Removed (Base0Lift59Direct.a59 1) ∧
+            ¬Base0Q12H3_52.Removed (Base0Lift59Direct.a59 1) ∧
+              (∀ (z : Nat), Base0Lift59Direct.a59 1 ≠ Base0Corte58Q12.aQ z) ∧
+                Base0Lift59Direct.Removed59 (Base0Lift59Direct.a59 1)
+CollatzResidualBase0Rank0Q12Lift59.pending9 :
+  let i := 9;
+  i % 2 = 1 ∧
+    VecinosResiduals.Eligible0 i ∧
+      i % 32 ≠ 15 ∧
+        ¬Base0Direct27.Direct i ∧
+          ¬CollatzResidualBase0Rank0Cylinder45.Excluded i ∧
+            i % 128 ≠ 103 ∧
+              ¬Base0K1FirstCut.Retired i ∧
+                ¬Base0K1Q0.Removed i ∧
+                  ¬Base0K1Q3.Removed i ∧
+                    ¬Base0K1Q6.Removed i ∧
+                      ¬Base0K1Direct17.Removed i ∧
+                        ¬Base0K1L15.Removed i ∧
+                          ¬Base0K1L15Odds.Removed i ∧
+                            ¬Base0K1L15Even24.Removed i ∧
+                              ¬CollatzResidualBase0Rank0K1L15Adaptive.Removed i ∧
+                                ¬Base0K1L15Even12.Removed i ∧
+                                  ¬CollatzResidualBase0Rank0K1L15Exit147.Removed i ∧
+                                    ¬Base0K1Q9.Removed i ∧
+                                      ¬Base0Reserve15.Removed i ∧
+                                        ¬Base0Corte58Q12.Removed58 i ∧
+                                          ¬Base0Corte58Q12.RemovedQ12 i ∧
+                                            ¬Base0Q12H5H4R0.Removed i ∧
+                                              ¬Base0Q12H4RPos.Removed i ∧
+                                                ¬Base0Q12H3_52.Removed i ∧ ∀ (z : Nat), i ≠ Base0Lift59Direct.a59 z
+Base0Lift59Direct.transferFamily (rem : Base0Lift59Direct.Exterior59) (p : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Lift59Direct.a59 p)
+'CollatzResidualBase0Rank0Q12Lift59.old_included' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0Q12Lift59.restrict' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0Q12Lift59.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Q12Lift59.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Q12Lift59.convergence_iff_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CollatzResidualBase0Rank0Q12Lift59.convergence_iff_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Q12Lift59.freshOne' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0Q12Lift59.pending9' depends on axioms: [propext, Quot.sound]
+'Base0Lift59Direct.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]

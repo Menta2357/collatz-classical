@@ -1,0 +1,48 @@
+CollatzResidualBase0Rank0Phase103.aX (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (a j)) 7 (593 + 729 * j) 5 331 "OOOEEOO"
+CollatzResidualBase0Rank0Phase103.bX (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (b j)) 6 (593 + 729 * j) 5 287 "OOEOOO"
+CollatzResidualBase0Rank0Phase103.aY (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (a j)) 7 (197 + 243 * j) 2 7 "OEOEEEE"
+CollatzResidualBase0Rank0Phase103.bY (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (b j)) 6 (197 + 243 * j) 2 35 "OEEEEO"
+CollatzResidualBase0Rank0Phase103.phase_disjoint {i : Nat} (phase : i % 128 = 103) :
+  ¬CollatzResidualBase0Rank0Cylinder45.Excluded i
+CollatzResidualBase0Rank0Phase103.source_index (j : Nat) : b j < a j ∧ b j % 64 = 51 ∧ b j + 1 = (a j + 1) / 2
+CollatzResidualBase0Rank0Phase103.source_eligible {j : Nat} (eligible : VecinosResiduals.Eligible0 (a j)) :
+  VecinosResiduals.Eligible0 (b j)
+CollatzResidualBase0Rank0Phase103.source_transfer (rem : Remaining0) (j : Nat)
+  (eligible : VecinosResiduals.Eligible0 (a j)) : CollatzCharacterBridge.CoberturaInverted.Transfer (b j)
+CollatzResidualBase0Rank0Phase103.transferFamily (rem : Remaining0) (j : Nat)
+  (eligible : VecinosResiduals.Eligible0 (a j)) : CollatzCharacterBridge.CoberturaInverted.Transfer (a j)
+CollatzResidualBase0Rank0Phase103.restore (rem : Remaining0) : CollatzResidualBase0Rank0Cylinder45.Remaining0
+CollatzResidualBase0Rank0Phase103.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔ Remaining0
+CollatzResidualBase0Rank0Phase103.convergence_iff_exterior :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    ∀ (i : Nat),
+      i % 2 = 1 →
+        VecinosResiduals.Eligible0 i →
+          i % 32 ≠ 15 →
+            ¬Base0Direct27.Direct i →
+              ¬CollatzResidualBase0Rank0Cylinder45.Excluded i →
+                i % 128 ≠ 103 → CollatzCharacterBridge.CoberturaInverted.Transfer i
+CollatzResidualBase0Rank0Phase103.notDirect103 : ¬Base0Direct27.Direct 103
+CollatzResidualBase0Rank0Phase103.fresh103 :
+  103 % 2 = 1 ∧
+    VecinosResiduals.Eligible0 103 ∧
+      103 % 32 ≠ 15 ∧ ¬Base0Direct27.Direct 103 ∧ ¬CollatzResidualBase0Rank0Cylinder45.Excluded 103 ∧ 103 % 128 = 103
+'CollatzResidualBase0Rank0Phase103.aX' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0Phase103.bX' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0Phase103.aY' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0Phase103.bY' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0Phase103.phase_disjoint' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0Phase103.source_index' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Phase103.source_eligible' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0Phase103.source_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Phase103.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Phase103.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Phase103.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Phase103.convergence_iff_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank0Phase103.notDirect103' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank0Phase103.fresh103' depends on axioms: [propext, Quot.sound]

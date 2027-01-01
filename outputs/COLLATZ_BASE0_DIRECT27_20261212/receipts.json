@@ -1,0 +1,119 @@
+{
+  "Base0Direct27": {
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "original_receipt_sha256": "a4116dd00d761469f09427b8c9304aebda152b962c0d13db7b8384b772e15dca",
+    "lean": "4.21.0",
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "axioms": {
+      "Base0Direct27.prefixBooks": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Direct27.suffixBooks": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Direct27.directBooks": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Direct27.prefixEligible_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Direct27.freshFamily": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Direct27.transfer": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "sha256": {
+      "Base0Direct27.lean": "fd6d95fdd9b9aceaaadae01643764f09449bc31a68ee1ca115f20b06d1a556c9",
+      "AuditBase0Direct27.lean": "df4fccef01cfba8ebf01cd105ea734464964d579962b2647a32496a29a903e3c",
+      "AuditBase0Direct27.txt": "58786151a32e0d2e55949436aaf614710b6347effe9d45f45df10e35bcc11168",
+      "Base0Direct27.olean": "2b84f396bfbf50852dafce1713cd10898b926ab702b7efef6a2ac205481cb051",
+      "AuditBase0Direct27.olean": "389e11bdf0a84b0273cdba67f06baa503464843f1226be2c1385a3ce4d59f99b"
+    }
+  },
+  "Base0Outside15": {
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "original_receipt_sha256": "056aae893ad4e2cec34a2daaef4d94c5d920b3aa37748db4c4e442af90bf41d8",
+    "lean": "4.21.0",
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "axioms": {
+      "Base0Outside15.transfer": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Base0Outside15.gain": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "sha256": {
+      "Base0Outside15.lean": "43ff18f253276c7dc513d8e811c5ffaeea9ca5c020927a56aa494f293f33fdfa",
+      "AuditBase0Outside15.lean": "da393d5d8d0a71ad39e65091453203e01c5b9a7bc2140eda1ce6f60aa5fdacf5",
+      "AuditBase0Outside15.txt": "1fbe0a148bd592ccffc19d6a4153e51563a8a7a17f1b9a621b9063bf4c52d9ed",
+      "Base0Outside15.olean": "2e65304db10f9992344459049468370210b1ac50b5dcd5046f144729714da65a",
+      "AuditBase0Outside15.olean": "7e13f8e385156f39b65e4b115f6eb34d56e6af6ba8ef76eb36e42b3ea8ce0734"
+    }
+  },
+  "CollatzResidualBase0Direct27": {
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "original_receipt_sha256": "ec1046d7fda53a2519f54c3664cacb153eb7ddd3b5b5660eaaf679717c59586f",
+    "lean": "4.21.0",
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "axioms": {
+      "CollatzResidualBase0Direct27.restoreSin15": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Direct27.restore": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Direct27.remaining_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Direct27.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Direct27.convergence_iff_exterior": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    },
+    "sha256": {
+      "CollatzResidualBase0Direct27.lean": "2efd0f74addbb0dbac93256b38fedce80d3c6675da83010643e92f757491bbd0",
+      "AuditCollatzResidualBase0Direct27.lean": "6b391249dd7f477cb97ebc603195657e7c37609e4ab099b336512d5872ef322b",
+      "AuditCollatzResidualBase0Direct27.txt": "47036efc1eb8eb615eb3320861a289c266e13d5dd88659aa0ada4a69396ae752",
+      "CollatzResidualBase0Direct27.olean": "ab87a16a00a044ac69b4a9405dfbd92d0cde1c0c203730c9bafb5302e8d3331d",
+      "AuditCollatzResidualBase0Direct27.olean": "3d04cdfbfb41ce0814a02ab01e802559cba64ab7f3dc9baa913ec9bd16853493"
+    }
+  }
+}

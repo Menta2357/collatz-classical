@@ -1,0 +1,11 @@
+import Base0Q12H3EvenBasesRest
+
+#check Base0Q12H3EvenBasesRest.transfer432_864
+#check Base0Q12H3EvenBasesRest.transfer192_1152
+#check Base0Q12H3EvenBasesRest.transfer576_1152
+#check Base0Q12H3EvenBasesRest.transfer960_1152
+
+#print axioms Base0Q12H3EvenBasesRest.transfer432_864
+#print axioms Base0Q12H3EvenBasesRest.transfer192_1152
+#print axioms Base0Q12H3EvenBasesRest.transfer576_1152
+#print axioms Base0Q12H3EvenBasesRest.transfer960_1152

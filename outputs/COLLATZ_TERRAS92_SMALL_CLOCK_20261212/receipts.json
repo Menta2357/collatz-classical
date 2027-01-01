@@ -1,0 +1,57 @@
+{
+  "Terras92SmallControlBase": {
+    "artifact_sha256": {
+      "Terras92SmallControlBase.lean": "fd00c98be1f26d96af037c26484e4dfe1df12d4129087c385abb5a4b4c9e8ba6",
+      "Terras92SmallControlBase.olean": "f541e861acf063f8915604e06e1f6a2e12d5040591e43d8b2429b2b5f2521508"
+    },
+    "axioms": [
+      "'Terras92SmallControlBase.crossesNSound' depends on axioms: [propext, Quot.sound]",
+      "'Terras92SmallControlBase.checkBlockAt' depends on axioms: [propext, Quot.sound]"
+    ],
+    "original_receipt_sha256": "b2369a46791a11f33df42d924d6886f6e30f3f82297dd37c0f24b100cd414824",
+    "parent_count": 267,
+    "status": "PASS"
+  },
+  "Terras92SmallControlCertificates": {
+    "artifact_sha256": {
+      "Terras92SmallControlCertificates.lean": "9289763087848e5753a3a683f90346b44fcbe595bfeaaead2e8776f2b063e7d9",
+      "Terras92SmallControlCertificates.olean": "91d0d51c214d294322395ee7ab892aac22957dfa35065c330fe26b7bbd20d8dc"
+    },
+    "axioms": [
+      "'Terras92SmallControlCertificates.block000' does not depend on any axioms",
+      "'Terras92SmallControlCertificates.block098' does not depend on any axioms",
+      "'Terras92SmallControlCertificates.tail' does not depend on any axioms"
+    ],
+    "original_receipt_sha256": "cf3465e3aba0cdbcaab64e07057b918546517df9b87e22e033087360699ffdc4",
+    "parent_count": 267,
+    "status": "PASS"
+  },
+  "Terras92SmallControlClosed": {
+    "artifact_sha256": {
+      "Terras92SmallControlClosed.lean": "23516a93aee29c8f486ba8e3ebdd4beeb7621ed33ed768dd57bfccf3d89aed1a",
+      "Terras92SmallControlClosed.olean": "6c7acfa50d741ad6bbca0f6a982271aa4ed732ae01d10afeb1b510a81300d16c"
+    },
+    "axioms": [
+      "'Terras92SmallControlClosed.allSmallCross' depends on axioms: [propext, Quot.sound]",
+      "'Terras92SmallControlClosed.smallClockControl' depends on axioms: [propext, Quot.sound]",
+      "'Terras92SmallControlClosed.firstDescentClosed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "original_receipt_sha256": "c2ace41a3880a33aaf7a1026d37fed62b6456403337af293772353da630a89b2",
+    "parent_count": 267,
+    "status": "PASS"
+  },
+  "Terras92SmallControlClosedAudit": {
+    "artifact_sha256": {
+      "Terras92SmallControlClosedAudit.lean": "694896afb612f2f47c47f519012dc17bb23ae91bac4f5271e8646b322a8847a5",
+      "Terras92SmallControlClosedAudit.olean": "16dca5e3b102a88b4f9f942791e545f17ed47e2a2f0ce7cb695421f7fc026f4e"
+    },
+    "axioms": [
+      "'Terras92SmallControlClosed.allSmallCross' depends on axioms: [propext, Quot.sound]",
+      "'Terras92SmallControlClosed.smallClockControl' depends on axioms: [propext, Quot.sound]",
+      "'Terras92SmallControlClosed.firstDescentClosed' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "original_receipt_sha256": "75694ce46bde0ecc2479cd45fa46b0d4a37d74e6d1b51badc65c2e224cb28b74",
+    "parent_count": 267,
+    "status": "PASS"
+  }
+}

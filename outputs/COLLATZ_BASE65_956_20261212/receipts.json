@@ -1,0 +1,67 @@
+{
+  "CollatzResidualBase65_956": {
+    "axioms": {
+      "CollatzResidualBase65_956.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65_956.freshPhase_count": [],
+      "CollatzResidualBase65_956.freshPhase_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65_956.fresh_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65_956.leftX": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65_956.leftY": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65_956.rightX": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65_956.rightY": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65_956.row151_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65_956.source": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase65_956.transferFamily": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "flags": [
+      "-j1",
+      "-s65536",
+      "-DwarningAsError=true",
+      "-DElab.async=false"
+    ],
+    "lean_version": "4.21.0",
+    "original_receipt_sha256": "c2a27cfe4dec807f68141605e66b70fe61ad9a424fa9ca313629f48dc77ece6a",
+    "parent_receipt": "3f9ce90db419a8eb93bfbef1b776a0e5e430756dd3c2a68d37bd0c3d737e2e9a",
+    "parents_recompiled": 0,
+    "pinned_parent_files_verified": 284,
+    "sha256": {
+      "Audit.lean": "311bbc38792249a0666e0e8a32cd5883005ec610fabd91a1d5bcc32a7fd4c0eb",
+      "Audit.olean": "aaa48812afad9a10dfeac2eaa3857f1a79a6c464f0d1ca27bfe2e75da49de2b6",
+      "CollatzResidualBase65_956.lean": "d9952b7161a118005ac5a758dc2f415834d10153d4467534e061e2f53d811feb",
+      "CollatzResidualBase65_956.olean": "a6dd377649fb29596cbd9830f952bae14090f951ac5c35463f27a91c9f571893",
+      "audit.txt": "20a2cca0c10109d7781af34c70714472b5c7be09116b61a0219c8454f0c4f97f"
+    },
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT"
+  }
+}

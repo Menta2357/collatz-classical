@@ -1,0 +1,63 @@
+Base0Q12H3Alt.leaf (h : Base0Q12H3Alt.Leaves) {i : Nat} (o : i % 2 = 1) (t3 : i % 3 ≠ 2) (hi : i % 128 ≠ 127)
+  (f15 : i % 32 ≠ 15) (c : i % 128 ≠ 45) (q : i % 128 ≠ 49) : CollatzCharacterBridge.CoberturaInverted.Transfer i
+'Base0Q12H3Alt.leaf' depends on axioms: [propext, Quot.sound]
+Base0Q12H3Alt.path12_0_left (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H3Alt.base12 j)) 5
+    (50312 + 105059972107298930688 * j) 2 10 "EOOEE"
+'Base0Q12H3Alt.path12_0_left' depends on axioms: [propext, Quot.sound]
+Base0Q12H3Alt.path12_0_right (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H3Alt.src12_0 j)) 10
+    (50312 + 105059972107298930688 * j) 4 653 "OOEEEOEEEO"
+'Base0Q12H3Alt.path12_0_right' depends on axioms: [propext, Quot.sound]
+Base0Q12H3Alt.path12_1_left (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H3Alt.src12_0 j)) 23
+    (40295 + 84142880492674351104 * j) 10 3764827 "OEEOOEOOEEEEEOEOOOEEOEE"
+'Base0Q12H3Alt.path12_1_left' depends on axioms: [propext, Quot.sound]
+Base0Q12H3Alt.path12_1_right (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H3Alt.src12_1 j)) 0
+    (40295 + 84142880492674351104 * j) 0 0 ""
+'Base0Q12H3Alt.path12_1_right' depends on axioms: [propext, Quot.sound]
+Base0Q12H3Alt.path12_2_left (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H3Alt.src12_1 j)) 0
+    (362657 + 757285924434069159936 * j) 0 0 ""
+'Base0Q12H3Alt.path12_2_left' depends on axioms: [propext, Quot.sound]
+Base0Q12H3Alt.path12_2_right (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H3Alt.base12 j)) 18
+    (362657 + 757285924434069159936 * j) 10 883784 "EEEOOOOOEOEOEEOOEO"
+'Base0Q12H3Alt.path12_2_right' depends on axioms: [propext, Quot.sound]
+Base0Q12H3Alt.edge12 (h : Base0Q12H3Alt.Leaves) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12H3Alt.base12 j)
+'Base0Q12H3Alt.edge12' depends on axioms: [propext, Quot.sound]
+Base0Q12H3Alt.path88_0_left (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H3Alt.base88 j)) 2
+    (50312 + 105059972107298930688 * j) 1 2 "EO"
+'Base0Q12H3Alt.path88_0_left' depends on axioms: [propext, Quot.sound]
+Base0Q12H3Alt.path88_0_right (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H3Alt.src88_0 j)) 6
+    (50312 + 105059972107298930688 * j) 2 11 "OEEOEE"
+'Base0Q12H3Alt.path88_0_right' depends on axioms: [propext, Quot.sound]
+Base0Q12H3Alt.path88_1_left (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H3Alt.src88_0 j)) 5
+    (2716841 + 5673238493794142257152 * j) 3 19 "OOOEE"
+'Base0Q12H3Alt.path88_1_left' depends on axioms: [propext, Quot.sound]
+Base0Q12H3Alt.path88_1_right (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Q12H3Alt.src88_1 j)) 4
+    (2716841 + 5673238493794142257152 * j) 3 23 "OOEO"
+'Base0Q12H3Alt.path88_1_right' depends on axioms: [propext, Quot.sound]
+Base0Q12H3Alt.path88_2_left (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H3Alt.src88_1 j)) 7
+    (339605 + 709154811724267782144 * j) 1 1 "OEEEEEE"
+'Base0Q12H3Alt.path88_2_left' depends on axioms: [propext, Quot.sound]
+Base0Q12H3Alt.path88_2_right (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H3Alt.base88 j)) 4
+    (339605 + 709154811724267782144 * j) 2 20 "EEOO"
+'Base0Q12H3Alt.path88_2_right' depends on axioms: [propext, Quot.sound]
+Base0Q12H3Alt.edge88 (h : Base0Q12H3Alt.Leaves) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12H3Alt.base88 j)
+'Base0Q12H3Alt.edge88' depends on axioms: [propext, Quot.sound]
+Base0Q12H3Alt.rescue12 (l : Base0Q12H3Alt.Leaves) (j z : Nat) (eq : 9 + 72 * j = Base0Corte58Q12.aQ z) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (12 + 96 * j)
+'Base0Q12H3Alt.rescue12' depends on axioms: [propext, Quot.sound]
+Base0Q12H3Alt.rescue88 (l : Base0Q12H3Alt.Leaves) (j z : Nat) (eq : 177 + 192 * j = Base0Corte58Q12.aQ z) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (88 + 96 * j)
+'Base0Q12H3Alt.rescue88' depends on axioms: [propext, Quot.sound]

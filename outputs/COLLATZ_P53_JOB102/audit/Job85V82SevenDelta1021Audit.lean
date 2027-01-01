@@ -1,0 +1,8 @@
+import Job85V82SevenDelta1021
+#print axioms Job85V82SevenDelta1021.paid
+#print axioms Job85V82SevenDelta1021.preserve_all_cuts
+#print axioms Job85V82SevenDelta1021.restore
+#print axioms Job85V82SevenDelta1021.after_active
+#print axioms Job85V82SevenDelta1021.convergence_iff_remaining
+#print axioms Job85V82SevenDelta1021.exact_delta_after_active
+#print axioms Job85V82SevenDelta1021.witness

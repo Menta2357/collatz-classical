@@ -1,0 +1,71 @@
+Base0Reserve15.reserve15_iff (v : Nat) : 32768 ∣ 687 + 729 * v ↔ ∃ j, v = Base0Reserve15.q j
+Base0Reserve15.aX (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Reserve15.a j)) 7 (15532031 + 23887872 * j) 2
+    67 "OEEEEEO"
+Base0Reserve15.b1X (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Reserve15.b1 j)) 6 (15532031 + 23887872 * j) 3
+    29 "OEOOEE"
+Base0Reserve15.b1Y (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Reserve15.b1 j)) 4 (186384368 + 286654464 * j)
+    2 5 "OOEE"
+Base0Reserve15.b2X (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Reserve15.b2 j)) 3 (186384368 + 286654464 * j)
+    2 7 "OEO"
+Base0Reserve15.b2Y (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Reserve15.b2 j)) 20 (83967671 + 129140163 * j)
+    10 513485 "OOEOOEOEOOEEEOEEOOEE"
+Base0Reserve15.b3X (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0Reserve15.b3 j)) 7 (83967671 + 129140163 * j)
+    4 157 "OOEEOEO"
+Base0Reserve15.aY (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Reserve15.a j)) 15
+    (CollatzCharacterBridge.CoberturaInverted.Y (Base0Reserve15.b3 j)) 9 30499 "OOOOOOEEOEEOOEE"
+Base0Reserve15.b3YZero (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0Reserve15.b3 j)) 0
+    (CollatzCharacterBridge.CoberturaInverted.Y (Base0Reserve15.b3 j)) 0 0 ""
+Base0Reserve15.price1 (j : Nat) : Base0Reserve15.b1 j < Base0Reserve15.a j
+Base0Reserve15.price2 (j : Nat) : Base0Reserve15.b2 j < Base0Reserve15.a j
+Base0Reserve15.price3 (j : Nat) : Base0Reserve15.b3 j < Base0Reserve15.a j
+Base0Reserve15.b1Eligible (j : Nat) : VecinosResiduals.Eligible0 (Base0Reserve15.b1 j)
+Base0Reserve15.b2Eligible (j : Nat) : VecinosResiduals.Eligible0 (Base0Reserve15.b2 j)
+Base0Reserve15.b3Eligible (j : Nat) : VecinosResiduals.Eligible0 (Base0Reserve15.b3 j)
+Base0Reserve15.sourceTransfer (rem : Base0Reserve15.Remaining0) (i : Nat)
+  (phase : i % 128 = 93 ∨ i % 128 = 37 ∨ i % 128 = 123) (eligible : VecinosResiduals.Eligible0 i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+Base0Reserve15.transferFamily (rem : Base0Reserve15.Remaining0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Reserve15.a j)
+Base0Reserve15.restore (rem : Base0Reserve15.Remaining0) : Base0K1Q9.Remaining0
+Base0Reserve15.fresh2 :
+  Base0Reserve15.a 2 % 2 = 1 ∧
+    VecinosResiduals.Eligible0 (Base0Reserve15.a 2) ∧
+      Base0Reserve15.a 2 % 32 ≠ 15 ∧
+        ¬Base0Direct27.Direct (Base0Reserve15.a 2) ∧
+          ¬CollatzResidualBase0Rank0Cylinder45.Excluded (Base0Reserve15.a 2) ∧
+            Base0Reserve15.a 2 % 128 ≠ 103 ∧
+              ¬Base0K1FirstCut.Retired (Base0Reserve15.a 2) ∧
+                ¬Base0K1Q0.Removed (Base0Reserve15.a 2) ∧
+                  ¬Base0K1Q3.Removed (Base0Reserve15.a 2) ∧
+                    ¬Base0K1Q6.Removed (Base0Reserve15.a 2) ∧
+                      ¬Base0K1Direct17.Removed (Base0Reserve15.a 2) ∧
+                        ¬Base0K1L15.Removed (Base0Reserve15.a 2) ∧
+                          ¬Base0K1L15Odds.Removed (Base0Reserve15.a 2) ∧
+                            ¬Base0K1L15Even24.Removed (Base0Reserve15.a 2) ∧
+                              ¬CollatzResidualBase0Rank0K1L15Adaptive.Removed (Base0Reserve15.a 2) ∧
+                                ¬Base0K1L15Even12.Removed (Base0Reserve15.a 2) ∧
+                                  ¬CollatzResidualBase0Rank0K1L15Exit147.Removed (Base0Reserve15.a 2) ∧
+                                    ¬Base0K1Q9.Removed (Base0Reserve15.a 2) ∧
+                                      Base0Reserve15.Removed (Base0Reserve15.a 2)
+Base0Reserve15.transfer300125745 (rem : Base0Reserve15.Remaining0) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer 300125745
+'Base0Reserve15.aX' depends on axioms: [propext, Quot.sound]
+'Base0Reserve15.reserve15_iff' depends on axioms: [propext, Quot.sound]
+'Base0Reserve15.price1' depends on axioms: [propext, Quot.sound]
+'Base0Reserve15.price2' depends on axioms: [propext, Quot.sound]
+'Base0Reserve15.price3' depends on axioms: [propext, Quot.sound]
+'Base0Reserve15.b2Y' depends on axioms: [propext, Quot.sound]
+'Base0Reserve15.b3YZero' depends on axioms: [propext, Quot.sound]
+'Base0Reserve15.b1Eligible' depends on axioms: [propext, Quot.sound]
+'Base0Reserve15.sourceTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Reserve15.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Reserve15.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Reserve15.fresh2' depends on axioms: [propext, Quot.sound]

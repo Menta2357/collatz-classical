@@ -1,0 +1,208 @@
+{
+  "id": "GOLDEN149-COMP85-ACTIVE",
+  "status": "active_local",
+  "rank": 523,
+  "parent_receipt_sha256": "dd84715398bb3de3402df0cb586dfec99a0c609bb2754fa1621b8b978b296c24",
+  "parent_pointer_sha256": "4d6a63a6eb03e338434476d1429e807c4ef91b92f45aabcc624827da2825dab1",
+  "parent_entrypoint": "K2GoldenHeight.Remaining",
+  "parent_equivalence": "GGComp85.remaining_iff",
+  "parent_manifest_sha256": "66aead20b7bcfa2ab083b0884cefe870aeb9234ba330092a90471382e4890351",
+  "entrypoint": "GGComp85.Remaining",
+  "exact_delta": "GGComp85.exact_delta",
+  "equivalence": "GGComp85.convergence_iff_remaining",
+  "witness": "GGComp85.gain",
+  "scope": "m>=366, t>=0, I=2197+4096*s, 3524+6561*s=2^m*u, 3^m*u=85 mod 512",
+  "result": "17 clases frescas disjuntas por altura m≥366, encuentro m+21 en ambos brazos. Conserva todos los cortes anteriores.",
+  "exact_delta_scope": "LiveNow i ∧ ¬GGComp85.Prior i ∧ GGComp85.Updated i ↔ GGComp85.Added i",
+  "all_cuts": "GGComp85.preserve_all_cuts",
+  "residual": "GGComp85.Remaining",
+  "candidate_receipt_path": "R370_GOLDEN149_COMP85/RECIBO.json",
+  "candidate_receipt_sha256": "e3097f1d539ba06918ac5d6f1218fbbf87f37321afde2abaf8105372972f0995",
+  "candidate_manifest_sha256": "dc91f9a20b9df0f84665ffaf21cd8d8308ed217635d0b17e82d022281c23352e",
+  "backup_path": "REMAINING0_ACTIVO_ANTES_COMP85_e3097f1d.json",
+  "authorization_receipt_sha256": "6dc7f1ac69a4534aec07c40643872f8ac3a56686fb5f1feaae9407563e044afb",
+  "build": "PASS",
+  "independent_reimport": "PASS",
+  "parents_recompiled": 0,
+  "activated": true,
+  "published": false,
+  "activated_at": "2026-12-31T16:14:47.578788+00:00",
+  "axioms": {
+    "GGComp85.crt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.raw": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.exhaustive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.affine": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.phaseBij": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.count": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.classify": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.unitOdd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GGComp85.physical": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.meet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.heightUnique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GGComp85.separate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.disjoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.off365": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.noEarly": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.residues": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.fresh149": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.previous": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.exclusive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GGComp85.offHeight": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.offLater": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.fresh_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.clsAP": [
+      "propext"
+    ],
+    "GGComp85.at_height_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.everyFresh": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.net": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.pay": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.preserve_all_cuts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.exact_delta": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.residual_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.restore": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.remaining_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.convergence_iff_remaining": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.delta_at": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GGComp85.gain": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "pins_checked": 11963
+}

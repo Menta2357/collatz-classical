@@ -1,0 +1,99 @@
+def Base0Rank2Partial.Outside01 : Prop :=
+∀ (i : Nat),
+  VecinosResiduals.LowRank i →
+    VecinosResiduals.Eligible0 i →
+      ¬CollatzResidualBase0W768Complete.Removed i →
+        i % 32 ≠ 15 →
+          ¬Base0Direct27.Direct i →
+            ¬CollatzResidualBase0Inversion95.Nexo i →
+              ¬CollatzResidualBase0Inversion95.Monks i →
+                (¬∃ j, i = 6 + 96 * j) →
+                  i % 128 ≠ 84 →
+                    i % 32 ≠ 6 → i % 8 ≠ 6 → i % 4 ≠ 2 → CollatzCharacterBridge.CoberturaInverted.Transfer i
+Base0Rank2Extension.transfer34mod96 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (34 + 96 * j)
+Base0Rank2Extension.transfer106 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (106 + 768 * j)
+Base0Rank2Extension.transfer202 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (202 + 768 * j)
+Base0Rank2Extension.transfer490 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (490 + 768 * j)
+Base0Rank2Extension.transfer90 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (90 + 1152 * j)
+Base0Rank2Extension.transfer186 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (186 + 1152 * j)
+Base0Rank2Extension.transfer282 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (282 + 1152 * j)
+Base0Rank2Extension.transfer474 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (474 + 1152 * j)
+Base0Rank2Extension.transfer570 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (570 + 1152 * j)
+Base0Rank2Extension.transfer666 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (666 + 1152 * j)
+Base0Rank2Extension.transfer858 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (858 + 1152 * j)
+Base0Rank2Extension.transfer954 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (954 + 1152 * j)
+Base0Rank2Extension.transfer1050 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (1050 + 1152 * j)
+Base0Rank2Extension.transfer378 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (378 + 1152 * j)
+Base0Rank2Extension.transfer762 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (762 + 1152 * j)
+Base0Rank2Extension.transfer1146 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (1146 + 1152 * j)
+Base0Rank2Extension.transfer90mod96 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (90 + 96 * j)
+Base0Rank2Extension.transfer10 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (10 + 768 * j)
+Base0Rank2Extension.transfer586 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (586 + 768 * j)
+Base0Rank2Extension.transfer298 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (298 + 2304 * j)
+Base0Rank2Extension.transfer1066 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (1066 + 2304 * j)
+Base0Rank2Extension.transfer1834 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (1834 + 2304 * j)
+Base0Rank2Extension.transfer138 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (138 + 384 * j)
+Base0Rank2Extension.transfer234 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (234 + 384 * j)
+Base0Rank2Extension.transfer330 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (330 + 384 * j)
+Base0Rank2Extension.transfer298mod768 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (298 + 768 * j)
+Base0Rank2Extension.transfer1450 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (1450 + 1536 * j)
+Base0Rank2Extension.transfer10OfPhase (rem : Base0Rank2Partial.Outside01) (i : Nat) (phase : i % 96 = 10)
+  (outside682 : i % 1536 ≠ 682) : CollatzCharacterBridge.CoberturaInverted.Transfer i
+Base0Rank2Extension.transfer42OfPhase (rem : Base0Rank2Partial.Outside01) (i : Nat) (phase : i % 96 = 42)
+  (outside42 : i % 384 ≠ 42) : CollatzCharacterBridge.CoberturaInverted.Transfer i
+'Base0Rank2Extension.transfer34mod96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer202' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer490' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer90' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer186' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer282' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer474' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer570' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer666' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer858' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer954' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer1050' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer378' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer762' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer1146' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer90mod96' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer586' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer298' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer1066' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer1834' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer138' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer234' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer330' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer298mod768' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer1450' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer10OfPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Extension.transfer42OfPhase' depends on axioms: [propext, Classical.choice, Quot.sound]

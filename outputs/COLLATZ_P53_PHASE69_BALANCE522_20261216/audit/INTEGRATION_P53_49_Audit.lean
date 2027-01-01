@@ -1,0 +1,18 @@
+import CollatzResidualBase0Rank0P53Phase49
+
+#check CollatzResidualBase0Rank0P53Phase49.exterior
+#print axioms CollatzResidualBase0Rank0P53Phase49.exterior
+#check CollatzResidualBase0Rank0P53Phase49.restore
+#print axioms CollatzResidualBase0Rank0P53Phase49.restore
+#check CollatzResidualBase0Rank0P53Phase49.remaining_iff
+#print axioms CollatzResidualBase0Rank0P53Phase49.remaining_iff
+#check CollatzResidualBase0Rank0P53Phase49.convergence_iff_remaining
+#print axioms CollatzResidualBase0Rank0P53Phase49.convergence_iff_remaining
+#check CollatzResidualBase0Rank0P53Phase49.exact_delta
+#print axioms CollatzResidualBase0Rank0P53Phase49.exact_delta
+#check CollatzResidualBase0Rank0P53Phase49.fresh49
+#print axioms CollatzResidualBase0Rank0P53Phase49.fresh49
+#check CollatzResidualBase0Rank0P53Phase49.fresh2097
+#print axioms CollatzResidualBase0Rank0P53Phase49.fresh2097
+#check CollatzResidualBase0Rank0P53Phase49.pending55
+#print axioms CollatzResidualBase0Rank0P53Phase49.pending55

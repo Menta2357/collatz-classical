@@ -1,0 +1,19 @@
+import ForwardDyadicComplementDelta
+
+#check ForwardDyadicComplementDelta.convergence_iff_remaining
+#check ForwardDyadicComplementDelta.exact_delta_after_active
+#check ForwardDyadicComplementDelta.separate_from_parent_cut
+#check ForwardDyadicComplementDelta.witness1037
+#check ForwardDyadicComplementDelta.witness1663
+#check R107Adaptive.checked523
+#print axioms ForwardDyadicComplementDelta.disjoint
+#print axioms ForwardDyadicComplementDelta.separate_from_parent_cut
+#print axioms ForwardDyadicComplementDelta.fresh
+#print axioms ForwardDyadicComplementDelta.paid
+#print axioms ForwardDyadicComplementDelta.restore
+#print axioms ForwardDyadicComplementDelta.after_active
+#print axioms ForwardDyadicComplementDelta.convergence_iff_remaining
+#print axioms ForwardDyadicComplementDelta.exact_delta_after_active
+#print axioms ForwardDyadicComplementDelta.witness1037
+#print axioms ForwardDyadicComplementDelta.witness1663
+#print axioms R107Adaptive.checked523

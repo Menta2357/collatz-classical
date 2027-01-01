@@ -1,0 +1,16 @@
+Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)
+Base0Reserve15Witness.transfer (base : Base0Reserve15Witness.Outside) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Reserve15Witness.orig j)
+CollatzResidualBase0Reserve15Witness.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0Reserve15Witness.Remaining0 ∧ CollatzResidualP2H0.Remaining65
+'Base0Reserve15Witness.transfer' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Reserve15Witness.convergence_iff_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Independent import exit 0
+af26ecb9d79d05b178c5ec20205d7e4bc51e2af60285591ef5eb1c27cb93a4a3  CollatzResidualBase0Reserve15Witness.lean
+4df491ecace7b8d0846f6e73cd838c3aae629920fb2939c4a189bc12f0960840  CollatzResidualBase0Reserve15Witness.olean
+3c36dc931d79d19d764b4ac01ed7c17f6e6b0f64998e2b6a724247544ebb00e9  Base0Reserve15Witness.olean
+3d423cbe99c6acb812ce0e56ee6d837a657ff9e59087d0858d1f04303f4acfd0  AuditIntegration.lean
+ea049fa754c7093c80937d00dbd730abaf7ad795018632374672ab9f5ed7f171  ../INTEGRACION_BASE0_ORDENES_SIN_RESERVA/CollatzResidualBase0OrdersNoReserve.olean

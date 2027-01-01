@@ -1,0 +1,39 @@
+CollatzResidualBase0Rank0P53SevenE199.disjoint {i : Nat} (h : i % 2048 = 7) : ¬P53E199.Family i
+'CollatzResidualBase0Rank0P53SevenE199.disjoint' depends on axioms: [propext, Quot.sound]
+CollatzResidualBase0Rank0P53SevenE199.sources (rem : CollatzResidualBase0Rank0P53SevenE199.Remaining0) :
+  PhaseSeven.Sources
+'CollatzResidualBase0Rank0P53SevenE199.sources' does not depend on any axioms
+CollatzResidualBase0Rank0P53SevenE199.e199Exterior (rem : CollatzResidualBase0Rank0P53SevenE199.Remaining0) :
+  P53E199Seven.Exterior
+'CollatzResidualBase0Rank0P53SevenE199.e199Exterior' depends on axioms: [propext, Quot.sound]
+CollatzResidualBase0Rank0P53SevenE199.restore (rem : CollatzResidualBase0Rank0P53SevenE199.Remaining0) :
+  CollatzResidualBase0Rank0P53Phase1075.Remaining0
+'CollatzResidualBase0Rank0P53SevenE199.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Rank0P53SevenE199.remaining_iff :
+  CollatzResidualBase0Rank0P53Phase1075.Remaining0 ↔ CollatzResidualBase0Rank0P53SevenE199.Remaining0
+'CollatzResidualBase0Rank0P53SevenE199.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Rank0P53SevenE199.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0Rank0P53SevenE199.Remaining0
+'CollatzResidualBase0Rank0P53SevenE199.convergence_iff_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CollatzResidualBase0Rank0P53SevenE199.exact_delta (i : Nat) :
+  P53Weighted.Need i ∧
+      ¬CollatzResidualBase0Rank0P53SevenE199.Prior i ∧
+        (CollatzResidualBase0Rank0P53SevenE199.Prior i ∨ CollatzResidualBase0Rank0P53SevenE199.Added i) ↔
+    P53Weighted.Need i ∧ ¬CollatzResidualBase0Rank0P53SevenE199.Prior i ∧ CollatzResidualBase0Rank0P53SevenE199.Added i
+'CollatzResidualBase0Rank0P53SevenE199.exact_delta' does not depend on any axioms
+CollatzResidualBase0Rank0P53SevenE199.freshSeven (t : Nat) :
+  P53Weighted.Need (7 + 6144 * t) ∧
+    ¬CollatzResidualBase0Rank0P53SevenE199.Prior (7 + 6144 * t) ∧
+      CollatzResidualBase0Rank0P53SevenE199.Added (7 + 6144 * t)
+'CollatzResidualBase0Rank0P53SevenE199.freshSeven' depends on axioms: [propext, Quot.sound]
+CollatzResidualBase0Rank0P53SevenE199.fresh199 :
+  P53Weighted.Need 199 ∧
+    ¬CollatzResidualBase0Rank0P53SevenE199.Prior 199 ∧ CollatzResidualBase0Rank0P53SevenE199.Added 199
+'CollatzResidualBase0Rank0P53SevenE199.fresh199' depends on axioms: [propext, Quot.sound]
+CollatzResidualBase0Rank0P53SevenE199.pending13 :
+  P53Weighted.Need 13 ∧
+    ¬(CollatzResidualBase0Rank0P53SevenE199.Prior 13 ∨ CollatzResidualBase0Rank0P53SevenE199.Added 13)
+'CollatzResidualBase0Rank0P53SevenE199.pending13' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,92 @@
+{
+  "t": 250,
+  "D": 2048,
+  "c": [
+    [
+      "6227829",
+      "51018336"
+    ],
+    [
+      "36864031",
+      "301989888"
+    ],
+    [
+      "49152039",
+      "402653184"
+    ]
+  ],
+  "meetings": [
+    {
+      "terminal": [
+        "15764195",
+        "129140163"
+      ],
+      "left": [
+        "OOOEOEEEEEE",
+        11,
+        4,
+        "73"
+      ],
+      "right": [
+        "OEOEO",
+        5,
+        3,
+        "37"
+      ]
+    },
+    {
+      "terminal": [
+        "141877747",
+        "1162261467"
+      ],
+      "left": [
+        "OOEOE",
+        5,
+        3,
+        "23"
+      ],
+      "right": [
+        "OOOOOEEEOOEOOOEEOOEOOOEOE",
+        25,
+        16,
+        "155754209"
+      ]
+    },
+    {
+      "terminal": [
+        "5254733",
+        "43046721"
+      ],
+      "left": [
+        "OEOOEEEOEEEEOEOOOEEEEOOEO",
+        25,
+        11,
+        "60095677"
+      ],
+      "right": [
+        "OOOEEOEEEOOEEOOEOOOEEEEOOEO",
+        27,
+        14,
+        "278469313"
+      ]
+    },
+    {
+      "terminal": [
+        "194620",
+        "1594323"
+      ],
+      "left": [
+        "OEOEEEOOOEEEEEEEEOEOOEEEEOE",
+        27,
+        9,
+        "45071501"
+      ],
+      "right": [
+        "OOEEOEEEEOE",
+        11,
+        4,
+        "605"
+      ]
+    }
+  ]
+}

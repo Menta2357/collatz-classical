@@ -1,0 +1,22 @@
+Base0AnchorM2.tM2 (j : Nat) : Nat
+Base0AnchorM2.uM2 (j : Nat) : Nat
+Base0AnchorM2.m2L (j : Nat) :
+  Base0Variable620.Path (Base0Anchor45.L (Base0AnchorM2.tM2 j)) 40 (68630377364759 + 68630377364883 * j) 16 905084271725
+    "OOEEOOOEOEEEOEEOEOOOEEEEEEEEEEEOEOOEOOEE"
+Base0AnchorM2.m2X (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0AnchorM2.uM2 j)) 19
+    (68630377364759 + 68630377364883 * j) 9 316165 "OEOOOEOEOOEEOEEEEEO"
+Base0AnchorM2.m2S (j : Nat) :
+  Base0Variable620.Path (Base0Anchor45.S (Base0AnchorM2.tM2 j)) 38 (823564528377101 + 823564528378596 * j) 21
+    787491542003 "OOOOOOEEEEOOEOEEOOEEOOOEOEEOEOEEOEOEOO"
+Base0AnchorM2.m2Y (j : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0AnchorM2.uM2 j)) 17
+    (823564528377101 + 823564528378596 * j) 8 17869 "OOEEOOOOOEEEOEEEE"
+Base0AnchorM2.payU (j : Nat) (small : Base0Return45.SmallIH (Base0Return45.originalA (Base0AnchorM2.tM2 j))) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0AnchorM2.uM2 j)
+Base0AnchorM2.anchorI (j : Nat) (small : Base0Return45.SmallIH (Base0Return45.originalA (Base0AnchorM2.tM2 j))) :
+  Base0Anchor45.I (Base0AnchorM2.tM2 j)
+Base0AnchorM2.anchorTransfer (j : Nat) (small : Base0Return45.SmallIH (Base0Return45.originalA (Base0AnchorM2.tM2 j))) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Return45.originalA (Base0AnchorM2.tM2 j))
+'Base0AnchorM2.anchorI' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0AnchorM2.anchorTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]

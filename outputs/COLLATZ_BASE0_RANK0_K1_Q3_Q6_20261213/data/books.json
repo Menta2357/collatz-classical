@@ -1,0 +1,136 @@
+{
+  "Base0K1Q3": {
+    "q": [
+      3,
+      55340232221128654848
+    ],
+    "indices": {
+      "a": [
+        13617,
+        191255842556220631154688
+      ],
+      "u": [
+        1245,
+        17487292477909572255744
+      ]
+    },
+    "input_sha256": "e4b5bac33ae4948360fdb2d3f5facd9a5b0cd8aceb7f3461d37a2d13ef55b9c0",
+    "books": [
+      [
+        "aX",
+        "Xa",
+        [
+          5690,
+          79766443076872509863361
+        ],
+        71,
+        43,
+        24850754795117400669289,
+        "OEEEEEOOEOOEOEOOEOOOOOOOOOOOEOEEOOOOOOEOOOEEOEOEOEOOEOEEOEOOEOOEEEEOOEO"
+      ],
+      [
+        "uX",
+        "Xu",
+        [
+          5690,
+          79766443076872509863361
+        ],
+        20,
+        13,
+        8412389,
+        "OEOOEEOEOOOOOEOOOOEE"
+      ],
+      [
+        "aY",
+        "Ya",
+        [
+          749,
+          10504222956625186484064
+        ],
+        66,
+        36,
+        79799833468476831377,
+        "OOOOOOEEEOEOOEOOEEOEOEEOEOOEOOEEOOOOEEEOEEOOOOOOEOEOEOOEEEOEEEEOEO"
+      ],
+      [
+        "uY",
+        "Yu",
+        [
+          749,
+          10504222956625186484064
+        ],
+        15,
+        6,
+        23317,
+        "OOEEEEEOEEOOOEE"
+      ]
+    ]
+  },
+  "Base0K1Q6": {
+    "q": [
+      6,
+      13510798882111488
+    ],
+    "indices": {
+      "a": [
+        23985,
+        46693320936577302528
+      ],
+      "u": [
+        7105,
+        13835058055282163712
+      ]
+    },
+    "input_sha256": "c2694a67438afef2aff7f96ae6bd4a9b45c03bb31ffa438a00ff7304e7c5f7a5",
+    "books": [
+      [
+        "aX",
+        "Xa",
+        [
+          1424,
+          2770135983297921024
+        ],
+        12,
+        4,
+        4187,
+        "OEEEEEOEEOEO"
+      ],
+      [
+        "uX",
+        "Xu",
+        [
+          1424,
+          2770135983297921024
+        ],
+        15,
+        7,
+        41353,
+        "OEEEOEEOOEOOOEE"
+      ],
+      [
+        "aY",
+        "Ya",
+        [
+          695,
+          1350851717672992089
+        ],
+        59,
+        31,
+        625666316450987755,
+        "OOOOOOEOOOEEOOEEEOEEEOEOEEOEEOEEOOEOOOEOEEEOOOEOEEOOOEEOOEE"
+      ],
+      [
+        "uY",
+        "Yu",
+        [
+          695,
+          1350851717672992089
+        ],
+        62,
+        34,
+        5521087817504997785,
+        "OOOOEOOEEEOEOOOEOOEEEOOEOEOOOOOOEEEOOEOEOEEEOEOOEEOOEOOEEEEOEO"
+      ]
+    ]
+  }
+}

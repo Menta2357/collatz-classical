@@ -1,0 +1,4 @@
+import Job71RedV47JointDelta1021
+#print axioms Job71RedV47JointDelta1021.witness
+#print axioms Job71RedV47JointDelta1021.convergence_iff_remaining
+#print axioms Job71RedV47JointDelta1021.exact_delta_after_active

@@ -1,0 +1,20 @@
+Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)
+Main and separate import exit 0. -j1 -s65536 -DwarningAsError=true -DElab.async=false. Parent objects reused.
+'Base0Domain620.covered_iff_added' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Domain620.single_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Domain620.admissible' depends on axioms: [propext, Quot.sound]
+'Base0Domain620.high_iff' depends on axioms: [propext, Quot.sound]
+'Base0Domain620.domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Domain620.split_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Domain620.convergence_iff_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+Base0Domain620.single_residue (u : Nat) : CollatzResidualBase0Historical620.Covered0 u ↔ u % 75497472 = 45774844
+Base0Domain620.split_remaining :
+  CollatzResidualBase0Historical620.Remaining0 ↔ Base0Reserve15Witness.Outside ∧ Base0Domain620.LowOrders
+Base0Domain620.convergence_iff_split :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    (Base0Reserve15Witness.Outside ∧ Base0Domain620.LowOrders) ∧ CollatzResidualP2H0.Remaining65
+b962bdfb1c16a5caa74e9763998aee3e82d2b99e1501f9dcf77d956c90e6dab2  Base0Domain620.lean
+9b993061e6f80eb608dd66a7207bf26b88e8f026622da79b38c49adb57019344  Base0Domain620.olean
+d919bfe4048355bc63254a226867da80bd010691887a6ec698022130a1187d49  AuditDomain620.lean
+ca8c8263f771540d6c20c441f126c8347a571065e6169cefaa42b2bfc5967d26  CollatzResidualBase0Historical620.lean
+9314bc3f48ffe530f386dde300af4ef5a12a4a53b9e038ba3dfa38bc2c11d228  CollatzResidualBase0Historical620.olean

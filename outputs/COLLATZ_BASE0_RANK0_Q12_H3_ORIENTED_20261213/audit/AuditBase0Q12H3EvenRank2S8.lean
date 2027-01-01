@@ -1,0 +1,13 @@
+import Base0Q12H3EvenRank2S8
+
+#check Base0Q12H3EvenRank2S8.transfer8874_24576
+#check Base0Q12H3EvenRank2S8.transfer15018_24576
+#check Base0Q12H3EvenRank2S8.transfer21162_24576
+#check Base0Q12H3EvenRank2S8.transfer92842_196608
+#check Base0Q12H3EvenRank2S8.transfer191146_196608
+
+#print axioms Base0Q12H3EvenRank2S8.transfer8874_24576
+#print axioms Base0Q12H3EvenRank2S8.transfer15018_24576
+#print axioms Base0Q12H3EvenRank2S8.transfer21162_24576
+#print axioms Base0Q12H3EvenRank2S8.transfer92842_196608
+#print axioms Base0Q12H3EvenRank2S8.transfer191146_196608

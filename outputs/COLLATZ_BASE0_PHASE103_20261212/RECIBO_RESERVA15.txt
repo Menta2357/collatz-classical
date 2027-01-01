@@ -1,0 +1,27 @@
+Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)
+'Base0Reserve15Whole.historical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Reserve15Whole.auxOK' depends on axioms: [propext, Quot.sound]
+'Base0Reserve15Whole.qOK' depends on axioms: [propext, Quot.sound]
+'Base0Reserve15Whole.aux_smaller' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Reserve15Whole.transfer' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Reserve15Whole.witness_subsumed' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Reserve15Whole.strict_over_witness' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Reserve15Whole.convergence_iff_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CollatzResidualBase0Reserve15Whole.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0Reserve15Whole.Remaining0 ∧ CollatzResidualP2H0.Remaining65
+Independent import PASS
+origX 25 13 128486974 PASS
+left 20 12 7237079 PASS
+auxX 2 1 2 PASS
+right 22 13 275300744 PASS
+qX 12 11 176123 PASS
+origY 13 4 5080 PASS
+Reverse replay PASS
+514694a7da1fe612e6016e381412a8da2f74369b881373981b82bcd4357072a9  Base0Reserve15Whole.lean
+bcc5d6c98e155689afb8605cca9f2a97a4a4805d5c797ab76cdaa13275dad982  Base0Reserve15Whole.olean
+e65bb750b95868cf639931f4adaaca2b8b4517ad9a934ec07e1495b8a77272c1  CollatzResidualBase0Reserve15Whole.lean
+bbe886e0512d19af825ec041f6c5a080f91ee7d0afa2881ddd4de6535fd8bf02  CollatzResidualBase0Reserve15Whole.olean
+5404e2b3c517ea68a02b8952da406169921fc64fe3b16f07135611340e0e508b  libros.json

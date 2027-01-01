@@ -1,0 +1,1188 @@
+CollatzResidualBase0Rank0P53Phase49.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0Rank0P53Phase49.Remaining0
+CollatzResidualBase0Rank0P53Phase49.pending55 : P53Local49.Live 55 ∧ ¬P53Local49.Target 55
+def P53Local521.Live : Nat → Prop :=
+fun i => P53Local49.Live i ∧ ¬P53Local49.Target i
+def P53Local521.Exterior : Prop :=
+∀ (j : Nat), P53Local521.Live j → ¬P53Local521.Target j → CollatzCharacterBridge.CoberturaInverted.Transfer j
+def P53Local521.Target : Nat → Prop :=
+fun i => i % 2048 = 55 ∨ i % 2048 = 57 ∨ i % 2048 = 69
+def P53Local521.IH : Nat → Prop :=
+fun a =>
+  ∀ (j : Nat),
+    P53Local521.Live j →
+      ¬P53Local521.Target j →
+        4096 * P53Local521.rank j < 729 * P53Local521.rank a → CollatzCharacterBridge.CoberturaInverted.Transfer j
+def P53Local521.Use : Nat → Nat → Prop :=
+fun a j =>
+  AutoRank.Edge P53Local521.extra j a ∧
+    ¬P53Local29.Target j ∧ (P53Repair677.Allowed j ∨ CollatzCharacterBridge.CoberturaInverted.Transfer j)
+inductive P53Local521.Route : Nat → Nat → Nat → Nat → Prop
+number of parameters: 2
+constructors:
+P53Local521.Route.finish : ∀ {a lim x : Nat},
+  P53Local345.Meet lim x (CollatzCharacterBridge.CoberturaInverted.Y a) → P53Local521.Route a lim x 0
+P53Local521.Route.step : ∀ {a lim x j n : Nat},
+  P53Local345.Meet lim x (CollatzCharacterBridge.CoberturaInverted.X j) →
+    P53Local521.Use a j →
+      P53Local521.Route a lim (CollatzCharacterBridge.CoberturaInverted.Y j) n → P53Local521.Route a lim x (n + 1)
+def P53Local345.Meet : Nat → Nat → Nat → Prop :=
+fun limit x y =>
+  ∃ k l z o p b e w v, k ≤ limit ∧ l ≤ limit ∧ Base0Variable620.Path x k z o b w ∧ Base0Variable620.Path y l z p e v
+P53Local521.counts :
+  P53Local49.rows.length = 432 ∧
+    P53Local521.kept.length = 431 ∧
+      P53Local521.sectors.length = 12 ∧
+        P53Local521.added.length = 90 ∧ P53Local521.extra.length = 107 ∧ P53Local521.rows.length = 521
+'P53Local521.counts' does not depend on any axioms
+P53Local521.before :
+  P53Local49.rows = List.take 134 P53Local49.rows ++ P53Local521.obsolete :: List.drop 135 P53Local49.rows
+'P53Local521.before' does not depend on any axioms
+P53Local521.after :
+  P53Local521.kept = List.take 125 P53Local49.rows ++ (P53Local521.carried ++ List.drop 143 P53Local49.rows)
+'P53Local521.after' does not depend on any axioms
+P53Local521.newCall : P53Local521.added.head? = some P53Local521.replacement
+'P53Local521.newCall' does not depend on any axioms
+P53Local521.retains (r : Four.Row) (mem : r ∈ P53Local49.rows) (ok : r ≠ P53Local521.obsolete) : r ∈ P53Local521.rows
+'P53Local521.retains' depends on axioms: [propext]
+P53Local521.includes {i j : Nat} (e : AutoRank.Edge P53Local521.extra j i) : AutoRank.Edge P53Local521.rows j i
+'P53Local521.includes' depends on axioms: [propext]
+P53Local521.oldFails : AutoRank.check P53Local521.weights P53Local521.obsolete = false
+'P53Local521.oldFails' depends on axioms: [propext]
+P53Local521.repaired : AutoRank.check P53Local521.weights P53Local521.replacement = true
+'P53Local521.repaired' depends on axioms: [propext]
+P53Local521.entry69 (t : Nat) : (656133 + 1889568 * t) % 2048 = 69 ↔ t % 64 = 26
+'P53Local521.entry69' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.cap69 (w : Nat)
+  (h : 4096 * (w * (2 * (656133 + 1889568 * 26) + 1)) < 729 * (557918780 * (2 * (8533 + 24576 * 26) + 1))) : w ≤ 1291478
+'P53Local521.cap69' depends on axioms: [propext, Quot.sound]
+P53Local521.price69 (t : Nat) : AutoRank.wt P53Local521.weights (69 + 2048 * t) = 5755
+'P53Local521.price69' depends on axioms: [propext, Quot.sound]
+P53Local521.checked : P53Local521.rows.all (AutoRank.check P53Local521.weights) = true
+'P53Local521.checked' depends on axioms: [propext]
+P53Local521.contraction {i j : Nat} (e : AutoRank.Edge P53Local521.rows j i) :
+  4096 * P53Local521.rank j < 729 * P53Local521.rank i
+'P53Local521.contraction' depends on axioms: [propext, Quot.sound]
+P53Local521.strict {i j : Nat} (e : AutoRank.Edge P53Local521.rows j i) : P53Local521.rank j < P53Local521.rank i
+'P53Local521.strict' depends on axioms: [propext, Quot.sound]
+P53Local521.wf521 : WellFounded (AutoRank.Edge P53Local521.rows)
+'P53Local521.wf521' depends on axioms: [propext, Quot.sound]
+P53Local521.noCycle521 (i : Nat) : ¬Relation.TransGen (AutoRank.Edge P53Local521.rows) i i
+'P53Local521.noCycle521' depends on axioms: [propext, Quot.sound]
+P53Local521.awayNew : P53Local521.extra.all P53Local521.away = true
+'P53Local521.awayNew' depends on axioms: [propext]
+P53Local521.noReentry {i j : Nat} (e : AutoRank.Edge P53Local521.extra j i) :
+  ¬P53Local521.Target j ∧ ¬P53Local49.Target j ∧ ¬P53Local43.Target j ∧ ¬P53Local376.Target j
+'P53Local521.noReentry' depends on axioms: [propext, Quot.sound]
+P53Local521.roots : (P53Local521.rows.all fun r => decide (1 < AutoRank.low P53Local521.weights r.a r.d)) = true
+'P53Local521.roots' does not depend on any axioms
+P53Local521.leaves : (P53Local521.extra.all fun r => decide (AutoRank.high P53Local521.weights r.b r.s = 1)) = true
+'P53Local521.leaves' depends on axioms: [propext]
+P53Local521.noFollow {i j k : Nat} (e : AutoRank.Edge P53Local521.extra j i) : ¬AutoRank.Edge P53Local521.rows k j
+'P53Local521.noFollow' depends on axioms: [propext, Quot.sound]
+P53Local521.liveSpec (i : Nat) :
+  P53Local521.Live i ↔ P53Weighted.Need i ∧ ¬(CollatzResidualBase0Rank0P53Phase49.Prior i ∨ P53Local49.Target i)
+'P53Local521.liveSpec' does not depend on any axioms
+P53Local521.pay {a j : Nat} (ih : P53Local521.IH a) (ok : P53Local521.Use a j) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer j
+'P53Local521.pay' depends on axioms: [propext, Quot.sound]
+P53Local521.runRoute {a lim x n : Nat} (ih : P53Local521.IH a) (route : P53Local521.Route a lim x n) :
+  CollatzCharacterBridge.CoberturaInverted.Converges x →
+    CollatzCharacterBridge.CoberturaInverted.Converges (CollatzCharacterBridge.CoberturaInverted.Y a)
+'P53Local521.runRoute' depends on axioms: [propext, Quot.sound]
+P53Local521.source (a p t b d : Nat) (ok : P53N17.Allowed b d) (n1075 : b % d.gcd 2048 ≠ 1075 % d.gcd 2048)
+  (n199 : b % d.gcd 256 ≠ 199 % d.gcd 256) (n7 : b % d.gcd 2048 ≠ 7 % d.gcd 2048)
+  (n941 : b % d.gcd 2048 ≠ 941 % d.gcd 2048) (n283 : b % d.gcd 2048 ≠ 283 % d.gcd 2048)
+  (n13 : b % d.gcd 2048 ≠ 13 % d.gcd 2048) (n21 : b % d.gcd 2048 ≠ 21 % d.gcd 2048)
+  (n25 : b % d.gcd 2048 ≠ 25 % d.gcd 2048) (n1 : b % d.gcd 2048 ≠ 1 % d.gcd 2048)
+  (n27 : b % d.gcd 2048 ≠ 27 % d.gcd 2048) (n31 : b % d.gcd 2048 ≠ 31 % d.gcd 2048)
+  (n33 : b % d.gcd 2048 ≠ 33 % d.gcd 2048) (n37 : b % d.gcd 2048 ≠ 37 % d.gcd 2048)
+  (n39 : b % d.gcd 2048 ≠ 39 % d.gcd 2048) (n677 : b % d.gcd 2048 ≠ 677 % d.gcd 2048)
+  (n29 : b % d.gcd 2048 ≠ 29 % d.gcd 2048) (mem : { a := a, d := p, b := b, s := d } ∈ P53Local521.extra) :
+  P53Local521.Use (a + p * t) (b + d * t)
+'P53Local521.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.path451_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (451 + 576 * t)) 2 (3050 + 3888 * t) 2 5 "OO"
+'P53Local521.path451_0' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (38557 + 49152 * t)) 10 (3050 + 3888 * t) 3 29
+    "OEOOEEEEEE"
+'P53Local521.path451_1' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (38557 + 49152 * t)) 4 (585596 + 746496 * t) 2 5
+    "OOEE"
+'P53Local521.path451_2' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (173509 + 221184 * t)) 3 (585596 + 746496 * t) 2 7
+    "OEO"
+'P53Local521.path451_3' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_4 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (173509 + 221184 * t)) 0 (4684763 + 5971968 * t) 0 0
+    ""
+'P53Local521.path451_4' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_5 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (1388077 + 1769472 * t)) 3 (4684763 + 5971968 * t) 2
+    7 "OEO"
+'P53Local521.path451_5' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_6 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (1388077 + 1769472 * t)) 0 (37478099 + 47775744 * t)
+    0 0 ""
+'P53Local521.path451_6' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_7 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (12492699 + 15925248 * t)) 0
+    (37478099 + 47775744 * t) 0 0 ""
+'P53Local521.path451_7' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_8 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (12492699 + 15925248 * t)) 15
+    (22512251 + 28697814 * t) 7 13777 "OEEOEOOOEOEEOEE"
+'P53Local521.path451_8' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_9 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (1421391517 + 1811939328 * t)) 25
+    (22512251 + 28697814 * t) 11 65806141 "OEOOEEEEEEEOEOOEOEOEOEOEO"
+'P53Local521.path451_9' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_10 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (1421391517 + 1811939328 * t)) 13
+    (10245574676 + 13060694016 * t) 7 14719 "OOEEEEOOOOOEE"
+'P53Local521.path451_10' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_11 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (57566356465 + 73383542784 * t)) 12
+    (10245574676 + 13060694016 * t) 5 9425 "OEEEEEEOOOEO"
+'P53Local521.path451_11' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_12 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (57566356465 + 73383542784 * t)) 0
+    (1554291624575 + 1981355655168 * t) 0 0 ""
+'P53Local521.path451_12' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_13 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (921061703451 + 1174136684544 * t)) 4
+    (1554291624575 + 1981355655168 * t) 2 5 "OOEE"
+'P53Local521.path451_13' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_14 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (921061703451 + 1174136684544 * t)) 17
+    (1244837322857 + 1586874322944 * t) 8 147187 "OEEOEOOEOOEEEEOEO"
+'P53Local521.path451_14' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_15 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (129524302047 + 165112971264 * t)) 11
+    (1244837322857 + 1586874322944 * t) 8 6913 "OOOOOEOOOEE"
+'P53Local521.path451_15' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_16 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (129524302047 + 165112971264 * t)) 0
+    (3497156155289 + 4458050224128 * t) 0 0 ""
+'P53Local521.path451_16' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_17 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (690796277587 + 880602513408 * t)) 4
+    (3497156155289 + 4458050224128 * t) 3 23 "OOEO"
+'P53Local521.path451_17' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_18 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (690796277587 + 880602513408 * t)) 14
+    (276630516191 + 352638738432 * t) 5 20177 "OEEEEEEOOEEOEO"
+'P53Local521.path451_18' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_19 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (92210172063 + 117546246144 * t)) 0
+    (276630516191 + 352638738432 * t) 0 0 ""
+'P53Local521.path451_19' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_20 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (92210172063 + 117546246144 * t)) 13
+    (221554298918 + 282429536481 * t) 6 5647 "OEOOEEEEOOOEE"
+'P53Local521.path451_20' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_21 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (172699069395 + 220150628352 * t)) 25
+    (221554298918 + 282429536481 * t) 15 116802967 "OOEOOEOEOOOOEEOEOEEEOOOEO"
+'P53Local521.path451_21' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_22 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (172699069395 + 220150628352 * t)) 9
+    (27321532463 + 34828517376 * t) 1 1 "OEEEEEEEE"
+'P53Local521.path451_22' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_23 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (4797196371 + 6115295232 * t)) 7
+    (27321532463 + 34828517376 * t) 5 319 "OOEOOEO"
+'P53Local521.path451_23' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_24 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (4797196371 + 6115295232 * t)) 10
+    (1138397186 + 1451188224 * t) 2 131 "OEEEEEEOEE"
+'P53Local521.path451_24' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_25 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (4264174545 + 5435817984 * t)) 13
+    (1138397186 + 1451188224 * t) 6 16339 "OEEEEOOEEOOEO"
+'P53Local521.path451_25' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_26 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (4264174545 + 5435817984 * t)) 12
+    (61473447938 + 78364164096 * t) 7 2603 "OOOOOEOEEOEE"
+'P53Local521.path451_26' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_27 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (115132712733 + 146767085568 * t)) 12
+    (61473447938 + 78364164096 * t) 6 5519 "OEOOEEEOEOEO"
+'P53Local521.path451_27' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_28 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (115132712733 + 146767085568 * t)) 9
+    (163929194498 + 208971104256 * t) 3 79 "OOEEEEOEE"
+'P53Local521.path451_28' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_29 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (51170094547 + 65229815808 * t)) 11
+    (163929194498 + 208971104256 * t) 7 4663 "OOEOOEOEOEO"
+'P53Local521.path451_29' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_30 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (51170094547 + 65229815808 * t)) 27
+    (30881 + 39366 * t) 1 1 "OEEEEEEEEEEEEEEEEEEEEEEEEEE"
+'P53Local521.path451_30' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_31 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (115665 + 147456 * t)) 13 (30881 + 39366 * t) 6
+    16339 "OEEEEOOEEOOEO"
+'P53Local521.path451_31' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_32 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (115665 + 147456 * t)) 12 (1667468 + 2125764 * t) 7
+    2603 "OOOOOEOEEOEE"
+'P53Local521.path451_32' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_33 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (3122973 + 3981312 * t)) 12 (1667468 + 2125764 * t)
+    6 5519 "OEOOEEEOEOEO"
+'P53Local521.path451_33' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_34 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (3122973 + 3981312 * t)) 9 (4446578 + 5668704 * t) 3
+    79 "OOEEEEOEE"
+'P53Local521.path451_34' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_35 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (1387987 + 1769472 * t)) 11 (4446578 + 5668704 * t)
+    7 4663 "OOEOOEOEOEO"
+'P53Local521.path451_35' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_36 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (1387987 + 1769472 * t)) 15 (3431 + 4374 * t) 1 1
+    "OEEEEEEEEEEEEEE"
+'P53Local521.path451_36' depends on axioms: [propext, Quot.sound]
+P53Local521.path451_37 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (451 + 576 * t)) 5 (3431 + 4374 * t) 2 19 "OEEEO"
+'P53Local521.path451_37' depends on axioms: [propext, Quot.sound]
+P53Local521.route451 (t : Nat) :
+  P53Local521.Route (451 + 576 * t) 27 (CollatzCharacterBridge.CoberturaInverted.X (451 + 576 * t)) 18
+'P53Local521.route451' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.path55_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (55 + 6144 * t)) 9 (719 + 78732 * t) 7 2899
+    "OOOEOOEOO"
+'P53Local521.path55_0' depends on axioms: [propext, Quot.sound]
+P53Local521.path55_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (21543 + 2359296 * t)) 16 (719 + 78732 * t) 6 4385
+    "OOOEEOEEEOEOEEEE"
+'P53Local521.path55_1' depends on axioms: [propext, Quot.sound]
+P53Local521.path55_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (21543 + 2359296 * t)) 18 (4853 + 531441 * t) 7
+    48485 "OEOEEEOOOEOEEEEOEE"
+'P53Local521.path55_2' depends on axioms: [propext, Quot.sound]
+P53Local521.path55_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (5383 + 589824 * t)) 16 (4853 + 531441 * t) 9 146075
+    "OOOEEEEOOOOEEOEO"
+'P53Local521.path55_3' depends on axioms: [propext, Quot.sound]
+P53Local521.path55_4 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (5383 + 589824 * t)) 16 (539 + 59049 * t) 5 1181
+    "OEOEEOOEEOEEEEEE"
+'P53Local521.path55_4' depends on axioms: [propext, Quot.sound]
+P53Local521.path55_5 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (1789 + 196608 * t)) 16 (539 + 59049 * t) 8 97895
+    "OEOOEOOEEOEEEEOO"
+'P53Local521.path55_5' depends on axioms: [propext, Quot.sound]
+P53Local521.path55_6 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (1789 + 196608 * t)) 16 (1613 + 177147 * t) 7 27167
+    "OOEEEOOOEEEEOOEE"
+'P53Local521.path55_6' depends on axioms: [propext, Quot.sound]
+P53Local521.path55_7 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (10725 + 1179648 * t)) 17 (1613 + 177147 * t) 8
+    305839 "OEOEEEOEEOEOEOOEO"
+'P53Local521.path55_7' depends on axioms: [propext, Quot.sound]
+P53Local521.path55_8 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (10725 + 1179648 * t)) 14 (38657 + 4251528 * t) 7
+    12023 "OOEOOEEEEOOOEE"
+'P53Local521.path55_8' depends on axioms: [propext, Quot.sound]
+P53Local521.path55_9 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (7635 + 839808 * t)) 4 (38657 + 4251528 * t) 3 23
+    "OOEO"
+'P53Local521.path55_9' depends on axioms: [propext, Quot.sound]
+P53Local521.path55_10 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (7635 + 839808 * t)) 7 (4832 + 531441 * t) 1 1
+    "OEEEEEE"
+'P53Local521.path55_10' depends on axioms: [propext, Quot.sound]
+P53Local521.path55_11 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (12061 + 1327104 * t)) 14 (4832 + 531441 * t) 7
+    30893 "OEOOEEEOEOEEOO"
+'P53Local521.path55_11' depends on axioms: [propext, Quot.sound]
+P53Local521.path55_12 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (12061 + 1327104 * t)) 9 (17174 + 1889568 * t) 3 79
+    "OOEEEEOEE"
+'P53Local521.path55_12' depends on axioms: [propext, Quot.sound]
+P53Local521.path55_13 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (85767 + 9437184 * t)) 15 (17174 + 1889568 * t) 7
+    35971 "OOOEEEEOOEEEOEO"
+'P53Local521.path55_13' depends on axioms: [propext, Quot.sound]
+P53Local521.path55_14 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (85767 + 9437184 * t)) 20 (1610 + 177147 * t) 6
+    40919 "OEOEEOOEEEEOEEEOEEEE"
+'P53Local521.path55_14' depends on axioms: [propext, Quot.sound]
+P53Local521.path55_15 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (55 + 6144 * t)) 11 (1610 + 177147 * t) 7 5845
+    "OEOEOOOOEEO"
+'P53Local521.path55_15' depends on axioms: [propext, Quot.sound]
+P53Local521.route55 (t : Nat) :
+  P53Local521.Route (55 + 6144 * t) 20 (CollatzCharacterBridge.CoberturaInverted.X (55 + 6144 * t)) 7
+'P53Local521.route55' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.path45111_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (45111 + 55296 * t)) 5 (342569 + 419904 * t) 4 73
+    "OOOEO"
+'P53Local521.path45111_0' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (7699101 + 9437184 * t)) 14 (342569 + 419904 * t) 5
+    5381 "OEOOEEEEEEOOEE"
+'P53Local521.path45111_1' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (7699101 + 9437184 * t)) 18 (1734254 + 2125764 * t)
+    7 21887 "OOEEEEOOOOEEEOEEEE"
+'P53Local521.path45111_2' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (721789 + 884736 * t)) 13 (1734254 + 2125764 * t) 8
+    22759 "OEOOEOOOEEEOO"
+'P53Local521.path45111_3' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_4 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (721789 + 884736 * t)) 15 (144521 + 177147 * t) 5
+    1639 "OOEEEOOEEEOEEEE"
+'P53Local521.path45111_4' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_5 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (2887129 + 3538944 * t)) 17 (144521 + 177147 * t) 7
+    198769 "OEEOEEEEEOOEOOEEO"
+'P53Local521.path45111_5' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_6 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (2887129 + 3538944 * t)) 5 (65772425 + 80621568 * t)
+    3 19 "OOOEE"
+'P53Local521.path45111_6' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_7 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (12992083 + 15925248 * t)) 4
+    (65772425 + 80621568 * t) 3 23 "OOEO"
+'P53Local521.path45111_7' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_8 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (12992083 + 15925248 * t)) 14 (578078 + 708588 * t)
+    3 905 "OEEEEEEOEOEEEE"
+'P53Local521.path45111_8' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_9 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (2887125 + 3538944 * t)) 15 (578078 + 708588 * t) 7
+    28405 "OEOEOEOOEEEOEEO"
+'P53Local521.path45111_9' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_10 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (2887125 + 3538944 * t)) 11
+    (27747704 + 34012224 * t) 6 1837 "OOEOEEOOOEE"
+'P53Local521.path45111_10' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_11 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (11548501 + 14155776 * t)) 13
+    (27747704 + 34012224 * t) 8 32863 "OEOEOEOEOOOEO"
+'P53Local521.path45111_11' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_12 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (11548501 + 14155776 * t)) 16
+    (10405388 + 12754584 * t) 7 28679 "OOEOEEOEEOEEOOEE"
+'P53Local521.path45111_12' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_13 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (5132665 + 6291456 * t)) 18
+    (10405388 + 12754584 * t) 11 1057313 "OEEOEOOOOOOEOEEOEO"
+'P53Local521.path45111_13' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_14 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (5132665 + 6291456 * t)) 17 (6936923 + 8503056 * t)
+    8 33481 "OOOEEEOOOOEEEEOEE"
+'P53Local521.path45111_14' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_15 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (2887123 + 3538944 * t)) 13 (6936923 + 8503056 * t)
+    8 18085 "OOEOOEOEOEOEO"
+'P53Local521.path45111_15' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_16 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (2887123 + 3538944 * t)) 14 (42821 + 52488 * t) 2
+    8195 "OEEEEEEEEEEEEO"
+'P53Local521.path45111_16' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_17 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (1443577 + 1769472 * t)) 13 (42821 + 52488 * t) 4
+    259 "OEEOEOOEEEEEE"
+'P53Local521.path45111_17' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_18 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (1443577 + 1769472 * t)) 11 (1541555 + 1889568 * t)
+    4 121 "OOOEEEOEEEE"
+'P53Local521.path45111_18' depends on axioms: [propext, Quot.sound]
+P53Local521.path45111_19 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (45111 + 55296 * t)) 6 (1541555 + 1889568 * t) 4 143
+    "OEOEOO"
+'P53Local521.path45111_19' depends on axioms: [propext, Quot.sound]
+P53Local521.route45111 (t : Nat) :
+  P53Local521.Route (45111 + 55296 * t) 18 (CollatzCharacterBridge.CoberturaInverted.X (45111 + 55296 * t)) 9
+'P53Local521.route45111' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.path2103_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (2103 + 55296 * t)) 2 (14201 + 373248 * t) 2 5 "OO"
+'P53Local521.path2103_0' depends on axioms: [propext, Quot.sound]
+P53Local521.path2103_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (538585 + 14155776 * t)) 10 (14201 + 373248 * t) 2
+    11 "OEEOEEEEEE"
+'P53Local521.path2103_1' depends on axioms: [propext, Quot.sound]
+P53Local521.path2103_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (538585 + 14155776 * t)) 5
+    (12269657 + 322486272 * t) 3 19 "OOOEE"
+'P53Local521.path2103_2' depends on axioms: [propext, Quot.sound]
+P53Local521.path2103_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (2423635 + 63700992 * t)) 4
+    (12269657 + 322486272 * t) 3 23 "OOEO"
+'P53Local521.path2103_3' depends on axioms: [propext, Quot.sound]
+P53Local521.path2103_4 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (2423635 + 63700992 * t)) 7 (1533707 + 40310784 * t)
+    1 1 "OEEEEEE"
+'P53Local521.path2103_4' depends on axioms: [propext, Quot.sound]
+P53Local521.path2103_5 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (807877 + 21233664 * t)) 7 (1533707 + 40310784 * t)
+    4 223 "OEOEEOO"
+'P53Local521.path2103_5' depends on axioms: [propext, Quot.sound]
+P53Local521.path2103_6 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (807877 + 21233664 * t)) 14 (323516 + 8503056 * t) 5
+    287 "OOEOOOEEEEEEEE"
+'P53Local521.path2103_6' depends on axioms: [propext, Quot.sound]
+P53Local521.path2103_7 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (454429 + 11943936 * t)) 10 (323516 + 8503056 * t) 5
+    1157 "OEOOEEEOEO"
+'P53Local521.path2103_7' depends on axioms: [propext, Quot.sound]
+P53Local521.path2103_8 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (454429 + 11943936 * t)) 9 (647030 + 17006112 * t) 3
+    79 "OOEEEEOEE"
+'P53Local521.path2103_8' depends on axioms: [propext, Quot.sound]
+P53Local521.path2103_9 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (1211809 + 31850496 * t)) 12 (647030 + 17006112 * t)
+    6 7139 "OEEEOOEOEOEO"
+'P53Local521.path2103_9' depends on axioms: [propext, Quot.sound]
+P53Local521.path2103_10 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (1211809 + 31850496 * t)) 17
+    (1637792 + 43046721 * t) 8 212881 "OOOOEEEEOEEEOEEOO"
+'P53Local521.path2103_10' depends on axioms: [propext, Quot.sound]
+P53Local521.path2103_11 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (275754301 + 7247757312 * t)) 28
+    (1637792 + 43046721 * t) 12 16857047 "OEOOEOEEEOEOOEOEEOOEOOEEEEEE"
+'P53Local521.path2103_11' depends on axioms: [propext, Quot.sound]
+P53Local521.path2103_12 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (275754301 + 7247757312 * t)) 28
+    (60659 + 1594323 * t) 7 10562015 "OOEEEOEEOEEEEEEEOEEOEEEOEEEE"
+'P53Local521.path2103_12' depends on axioms: [propext, Quot.sound]
+P53Local521.path2103_13 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (2103 + 55296 * t)) 11 (60659 + 1594323 * t) 7 5845
+    "OEOEOOOOEEO"
+'P53Local521.path2103_13' depends on axioms: [propext, Quot.sound]
+P53Local521.route2103 (t : Nat) :
+  P53Local521.Route (2103 + 55296 * t) 28 (CollatzCharacterBridge.CoberturaInverted.X (2103 + 55296 * t)) 6
+'P53Local521.route2103' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.path8247_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (8247 + 55296 * t)) 2 (55673 + 373248 * t) 2 5 "OO"
+'P53Local521.path8247_0' depends on axioms: [propext, Quot.sound]
+P53Local521.path8247_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (2111449 + 14155776 * t)) 10 (55673 + 373248 * t) 2
+    11 "OEEOEEEEEE"
+'P53Local521.path8247_1' depends on axioms: [propext, Quot.sound]
+P53Local521.path8247_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (2111449 + 14155776 * t)) 5
+    (48101465 + 322486272 * t) 3 19 "OOOEE"
+'P53Local521.path8247_2' depends on axioms: [propext, Quot.sound]
+P53Local521.path8247_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (9501523 + 63700992 * t)) 4
+    (48101465 + 322486272 * t) 3 23 "OOEO"
+'P53Local521.path8247_3' depends on axioms: [propext, Quot.sound]
+P53Local521.path8247_4 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (9501523 + 63700992 * t)) 7 (6012683 + 40310784 * t)
+    1 1 "OEEEEEE"
+'P53Local521.path8247_4' depends on axioms: [propext, Quot.sound]
+P53Local521.path8247_5 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (3167173 + 21233664 * t)) 7 (6012683 + 40310784 * t)
+    4 223 "OEOEEOO"
+'P53Local521.path8247_5' depends on axioms: [propext, Quot.sound]
+P53Local521.path8247_6 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (3167173 + 21233664 * t)) 14 (1268300 + 8503056 * t)
+    5 287 "OOEOOOEEEEEEEE"
+'P53Local521.path8247_6' depends on axioms: [propext, Quot.sound]
+P53Local521.path8247_7 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (1781533 + 11943936 * t)) 10 (1268300 + 8503056 * t)
+    5 1157 "OEOOEEEOEO"
+'P53Local521.path8247_7' depends on axioms: [propext, Quot.sound]
+P53Local521.path8247_8 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (1781533 + 11943936 * t)) 9 (2536598 + 17006112 * t)
+    3 79 "OOEEEEOEE"
+'P53Local521.path8247_8' depends on axioms: [propext, Quot.sound]
+P53Local521.path8247_9 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (4750753 + 31850496 * t)) 12
+    (2536598 + 17006112 * t) 6 7139 "OEEEOOEOEOEO"
+'P53Local521.path8247_9' depends on axioms: [propext, Quot.sound]
+P53Local521.path8247_10 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (4750753 + 31850496 * t)) 17
+    (6420761 + 43046721 * t) 8 212881 "OOOOEEEEOEEEOEEOO"
+'P53Local521.path8247_10' depends on axioms: [propext, Quot.sound]
+P53Local521.path8247_11 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (1081060669 + 7247757312 * t)) 28
+    (6420761 + 43046721 * t) 12 16857047 "OEOOEOEEEOEOOEOEEOOEOOEEEEEE"
+'P53Local521.path8247_11' depends on axioms: [propext, Quot.sound]
+P53Local521.path8247_12 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (1081060669 + 7247757312 * t)) 28
+    (237806 + 1594323 * t) 7 10562015 "OOEEEOEEOEEEEEEEOEEOEEEOEEEE"
+'P53Local521.path8247_12' depends on axioms: [propext, Quot.sound]
+P53Local521.path8247_13 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (8247 + 55296 * t)) 11 (237806 + 1594323 * t) 7 5845
+    "OEOEOOOOEEO"
+'P53Local521.path8247_13' depends on axioms: [propext, Quot.sound]
+P53Local521.route8247 (t : Nat) :
+  P53Local521.Route (8247 + 55296 * t) 28 (CollatzCharacterBridge.CoberturaInverted.X (8247 + 55296 * t)) 6
+'P53Local521.route8247' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.path14391_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (14391 + 55296 * t)) 2 (97145 + 373248 * t) 2 5 "OO"
+'P53Local521.path14391_0' depends on axioms: [propext, Quot.sound]
+P53Local521.path14391_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (3684313 + 14155776 * t)) 10 (97145 + 373248 * t) 2
+    11 "OEEOEEEEEE"
+'P53Local521.path14391_1' depends on axioms: [propext, Quot.sound]
+P53Local521.path14391_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (3684313 + 14155776 * t)) 5
+    (83933273 + 322486272 * t) 3 19 "OOOEE"
+'P53Local521.path14391_2' depends on axioms: [propext, Quot.sound]
+P53Local521.path14391_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (16579411 + 63700992 * t)) 4
+    (83933273 + 322486272 * t) 3 23 "OOEO"
+'P53Local521.path14391_3' depends on axioms: [propext, Quot.sound]
+P53Local521.path14391_4 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (16579411 + 63700992 * t)) 7
+    (10491659 + 40310784 * t) 1 1 "OEEEEEE"
+'P53Local521.path14391_4' depends on axioms: [propext, Quot.sound]
+P53Local521.path14391_5 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (5526469 + 21233664 * t)) 7
+    (10491659 + 40310784 * t) 4 223 "OEOEEOO"
+'P53Local521.path14391_5' depends on axioms: [propext, Quot.sound]
+P53Local521.path14391_6 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (5526469 + 21233664 * t)) 14 (2213084 + 8503056 * t)
+    5 287 "OOEOOOEEEEEEEE"
+'P53Local521.path14391_6' depends on axioms: [propext, Quot.sound]
+P53Local521.path14391_7 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (3108637 + 11943936 * t)) 10 (2213084 + 8503056 * t)
+    5 1157 "OEOOEEEOEO"
+'P53Local521.path14391_7' depends on axioms: [propext, Quot.sound]
+P53Local521.path14391_8 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (3108637 + 11943936 * t)) 9 (4426166 + 17006112 * t)
+    3 79 "OOEEEEOEE"
+'P53Local521.path14391_8' depends on axioms: [propext, Quot.sound]
+P53Local521.path14391_9 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (8289697 + 31850496 * t)) 12
+    (4426166 + 17006112 * t) 6 7139 "OEEEOOEOEOEO"
+'P53Local521.path14391_9' depends on axioms: [propext, Quot.sound]
+P53Local521.path14391_10 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (8289697 + 31850496 * t)) 17
+    (11203730 + 43046721 * t) 8 212881 "OOOOEEEEOEEEOEEOO"
+'P53Local521.path14391_10' depends on axioms: [propext, Quot.sound]
+P53Local521.path14391_11 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (1886367037 + 7247757312 * t)) 28
+    (11203730 + 43046721 * t) 12 16857047 "OEOOEOEEEOEOOEOEEOOEOOEEEEEE"
+'P53Local521.path14391_11' depends on axioms: [propext, Quot.sound]
+P53Local521.path14391_12 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (1886367037 + 7247757312 * t)) 28
+    (414953 + 1594323 * t) 7 10562015 "OOEEEOEEOEEEEEEEOEEOEEEOEEEE"
+'P53Local521.path14391_12' depends on axioms: [propext, Quot.sound]
+P53Local521.path14391_13 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (14391 + 55296 * t)) 11 (414953 + 1594323 * t) 7
+    5845 "OEOEOOOOEEO"
+'P53Local521.path14391_13' depends on axioms: [propext, Quot.sound]
+P53Local521.route14391 (t : Nat) :
+  P53Local521.Route (14391 + 55296 * t) 28 (CollatzCharacterBridge.CoberturaInverted.X (14391 + 55296 * t)) 6
+'P53Local521.route14391' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.path20535_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (20535 + 55296 * t)) 2 (138617 + 373248 * t) 2 5
+    "OO"
+'P53Local521.path20535_0' depends on axioms: [propext, Quot.sound]
+P53Local521.path20535_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (5257177 + 14155776 * t)) 10 (138617 + 373248 * t) 2
+    11 "OEEOEEEEEE"
+'P53Local521.path20535_1' depends on axioms: [propext, Quot.sound]
+P53Local521.path20535_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (5257177 + 14155776 * t)) 5
+    (119765081 + 322486272 * t) 3 19 "OOOEE"
+'P53Local521.path20535_2' depends on axioms: [propext, Quot.sound]
+P53Local521.path20535_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (23657299 + 63700992 * t)) 4
+    (119765081 + 322486272 * t) 3 23 "OOEO"
+'P53Local521.path20535_3' depends on axioms: [propext, Quot.sound]
+P53Local521.path20535_4 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (23657299 + 63700992 * t)) 7
+    (14970635 + 40310784 * t) 1 1 "OEEEEEE"
+'P53Local521.path20535_4' depends on axioms: [propext, Quot.sound]
+P53Local521.path20535_5 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (7885765 + 21233664 * t)) 7
+    (14970635 + 40310784 * t) 4 223 "OEOEEOO"
+'P53Local521.path20535_5' depends on axioms: [propext, Quot.sound]
+P53Local521.path20535_6 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (7885765 + 21233664 * t)) 14 (3157868 + 8503056 * t)
+    5 287 "OOEOOOEEEEEEEE"
+'P53Local521.path20535_6' depends on axioms: [propext, Quot.sound]
+P53Local521.path20535_7 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (4435741 + 11943936 * t)) 10 (3157868 + 8503056 * t)
+    5 1157 "OEOOEEEOEO"
+'P53Local521.path20535_7' depends on axioms: [propext, Quot.sound]
+P53Local521.path20535_8 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (4435741 + 11943936 * t)) 9 (6315734 + 17006112 * t)
+    3 79 "OOEEEEOEE"
+'P53Local521.path20535_8' depends on axioms: [propext, Quot.sound]
+P53Local521.path20535_9 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (11828641 + 31850496 * t)) 12
+    (6315734 + 17006112 * t) 6 7139 "OEEEOOEOEOEO"
+'P53Local521.path20535_9' depends on axioms: [propext, Quot.sound]
+P53Local521.path20535_10 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (11828641 + 31850496 * t)) 17
+    (15986699 + 43046721 * t) 8 212881 "OOOOEEEEOEEEOEEOO"
+'P53Local521.path20535_10' depends on axioms: [propext, Quot.sound]
+P53Local521.path20535_11 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (2691673405 + 7247757312 * t)) 28
+    (15986699 + 43046721 * t) 12 16857047 "OEOOEOEEEOEOOEOEEOOEOOEEEEEE"
+'P53Local521.path20535_11' depends on axioms: [propext, Quot.sound]
+P53Local521.path20535_12 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (2691673405 + 7247757312 * t)) 28
+    (592100 + 1594323 * t) 7 10562015 "OOEEEOEEOEEEEEEEOEEOEEEOEEEE"
+'P53Local521.path20535_12' depends on axioms: [propext, Quot.sound]
+P53Local521.path20535_13 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (20535 + 55296 * t)) 11 (592100 + 1594323 * t) 7
+    5845 "OEOEOOOOEEO"
+'P53Local521.path20535_13' depends on axioms: [propext, Quot.sound]
+P53Local521.route20535 (t : Nat) :
+  P53Local521.Route (20535 + 55296 * t) 28 (CollatzCharacterBridge.CoberturaInverted.X (20535 + 55296 * t)) 6
+'P53Local521.route20535' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.path26679_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (26679 + 55296 * t)) 2 (180089 + 373248 * t) 2 5
+    "OO"
+'P53Local521.path26679_0' depends on axioms: [propext, Quot.sound]
+P53Local521.path26679_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (6830041 + 14155776 * t)) 10 (180089 + 373248 * t) 2
+    11 "OEEOEEEEEE"
+'P53Local521.path26679_1' depends on axioms: [propext, Quot.sound]
+P53Local521.path26679_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (6830041 + 14155776 * t)) 5
+    (155596889 + 322486272 * t) 3 19 "OOOEE"
+'P53Local521.path26679_2' depends on axioms: [propext, Quot.sound]
+P53Local521.path26679_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (30735187 + 63700992 * t)) 4
+    (155596889 + 322486272 * t) 3 23 "OOEO"
+'P53Local521.path26679_3' depends on axioms: [propext, Quot.sound]
+P53Local521.path26679_4 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (30735187 + 63700992 * t)) 7
+    (19449611 + 40310784 * t) 1 1 "OEEEEEE"
+'P53Local521.path26679_4' depends on axioms: [propext, Quot.sound]
+P53Local521.path26679_5 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (10245061 + 21233664 * t)) 7
+    (19449611 + 40310784 * t) 4 223 "OEOEEOO"
+'P53Local521.path26679_5' depends on axioms: [propext, Quot.sound]
+P53Local521.path26679_6 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (10245061 + 21233664 * t)) 14
+    (4102652 + 8503056 * t) 5 287 "OOEOOOEEEEEEEE"
+'P53Local521.path26679_6' depends on axioms: [propext, Quot.sound]
+P53Local521.path26679_7 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (5762845 + 11943936 * t)) 10 (4102652 + 8503056 * t)
+    5 1157 "OEOOEEEOEO"
+'P53Local521.path26679_7' depends on axioms: [propext, Quot.sound]
+P53Local521.path26679_8 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (5762845 + 11943936 * t)) 9 (8205302 + 17006112 * t)
+    3 79 "OOEEEEOEE"
+'P53Local521.path26679_8' depends on axioms: [propext, Quot.sound]
+P53Local521.path26679_9 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (15367585 + 31850496 * t)) 12
+    (8205302 + 17006112 * t) 6 7139 "OEEEOOEOEOEO"
+'P53Local521.path26679_9' depends on axioms: [propext, Quot.sound]
+P53Local521.path26679_10 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (15367585 + 31850496 * t)) 17
+    (20769668 + 43046721 * t) 8 212881 "OOOOEEEEOEEEOEEOO"
+'P53Local521.path26679_10' depends on axioms: [propext, Quot.sound]
+P53Local521.path26679_11 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (3496979773 + 7247757312 * t)) 28
+    (20769668 + 43046721 * t) 12 16857047 "OEOOEOEEEOEOOEOEEOOEOOEEEEEE"
+'P53Local521.path26679_11' depends on axioms: [propext, Quot.sound]
+P53Local521.path26679_12 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (3496979773 + 7247757312 * t)) 28
+    (769247 + 1594323 * t) 7 10562015 "OOEEEOEEOEEEEEEEOEEOEEEOEEEE"
+'P53Local521.path26679_12' depends on axioms: [propext, Quot.sound]
+P53Local521.path26679_13 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (26679 + 55296 * t)) 11 (769247 + 1594323 * t) 7
+    5845 "OEOEOOOOEEO"
+'P53Local521.path26679_13' depends on axioms: [propext, Quot.sound]
+P53Local521.route26679 (t : Nat) :
+  P53Local521.Route (26679 + 55296 * t) 28 (CollatzCharacterBridge.CoberturaInverted.X (26679 + 55296 * t)) 6
+'P53Local521.route26679' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.path32823_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (32823 + 55296 * t)) 2 (221561 + 373248 * t) 2 5
+    "OO"
+'P53Local521.path32823_0' depends on axioms: [propext, Quot.sound]
+P53Local521.path32823_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (8402905 + 14155776 * t)) 10 (221561 + 373248 * t) 2
+    11 "OEEOEEEEEE"
+'P53Local521.path32823_1' depends on axioms: [propext, Quot.sound]
+P53Local521.path32823_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (8402905 + 14155776 * t)) 5
+    (191428697 + 322486272 * t) 3 19 "OOOEE"
+'P53Local521.path32823_2' depends on axioms: [propext, Quot.sound]
+P53Local521.path32823_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (37813075 + 63700992 * t)) 4
+    (191428697 + 322486272 * t) 3 23 "OOEO"
+'P53Local521.path32823_3' depends on axioms: [propext, Quot.sound]
+P53Local521.path32823_4 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (37813075 + 63700992 * t)) 7
+    (23928587 + 40310784 * t) 1 1 "OEEEEEE"
+'P53Local521.path32823_4' depends on axioms: [propext, Quot.sound]
+P53Local521.path32823_5 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (12604357 + 21233664 * t)) 7
+    (23928587 + 40310784 * t) 4 223 "OEOEEOO"
+'P53Local521.path32823_5' depends on axioms: [propext, Quot.sound]
+P53Local521.path32823_6 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (12604357 + 21233664 * t)) 14
+    (5047436 + 8503056 * t) 5 287 "OOEOOOEEEEEEEE"
+'P53Local521.path32823_6' depends on axioms: [propext, Quot.sound]
+P53Local521.path32823_7 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (7089949 + 11943936 * t)) 10 (5047436 + 8503056 * t)
+    5 1157 "OEOOEEEOEO"
+'P53Local521.path32823_7' depends on axioms: [propext, Quot.sound]
+P53Local521.path32823_8 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (7089949 + 11943936 * t)) 9
+    (10094870 + 17006112 * t) 3 79 "OOEEEEOEE"
+'P53Local521.path32823_8' depends on axioms: [propext, Quot.sound]
+P53Local521.path32823_9 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (18906529 + 31850496 * t)) 12
+    (10094870 + 17006112 * t) 6 7139 "OEEEOOEOEOEO"
+'P53Local521.path32823_9' depends on axioms: [propext, Quot.sound]
+P53Local521.path32823_10 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (18906529 + 31850496 * t)) 17
+    (25552637 + 43046721 * t) 8 212881 "OOOOEEEEOEEEOEEOO"
+'P53Local521.path32823_10' depends on axioms: [propext, Quot.sound]
+P53Local521.path32823_11 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (4302286141 + 7247757312 * t)) 28
+    (25552637 + 43046721 * t) 12 16857047 "OEOOEOEEEOEOOEOEEOOEOOEEEEEE"
+'P53Local521.path32823_11' depends on axioms: [propext, Quot.sound]
+P53Local521.path32823_12 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (4302286141 + 7247757312 * t)) 28
+    (946394 + 1594323 * t) 7 10562015 "OOEEEOEEOEEEEEEEOEEOEEEOEEEE"
+'P53Local521.path32823_12' depends on axioms: [propext, Quot.sound]
+P53Local521.path32823_13 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (32823 + 55296 * t)) 11 (946394 + 1594323 * t) 7
+    5845 "OEOEOOOOEEO"
+'P53Local521.path32823_13' depends on axioms: [propext, Quot.sound]
+P53Local521.route32823 (t : Nat) :
+  P53Local521.Route (32823 + 55296 * t) 28 (CollatzCharacterBridge.CoberturaInverted.X (32823 + 55296 * t)) 6
+'P53Local521.route32823' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.path38967_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (38967 + 55296 * t)) 2 (263033 + 373248 * t) 2 5
+    "OO"
+'P53Local521.path38967_0' depends on axioms: [propext, Quot.sound]
+P53Local521.path38967_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (9975769 + 14155776 * t)) 10 (263033 + 373248 * t) 2
+    11 "OEEOEEEEEE"
+'P53Local521.path38967_1' depends on axioms: [propext, Quot.sound]
+P53Local521.path38967_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (9975769 + 14155776 * t)) 5
+    (227260505 + 322486272 * t) 3 19 "OOOEE"
+'P53Local521.path38967_2' depends on axioms: [propext, Quot.sound]
+P53Local521.path38967_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (44890963 + 63700992 * t)) 4
+    (227260505 + 322486272 * t) 3 23 "OOEO"
+'P53Local521.path38967_3' depends on axioms: [propext, Quot.sound]
+P53Local521.path38967_4 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (44890963 + 63700992 * t)) 7
+    (28407563 + 40310784 * t) 1 1 "OEEEEEE"
+'P53Local521.path38967_4' depends on axioms: [propext, Quot.sound]
+P53Local521.path38967_5 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (14963653 + 21233664 * t)) 7
+    (28407563 + 40310784 * t) 4 223 "OEOEEOO"
+'P53Local521.path38967_5' depends on axioms: [propext, Quot.sound]
+P53Local521.path38967_6 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (14963653 + 21233664 * t)) 14
+    (5992220 + 8503056 * t) 5 287 "OOEOOOEEEEEEEE"
+'P53Local521.path38967_6' depends on axioms: [propext, Quot.sound]
+P53Local521.path38967_7 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (8417053 + 11943936 * t)) 10 (5992220 + 8503056 * t)
+    5 1157 "OEOOEEEOEO"
+'P53Local521.path38967_7' depends on axioms: [propext, Quot.sound]
+P53Local521.path38967_8 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (8417053 + 11943936 * t)) 9
+    (11984438 + 17006112 * t) 3 79 "OOEEEEOEE"
+'P53Local521.path38967_8' depends on axioms: [propext, Quot.sound]
+P53Local521.path38967_9 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (22445473 + 31850496 * t)) 12
+    (11984438 + 17006112 * t) 6 7139 "OEEEOOEOEOEO"
+'P53Local521.path38967_9' depends on axioms: [propext, Quot.sound]
+P53Local521.path38967_10 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (22445473 + 31850496 * t)) 17
+    (30335606 + 43046721 * t) 8 212881 "OOOOEEEEOEEEOEEOO"
+'P53Local521.path38967_10' depends on axioms: [propext, Quot.sound]
+P53Local521.path38967_11 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (5107592509 + 7247757312 * t)) 28
+    (30335606 + 43046721 * t) 12 16857047 "OEOOEOEEEOEOOEOEEOOEOOEEEEEE"
+'P53Local521.path38967_11' depends on axioms: [propext, Quot.sound]
+P53Local521.path38967_12 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (5107592509 + 7247757312 * t)) 28
+    (1123541 + 1594323 * t) 7 10562015 "OOEEEOEEOEEEEEEEOEEOEEEOEEEE"
+'P53Local521.path38967_12' depends on axioms: [propext, Quot.sound]
+P53Local521.path38967_13 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (38967 + 55296 * t)) 11 (1123541 + 1594323 * t) 7
+    5845 "OEOEOOOOEEO"
+'P53Local521.path38967_13' depends on axioms: [propext, Quot.sound]
+P53Local521.route38967 (t : Nat) :
+  P53Local521.Route (38967 + 55296 * t) 28 (CollatzCharacterBridge.CoberturaInverted.X (38967 + 55296 * t)) 6
+'P53Local521.route38967' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.path51255_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (51255 + 55296 * t)) 2 (345977 + 373248 * t) 2 5
+    "OO"
+'P53Local521.path51255_0' depends on axioms: [propext, Quot.sound]
+P53Local521.path51255_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (13121497 + 14155776 * t)) 10 (345977 + 373248 * t)
+    2 11 "OEEOEEEEEE"
+'P53Local521.path51255_1' depends on axioms: [propext, Quot.sound]
+P53Local521.path51255_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (13121497 + 14155776 * t)) 5
+    (298924121 + 322486272 * t) 3 19 "OOOEE"
+'P53Local521.path51255_2' depends on axioms: [propext, Quot.sound]
+P53Local521.path51255_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (59046739 + 63700992 * t)) 4
+    (298924121 + 322486272 * t) 3 23 "OOEO"
+'P53Local521.path51255_3' depends on axioms: [propext, Quot.sound]
+P53Local521.path51255_4 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (59046739 + 63700992 * t)) 7
+    (37365515 + 40310784 * t) 1 1 "OEEEEEE"
+'P53Local521.path51255_4' depends on axioms: [propext, Quot.sound]
+P53Local521.path51255_5 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (19682245 + 21233664 * t)) 7
+    (37365515 + 40310784 * t) 4 223 "OEOEEOO"
+'P53Local521.path51255_5' depends on axioms: [propext, Quot.sound]
+P53Local521.path51255_6 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (19682245 + 21233664 * t)) 14
+    (7881788 + 8503056 * t) 5 287 "OOEOOOEEEEEEEE"
+'P53Local521.path51255_6' depends on axioms: [propext, Quot.sound]
+P53Local521.path51255_7 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (11071261 + 11943936 * t)) 10
+    (7881788 + 8503056 * t) 5 1157 "OEOOEEEOEO"
+'P53Local521.path51255_7' depends on axioms: [propext, Quot.sound]
+P53Local521.path51255_8 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (11071261 + 11943936 * t)) 9
+    (15763574 + 17006112 * t) 3 79 "OOEEEEOEE"
+'P53Local521.path51255_8' depends on axioms: [propext, Quot.sound]
+P53Local521.path51255_9 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (29523361 + 31850496 * t)) 12
+    (15763574 + 17006112 * t) 6 7139 "OEEEOOEOEOEO"
+'P53Local521.path51255_9' depends on axioms: [propext, Quot.sound]
+P53Local521.path51255_10 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (29523361 + 31850496 * t)) 17
+    (39901544 + 43046721 * t) 8 212881 "OOOOEEEEOEEEOEEOO"
+'P53Local521.path51255_10' depends on axioms: [propext, Quot.sound]
+P53Local521.path51255_11 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (6718205245 + 7247757312 * t)) 28
+    (39901544 + 43046721 * t) 12 16857047 "OEOOEOEEEOEOOEOEEOOEOOEEEEEE"
+'P53Local521.path51255_11' depends on axioms: [propext, Quot.sound]
+P53Local521.path51255_12 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (6718205245 + 7247757312 * t)) 28
+    (1477835 + 1594323 * t) 7 10562015 "OOEEEOEEOEEEEEEEOEEOEEEOEEEE"
+'P53Local521.path51255_12' depends on axioms: [propext, Quot.sound]
+P53Local521.path51255_13 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (51255 + 55296 * t)) 11 (1477835 + 1594323 * t) 7
+    5845 "OEOEOOOOEEO"
+'P53Local521.path51255_13' depends on axioms: [propext, Quot.sound]
+P53Local521.route51255 (t : Nat) :
+  P53Local521.Route (51255 + 55296 * t) 28 (CollatzCharacterBridge.CoberturaInverted.X (51255 + 55296 * t)) 6
+'P53Local521.route51255' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.path57_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (57 + 6144 * t)) 8 (56 + 5832 * t) 4 323 "OEEOEOEO"
+'P53Local521.path57_0' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (529 + 55296 * t)) 8 (56 + 5832 * t) 2 35 "OEEEEOEE"
+'P53Local521.path57_1' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (529 + 55296 * t)) 7 (27155 + 2834352 * t) 5 211
+    "OOOOOEE"
+'P53Local521.path57_2' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (30133 + 3145728 * t)) 16 (27155 + 2834352 * t) 9
+    267197 "OEOEOOEEEEOOOOEO"
+'P53Local521.path57_3' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_4 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (30133 + 3145728 * t)) 18 (6788 + 708588 * t) 7
+    66215 "OOEOEOEEEEEOOEEOEE"
+'P53Local521.path57_4' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_5 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (6355 + 663552 * t)) 11 (6788 + 708588 * t) 6 1981
+    "OOEOOEOEEEO"
+'P53Local521.path57_5' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_6 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (6355 + 663552 * t)) 7 (4022 + 419904 * t) 1 1
+    "OEEEEEE"
+'P53Local521.path57_6' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_7 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (595 + 62208 * t)) 2 (4022 + 419904 * t) 2 5 "OO"
+'P53Local521.path57_7' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_8 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (595 + 62208 * t)) 7 (377 + 39366 * t) 1 1 "OEEEEEE"
+'P53Local521.path57_8' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_9 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (87 + 9216 * t)) 9 (377 + 39366 * t) 6 1297
+    "OOOEOEEOO"
+'P53Local521.path57_9' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_10 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (87 + 9216 * t)) 9 (125 + 13122 * t) 3 37
+    "OEOEOEEEE"
+'P53Local521.path57_10' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_11 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (14809 + 1572864 * t)) 18 (125 + 13122 * t) 6 379259
+    "OEEOEEEEEOEEOEEEOO"
+'P53Local521.path57_11' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_12 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (14809 + 1572864 * t)) 5 (337385 + 35831808 * t) 3
+    19 "OOOEE"
+'P53Local521.path57_12' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_13 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (66643 + 7077888 * t)) 4 (337385 + 35831808 * t) 3
+    23 "OOEO"
+'P53Local521.path57_13' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_14 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (66643 + 7077888 * t)) 7 (42173 + 4478976 * t) 1 1
+    "OEEEEEE"
+'P53Local521.path57_14' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_15 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (947809 + 100663296 * t)) 14 (42173 + 4478976 * t) 5
+    9185 "OEEEOOOEEEEEEO"
+'P53Local521.path57_15' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_16 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (947809 + 100663296 * t)) 22 (4448 + 472392 * t) 6
+    525065 "OOOOEEOEEEEEEEEEEEEOEE"
+'P53Local521.path57_16' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_17 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (3513 + 373248 * t)) 6 (4448 + 472392 * t) 3 65
+    "OEEOEO"
+'P53Local521.path57_17' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_18 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (3513 + 373248 * t)) 9 (5003 + 531441 * t) 3 19
+    "OOOEEEEEE"
+'P53Local521.path57_18' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_19 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (14803 + 1572864 * t)) 19 (5003 + 531441 * t) 10
+    587725 "OOEOOEOEOEEOEOEOEEO"
+'P53Local521.path57_19' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_20 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (14803 + 1572864 * t)) 18 (371 + 39366 * t) 5 128081
+    "OEEEEEEEEEOOEEOOEE"
+'P53Local521.path57_20' depends on axioms: [propext, Quot.sound]
+P53Local521.path57_21 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (57 + 6144 * t)) 10 (371 + 39366 * t) 5 1067
+    "OOOEEEEOEO"
+'P53Local521.path57_21' depends on axioms: [propext, Quot.sound]
+P53Local521.route57 (t : Nat) :
+  P53Local521.Route (57 + 6144 * t) 22 (CollatzCharacterBridge.CoberturaInverted.X (57 + 6144 * t)) 10
+'P53Local521.route57' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.path4153_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (4153 + 6144 * t)) 8 (3944 + 5832 * t) 4 323
+    "OEEOEOEO"
+'P53Local521.path4153_0' depends on axioms: [propext, Quot.sound]
+P53Local521.path4153_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (37393 + 55296 * t)) 8 (3944 + 5832 * t) 2 35
+    "OEEEEOEE"
+'P53Local521.path4153_1' depends on axioms: [propext, Quot.sound]
+P53Local521.path4153_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (37393 + 55296 * t)) 7 (1916723 + 2834352 * t) 5 211
+    "OOOOOEE"
+'P53Local521.path4153_2' depends on axioms: [propext, Quot.sound]
+P53Local521.path4153_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (4254571 + 6291456 * t)) 17 (1916723 + 2834352 * t)
+    9 514711 "OOEEEOOEEEEOOOOEO"
+'P53Local521.path4153_3' depends on axioms: [propext, Quot.sound]
+P53Local521.path4153_4 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (4254571 + 6291456 * t)) 19 (479180 + 708588 * t) 7
+    117121 "OEEOOEEEEOOEEOEEOEE"
+'P53Local521.path4153_4' depends on axioms: [propext, Quot.sound]
+P53Local521.path4153_5 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (448723 + 663552 * t)) 11 (479180 + 708588 * t) 6
+    1981 "OOEOOEOEEEO"
+'P53Local521.path4153_5' depends on axioms: [propext, Quot.sound]
+P53Local521.path4153_6 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (448723 + 663552 * t)) 7 (283958 + 419904 * t) 1 1
+    "OEEEEEE"
+'P53Local521.path4153_6' depends on axioms: [propext, Quot.sound]
+P53Local521.path4153_7 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (42067 + 62208 * t)) 2 (283958 + 419904 * t) 2 5
+    "OO"
+'P53Local521.path4153_7' depends on axioms: [propext, Quot.sound]
+P53Local521.path4153_8 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (42067 + 62208 * t)) 7 (26621 + 39366 * t) 1 1
+    "OEEEEEE"
+'P53Local521.path4153_8' depends on axioms: [propext, Quot.sound]
+P53Local521.path4153_9 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (6231 + 9216 * t)) 9 (26621 + 39366 * t) 6 1297
+    "OOOEOEEOO"
+'P53Local521.path4153_9' depends on axioms: [propext, Quot.sound]
+P53Local521.path4153_10 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (6231 + 9216 * t)) 9 (8873 + 13122 * t) 3 37
+    "OEOEOEEEE"
+'P53Local521.path4153_10' depends on axioms: [propext, Quot.sound]
+P53Local521.path4153_11 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (7009 + 10368 * t)) 6 (8873 + 13122 * t) 3 89
+    "OEEEOO"
+'P53Local521.path4153_11' depends on axioms: [propext, Quot.sound]
+P53Local521.path4153_12 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (7009 + 10368 * t)) 0 (189263 + 279936 * t) 0 0 ""
+'P53Local521.path4153_12' depends on axioms: [propext, Quot.sound]
+P53Local521.path4153_13 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (265849 + 393216 * t)) 10 (189263 + 279936 * t) 5
+    905 "OEEOEOOOEE"
+'P53Local521.path4153_13' depends on axioms: [propext, Quot.sound]
+P53Local521.path4153_14 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (265849 + 393216 * t)) 16 (26615 + 39366 * t) 5 491
+    "OOOEEEOOEEEEEEEE"
+'P53Local521.path4153_14' depends on axioms: [propext, Quot.sound]
+P53Local521.path4153_15 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (4153 + 6144 * t)) 10 (26615 + 39366 * t) 5 1067
+    "OOOEEEEOEO"
+'P53Local521.path4153_15' depends on axioms: [propext, Quot.sound]
+P53Local521.route4153 (t : Nat) :
+  P53Local521.Route (4153 + 6144 * t) 19 (CollatzCharacterBridge.CoberturaInverted.X (4153 + 6144 * t)) 7
+'P53Local521.route4153' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.path69_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (69 + 6144 * t)) 3 (236 + 20736 * t) 2 7 "OEO"
+'P53Local521.path69_0' depends on axioms: [propext, Quot.sound]
+P53Local521.path69_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (139 + 12288 * t)) 4 (236 + 20736 * t) 2 5 "OOEE"
+'P53Local521.path69_1' depends on axioms: [propext, Quot.sound]
+P53Local521.path69_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (139 + 12288 * t)) 0 (3773 + 331776 * t) 0 0 ""
+'P53Local521.path69_2' depends on axioms: [propext, Quot.sound]
+P53Local521.path69_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (1117 + 98304 * t)) 3 (3773 + 331776 * t) 2 7 "OEO"
+'P53Local521.path69_3' depends on axioms: [propext, Quot.sound]
+P53Local521.path69_4 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (1117 + 98304 * t)) 11 (398 + 34992 * t) 3 271
+    "OOEEEEEEOEE"
+'P53Local521.path69_4' depends on axioms: [propext, Quot.sound]
+P53Local521.path69_5 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (3349 + 294912 * t)) 11 (398 + 34992 * t) 4 1135
+    "OEOEOEEEEEO"
+'P53Local521.path69_5' depends on axioms: [propext, Quot.sound]
+P53Local521.path69_6 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (3349 + 294912 * t)) 12 (5366 + 472392 * t) 5 1487
+    "OOEOEEEEOOEE"
+'P53Local521.path69_6' depends on axioms: [propext, Quot.sound]
+P53Local521.path69_7 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (69 + 6144 * t)) 8 (5366 + 472392 * t) 6 989
+    "OOEOOOEO"
+'P53Local521.path69_7' depends on axioms: [propext, Quot.sound]
+P53Local521.route69 (t : Nat) :
+  P53Local521.Route (69 + 6144 * t) 12 (CollatzCharacterBridge.CoberturaInverted.X (69 + 6144 * t)) 3
+'P53Local521.route69' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.path4165_0 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (4165 + 6144 * t)) 3 (14060 + 20736 * t) 2 7 "OEO"
+'P53Local521.path4165_0' depends on axioms: [propext, Quot.sound]
+P53Local521.path4165_1 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (4265905 + 6291456 * t)) 13 (14060 + 20736 * t) 2 67
+    "OEEEEEOEEEEEE"
+'P53Local521.path4165_1' depends on axioms: [propext, Quot.sound]
+P53Local521.path4165_2 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (4265905 + 6291456 * t)) 21 (3243080 + 4782969 * t)
+    10 69865 "OOOOOOEOOEEOOEEEEEEEE"
+'P53Local521.path4165_2' depends on axioms: [propext, Quot.sound]
+P53Local521.path4165_3 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (3599355 + 5308416 * t)) 16 (3243080 + 4782969 * t)
+    9 138119 "OOEEOEOOEOEOEOEO"
+'P53Local521.path4165_3' depends on axioms: [propext, Quot.sound]
+P53Local521.path4165_4 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (3599355 + 5308416 * t)) 12 (213536 + 314928 * t) 2
+    11 "OEEOEEEEEEEE"
+'P53Local521.path4165_4' depends on axioms: [propext, Quot.sound]
+P53Local521.path4165_5 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (28119 + 41472 * t)) 5 (213536 + 314928 * t) 4 73
+    "OOOEO"
+'P53Local521.path4165_5' depends on axioms: [propext, Quot.sound]
+P53Local521.path4165_6 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (28119 + 41472 * t)) 0 (759233 + 1119744 * t) 0 0 ""
+'P53Local521.path4165_6' depends on axioms: [propext, Quot.sound]
+P53Local521.path4165_7 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (149971 + 221184 * t)) 4 (759233 + 1119744 * t) 3 23
+    "OOEO"
+'P53Local521.path4165_7' depends on axioms: [propext, Quot.sound]
+P53Local521.path4165_8 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (149971 + 221184 * t)) 9 (23726 + 34992 * t) 1 1
+    "OEEEEEEEE"
+'P53Local521.path4165_8' depends on axioms: [propext, Quot.sound]
+P53Local521.path4165_9 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (199957 + 294912 * t)) 11 (23726 + 34992 * t) 4 1135
+    "OEOEOEEEEEO"
+'P53Local521.path4165_9' depends on axioms: [propext, Quot.sound]
+P53Local521.path4165_10 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (199957 + 294912 * t)) 12 (320294 + 472392 * t) 5
+    1487 "OOEOEEEEOOEE"
+'P53Local521.path4165_10' depends on axioms: [propext, Quot.sound]
+P53Local521.path4165_11 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (4165 + 6144 * t)) 8 (320294 + 472392 * t) 6 989
+    "OOEOOOEO"
+'P53Local521.path4165_11' depends on axioms: [propext, Quot.sound]
+P53Local521.route4165 (t : Nat) :
+  P53Local521.Route (4165 + 6144 * t) 21 (CollatzCharacterBridge.CoberturaInverted.X (4165 + 6144 * t)) 5
+'P53Local521.route4165' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.blockCount : P53Local521.blocks.length = 14
+'P53Local521.blockCount' does not depend on any axioms
+P53Local521.matchingMod (i : Nat) : P53Local521.matching (i % 55296) = P53Local521.matching i
+'P53Local521.matchingMod' depends on axioms: [propext]
+P53Local521.grid (p : Nat) (hp : p = 55 ∨ p = 57 ∨ p = 69) :
+  ((List.range 27).all fun t =>
+      decide ((P53Local521.matching (p + 2048 * t)).length = if (p + 2048 * t) % 3 = 2 then 0 else 1)) =
+    true
+'P53Local521.grid' does not depend on any axioms
+P53Local521.multiplicity (i : Nat) (p : P53Local521.Target i) :
+  (P53Local521.matching i).length = if i % 3 = 2 then 0 else 1
+'P53Local521.multiplicity' depends on axioms: [propext, Quot.sound]
+P53Local521.dispatch (i : Nat) (ih : P53Local521.IH i) (s : Nat × Nat) (m : s ∈ P53Local521.blocks)
+  (active : i % s.fst = s.snd) : CollatzCharacterBridge.CoberturaInverted.Transfer i
+'P53Local521.dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.phase (i : Nat) (p : P53Local521.Target i) (need : P53Weighted.Need i) (ih : P53Local521.IH i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'P53Local521.phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.phase55 (i : Nat) (p : i % 2048 = 55) (need : P53Weighted.Need i) (ih : P53Local521.IH i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'P53Local521.phase55' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.phase57 (i : Nat) (p : i % 2048 = 57) (need : P53Weighted.Need i) (ih : P53Local521.IH i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'P53Local521.phase57' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.phase69 (i : Nat) (p : i % 2048 = 69) (need : P53Weighted.Need i) (ih : P53Local521.IH i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'P53Local521.phase69' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.strictCalls (i : Nat) (p : P53Local521.Target i) (need : P53Weighted.Need i)
+  (ih :
+    ∀ (j : Nat),
+      P53Local521.Live j →
+        ¬P53Local521.Target j →
+          P53Local521.rank j < P53Local521.rank i → CollatzCharacterBridge.CoberturaInverted.Transfer j) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'P53Local521.strictCalls' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.fromExterior (ext : P53Local521.Exterior) (i : Nat) (p : P53Local521.Target i) (need : P53Weighted.Need i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'P53Local521.fromExterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.repair451 (t : Nat) (ih : P53Local521.IH (451 + 576 * t)) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (451 + 576 * t)
+'P53Local521.repair451' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.repairFromExterior (ext : P53Local521.Exterior) (t : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (451 + 576 * t)
+'P53Local521.repairFromExterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.joint (ext : P53Local521.Exterior) :
+  (∀ (i : Nat), P53Local521.Live i → P53Local521.Target i → CollatzCharacterBridge.CoberturaInverted.Transfer i) ∧
+    ∀ (t : Nat), CollatzCharacterBridge.CoberturaInverted.Transfer (451 + 576 * t)
+'P53Local521.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.pendingWitness : P53Local521.Live 55 ∧ P53Local521.Target 55
+'P53Local521.pendingWitness' depends on axioms: [propext, Quot.sound]
+P53Local521.noNine {i : Nat} (need : P53Weighted.Need i) : i % 54 ≠ 9
+'P53Local521.noNine' depends on axioms: [propext, Quot.sound]
+P53Local521.liveIff (i : Nat) (target : P53Local521.Target i) : P53Local521.Live i ↔ i % 3 ≠ 2 ∧ i % 54 ≠ 9
+'P53Local521.liveIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.gridCount (p : Nat) (hp : p = 55 ∨ p = 57 ∨ p = 69) :
+  (List.filter (fun t => decide ((p + 2048 * t) % 3 ≠ 2)) (List.range 27)).length = 18 ∧
+    (List.filter (fun t => decide ((p + 2048 * t) % 3 ≠ 2 ∧ (p + 2048 * t) % 54 ≠ 9)) (List.range 27)).length = 17
+'P53Local521.gridCount' does not depend on any axioms
+P53Local521.livePeriodic (p t : Nat) (hp : p = 55 ∨ p = 57 ∨ p = 69) :
+  P53Local521.Live (p + 2048 * t) ↔ P53Local521.Live (p + 2048 * (t % 27))
+'P53Local521.livePeriodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.fresh55 (t : Nat) : P53Local521.Live (55 + 55296 * t) ∧ P53Local521.Target (55 + 55296 * t)
+'P53Local521.fresh55' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.fresh57 (t : Nat) : P53Local521.Live (57 + 55296 * t) ∧ P53Local521.Target (57 + 55296 * t)
+'P53Local521.fresh57' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.fresh69 (t : Nat) : P53Local521.Live (69 + 55296 * t) ∧ P53Local521.Target (69 + 55296 * t)
+'P53Local521.fresh69' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.fresh4153 (t : Nat) : P53Local521.Live (4153 + 55296 * t) ∧ P53Local521.Target (4153 + 55296 * t)
+'P53Local521.fresh4153' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.fresh4165 (t : Nat) : P53Local521.Live (4165 + 55296 * t) ∧ P53Local521.Target (4165 + 55296 * t)
+'P53Local521.fresh4165' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Local521.fresh45111 (t : Nat) : P53Local521.Live (45111 + 55296 * t) ∧ P53Local521.Target (45111 + 55296 * t)
+'P53Local521.fresh45111' depends on axioms: [propext, Classical.choice, Quot.sound]
+'P53Local521.rowsMatch' does not depend on any axioms
+'P53Local521.weightsMatch' does not depend on any axioms
+'P53Local521.historicalFailure' does not depend on any axioms
+'P53Local521.historicalCap' depends on axioms: [propext, Quot.sound]
+'P53Local521.sourcePrice' does not depend on any axioms
+'P53Local521.destination69' depends on axioms: [propext]

@@ -1,0 +1,28 @@
+{
+  "parent_commit": "fbfd7f8037c243af118f152b91d3d265459baa81",
+  "active_receipt": "7ea4fad6c5f3c25cb1fa8daf925cb7302bd1520c9ddfeac5f3a956cc9651ebb8",
+  "hp_certificate_sha256": "4eabbfe88156b2aaccb0643eaf8758c6cc10e669ed4ebfd1f83bba4517a5dfde",
+  "witness": 80207705085,
+  "new_modules": {
+    "Gap3PrincipalAfterHeight": {
+      "source_sha256": "a2f6bb74236c4bbb2a4d68bc26bf176516cad4102d652e297e1857413c365086",
+      "audited_object_sha256": "c1de3f7e190b7bacc17e103c3e453e76904a8999622f7f67979a5efdb06b5037"
+    },
+    "NexoGap3PrincipalHPBridge232": {
+      "source_sha256": "9e7503c1491f51b693ba34bef343caf9e35d9e76067124dbbd58aad0074f77ce",
+      "audited_object_sha256": "ad35fd43f0de14ca4d682a200d09a9b6d0d7a7da7206b40ccbc94fc9746d2980"
+    },
+    "NexoPhase1021Gap3PrincipalFresh106": {
+      "source_sha256": "f46e3f6142b85e3afead3f7e7d082d2261207121876fb40f92488c5fb1adc0f7",
+      "audited_object_sha256": "88b83caf55b1d27e9dd78a10b490fc14fc89d68884af92c79ca5535b03b22482"
+    },
+    "NexoPhase1021Gap3PrincipalFreshBase": {
+      "source_sha256": "4895362aef0daa5d2758be880eeb04e09f863c548fc695ebb31a270067138385",
+      "audited_object_sha256": "97216d2d1a60645031c0f8e37032ad702c31dca7941e4df970f6d343ad763592"
+    },
+    "NexoPhase1021Gap3PrincipalProjection": {
+      "source_sha256": "96ba0b1b714dbcc2709f57d92fd19f54595e31b7791c2552662bd434138edaf8",
+      "audited_object_sha256": "59b05399b107e103d61af077eb02b2f4f662af688aa1a9f5f5c6e2402c7b3789"
+    }
+  }
+}

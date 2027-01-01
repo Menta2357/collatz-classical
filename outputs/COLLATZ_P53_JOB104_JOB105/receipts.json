@@ -1,0 +1,158 @@
+{
+  "status": "PASS",
+  "deltas": [
+    {
+      "job": 104,
+      "active": {
+        "receipt_sha256": "a33420e1eb49a30aadbe9c9c082bfd00421f27a662932bc5e6c247294d98ec09",
+        "activated_at": "2026-12-28T22:12:24.705663+00:00"
+      },
+      "parent": "49ee4225be762db5a8a944251f425e1098dc0c9b770fb9de46164b39726f9fd4",
+      "rank": 523,
+      "scope": {
+        "support": "i=29693+262144*v; M=20066+177147*v; exists a,z,q : Nat, M=4^a*z and 3^a*z=1779+16384*q",
+        "witness": 5629572093,
+        "clock": "32+2*a on each arm",
+        "terminal": "713+6561*q",
+        "filters": [
+          "LiveNow",
+          "outside JOB103.Updated"
+        ],
+        "remaining": "open"
+      },
+      "exact_delta": "Job104Phase1021Gap15EvenDelta.exact_delta_after_active",
+      "equivalence": "Job104Phase1021Gap15EvenDelta.convergence_iff_remaining",
+      "recorded_reimport": "PASS",
+      "axioms": {
+        "Job104Phase1021Gap15EvenDelta.witness": "propext, Classical.choice, Quot.sound",
+        "Job104Phase1021Gap15EvenDelta.restore": "propext, Classical.choice, Quot.sound",
+        "Job104Phase1021Gap15EvenDelta.convergence_iff_remaining": "propext, Classical.choice, Quot.sound",
+        "Job104Phase1021Gap15EvenDelta.exact_delta_after_active": "propext"
+      },
+      "checks": {
+        "active_files": {
+          "RECIBO.json": "a33420e1eb49a30aadbe9c9c082bfd00421f27a662932bc5e6c247294d98ec09",
+          "HUELLAS.sha256": "04693ecbb6012a2dc6a4246e0b570f099af658a3a26619335916c271af08a33b",
+          "Job104Phase1021Gap15EvenDelta_hp_build.log": "f5e75188adeef2a5a708462934d4cba8741c25419a0af2a8772fc431e41628d4",
+          "Job104Phase1021Gap15EvenDelta.lean": "367175cdcb8a3457244d3093424dbb26e2bb5011f538fba424528faa1084502a",
+          "PADRES.sha256": "9370eaba7a83c507497264476b015ff68be31276a01053a9a6709cc9c5ee692b",
+          "Job104Phase1021Gap15EvenDelta_hp_audit.log": "1a5a5bf24a49bf6c2bf073de8580c99361200bccba0b6775407c756cff701b7e",
+          "Job104Phase1021Gap15EvenDeltaAudit.lean": "c8267029692202d39bd5725383c37e073a5f7564219e1a366a8c5fc0369b5907",
+          "Job104Phase1021Gap15EvenDelta.olean": "a7f5d484af00884060673a81852fdd6bb6ade2812272baf9349add8791634c4c"
+        },
+        "parent_pins": 9752,
+        "historical_pointer": {
+          "file": "REMAINING0_ACTIVO_ANTES_a33420e1.json",
+          "sha256": "9ce767efde9108f6b71f0e7861fe405a2f80d371885df792c6b2fb1f784e01e7"
+        },
+        "local_manifest_entries": 7,
+        "hp_transfer": {
+          "sha256": "1382b42d99d4d50d7854075713a2a03d9c34ce528dc8533e2da733d48a42320f",
+          "entries": 21
+        },
+        "hp_manifest_sha256": "64bd9561cacc80464b63d777149d1da27f40310b2e3669cc2104464d8eea7846",
+        "new_modules": {
+          "Job104Phase1021Gap15EvenDelta": {
+            "Job104Phase1021Gap15EvenDelta.lean": "367175cdcb8a3457244d3093424dbb26e2bb5011f538fba424528faa1084502a",
+            "Job104Phase1021Gap15EvenDelta.olean": "a7f5d484af00884060673a81852fdd6bb6ade2812272baf9349add8791634c4c"
+          },
+          "NexoPhase1021Gap15EvenFresh103": {
+            "NexoPhase1021Gap15EvenFresh103.lean": "75b02d2c98dd932e104a0c7c3d5b7c8767d6f3b312ba6a23424e3bac9cd25de7",
+            "NexoPhase1021Gap15EvenFresh103.olean": "44451b8c9a5af062149ffb7abf408bc62651297372a14dd481e49b80437e0ba0"
+          },
+          "NexoPhase1021Gap15EvenFreshBase": {
+            "NexoPhase1021Gap15EvenFreshBase.lean": "da88cb440693ffe617c3933cb34606c8e77b309db494ff18f05eb70b3d3160db",
+            "NexoPhase1021Gap15EvenFreshBase.olean": "9bfc9455f14fc64b455a52e8d4289c7b3ae0130e1c1933207b21871532fe0c1a"
+          },
+          "NexoPhase1021Gap15EvenHeight": {
+            "NexoPhase1021Gap15EvenHeight.lean": "ce87ff7f09882cba6c86dc2b0d431db523960362adff6f29d5ad28d4ff214307",
+            "NexoPhase1021Gap15EvenHeight.olean": "5438e38bb0998a4e0175f513d36c5b00c35bdc9cf61201c41bce2b2f82b4dce8"
+          }
+        }
+      }
+    },
+    {
+      "job": 105,
+      "active": {
+        "receipt_sha256": "c635de80226a761cefadb4f16ea912fcfd9aa5fdc998df190e8be346a55e0339",
+        "activated_at": "2026-12-28T22:23:29.795750+00:00"
+      },
+      "parent": "a33420e1eb49a30aadbe9c9c082bfd00421f27a662932bc5e6c247294d98ec09",
+      "rank": 523,
+      "scope": {
+        "support": "i=29693+262144*v; M=20066+177147*v=626+1024*k; exists k,h,m,b : Nat, 3<=h, 0<m, 2^(h+1)*m=3*b+1, 2^(h+1)*m mod 2187=931, 3^(h+1)*m mod 4=3, 9*(49+81*k)+2=32*b",
+        "witness": 200466789373,
+        "filters": [
+          "LiveNow",
+          "outside JOB104.Updated"
+        ],
+        "remaining": "open"
+      },
+      "exact_delta": "Job105Phase1021Gap3ProjectionDelta.exact_delta_after_active",
+      "equivalence": "Job105Phase1021Gap3ProjectionDelta.convergence_iff_remaining",
+      "recorded_reimport": "PASS",
+      "axioms": {
+        "Job105Phase1021Gap3ProjectionDelta.witness": "propext, Classical.choice, Quot.sound",
+        "Job105Phase1021Gap3ProjectionDelta.restore": "propext, Classical.choice, Quot.sound",
+        "Job105Phase1021Gap3ProjectionDelta.convergence_iff_remaining": "propext,\n Classical.choice,\n Quot.sound",
+        "Job105Phase1021Gap3ProjectionDelta.exact_delta_after_active": "propext"
+      },
+      "checks": {
+        "active_files": {
+          "RECIBO.json": "c635de80226a761cefadb4f16ea912fcfd9aa5fdc998df190e8be346a55e0339",
+          "HUELLAS.sha256": "23cdc186be201caa2d2a3e50a5a1feccbc2b6d107941f62ea4855c9c7fd5dec8",
+          "Job105Phase1021Gap3ProjectionDelta_hp_audit.log": "4f5cd96b682e1f2c6cd79da8d267c01f3c3b8e0a636f93d5e1cc7a6e1897f4f8",
+          "Job105Phase1021Gap3ProjectionDelta.lean": "5aab5f6039d873e85e38f719fe8638e0c98a0d637fa1bbc53edf098fe71380ef",
+          "Job105Phase1021Gap3ProjectionDelta.olean": "8e66bf8593da91a7c4e838bf1a0f500838ce9185127d036418bec9efc25bc1b3",
+          "PADRES.sha256": "ec5f440d6851734fc641d3a2594afa3be8d0f0bd337ad5394b53c0063f61f614",
+          "Job105Phase1021Gap3ProjectionDelta_hp_build.log": "7929d0934dd73b5d14d038b3118d0c05d7dda0a097da3c934ec95dae83e7c2ae",
+          "Job105Phase1021Gap3ProjectionDeltaAudit.lean": "535e56d790e99b5562a305b86d2051661a92abbdbc33a5c79f99103ee62f5fd8"
+        },
+        "parent_pins": 9787,
+        "historical_pointer": {
+          "file": "REMAINING0_ACTIVO_ANTES_c635de80.json",
+          "sha256": "2f69b0f87201150f1fd3dfcef3a807d0715a868dee399388c656afdb3080004a"
+        },
+        "local_manifest_entries": 7,
+        "hp_transfer": {
+          "sha256": "fe4aeea81e36ecebee6cd6969e53cd9c364e1a5ae053654632a4b085a89e8fa5",
+          "entries": 26
+        },
+        "hp_manifest_sha256": "2c461dfc379062b31a943c9a312d24c7eddce0c9826fc419a0d5fd940774bbf7",
+        "new_modules": {
+          "Job105Phase1021Gap3ProjectionDelta": {
+            "Job105Phase1021Gap3ProjectionDelta.lean": "5aab5f6039d873e85e38f719fe8638e0c98a0d637fa1bbc53edf098fe71380ef",
+            "Job105Phase1021Gap3ProjectionDelta.olean": "8e66bf8593da91a7c4e838bf1a0f500838ce9185127d036418bec9efc25bc1b3"
+          },
+          "NexoPhase1021Gap3ProjectionFresh104": {
+            "NexoPhase1021Gap3ProjectionFresh104.lean": "6e38df077a5b61160536f141313f43eda7df40bf954a898720bbd11e1bfc7cf9",
+            "NexoPhase1021Gap3ProjectionFresh104.olean": "5169d568fa10adf3248508c1dadb079b952ce7061e76f3e3a3adf667a381b111"
+          },
+          "NexoPhase1021Gap3ProjectionFresh103": {
+            "NexoPhase1021Gap3ProjectionFresh103.lean": "8e063428c7c6024a0ee0a81bf7886877c28a9779db4d7a1b0fd52c1fa4b15034",
+            "NexoPhase1021Gap3ProjectionFresh103.olean": "16f9061d5c10a7a3426523af0b5384302da49383b2e841aa24e4f4a66420c55c"
+          },
+          "NexoPhase1021Gap3ProjectionFreshBase": {
+            "NexoPhase1021Gap3ProjectionFreshBase.lean": "9ee14cf2a4921f6a204b6a74ab0be5919740c02fe4d71a353a8ed0c879f52876",
+            "NexoPhase1021Gap3ProjectionFreshBase.olean": "b4eabc428faa467faebef9168489c5c478c24aef651195cd25017fde14442ee9"
+          },
+          "NexoPhase1021Gap3Projection": {
+            "NexoPhase1021Gap3Projection.lean": "ea46ee68bcb11ce76960ca1d5f5d4c6af649991148774af5a3bb62797bdf92a0",
+            "NexoPhase1021Gap3Projection.olean": "eebf0e78b3f0b20e0a9774074bfdc767a8ec3b16ca6e80b9cedff2eefd0289ba"
+          },
+          "NexoGap3Offset4HeightHP": {
+            "NexoGap3Offset4HeightHP.lean": "5bac7e90fe97cd2aa83b181f05fb4c3d37058949513ce267282f3ab5173ac21a",
+            "NexoGap3Offset4HeightHP.olean": "9cf0a3e8fa350e65ab47e72d2df523fb58992e3581a711b21ae47281fbebdc2f"
+          }
+        },
+        "external_hp_dependency": {
+          "module": "NexoGap3Offset4HeightHP",
+          "hp_transfer_sha256": "90e8ab60b2f34ad10577a4c8d46fa61b0363855f0cde0240cb3f534471a8359f",
+          "manifest_sha256": "5cd33ef8e6b40bc75b22f449f1d2ce23d8938f3dbfd48353dedc9943388ec1b9",
+          "consumer_manifest_section": "stagepins207"
+        }
+      }
+    }
+  ],
+  "compiled": false
+}

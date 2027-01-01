@@ -1,0 +1,17 @@
+CollatzResidualBase0Rank01Interface.recursive_split {i : Nat} (ternary : (i + 1) % 3 ≠ 0)
+  (divisible : (3 * i + 2) % 8192 = 0) : (∃ j, i = 64 * (42 + 384 * j) + 42) ∨ ∃ j, i = 64 * (298 + 384 * j) + 42
+CollatzResidualBase0Rank01Interface.entry (b : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (64 * b + 42)) 6
+    (CollatzCharacterBridge.CoberturaInverted.X b) 0 0 "EEEEEE"
+CollatzResidualBase0Rank01Interface.transferRank2 (base : Nonrecursive) (ret42 : ReturnY 42) (ret298 : ReturnY 298)
+  (i : Nat) (rank : i % 8 = 2) (ternary : (i + 1) % 3 ≠ 0) : CollatzCharacterBridge.CoberturaInverted.Transfer i
+CollatzResidualBase0Rank01Interface.restore (rem : Remaining0) (base : Nonrecursive) (ret42 : ReturnY 42)
+  (ret298 : ReturnY 298) : CollatzResidualBase0Rank2Partial.Remaining0
+CollatzResidualBase0Rank01Interface.conditional_equivalence (base : Remaining0 → Nonrecursive)
+  (ret42 : Remaining0 → ReturnY 42) (ret298 : Remaining0 → ReturnY 298) :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔ Remaining0
+'CollatzResidualBase0Rank01Interface.recursive_split' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank01Interface.entry' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank01Interface.transferRank2' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank01Interface.restore' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0Rank01Interface.conditional_equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]

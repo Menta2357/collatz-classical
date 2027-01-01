@@ -1,0 +1,6 @@
+Base0Q12H3EvenComplete.transferEvenDiv3 (clean : Base0Q12H3Even.CleanOdd) (i : Nat) (even : i % 2 = 0)
+  (tri : i % 3 = 0) : CollatzCharacterBridge.CoberturaInverted.Transfer i
+Base0Q12H3EvenComplete.transferEven09 (clean : Base0Q12H3Even.CleanOdd) (i : Nat) (even : i % 2 = 0)
+  (phase : i % 9 = 0 ∨ i % 9 = 6) : CollatzCharacterBridge.CoberturaInverted.Transfer i
+'Base0Q12H3EvenComplete.transferEvenDiv3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H3EvenComplete.transferEven09' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,47 @@
+Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)
+Main and separate import exit 0. -j1 -s65536 -DwarningAsError=true -DElab.async=false. Parent objects reused.
+'CollatzResidualBase0T50.disjoint' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T50.first' does not depend on any axioms
+'CollatzResidualBase0T50.support32' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T50.support' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase0T50.from65' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T50.phase_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T50.labels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T50.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T50.auxiliary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T50.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T50.first_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T50.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0T50.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0T50.disjoint {x : Nat} (h : CollatzResidualBase0T50.Added x) : ¬CollatzResidualBase0T29.Removed x
+CollatzResidualBase0T50.from65 (other : CollatzResidualP2H0.Remaining65) {x : Nat} (phase : x % 16 ≠ 15)
+  (off : x % 4 ≠ 0) (low : VecinosResiduals.LowRank x) (ternary : x % 81 = 65) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer x
+CollatzResidualBase0T50.phase_iff (s : Nat) : CollatzResidualBase0W768.c s % 81 = 65 ↔ s % 81 = 50
+CollatzResidualBase0T50.labels (q : Nat) :
+  CollatzResidualBase0W768.c (CollatzResidualBase0T50.t q) = 212493602 + 339738624 * q ∧
+    CollatzResidualBase0W768.c (CollatzResidualBase0T50.t q) % 8 = 2 ∧
+      CollatzResidualBase0W768.c (CollatzResidualBase0T50.t q) % 81 = 65 ∧
+        3 ∣ CollatzResidualBase0W768.c (CollatzResidualBase0T50.t q) + 1
+CollatzResidualBase0T50.direct (other : CollatzResidualP2H0.Remaining65) (x : Nat) (phase : x % 8 = 2)
+  (ternary : x % 81 = 65) : CollatzCharacterBridge.CoberturaInverted.Transfer x
+CollatzResidualBase0T50.auxiliary (other : CollatzResidualP2H0.Remaining65) (q : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (CollatzResidualBase0W768.c (CollatzResidualBase0T50.t q))
+CollatzResidualBase0T50.transfer (rem : CollatzResidualBase0T50.Remaining0) (other : CollatzResidualP2H0.Remaining65)
+  (q : Nat) (g : CollatzResidualBase0T50.Guard q) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (CollatzResidualBase0W768.u (CollatzResidualBase0T50.t q))
+CollatzResidualBase0T50.first_transfer (rem : CollatzResidualBase0T50.Remaining0)
+  (other : CollatzResidualP2H0.Remaining65) : CollatzCharacterBridge.CoberturaInverted.Transfer 38908
+CollatzResidualBase0T50.remaining_iff (other : CollatzResidualP2H0.Remaining65) :
+  CollatzResidualBase0T29.Remaining0 ↔ CollatzResidualBase0T50.Remaining0
+CollatzResidualBase0T50.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0T50.Remaining0 ∧ CollatzResidualP2H0.Remaining65
+02713c90fe81a335ca96a4dd0d8e1b019cb87af9632160f7a60ba779391e945b  CollatzResidualBase0T50.lean
+30d854804e2f48a985d48c6f28eae18d7563f291710cb29a2c86104e15e49b1a  CollatzResidualBase0T50.olean
+ec551e2e502638b548865f2f5e3252f92a6703f2cea3bc7d266ff0a0fb4d50d4  AuditT50.lean
+05aebe8ad6afb0aec7662db64a61f821d89224f590b53022e227915dcd3a0b55  check.py
+d6bcafdca41216eb29a7b8cb5b366932e5a20d3545ba40c6c4d7c34eb40113e2  CollatzResidualBase0T29.lean
+76e7c528a7c3cbfc0667b58eafa8f171159978a5068d1e36e96c7c344112ed32  CollatzResidualBase0T29.olean
+e671389d72d6302ca4e32e365fdaf64c5c194d3904513e4d3d3cfebe3bfdefac  CollatzResidualBase0W768.lean
+4f903865f0bffb26691a763ff5b96c909f715625f6bbe0b916c3f17087d73f5f  CollatzResidualP2H0.lean

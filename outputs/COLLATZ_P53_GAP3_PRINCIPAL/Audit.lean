@@ -1,0 +1,6 @@
+import Gap3PrincipalAfterHeight
+#print axioms Gap3PrincipalAfterHeight.disjoint
+#print axioms Gap3PrincipalAfterHeight.restore
+#print axioms Gap3PrincipalAfterHeight.convergence_iff_remaining
+#print axioms Gap3PrincipalAfterHeight.exact_delta
+#print axioms Gap3PrincipalAfterHeight.witness

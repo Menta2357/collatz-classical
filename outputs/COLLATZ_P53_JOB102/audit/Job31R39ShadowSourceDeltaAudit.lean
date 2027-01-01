@@ -1,0 +1,7 @@
+import Job31R39ShadowSourceDelta
+#check R107Adaptive.checked523
+#print axioms Job31R39ShadowSourceDelta.witness
+#print axioms Job31R39ShadowSourceDelta.each
+#print axioms Job31R39ShadowSourceDelta.restore_local
+#print axioms Job31R39ShadowSourceDelta.exact_delta_after_active
+#print axioms Job31R39ShadowSourceDelta.convergence_iff_remaining

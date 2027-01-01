@@ -1,0 +1,221 @@
+CollatzResidualBase0Rank0P53Phase55_57_69.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0Rank0P53Phase55_57_69.Remaining0
+def P53Balance.Link : Nat → Nat → Nat → Nat → Prop :=
+fun x dx y dy =>
+  ∃ k l,
+    TerrasClock.orbit x k = TerrasClock.orbit y l ∧
+      2 ^ l * (3 ^ TerrasClock.oddCount x k * dx) = 2 ^ k * (3 ^ TerrasClock.oddCount y l * dy)
+inductive P53Balance.Chain : Nat → Nat → Nat → Nat → List Nat → Prop
+number of parameters: 2
+constructors:
+P53Balance.Chain.finish : ∀ {y dy x dx : Nat}, P53Balance.Link x dx y dy → P53Balance.Chain y dy x dx []
+P53Balance.Chain.step : ∀ {y dy x dx j e : Nat} {rest : List Nat},
+  0 < e →
+    P53Balance.Link x dx (CollatzCharacterBridge.CoberturaInverted.X j) (3 * e) →
+      P53Balance.Chain y dy (CollatzCharacterBridge.CoberturaInverted.Y j) (27 * e) rest →
+        P53Balance.Chain y dy x dx (j :: rest)
+def P53Balance.Menu : (Nat → Prop) → (Nat → Nat → Prop) → Prop :=
+fun base rel =>
+  ∀ (a : Nat),
+    P53Balance.Live a →
+      base a ∨ ∃ js, P53Balance.Route a js ∧ ∀ (j : Nat), j ∈ js → base j ∨ P53Balance.Live j ∧ rel j a
+def P53Balance.Route : Nat → List Nat → Prop :=
+fun a js =>
+  ∃ d,
+    0 < d ∧
+      P53Balance.Chain (CollatzCharacterBridge.CoberturaInverted.Y a) (27 * d)
+        (CollatzCharacterBridge.CoberturaInverted.X a) (3 * d) js
+def P53Balance.Restricted : Nat → Prop :=
+fun i =>
+  ∀ (j : Nat),
+    P53Balance.Live j → j % 2048 ≠ 73 → P53Balance.NewDown i j → CollatzCharacterBridge.CoberturaInverted.Transfer j
+def P53Balance.Live : Nat → Prop :=
+fun i => P53Local521.Live i ∧ ¬P53Local521.Target i
+def P53Balance.Priced : Nat → Nat → Prop :=
+fun a j => 4096 * P53Local521.rank j < 729 * P53Local521.rank a
+inductive P53Balance.Span : (Nat → Prop) → Int → Prop
+number of parameters: 1
+constructors:
+P53Balance.Span.zero : ∀ {base : Nat → Prop}, P53Balance.Span base 0
+P53Balance.Span.leaf : ∀ {base : Nat → Prop} {i : Nat} {s t : Int},
+  base i →
+    P53Balance.Has (CollatzCharacterBridge.CoberturaInverted.X i) s →
+      P53Balance.Has (CollatzCharacterBridge.CoberturaInverted.Y i) t → P53Balance.Span base (s - t + 4)
+P53Balance.Span.add : ∀ {base : Nat → Prop} {a b : Int},
+  P53Balance.Span base a → P53Balance.Span base b → P53Balance.Span base (a + b)
+P53Balance.plus (x m n : Nat) :
+  P53Balance.score x (m + n) = P53Balance.score x m + P53Balance.score (TerrasClock.orbit x m) n
+'P53Balance.plus' depends on axioms: [propext, Quot.sound]
+P53Balance.loop (k : Nat) (h : TerrasClock.orbit 1 k = 1) : P53Balance.score 1 k = 0
+'P53Balance.loop' depends on axioms: [propext, Quot.sound]
+P53Balance.same {x p q : Nat} (hp : TerrasClock.orbit x p = 1) (hq : TerrasClock.orbit x q = 1) (le : p ≤ q) :
+  P53Balance.score x p = P53Balance.score x q
+'P53Balance.same' depends on axioms: [propext, Quot.sound]
+P53Balance.unique {x : Nat} {s t : Int} (a : P53Balance.Has x s) (b : P53Balance.Has x t) : s = t
+'P53Balance.unique' depends on axioms: [propext, Quot.sound]
+P53Balance.backward {x k : Nat} {t : Int} (h : P53Balance.Has (TerrasClock.orbit x k) t) :
+  P53Balance.Has x (P53Balance.score x k + t)
+'P53Balance.backward' depends on axioms: [propext, Quot.sound]
+P53Balance.forward {x : Nat} (k : Nat) {s : Int} (h : P53Balance.Has x s) :
+  P53Balance.Has (TerrasClock.orbit x k) (s - P53Balance.score x k)
+'P53Balance.forward' depends on axioms: [propext, Quot.sound]
+P53Balance.v2 (n : Nat) (h : 0 < n) : P53Balance.val (2 * n) = P53Balance.val n + 1
+'P53Balance.v2' depends on axioms: [propext, Quot.sound]
+P53Balance.v3 (n : Nat) (h : 0 < n) : P53Balance.val (3 * n) = P53Balance.val n + 2
+'P53Balance.v3' depends on axioms: [propext, Quot.sound]
+P53Balance.vp2 (k n : Nat) (h : 0 < n) : P53Balance.val (2 ^ k * n) = P53Balance.val n + k
+'P53Balance.vp2' depends on axioms: [propext, Quot.sound]
+P53Balance.vp3 (k n : Nat) (h : 0 < n) : P53Balance.val (3 ^ k * n) = P53Balance.val n + 2 * k
+'P53Balance.vp3' depends on axioms: [propext, Quot.sound]
+P53Balance.shift {x d k : Nat} (o : TerrasClock.oddCount (x + d) k = TerrasClock.oddCount x k)
+  (b : TerrasClock.additive (x + d) k = TerrasClock.additive x k) :
+  2 ^ k * TerrasClock.orbit (x + d) k = 2 ^ k * TerrasClock.orbit x k + 3 ^ TerrasClock.oddCount x k * d
+'P53Balance.shift' depends on axioms: [propext, Quot.sound]
+P53Balance.fromBooks {x dx y dy z w k l p q b c : Nat} {u v : String} (a : Base0Variable620.Path x k z p b u)
+  (a' : Base0Variable620.Path (x + dx) k w p b u) (h : Base0Variable620.Path y l z q c v)
+  (h' : Base0Variable620.Path (y + dy) l w q c v) : P53Balance.Link x dx y dy
+'P53Balance.fromBooks' depends on axioms: [propext, Quot.sound]
+P53Balance.invariant {x dx y dy : Nat} (a : 0 < dx) (b : 0 < dy) (link : P53Balance.Link x dx y dy) {s : Int}
+  (h : P53Balance.Has x s) : ∃ t, P53Balance.Has y t ∧ s - ↑(P53Balance.val dx) = t - ↑(P53Balance.val dy)
+'P53Balance.invariant' depends on axioms: [propext, Quot.sound]
+P53Balance.gap (d : Nat) (h : 0 < d) : P53Balance.val (27 * d) = P53Balance.val (3 * d) + 4
+'P53Balance.gap' depends on axioms: [propext, Quot.sound]
+P53Balance.sumChain {y dy x dx : Nat} {js : List Nat} (e : P53Balance.Chain y dy x dx js) (p : 0 < dx) (q : 0 < dy)
+  (f : Nat → Int) (terms : ∀ (j : Nat), j ∈ js → P53Balance.Charge j (f j)) {s : Int} (h : P53Balance.Has x s) :
+  ∃ t, P53Balance.Has y t ∧ s - ↑(P53Balance.val dx) - (t - ↑(P53Balance.val dy)) = (List.map f js).sum
+'P53Balance.sumChain' depends on axioms: [propext, Quot.sound]
+P53Balance.additiveRule {a : Nat} {js : List Nat} (r : P53Balance.Route a js) (f : Nat → Int)
+  (terms : ∀ (j : Nat), j ∈ js → P53Balance.Charge j (f j)) : P53Balance.Charge a (List.map f js).sum
+'P53Balance.additiveRule' depends on axioms: [propext, Quot.sound]
+P53Balance.nonnegChain {y dy x dx : Nat} {js : List Nat} (e : P53Balance.Chain y dy x dx js) (p : 0 < dx) (q : 0 < dy)
+  (terms : ∀ (j : Nat), j ∈ js → P53Balance.Nonneg j) {s : Int} (h : P53Balance.Has x s) :
+  ∃ t, P53Balance.Has y t ∧ t - ↑(P53Balance.val dy) ≤ s - ↑(P53Balance.val dx)
+'P53Balance.nonnegChain' depends on axioms: [propext, Quot.sound]
+P53Balance.compose {a : Nat} {js : List Nat} (r : P53Balance.Route a js)
+  (terms : ∀ (j : Nat), j ∈ js → P53Balance.Nonneg j) : P53Balance.Nonneg a
+'P53Balance.compose' depends on axioms: [propext, Quot.sound]
+P53Balance.pending73 : P53Balance.Live 73
+'P53Balance.pending73' depends on axioms: [propext, Quot.sound]
+P53Balance.x73 : P53Balance.Has (CollatzCharacterBridge.CoberturaInverted.X 73) (-9)
+'P53Balance.x73' does not depend on any axioms
+P53Balance.y73 : P53Balance.Has (CollatzCharacterBridge.CoberturaInverted.Y 73) 5
+'P53Balance.y73' does not depend on any axioms
+P53Balance.point73 : CollatzCharacterBridge.CoberturaInverted.Transfer 73
+'P53Balance.point73' does not depend on any axioms
+P53Balance.neg73 : P53Balance.Negative 73
+'P53Balance.neg73' does not depend on any axioms
+P53Balance.charge73 : P53Balance.Charge 73 (-10)
+'P53Balance.charge73' depends on axioms: [propext, Quot.sound]
+P53Balance.negativeExcludes {i : Nat} (h : P53Balance.Negative i) : ¬P53Balance.Nonneg i
+'P53Balance.negativeExcludes' depends on axioms: [propext, Quot.sound]
+P53Balance.certify {i k l : Nat} (x : TerrasClock.orbit (CollatzCharacterBridge.CoberturaInverted.X i) k = 1)
+  (y : TerrasClock.orbit (CollatzCharacterBridge.CoberturaInverted.Y i) l = 1)
+  (test :
+    0 ≤
+      P53Balance.score (CollatzCharacterBridge.CoberturaInverted.X i) k -
+          P53Balance.score (CollatzCharacterBridge.CoberturaInverted.Y i) l +
+        4) :
+  P53Balance.Nonneg i
+'P53Balance.certify' depends on axioms: [propext, Quot.sound]
+P53Balance.smallOdd {j : Nat} (odd : j % 2 = 1) (le : j ≤ 12) : P53Balance.Nonneg j
+'P53Balance.smallOdd' depends on axioms: [propext, Quot.sound]
+P53Balance.weightFloor (j : Nat) : 2 * j + 1 ≤ P53Local521.rank j
+'P53Balance.weightFloor' depends on axioms: [propext, Quot.sound]
+P53Balance.exactPrice73 : P53Local521.rank 73 = 147
+'P53Balance.exactPrice73' does not depend on any axioms
+P53Balance.ceiling73 {j : Nat} (ok : P53Balance.Priced 73 j) : j ≤ 12
+'P53Balance.ceiling73' depends on axioms: [propext, Quot.sound]
+P53Balance.obstruction73 {js : List Nat} (chain : P53Balance.Route 73 js)
+  (checks : ∀ (j : Nat), j ∈ js → j % 2 = 1 ∧ P53Balance.Priced 73 j) : False
+'P53Balance.obstruction73' depends on axioms: [propext, Quot.sound]
+P53Balance.noCoverage521 :
+  ¬∀ (a : Nat),
+      P53Balance.Live a → ∃ js, P53Balance.Route a js ∧ ∀ (j : Nat), j ∈ js → j % 2 = 1 ∧ P53Balance.Priced a j
+'P53Balance.noCoverage521' depends on axioms: [propext, Quot.sound]
+P53Balance.goodBase {a : Nat} (pay : CollatzCharacterBridge.CoberturaInverted.Transfer a)
+  (ok : ¬P53Balance.Negative a) : P53Balance.Nonneg a
+'P53Balance.goodBase' depends on axioms: [propext]
+P53Balance.needsNegativeBase (base : Nat → Prop) (rel : Nat → Nat → Prop) (wf : WellFounded rel)
+  (pay : ∀ (i : Nat), base i → CollatzCharacterBridge.CoberturaInverted.Transfer i) (menu : P53Balance.Menu base rel) :
+  ∃ i, base i ∧ P53Balance.Negative i
+'P53Balance.needsNegativeBase' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Balance.noPureAffineDescent (rel : Nat → Nat → Prop) (wf : WellFounded rel) : ¬P53Balance.Menu (fun x => False) rel
+'P53Balance.noPureAffineDescent' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Balance.pending91 : P53Balance.Live 91
+'P53Balance.pending91' depends on axioms: [propext, Quot.sound]
+P53Balance.x91 : P53Balance.Has (CollatzCharacterBridge.CoberturaInverted.X 91) (-5)
+'P53Balance.x91' does not depend on any axioms
+P53Balance.y91 : P53Balance.Has (CollatzCharacterBridge.CoberturaInverted.Y 91) (-8)
+'P53Balance.y91' does not depend on any axioms
+P53Balance.liftChain {base : Nat → Prop} {y dy x dx : Nat} {js : List Nat} (e : P53Balance.Chain y dy x dx js)
+  (p : 0 < dx) (q : 0 < dy) (terms : ∀ (j : Nat), j ∈ js → P53Balance.Lift base j) {s : Int} (h : P53Balance.Has x s) :
+  ∃ t, P53Balance.Has y t ∧ P53Balance.Span base (s - ↑(P53Balance.val dx) - (t - ↑(P53Balance.val dy)))
+'P53Balance.liftChain' depends on axioms: [propext, Quot.sound]
+P53Balance.reachSpan {base : Nat → Prop} {rel : Nat → Nat → Prop} (wf : WellFounded rel)
+  (pay : ∀ (i : Nat), base i → CollatzCharacterBridge.CoberturaInverted.Transfer i) (menu : P53Balance.Menu base rel)
+  (a : Nat) : P53Balance.Live a → P53Balance.Lift base a
+'P53Balance.reachSpan' depends on axioms: [propext, Quot.sound]
+P53Balance.bothUnits {base : Nat → Prop} (n : P53Balance.Span base (-10)) (p : P53Balance.Span base 7) :
+  P53Balance.Span base 1 ∧ P53Balance.Span base (-1)
+'P53Balance.bothUnits' does not depend on any axioms
+P53Balance.generate {base : Nat → Prop} (u : P53Balance.Span base 1 ∧ P53Balance.Span base (-1)) (z : Int) :
+  P53Balance.Span base z
+'P53Balance.generate' depends on axioms: [propext, Quot.sound]
+P53Balance.terminalTest (base : Nat → Prop) (rel : Nat → Nat → Prop) (wf : WellFounded rel)
+  (pay : ∀ (i : Nat), base i → CollatzCharacterBridge.CoberturaInverted.Transfer i) (menu : P53Balance.Menu base rel)
+  (z : Int) : P53Balance.Span base z
+'P53Balance.terminalTest' depends on axioms: [propext, Quot.sound]
+P53Balance.calibrated (z : Int) : P53Balance.Span (fun i => i = 73 ∨ i = 91) z
+'P53Balance.calibrated' depends on axioms: [propext, Quot.sound]
+P53Balance.size522 : P53Balance.rows522.length = 522
+'P53Balance.size522' does not depend on any axioms
+P53Balance.verified522 : P53Balance.rows522.all (AutoRank.check P53Balance.weights522) = true
+'P53Balance.verified522' depends on axioms: [propext]
+P53Balance.wf522 : WellFounded (AutoRank.Edge P53Balance.rows522)
+'P53Balance.wf522' depends on axioms: [propext, Quot.sound]
+P53Balance.noCycle522 (i : Nat) : ¬Relation.TransGen (AutoRank.Edge P53Balance.rows522) i i
+'P53Balance.noCycle522' depends on axioms: [propext, Quot.sound]
+P53Balance.scaleFloor (w : Nat) (slope : 4096 * 15553 * 196608 ≤ 729 * w * 1048576) : 16386 ≤ w
+'P53Balance.scaleFloor' depends on axioms: [propext, Quot.sound]
+P53Balance.switchDown (t : Nat) : P53Balance.NewDown (P53Balance.origin t) (P53Balance.aux t)
+'P53Balance.switchDown' depends on axioms: [propext, Quot.sound]
+P53Balance.leftA (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (P53Balance.origin t)) 7 (47 + 663552 * t) 3 49
+    "OEEOOEE"
+'P53Balance.leftA' depends on axioms: [propext, Quot.sound]
+P53Balance.leftB (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (P53Balance.aux t)) 3 (47 + 663552 * t) 2 7 "OEO"
+'P53Balance.leftB' depends on axioms: [propext, Quot.sound]
+P53Balance.rightA (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (P53Balance.origin t)) 20 (38 + 531441 * t) 9 657035
+    "OOOEOEOEOOEEEEEOEEEO"
+'P53Balance.rightA' depends on axioms: [propext, Quot.sound]
+P53Balance.rightB (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (P53Balance.aux t)) 16 (38 + 531441 * t) 8 56237
+    "OOEEOEOEEOOEOOEE"
+'P53Balance.rightB' depends on axioms: [propext, Quot.sound]
+P53Balance.switch (t : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (P53Balance.origin t) ↔
+    CollatzCharacterBridge.CoberturaInverted.Transfer (P53Balance.aux t)
+'P53Balance.switch' depends on axioms: [propext, Quot.sound]
+P53Balance.pricedExample : P53Balance.Route 73 [13] ∧ P53Balance.NewDown 73 13
+'P53Balance.pricedExample' depends on axioms: [propext, Quot.sound]
+P53Balance.leaf73 (t b d : Nat) (ih : P53Balance.Restricted (P53Balance.origin t)) (ok : P53N17.Allowed b d)
+  (key : b % 2048 = 1345 ∨ b % 2048 = 1695 ∨ b % 2048 = 221 ∨ b % 2048 = 93) (step : d * 96 % 2048 = 0)
+  (mem : { a := 13, d := 2048, b := b, s := d } ∈ P53Local521.rows) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (b + d * (96 * t))
+'P53Balance.leaf73' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Balance.bridge73 (t : Nat) (ih : P53Balance.Restricted (P53Balance.origin t)) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (P53Balance.origin t)
+'P53Balance.bridge73' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Balance.bridgeExterior (t : Nat)
+  (ext : ∀ (j : Nat), P53Balance.Live j → j % 2048 ≠ 73 → CollatzCharacterBridge.CoberturaInverted.Transfer j) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (P53Balance.origin t)
+'P53Balance.bridgeExterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+P53Balance.live73 {i : Nat} (res : i % 2048 = 73) (hs : P53Three.Safe i) : P53Balance.Live i
+'P53Balance.live73' depends on axioms: [propext, Quot.sound]
+P53Balance.fresh (t : Nat) : P53Balance.Live (P53Balance.origin (27 * t))
+'P53Balance.fresh' depends on axioms: [propext, Quot.sound]
+P53Balance.oldGraphGap {i : Nat} (res : i % 2048 = 73) (j : Nat) : ¬AutoRank.Edge P53Local521.rows j i
+'P53Balance.oldGraphGap' depends on axioms: [propext, Quot.sound]

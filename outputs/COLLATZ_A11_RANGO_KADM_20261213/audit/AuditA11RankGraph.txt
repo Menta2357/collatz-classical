@@ -1,0 +1,21 @@
+A11RankGraph.Kind : Type
+A11RankGraph.State : Type
+A11RankGraph.canonical : A11RankGraph.Kind → Nat × Nat
+A11RankGraph.oriented (s : A11RankGraph.State) : Nat × Nat
+A11RankGraph.oriented_flip (s : A11RankGraph.State) :
+  A11RankGraph.oriented (A11RankGraph.flip s) = ((A11RankGraph.oriented s).snd, (A11RankGraph.oriented s).fst)
+A11RankGraph.Step : A11RankGraph.State → A11RankGraph.State → Prop
+A11RankGraph.score (s : A11RankGraph.State) : Nat
+A11RankGraph.step_decreases {s t : A11RankGraph.State} (edge : A11RankGraph.Step s t) :
+  A11RankGraph.score t < A11RankGraph.score s
+A11RankGraph.Walk : Nat → A11RankGraph.State → A11RankGraph.State → Prop
+A11RankGraph.walk_bound {n : Nat} {s t : A11RankGraph.State} (walk : A11RankGraph.Walk n s t) :
+  A11RankGraph.score t + n ≤ A11RankGraph.score s
+A11RankGraph.no_long_walk {n : Nat} {s t : A11RankGraph.State} (long : A11RankGraph.score s < n) :
+  ¬A11RankGraph.Walk n s t
+A11RankGraph.no_infinite_walk : ¬∃ f, ∀ (n : Nat), A11RankGraph.Step (f n) (f (n + 1))
+'A11RankGraph.oriented_flip' depends on axioms: [propext]
+'A11RankGraph.step_decreases' depends on axioms: [propext, Quot.sound]
+'A11RankGraph.walk_bound' depends on axioms: [propext, Quot.sound]
+'A11RankGraph.no_long_walk' depends on axioms: [propext, Quot.sound]
+'A11RankGraph.no_infinite_walk' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,21 @@
+import CollatzResidualBase0T29
+#print axioms CollatzResidualBase0T29.disjoint
+#print axioms CollatzResidualBase0T29.first
+#print axioms CollatzResidualBase0T29.support32
+#print axioms CollatzResidualBase0T29.support
+#print axioms CollatzResidualBase0T29.from65
+#print axioms CollatzResidualBase0T29.cross
+#print axioms CollatzResidualBase0T29.labels
+#print axioms CollatzResidualBase0T29.indirect
+#print axioms CollatzResidualBase0T29.transfer
+#print axioms CollatzResidualBase0T29.first_transfer
+#print axioms CollatzResidualBase0T29.remaining_iff
+#print axioms CollatzResidualBase0T29.convergence_iff_remaining
+#check CollatzResidualBase0T29.disjoint
+#check CollatzResidualBase0T29.from65
+#check CollatzResidualBase0T29.cross
+#check CollatzResidualBase0T29.labels
+#check CollatzResidualBase0T29.transfer
+#check CollatzResidualBase0T29.first_transfer
+#check CollatzResidualBase0T29.remaining_iff
+#check CollatzResidualBase0T29.convergence_iff_remaining

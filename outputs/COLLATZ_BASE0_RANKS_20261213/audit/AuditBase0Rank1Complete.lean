@@ -1,0 +1,47 @@
+import Base0Rank1Complete
+
+#check Base0Rank1Complete.transfer76_96
+#check Base0Rank1Complete.transfer16_96
+#check Base0Rank1Complete.transfer28_96
+#check Base0Rank1Complete.transfer48_96
+#check Base0Rank1Complete.transfer60_96
+#check Base0Rank1Complete.transfer160_384
+#check Base0Rank1Complete.transfer352_384
+#check Base0Rank1Complete.transfer4_288
+#check Base0Rank1Complete.transfer196_288
+#check Base0Rank1Complete.transfer36_288
+#check Base0Rank1Complete.transfer228_288
+#check Base0Rank1Complete.transfer100_192
+#check Base0Rank1Complete.transfer36_192
+#check Base0Rank1Complete.transfer388_1728
+#check Base0Rank1Complete.transfer964_1728
+#check Base0Rank1Complete.transfer1540_1728
+#check Base0Rank1Complete.transfer132_1728
+#check Base0Rank1Complete.transfer708_1728
+#check Base0Rank1Complete.transfer1284_1728
+#check Base0Rank1Complete.transfer64_1152
+#check Base0Rank1Complete.transfer448_1152
+#check Base0Rank1Complete.transfer832_1152
+
+#print axioms Base0Rank1Complete.transfer76_96
+#print axioms Base0Rank1Complete.transfer16_96
+#print axioms Base0Rank1Complete.transfer28_96
+#print axioms Base0Rank1Complete.transfer48_96
+#print axioms Base0Rank1Complete.transfer60_96
+#print axioms Base0Rank1Complete.transfer160_384
+#print axioms Base0Rank1Complete.transfer352_384
+#print axioms Base0Rank1Complete.transfer4_288
+#print axioms Base0Rank1Complete.transfer196_288
+#print axioms Base0Rank1Complete.transfer36_288
+#print axioms Base0Rank1Complete.transfer228_288
+#print axioms Base0Rank1Complete.transfer100_192
+#print axioms Base0Rank1Complete.transfer36_192
+#print axioms Base0Rank1Complete.transfer388_1728
+#print axioms Base0Rank1Complete.transfer964_1728
+#print axioms Base0Rank1Complete.transfer1540_1728
+#print axioms Base0Rank1Complete.transfer132_1728
+#print axioms Base0Rank1Complete.transfer708_1728
+#print axioms Base0Rank1Complete.transfer1284_1728
+#print axioms Base0Rank1Complete.transfer64_1152
+#print axioms Base0Rank1Complete.transfer448_1152
+#print axioms Base0Rank1Complete.transfer832_1152

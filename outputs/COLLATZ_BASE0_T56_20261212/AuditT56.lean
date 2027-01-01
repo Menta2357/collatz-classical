@@ -1,0 +1,23 @@
+import CollatzResidualBase0T56
+#print axioms CollatzResidualBase0T56.disjoint
+#print axioms CollatzResidualBase0T56.first
+#print axioms CollatzResidualBase0T56.support32
+#print axioms CollatzResidualBase0T56.support
+#print axioms CollatzResidualBase0T56.cut
+#print axioms CollatzResidualBase0T56.bridge
+#print axioms CollatzResidualBase0T56.back
+#print axioms CollatzResidualBase0T56.obstruction
+#print axioms CollatzResidualBase0T56.relay
+#print axioms CollatzResidualBase0T56.exact_reserve_four
+#print axioms CollatzResidualBase0T56.indirect
+#print axioms CollatzResidualBase0T56.transfer
+#print axioms CollatzResidualBase0T56.first_transfer
+#print axioms CollatzResidualBase0T56.remaining_iff
+#print axioms CollatzResidualBase0T56.convergence_iff_remaining
+#check CollatzResidualBase0T56.disjoint
+#check CollatzResidualBase0T56.exact_reserve_four
+#check CollatzResidualBase0T56.indirect
+#check CollatzResidualBase0T56.transfer
+#check CollatzResidualBase0T56.first_transfer
+#check CollatzResidualBase0T56.remaining_iff
+#check CollatzResidualBase0T56.convergence_iff_remaining

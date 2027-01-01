@@ -1,0 +1,83 @@
+{
+  "status": "PASS Lean / independent reimport",
+  "rank": 523,
+  "parent_receipt_sha256": "c635de80226a761cefadb4f16ea912fcfd9aa5fdc998df190e8be346a55e0339",
+  "parent_object_sha256": "8e66bf8593da91a7c4e838bf1a0f500838ce9185127d036418bec9efc25bc1b3",
+  "lean": "4.21.0 (6741444a63ee)",
+  "flags": [
+    "-j1",
+    "-s65536",
+    "-DwarningAsError=true",
+    "-DElab.async=false"
+  ],
+  "parents_recompiled": 0,
+  "pinned_parent_objects": 2564,
+  "parent_objects_rechecked": true,
+  "build_exit_code": 0,
+  "independent_import_exit_code": 0,
+  "independent_reimport": "PASS",
+  "entrypoint": "Job106Phase1021Gap3HeightDelta.RemainingCandidateLocal",
+  "equivalence": "Job106Phase1021Gap3HeightDelta.convergence_iff_remaining",
+  "exact_delta": "Job106Phase1021Gap3HeightDelta.exact_delta_after_active",
+  "scope": {
+    "index": "29693+262144*v",
+    "guards": [
+      "a>0",
+      "20066+177147*v=4^a*z",
+      "3^a*z=626+1024*k",
+      "h>=3",
+      "m>0",
+      "2^(h+1)*m=3*b+1",
+      "2^(h+1)*m mod 2187=931",
+      "3^(h+1)*m mod 4=3",
+      "9*(49+81*k)+2=32*b",
+      "LiveNow",
+      "not JOB105.Updated"
+    ],
+    "physical_prefix_clock": "28+2*a on each arm",
+    "remaining": "open"
+  },
+  "witness": {
+    "index": 2729636819965,
+    "theorem": "Job106Phase1021Gap3HeightDelta.witness"
+  },
+  "axioms": {
+    "Job106Phase1021Gap3HeightDelta.direct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Job106Phase1021Gap3HeightDelta.restore": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Job106Phase1021Gap3HeightDelta.restore_local": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Job106Phase1021Gap3HeightDelta.convergence_iff_remaining": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Job106Phase1021Gap3HeightDelta.exact_delta_after_active": [
+      "propext"
+    ],
+    "Job106Phase1021Gap3HeightDelta.witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "sha256": {
+    "Job106Phase1021Gap3HeightDelta.lean": "d404c2773c8bcdb5a99b7071a0e455da29c12da81f122dd18ec1d3b5f481cac5",
+    "Job106Phase1021Gap3HeightDelta.olean": "220b9b279d2e74eab9087be86be049389b3e4603196052923496bf1059e7ca28",
+    "Audit.lean": "7a5b8fae3d083f70bec17989bb5d639461c077d3d450d652dcacb27cf624d5db",
+    "BUILD.log": "01dabb1fae33448e8ed75e76ef81dd2e11c7ed2b02420a4d38810b83df34c10a",
+    "AUDIT.log": "a8419e407b4557596cb873778c54ebbb677cee21f3466e95f22c8a8f47968592",
+    "PADRES.json": "c1cca74048a032f4edccd9f5aa1ec5ed611168f20d3506ecb10f5d043e56993e"
+  },
+  "activated": false,
+  "published": false
+}

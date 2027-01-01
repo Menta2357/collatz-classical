@@ -1,0 +1,9 @@
+import Base0Q12H3EvenRecurrence
+
+#check Base0Q12H3EvenRecurrence.transfer192mod384
+#check Base0Q12H3EvenRecurrence.transfer128
+#check Base0Q12H3EvenRecurrence.transferDiv96
+
+#print axioms Base0Q12H3EvenRecurrence.transfer192mod384
+#print axioms Base0Q12H3EvenRecurrence.transfer128
+#print axioms Base0Q12H3EvenRecurrence.transferDiv96

@@ -1,0 +1,17 @@
+import Base0Q12H3EvenStage2Rest
+
+#check Base0Q12H3EvenStage2Rest.transfer112_288
+#check Base0Q12H3EvenStage2Rest.transfer208_288
+#check Base0Q12H3EvenStage2Rest.transfer28_288
+#check Base0Q12H3EvenStage2Rest.transfer220_288
+#check Base0Q12H3EvenStage2Rest.transfer48_288
+#check Base0Q12H3EvenStage2Rest.transfer240_288
+#check Base0Q12H3EvenStage2Rest.transfer60_288
+#check Base0Q12H3EvenStage2Rest.transfer156_288
+#check Base0Q12H3EvenStage2Rest.transfer480_768
+#check Base0Q12H3EvenStage2Rest.transfer672_768
+
+#print axioms Base0Q12H3EvenStage2Rest.transfer112_288
+#print axioms Base0Q12H3EvenStage2Rest.transfer220_288
+#print axioms Base0Q12H3EvenStage2Rest.transfer156_288
+#print axioms Base0Q12H3EvenStage2Rest.transfer672_768

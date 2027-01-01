@@ -1,0 +1,18 @@
+import CrossInverseR5FullDelta
+
+#check CrossInverseR5FullDelta.paid
+#check CrossInverseR5FullDelta.convergence_iff_remaining
+#check CrossInverseR5FullDelta.exact_delta_after_active
+#check R107Adaptive.checked523
+#print axioms CrossInverseR5FullDelta.fresh5
+#print axioms CrossInverseR5FullDelta.paid
+#print axioms CrossInverseR5FullDelta.restore
+#print axioms CrossInverseR5FullDelta.after_active
+#print axioms CrossInverseR5FullDelta.convergence_iff_remaining
+#print axioms CrossInverseR5FullDelta.exact_delta_after_active
+#print axioms R107Adaptive.checked523
+#print axioms CrossInverseR5FullDelta.preserve_all_cuts
+#print axioms CrossInverseR5FullDelta.restore_local
+#print axioms CrossInverseR5FullDelta.witness
+#print axioms CrossInverseR5TwoLeavesV2.pay
+#print axioms CrossInverseR5FullDelta.outsideAdaptive

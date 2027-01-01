@@ -1,0 +1,15 @@
+Lean (version 4.21.0, arm64-apple-darwin23.6.0, commit 6741444a63ee, Release)
+'CollatzResidualBase0OrdersComplete.full_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0OrdersComplete.historical_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0OrdersComplete.convergence_iff_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CollatzResidualBase0OrdersComplete.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0OrdersComplete.Remaining0 ∧ CollatzResidualP2H0.Remaining65
+Reimportación independiente PASS
+55df4d06f49f940955bbb420dcb4765f1c7a427bd1bfc9d090bf4abb866081f9  CollatzResidualBase0OrdersComplete.lean
+594b52802beb6e1ca6531fc1ae97df91649426ad1e2efc583382d61196f285cc  CollatzResidualBase0OrdersComplete.olean
+a38c51fc78780f07ecd860af6bc171e6d8c7deac2319c7ec4bd3fc55ad9517df  CollatzResidualBase0SisterPhases.olean
+722e90f768bb64256200d0f7328cde8753bd6eccdf665232e2418e2fa3ceee64  ../BASE0_FASE10_SIGMA3/Base0Phase103.olean
+919931683c0da2ffd4421ebd7094418e5894795f1121311dd44e1c252aeecc0a  ../BASE0_FASE10_SIGMA3/CollatzResidualBase0Phase103.olean

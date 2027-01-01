@@ -1,0 +1,332 @@
+{
+  "INTEGRATION_P53_PHASE13": {
+    "receipt_sha256": "427d8ddca6816467e81a1bbc40e3dfa9d9e367e4bf82c994549ce3a7b33d8bd9",
+    "lean_version": "4.21.0",
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "pinned_inputs_checked": 856,
+    "local_fingerprints_checked": 10,
+    "parent_manifest_sha256": "ebcdf9682895ecd35dc48831d270a67573659d9c98000b61c294e568f835cc2b",
+    "source_object_hashes": {
+      "CollatzResidualBase0Rank0P53Phase13.lean": "f6547063fec4f31b51ea424549715602eb5a1111e1c86ba20e369b5845485a1a",
+      "CollatzResidualBase0Rank0P53Phase13.olean": "ec70a12e90f7b3d26aa6f5c1e9b5f38f4a32c917ef9cc0942143844d95121408"
+    },
+    "original_audit_sha256": "07736091850c2cddbf6ab2cd3f38a6f1599b7f785478d93a6fd587c21bbc008e",
+    "axiom_reports": {
+      "CollatzResidualBase0Rank0P53Phase13.exterior": [],
+      "CollatzResidualBase0Rank0P53Phase13.restore": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0P53Phase13.remaining_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0P53Phase13.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0P53Phase13.exact_delta": [],
+      "CollatzResidualBase0Rank0P53Phase13.fresh": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0P53Phase13.pending21": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0P53Phase13.p28_19_to_31": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  },
+  "INTEGRATION_P53_SEVEN_E199": {
+    "receipt_sha256": "fb0ba44653da70f8a09880809bd8b01c4cded2cb1559cc8b5dd532e6e22d2d95",
+    "lean_version": "4.21.0",
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "pinned_inputs_checked": 828,
+    "local_fingerprints_checked": 10,
+    "parent_manifest_sha256": "8c619a4cfeb27fa85bad8da3a4da5e3ba2ed2ed688018a2b720a7388aa096ffc",
+    "source_object_hashes": {
+      "CollatzResidualBase0Rank0P53SevenE199.lean": "43bdd7043337bdd23cf35969c29ea8177b4fa8dcd0cd682546db57eff1125891",
+      "CollatzResidualBase0Rank0P53SevenE199.olean": "34e55bb36483db32e6123f621d66710a7387d5dd13ab427bb4d61a03795f4175"
+    },
+    "original_audit_sha256": "38f0ddfb1a8561eca1799503bd4023f570790da05345cdb2075d293b8cc3f143",
+    "axiom_reports": {
+      "CollatzResidualBase0Rank0P53SevenE199.disjoint": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0P53SevenE199.sources": [],
+      "CollatzResidualBase0Rank0P53SevenE199.e199Exterior": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0P53SevenE199.restore": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0P53SevenE199.remaining_iff": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0P53SevenE199.convergence_iff_remaining": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0P53SevenE199.exact_delta": [],
+      "CollatzResidualBase0Rank0P53SevenE199.freshSeven": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0P53SevenE199.fresh199": [
+        "propext",
+        "Quot.sound"
+      ],
+      "CollatzResidualBase0Rank0P53SevenE199.pending13": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  },
+  "P53_13_TOTAL": {
+    "receipt_sha256": "07def8dd2ec5978ef2af705e57beb0472e59de0687c9e8de17d974a1ea56f1bf",
+    "lean_version": "4.21.0",
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "pinned_inputs_checked": 951,
+    "local_fingerprints_checked": 27,
+    "parent_manifest_sha256": "4f31c4fcda7fc41d23b3dc220a01e8e36dac2092c1439f8dfc8190971e0d99a4",
+    "source_object_hashes": {
+      "Books13.lean": "79a7e70ae8ce240422d9bac6edd7a9b750b73c09a7cb333e9666b64e792dc590",
+      "Books13.olean": "71cd126b3928c58e8f5d36be46daf9ac174ec41ce19340975dc47de4d5466e13",
+      "Phase13.lean": "1395c864cc17287c1596b3cb4e31f144b5297f1e3e630cbcf90d3d8881d01775",
+      "Phase13.olean": "18c0b635b1270a8385b2df80bb3b0481e798e44f9ccb8e10546104f8d119bc17",
+      "Rank13.lean": "fc103e6c6a792d89796744e4b2eb7e6edd81a3af8f4b4e03fe42d17c5e4c5700",
+      "Rank13.olean": "fc50850889629d10d98d5ce09f57d13bded7b8b6b2741f21cadf38329b003fe0"
+    },
+    "original_audit_sha256": "cb2f5b47ed0471bd0b9e9dc74cb31c2315cbcecee7b6d96b2625b0ac5080a4a7",
+    "axiom_reports": {
+      "Phase13.p00": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.p01": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.p02": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.p03": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.p04": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.p05": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.p06": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.p07": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.p08": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.p09": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.size252": [
+        "propext"
+      ],
+      "Phase13.checked252": [
+        "propext"
+      ],
+      "Phase13.wf252": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.noCycle252": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.size": [
+        "propext"
+      ],
+      "Phase13.checked": [
+        "propext"
+      ],
+      "Phase13.contraction": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.wf": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.noCycle": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.priorEdge": [],
+      "Phase13.uniformEdge": [],
+      "Phase13.longEdge": [],
+      "Phase13.critical13": [
+        "propext"
+      ],
+      "Phase13.critical941": [],
+      "Phase13.restrict": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.pay": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Phase13.source": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Phase13.oneChain": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Phase13.localTransfer": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Phase13.fromCut": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Phase13.transferFamily": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Phase13.ofStrictIH": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Phase13.live": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.fresh": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Phase13.pending21": [
+        "propext",
+        "Quot.sound"
+      ]
+    }
+  },
+  "P28_19_31_LEAN": {
+    "receipt_sha256": "555ef314e9a39d967f4cc25ffc04507324fcf0504c12279f06d13af4f116d0af",
+    "lean_version": "4.21.0",
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "pinned_inputs_checked": 8,
+    "local_fingerprints_checked": 18,
+    "parent_manifest_sha256": "b0435fdeb2fc6687e4d80032f37d7ae46b6f3d11681fd04453b73ee1b222b616",
+    "source_object_hashes": {
+      "P28BlockBooks.lean": "7de07c392d9339eed8ead28f5cfa0b8fa2c7d8d41d905ea2b8c70431e415c5a9",
+      "P28BlockBooks.olean": "393ac6d8b08b47f4342a5671908f8dcf7b60ba5b186d561acad18bea1184d8c5",
+      "P28EvenBooks.lean": "f69b30c70f0f10269bd6b19ae5f4aa05f8f9aa409d66394c3ad46f0d0cee4bab",
+      "P28EvenBooks.olean": "b3da9735597fdcfc133ad2023d4e78dbb8886d14aaff9d336f6bb232eb0c3118",
+      "P28Block.lean": "a5ac9408c0b9e9b9ff19706d3e17e3f7c73fca7a85c0cf1bc3b99811233f9cbb",
+      "P28Block.olean": "62c6c84a32097fa5511532739323b26ffa6b21507309a2143b5312cdf0eb986b",
+      "P28Source.lean": "f022dc40af3d33a0a16b2737f447f878043ac5aacd03a6b85f6c909888a51b0e",
+      "P28Source.olean": "aed202c626de53a16c249f1631129638cf14bfe0b3bff693140667837e3b9bb8"
+    },
+    "excluded_auxiliary_files": [
+      "verify.py",
+      "Audit.lean"
+    ]
+  },
+  "P28_31_PHASE13_JOINT": {
+    "receipt_sha256": "87e6ec5f7e8111c4fbd97db9a5f8192b1a90103b48799717809259c32dc79c97",
+    "lean_version": "4.21.0",
+    "status": "PASS_LEAN_AND_SEPARATE_IMPORT",
+    "pinned_inputs_checked": 980,
+    "local_fingerprints_checked": 21,
+    "parent_manifest_sha256": "87f221e0a0b005f3b50b9fdcffaad82dde1432dd5dda7c29cd565576a34a4915",
+    "source_object_hashes": {
+      "Frozen31.lean": "5f99b17060dadd177d382356a348514d343e10ff29ea61a6fed39564f41c4ddc",
+      "Frozen31.olean": "d15c0e76f8aff00ab87b46a46c4a8db1bcb4347695dcb4730fec4ba235bb309c",
+      "Joint31.lean": "000f5557f3b6c34ffe50cb37ade637d661601e5c0baffb6c3b1d88545fb685d1",
+      "Joint31.olean": "009960267cc077e1e3e023180c1f7d7217e9706da10759dbc7c418ef5eb9d1ff"
+    },
+    "original_audit_sha256": "9714e3e5ff9bb25cd71ffd07f7cd652e333e2dce3473af7861184c4c988f789f",
+    "axiom_reports": {
+      "Frozen31.originEq": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Frozen31.edges": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Frozen31.fourDown": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Frozen31.useSource": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Frozen31.fourSources": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Frozen31.step": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Frozen31.ofStrictIH": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Frozen31.simultaneous": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "Frozen31.fromExterior": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ]
+    }
+  }
+}

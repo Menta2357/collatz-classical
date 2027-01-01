@@ -1,0 +1,9 @@
+import Job43MixedEven167Delta
+#check Job43MixedEven167Delta.witness
+#print axioms Job43MixedEven167Delta.witness
+#check Job43MixedEven167Delta.restore_local
+#print axioms Job43MixedEven167Delta.restore_local
+#check Job43MixedEven167Delta.exact_delta_after_active
+#print axioms Job43MixedEven167Delta.exact_delta_after_active
+#check Job43MixedEven167Delta.convergence_iff_remaining
+#print axioms Job43MixedEven167Delta.convergence_iff_remaining

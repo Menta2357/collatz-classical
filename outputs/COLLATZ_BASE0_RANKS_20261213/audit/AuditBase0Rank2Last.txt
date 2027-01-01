@@ -1,0 +1,82 @@
+def Base0Rank2Partial.Outside01 : Prop :=
+∀ (i : Nat),
+  VecinosResiduals.LowRank i →
+    VecinosResiduals.Eligible0 i →
+      ¬CollatzResidualBase0W768Complete.Removed i →
+        i % 32 ≠ 15 →
+          ¬Base0Direct27.Direct i →
+            ¬CollatzResidualBase0Inversion95.Nexo i →
+              ¬CollatzResidualBase0Inversion95.Monks i →
+                (¬∃ j, i = 6 + 96 * j) →
+                  i % 128 ≠ 84 →
+                    i % 32 ≠ 6 → i % 8 ≠ 6 → i % 4 ≠ 2 → CollatzCharacterBridge.CoberturaInverted.Transfer i
+Base0Rank2Last.transfer42 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (42 + 1536 * j)
+Base0Rank2Last.transfer2218 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (2218 + 6144 * j)
+Base0Rank2Last.transfer3754 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (3754 + 6144 * j)
+Base0Rank2Last.transfer5290 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (5290 + 6144 * j)
+Base0Rank2Last.transfer426 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (426 + 4608 * j)
+Base0Rank2Last.transfer810 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (810 + 4608 * j)
+Base0Rank2Last.transfer1962 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (1962 + 4608 * j)
+Base0Rank2Last.transfer2346 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (2346 + 4608 * j)
+Base0Rank2Last.transfer3498 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (3498 + 4608 * j)
+Base0Rank2Last.transfer3882 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (3882 + 4608 * j)
+Base0Rank2Last.transfer682 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (682 + 24576 * j)
+Base0Rank2Last.transfer426mod1536 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (426 + 1536 * j)
+Base0Rank2Last.transfer810mod1536 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (810 + 1536 * j)
+Base0Rank2Last.transfer1194 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (1194 + 3072 * j)
+Base0Rank2Last.transfer5802 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (5802 + 6144 * j)
+Base0Rank2Last.transfer6826 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (6826 + 24576 * j)
+Base0Rank2Last.transfer12970 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (12970 + 24576 * j)
+Base0Rank2Last.transfer8874 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (8874 + 24576 * j)
+Base0Rank2Last.transfer15018 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (15018 + 24576 * j)
+Base0Rank2Last.transfer21162 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (21162 + 24576 * j)
+Base0Rank2Last.return42 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Converges (CollatzCharacterBridge.CoberturaInverted.Y (42 + 384 * j)) →
+    CollatzCharacterBridge.CoberturaInverted.Converges
+      (CollatzCharacterBridge.CoberturaInverted.Y (64 * (42 + 384 * j) + 42))
+Base0Rank2Last.return298 (rem : Base0Rank2Partial.Outside01) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Converges (CollatzCharacterBridge.CoberturaInverted.Y (298 + 384 * j)) →
+    CollatzCharacterBridge.CoberturaInverted.Converges
+      (CollatzCharacterBridge.CoberturaInverted.Y (64 * (298 + 384 * j) + 42))
+'Base0Rank2Last.transfer42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer2218' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer3754' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer5290' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer426' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer810' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer1962' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer2346' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer3498' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer3882' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer682' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer426mod1536' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer810mod1536' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer1194' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer5802' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer6826' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer12970' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer8874' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer15018' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.transfer21162' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.return42' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Rank2Last.return298' depends on axioms: [propext, Classical.choice, Quot.sound]

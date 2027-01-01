@@ -1,0 +1,89 @@
+def Base0RankStage1.Outside : Prop :=
+∀ (i : Nat),
+  VecinosResiduals.LowRank i →
+    VecinosResiduals.Eligible0 i →
+      ¬CollatzResidualBase0W768Complete.Removed i →
+        i % 32 ≠ 15 →
+          ¬Base0Direct27.Direct i →
+            ¬CollatzResidualBase0Inversion95.Nexo i →
+              ¬CollatzResidualBase0Inversion95.Monks i →
+                (¬∃ j, i = 6 + 96 * j) →
+                  i % 128 ≠ 84 → i % 32 ≠ 6 → i % 8 ≠ 6 → CollatzCharacterBridge.CoberturaInverted.Transfer i
+Base0RankStage1.transfer30 (rem : Base0RankStage1.Outside) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (30 + 96 * j)
+Base0RankStage1.transfer46 (rem : Base0RankStage1.Outside) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (46 + 96 * j)
+Base0RankStage1.transfer78 (rem : Base0RankStage1.Outside) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (78 + 96 * j)
+Base0RankStage1.transfer94 (rem : Base0RankStage1.Outside) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (94 + 96 * j)
+Base0RankStage1.restore14 (rem : Base0RankStage1.Outside) (i : Nat) (eligible : VecinosResiduals.Eligible0 i)
+  (phase : i % 32 = 14) : CollatzCharacterBridge.CoberturaInverted.Transfer i
+Base0RankStage1.restore30 (rem : Base0RankStage1.Outside) (i : Nat) (eligible : VecinosResiduals.Eligible0 i)
+  (phase : i % 32 = 30) : CollatzCharacterBridge.CoberturaInverted.Transfer i
+'Base0RankStage1.r30L0' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30R0' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30L1' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30R1' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30L2' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30R2' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30L3' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30R3' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30L4' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30R4' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30L5' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30R5' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30L6' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30R6' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30L7' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30R7' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30L8' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30R8' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30L9' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r30R9' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r46L0' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r46R0' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r46L1' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r46R1' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r46L2' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r46R2' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r46L3' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r46R3' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r46L4' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r46R4' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r46L5' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r46R5' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r78L0' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r78R0' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r78L1' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r78R1' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r78L2' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r78R2' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r78L3' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r78R3' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r78L4' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r78R4' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94L0' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94R0' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94L1' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94R1' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94L2' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94R2' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94L3' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94R3' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94L4' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94R4' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94L5' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94R5' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94L6' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94R6' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94L7' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94R7' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94L8' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.r94R8' depends on axioms: [propext, Quot.sound]
+'Base0RankStage1.transfer30' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0RankStage1.transfer46' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0RankStage1.transfer78' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0RankStage1.transfer94' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0RankStage1.restore14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0RankStage1.restore30' depends on axioms: [propext, Classical.choice, Quot.sound]

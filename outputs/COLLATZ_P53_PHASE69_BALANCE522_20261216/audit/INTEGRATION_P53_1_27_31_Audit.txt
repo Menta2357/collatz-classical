@@ -1,0 +1,24 @@
+CollatzResidualBase0Rank0P53Phase1_27_31.exterior (rem : CollatzResidualBase0Rank0P53Phase1_27_31.Remaining0) :
+  P53Local322.Exterior
+'CollatzResidualBase0Rank0P53Phase1_27_31.exterior' does not depend on any axioms
+CollatzResidualBase0Rank0P53Phase1_27_31.restore (rem : CollatzResidualBase0Rank0P53Phase1_27_31.Remaining0) :
+  CollatzResidualBase0Rank0P53Phase21_25.Remaining0
+'CollatzResidualBase0Rank0P53Phase1_27_31.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Rank0P53Phase1_27_31.remaining_iff :
+  CollatzResidualBase0Rank0P53Phase21_25.Remaining0 ↔ CollatzResidualBase0Rank0P53Phase1_27_31.Remaining0
+'CollatzResidualBase0Rank0P53Phase1_27_31.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+CollatzResidualBase0Rank0P53Phase1_27_31.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0Rank0P53Phase1_27_31.Remaining0
+'CollatzResidualBase0Rank0P53Phase1_27_31.convergence_iff_remaining' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+CollatzResidualBase0Rank0P53Phase1_27_31.exact_delta (i : Nat) :
+  P53Weighted.Need i ∧
+      ¬CollatzResidualBase0Rank0P53Phase1_27_31.Prior i ∧
+        (CollatzResidualBase0Rank0P53Phase1_27_31.Prior i ∨ P53Local322.Target i) ↔
+    P53Local322.Live i
+'CollatzResidualBase0Rank0P53Phase1_27_31.exact_delta' does not depend on any axioms
+CollatzResidualBase0Rank0P53Phase1_27_31.fresh (t : Nat) :
+  P53Local322.Live (1 + 110592 * t) ∧ P53Local322.Live (27 + 110592 * t) ∧ P53Local322.Live (31 + 110592 * t)
+'CollatzResidualBase0Rank0P53Phase1_27_31.fresh' depends on axioms: [propext, Quot.sound]

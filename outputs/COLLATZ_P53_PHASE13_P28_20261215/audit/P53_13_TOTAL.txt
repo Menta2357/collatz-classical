@@ -1,0 +1,131 @@
+def Phase13.weights : List AutoRank.Sector :=
+{ m := 2048, r := 13, w := 15553 } :: { m := 2048, r := 941, w := 3 } :: RankSeven.weights
+def Phase13.Allowed : Nat → Prop :=
+fun j => P28N19.Allowed j ∧ j % 2048 ≠ 13
+def Phase13.IH : Nat → Prop :=
+fun a =>
+  ∀ (j : Nat),
+    Phase13.Allowed j →
+      4096 * Phase13.rank j < 729 * Phase13.rank a → CollatzCharacterBridge.CoberturaInverted.Transfer j
+def Phase13.Exterior : Prop :=
+∀ (j : Nat),
+  P53Weighted.Need j →
+    ¬(CollatzResidualBase0Rank0P53SevenE199.Prior j ∨ CollatzResidualBase0Rank0P53SevenE199.Added j) →
+      j % 2048 ≠ 13 → CollatzCharacterBridge.CoberturaInverted.Transfer j
+def Phase13.Cut : Prop :=
+∀ (j : Nat), Phase13.Allowed j → CollatzCharacterBridge.CoberturaInverted.Transfer j
+Phase13.p00 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (13 + 2048 * t)) 4 (71 + 10368 * t) 3 29 "OEOO"
+'Phase13.p00' depends on axioms: [propext, Quot.sound]
+Phase13.p01 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (1345 + 196608 * t)) 9 (71 + 10368 * t) 2 19
+    "OEEEOEEEE"
+'Phase13.p01' depends on axioms: [propext, Quot.sound]
+Phase13.p02 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (1345 + 196608 * t)) 6 (137963 + 20155392 * t) 5 227
+    "OOOOEO"
+'Phase13.p02' depends on axioms: [propext, Quot.sound]
+Phase13.p03 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (24223 + 3538944 * t)) 7 (137963 + 20155392 * t) 5
+    211 "OOOOOEE"
+'Phase13.p03' depends on axioms: [propext, Quot.sound]
+Phase13.p04 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (24223 + 3538944 * t)) 17 (3638 + 531441 * t) 6
+    44047 "OEOOEEEEOEEEEOOEE"
+'Phase13.p04' depends on axioms: [propext, Quot.sound]
+Phase13.p05 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (2269 + 331776 * t)) 12 (3638 + 531441 * t) 7 9965
+    "OEOOEEOEOOEO"
+'Phase13.p05' depends on axioms: [propext, Quot.sound]
+Phase13.p06 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (2269 + 331776 * t)) 12 (404 + 59049 * t) 3 143
+    "OOEEEEEOEEEE"
+'Phase13.p06' depends on axioms: [propext, Quot.sound]
+Phase13.p07 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (93 + 13824 * t)) 9 (404 + 59049 * t) 6 1999
+    "OEOOEEOOO"
+'Phase13.p07' depends on axioms: [propext, Quot.sound]
+Phase13.p08 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (93 + 13824 * t)) 8 (89 + 13122 * t) 2 5 "OOEEEEEE"
+'Phase13.p08' depends on axioms: [propext, Quot.sound]
+Phase13.p09 (t : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (13 + 2048 * t)) 10 (89 + 13122 * t) 5 983
+    "OOEEOEOEEO"
+'Phase13.p09' depends on axioms: [propext, Quot.sound]
+Phase13.size252 : Phase13.rows252.length = 252
+'Phase13.size252' depends on axioms: [propext]
+Phase13.checked252 : Phase13.rows252.all (AutoRank.check Phase13.weights) = true
+'Phase13.checked252' depends on axioms: [propext]
+Phase13.wf252 : WellFounded (AutoRank.Edge Phase13.rows252)
+'Phase13.wf252' depends on axioms: [propext, Quot.sound]
+Phase13.noCycle252 (i : Nat) : ¬Relation.TransGen (AutoRank.Edge Phase13.rows252) i i
+'Phase13.noCycle252' depends on axioms: [propext, Quot.sound]
+Phase13.size : Phase13.rows.length = 258
+'Phase13.size' depends on axioms: [propext]
+Phase13.checked : Phase13.rows.all (AutoRank.check Phase13.weights) = true
+'Phase13.checked' depends on axioms: [propext]
+Phase13.contraction {j i : Nat} (e : AutoRank.Edge Phase13.rows j i) : 4096 * Phase13.rank j < 729 * Phase13.rank i
+'Phase13.contraction' depends on axioms: [propext, Quot.sound]
+Phase13.wf : WellFounded (AutoRank.Edge Phase13.rows)
+'Phase13.wf' depends on axioms: [propext, Quot.sound]
+Phase13.noCycle (i : Nat) : ¬Relation.TransGen (AutoRank.Edge Phase13.rows) i i
+'Phase13.noCycle' depends on axioms: [propext, Quot.sound]
+Phase13.priorEdge {j i : Nat} (e : AutoRank.Edge P28Joint.rows j i) : AutoRank.Edge Phase13.rows j i
+'Phase13.priorEdge' does not depend on any axioms
+Phase13.uniformEdge {r : Four.Row} (e : r ∈ Phase13.uniformRows) (t : Nat) :
+  AutoRank.Edge Phase13.rows (r.b + r.s * t) (r.a + r.d * t)
+'Phase13.uniformEdge' does not depend on any axioms
+Phase13.longEdge {r : Four.Row} (e : r ∈ Phase13.longRows) (t : Nat) :
+  AutoRank.Edge Phase13.rows (r.b + r.s * t) (r.a + r.d * t)
+'Phase13.longEdge' does not depend on any axioms
+Phase13.critical13 :
+  { a := 264235021, d := 805306368, b := 731381905381, s := 2229025112064 } ∈ Phase13.switches ∧
+    729 * (15552 * (2 * 264235021 + 1)) ≤ 4096 * (2 * 731381905381 + 1)
+'Phase13.critical13' depends on axioms: [propext]
+Phase13.critical941 :
+  729 * (2 * (2 * 125725136747920421460999702454947064454061 + 1)) ≤
+    4096 * (2 * 48442178143512370807781249982185205043359 + 1)
+'Phase13.critical941' does not depend on any axioms
+Phase13.restrict (ext : Phase13.Exterior) : Phase13.Cut
+'Phase13.restrict' depends on axioms: [propext, Quot.sound]
+Phase13.pay {a j : Nat} (ih : Phase13.IH a) (flex : P53Flex.FlexSafe j) (off : PhaseSeven.Off j) (n941 : j % 2048 ≠ 941)
+  (n283 : j % 2048 ≠ 283) (n13 : j % 2048 ≠ 13) (e : AutoRank.Edge Phase13.rows j a) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer j
+'Phase13.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase13.source (t : Nat) (ih : Phase13.IH (13 + 2048 * t)) (b d : Nat) (ok : P53N17.Allowed b d)
+  (n1075 : b % d.gcd 2048 ≠ 1075 % d.gcd 2048) (n199 : b % d.gcd 256 ≠ 199 % d.gcd 256)
+  (n7 : b % d.gcd 2048 ≠ 7 % d.gcd 2048) (n941 : b % d.gcd 2048 ≠ 941 % d.gcd 2048)
+  (n283 : b % d.gcd 2048 ≠ 283 % d.gcd 2048) (n13 : b % d.gcd 2048 ≠ 13 % d.gcd 2048)
+  (mem : { a := 13, d := 2048, b := b, s := d } ∈ Phase13.uniformRows) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (b + d * t)
+'Phase13.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase13.oneChain (t : Nat) (ih : Phase13.IH (13 + 2048 * t)) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (13 + 2048 * t)
+'Phase13.oneChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase13.localTransfer (i : Nat) (phase : i % 2048 = 13) (ih : Phase13.IH i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'Phase13.localTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase13.fromCut (ext : Phase13.Cut) (i : Nat) (phase : i % 2048 = 13) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'Phase13.fromCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase13.transferFamily (ext : Phase13.Exterior) (i : Nat) (phase : i % 2048 = 13) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'Phase13.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase13.ofStrictIH (i : Nat) (phase : i % 2048 = 13)
+  (ih :
+    ∀ (j : Nat),
+      Phase13.Allowed j → Phase13.rank j < Phase13.rank i → CollatzCharacterBridge.CoberturaInverted.Transfer j) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'Phase13.ofStrictIH' depends on axioms: [propext, Classical.choice, Quot.sound]
+Phase13.live {i : Nat} (phase : i % 2048 = 13 ∨ i % 2048 = 21) (hs : P53Three.Safe i) : P53Three.U i
+'Phase13.live' depends on axioms: [propext, Quot.sound]
+Phase13.fresh (t : Nat) :
+  P53Weighted.Need (13 + 6144 * t) ∧
+    ¬(CollatzResidualBase0Rank0P53SevenE199.Prior (13 + 6144 * t) ∨
+          CollatzResidualBase0Rank0P53SevenE199.Added (13 + 6144 * t)) ∧
+      (13 + 6144 * t) % 2048 = 13
+'Phase13.fresh' depends on axioms: [propext, Quot.sound]
+Phase13.pending21 :
+  P53Weighted.Need 21 ∧
+    ¬(CollatzResidualBase0Rank0P53SevenE199.Prior 21 ∨ CollatzResidualBase0Rank0P53SevenE199.Added 21) ∧ 21 % 2048 ≠ 13
+'Phase13.pending21' depends on axioms: [propext, Quot.sound]

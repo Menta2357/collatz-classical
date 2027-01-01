@@ -1,0 +1,14 @@
+import CollatzResidualBase0WholeW
+#print axioms CollatzResidualBase0WholeW.start
+#print axioms CollatzResidualBase0WholeW.between
+#print axioms CollatzResidualBase0WholeW.left
+#print axioms CollatzResidualBase0WholeW.right
+#print axioms CollatzResidualBase0WholeW.finish
+#print axioms CollatzResidualBase0WholeW.usable
+#print axioms CollatzResidualBase0WholeW.auxiliary
+#print axioms CollatzResidualBase0WholeW.whole
+#print axioms CollatzResidualBase0WholeW.remaining_iff
+#print axioms CollatzResidualBase0WholeW.convergence_iff_remaining
+#check CollatzResidualBase0WholeW.whole
+#check CollatzResidualBase0WholeW.remaining_iff
+#check CollatzResidualBase0WholeW.convergence_iff_remaining

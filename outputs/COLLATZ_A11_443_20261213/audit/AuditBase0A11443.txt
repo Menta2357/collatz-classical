@@ -1,0 +1,38 @@
+Base0A11443.aX (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0A11443.a q)) 4 (749 + 3456 * q) 2 5 "OOEE"
+Base0A11443.bX (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.X (Base0A11443.b q)) 3 (749 + 3456 * q) 2 7 "OEO"
+Base0A11443.aY (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0A11443.a q)) 9 (632 + 2916 * q) 3 97
+    "OEEOEEOEE"
+Base0A11443.bY (q : Nat) :
+  Base0Variable620.Path (CollatzCharacterBridge.CoberturaInverted.Y (Base0A11443.b q)) 8 (632 + 2916 * q) 3 143
+    "OOEEEEEO"
+Base0A11443.price (q : Nat) : 0 < Base0A11443.b q ∧ Base0A11443.b q < Base0A11443.a q
+Base0A11443.transferViaB (q : Nat) (pb : CollatzCharacterBridge.CoberturaInverted.Transfer (Base0A11443.b q)) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0A11443.a q)
+Base0A11443.transferLift1 (rem : Base0A11443.Remaining0) (n : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Lift1Direct.a1 n)
+Base0A11443.transfer63 (rem : Base0A11443.Remaining0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (CollatzResidualBase0Rank0Phase63.a j)
+Base0A11443.transfer117Even (rem : Base0A11443.Remaining0) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (CollatzResidualBase0Rank0Phase117.a0 j)
+Base0A11443.transferMiddle (rem : Base0A11443.Remaining0) (q : Nat) (ternary : Base0A11443.a q % 3 ≠ 2) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0A11443.b q)
+Base0A11443.transferFamily (rem : Base0A11443.Remaining0) (q : Nat) (ternary : Base0A11443.a q % 3 ≠ 2) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0A11443.a q)
+Base0A11443.restore (rem : Base0A11443.Remaining0) : CollatzResidualBase0Rank0A11Favorable.Remaining0
+Base0A11443.notFavor4539 : ¬CollatzResidualBase0Rank0A11Favorable.Removed 4539
+Base0A11443.fresh4539 :
+  CollatzResidualBase0Rank0A11Favorable.PriorAdmitted 4539 ∧
+    ¬CollatzResidualBase0Rank0A11Favorable.Removed 4539 ∧ 4539 % 2048 = 443
+'Base0A11443.aX' depends on axioms: [propext, Quot.sound]
+'Base0A11443.aY' depends on axioms: [propext, Quot.sound]
+'Base0A11443.transferLift1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0A11443.transfer63' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0A11443.transfer117Even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0A11443.transferMiddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0A11443.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0A11443.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0A11443.notFavor4539' depends on axioms: [propext, Quot.sound]
+'Base0A11443.fresh4539' depends on axioms: [propext, Quot.sound]

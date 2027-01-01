@@ -1,0 +1,3 @@
+Base0Q12H3EvenRank2S4.transfer1450_1536 (clean : Base0Q12H3Even.CleanOdd) (j : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (1450 + 1536 * j)
+'Base0Q12H3EvenRank2S4.transfer1450_1536' depends on axioms: [propext, Classical.choice, Quot.sound]

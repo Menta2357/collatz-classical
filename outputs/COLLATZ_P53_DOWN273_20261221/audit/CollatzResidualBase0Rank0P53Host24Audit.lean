@@ -1,0 +1,17 @@
+import CollatzResidualBase0Rank0P53Host24
+#check CollatzResidualBase0Rank0P53Host24.remaining_iff
+#print axioms CollatzResidualBase0Rank0P53Host24.remaining_iff
+#check CollatzResidualBase0Rank0P53Host24.restore
+#print axioms CollatzResidualBase0Rank0P53Host24.restore
+#check CollatzResidualBase0Rank0P53Host24.convergence_iff_remaining
+#print axioms CollatzResidualBase0Rank0P53Host24.convergence_iff_remaining
+#check CollatzResidualBase0Rank0P53Host24.exact_delta
+#print axioms CollatzResidualBase0Rank0P53Host24.exact_delta
+#check CollatzResidualBase0Rank0P53Host24.retained2009
+#print axioms CollatzResidualBase0Rank0P53Host24.retained2009
+#check Host24.remaining_iff
+#print axioms Host24.remaining_iff
+#check Host24.externalJ
+#print axioms Host24.externalJ
+#check R107Adaptive.checked523
+#print axioms R107Adaptive.checked523

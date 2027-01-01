@@ -1,0 +1,43 @@
+CollatzResidualBase0Rank2Partial.families_disjoint (i : Nat) :
+  (i % 96 = 58 → i % 96 ≠ 66 ∧ i % 96 ≠ 82 ∧ i % 192 ≠ 34 ∧ i % 768 ≠ 394) ∧
+    (i % 96 = 66 → i % 96 ≠ 82 ∧ i % 192 ≠ 34 ∧ i % 768 ≠ 394) ∧
+      (i % 96 = 82 → i % 192 ≠ 34 ∧ i % 768 ≠ 394) ∧ (i % 192 = 34 → i % 768 ≠ 394)
+CollatzResidualBase0Rank2Partial.excluded_phase {i : Nat} (hit : Excluded i) : i % 4 = 2 ∧ i % 8 = 2
+CollatzResidualBase0Rank2Partial.outside01 (rem : Remaining0) : Base0Rank2Partial.Outside01
+CollatzResidualBase0Rank2Partial.transferExcluded (rem : Base0Rank2Partial.Outside01) {i : Nat} (hit : Excluded i) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+CollatzResidualBase0Rank2Partial.restore (rem : Remaining0) : CollatzResidualBase0Rank02.Remaining0
+CollatzResidualBase0Rank2Partial.remaining_iff : CollatzResidualBase0Rank02.Remaining0 ↔ Remaining0
+CollatzResidualBase0Rank2Partial.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔ Remaining0
+CollatzResidualBase0Rank2Partial.convergence_iff_exterior :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    ∀ (i : Nat),
+      VecinosResiduals.LowRank i →
+        VecinosResiduals.Eligible0 i →
+          ¬CollatzResidualBase0W768Complete.Removed i →
+            i % 32 ≠ 15 →
+              ¬Base0Direct27.Direct i →
+                ¬CollatzResidualBase0Inversion95.Nexo i →
+                  ¬CollatzResidualBase0Inversion95.Monks i →
+                    (¬∃ j, i = 6 + 96 * j) →
+                      i % 128 ≠ 84 →
+                        i % 32 ≠ 6 → i % 8 ≠ 6 → ¬Excluded i → CollatzCharacterBridge.CoberturaInverted.Transfer i
+CollatzResidualBase0Rank2Partial.fresh58 :
+  VecinosResiduals.LowRank 58 ∧
+    VecinosResiduals.Eligible0 58 ∧
+      ¬CollatzResidualBase0W768Complete.Removed 58 ∧
+        58 % 32 ≠ 15 ∧
+          ¬Base0Direct27.Direct 58 ∧
+            ¬CollatzResidualBase0Inversion95.Nexo 58 ∧
+              ¬CollatzResidualBase0Inversion95.Monks 58 ∧
+                (¬∃ j, 58 = 6 + 96 * j) ∧ 58 % 128 ≠ 84 ∧ 58 % 32 ≠ 6 ∧ 58 % 8 ≠ 6 ∧ Excluded 58
+'CollatzResidualBase0Rank2Partial.families_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank2Partial.excluded_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank2Partial.outside01' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank2Partial.transferExcluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank2Partial.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank2Partial.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank2Partial.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank2Partial.convergence_iff_exterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase0Rank2Partial.fresh58' depends on axioms: [propext, Quot.sound]

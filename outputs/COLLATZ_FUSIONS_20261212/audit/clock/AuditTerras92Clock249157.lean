@@ -1,0 +1,5 @@
+import Terras92Clock249157
+
+#print axioms Terras92Clock249157.strictEnvelope
+#print axioms Terras92Clock249157.noNondecrease
+#print axioms Terras92Clock249157.firstDescentAtBoundaryClock

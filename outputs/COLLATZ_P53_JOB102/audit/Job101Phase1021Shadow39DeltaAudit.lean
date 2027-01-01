@@ -1,0 +1,5 @@
+import Job101Phase1021Shadow39Delta
+#print axioms Job101Phase1021Shadow39Delta.witness
+#print axioms Job101Phase1021Shadow39Delta.restore
+#print axioms Job101Phase1021Shadow39Delta.exact_delta_after_active
+#print axioms Job101Phase1021Shadow39Delta.convergence_iff_remaining

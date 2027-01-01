@@ -1,0 +1,27 @@
+parent directories: 94
+Base0Outside15.transfer
+  (rem :
+    ∀ (i : Nat),
+      VecinosResiduals.LowRank i →
+        VecinosResiduals.Eligible0 i →
+          ¬CollatzResidualBase0W768Complete.Removed i →
+            i % 32 ≠ 15 → CollatzCharacterBridge.CoberturaInverted.Transfer i)
+  (i : Nat) (phase : i % 32 = 15) : CollatzCharacterBridge.CoberturaInverted.Transfer i
+Base0Outside15.transfer_family
+  (rem :
+    ∀ (i : Nat),
+      VecinosResiduals.LowRank i →
+        VecinosResiduals.Eligible0 i →
+          ¬CollatzResidualBase0W768Complete.Removed i →
+            i % 32 ≠ 15 → CollatzCharacterBridge.CoberturaInverted.Transfer i)
+  (j : Nat) : CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Outside15.a j)
+Base0Outside15.gain
+  (rem :
+    ∀ (i : Nat),
+      VecinosResiduals.LowRank i →
+        VecinosResiduals.Eligible0 i →
+          ¬CollatzResidualBase0W768Complete.Removed i →
+            i % 32 ≠ 15 → CollatzCharacterBridge.CoberturaInverted.Transfer i)
+  (j : Nat) : CollatzCharacterBridge.CoberturaInverted.Transfer (15 + 96 * j)
+'Base0Outside15.transfer' depends on axioms: [propext, Quot.sound]
+'Base0Outside15.gain' depends on axioms: [propext, Quot.sound]

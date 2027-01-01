@@ -1,0 +1,45 @@
+import Base0Q12H3EvenExtension
+
+#check Base0Q12H3EvenExtension.transfer16_96
+#check Base0Q12H3EvenExtension.transfer28_96
+#check Base0Q12H3EvenExtension.transfer48_96
+#check Base0Q12H3EvenExtension.transfer60_96
+#check Base0Q12H3EvenExtension.transfer160_384
+#check Base0Q12H3EvenExtension.transfer352_384
+#check Base0Q12H3EvenExtension.transfer4_288
+#check Base0Q12H3EvenExtension.transfer196_288
+#check Base0Q12H3EvenExtension.transfer36_288
+#check Base0Q12H3EvenExtension.transfer228_288
+#check Base0Q12H3EvenExtension.transfer100_192
+#check Base0Q12H3EvenExtension.transfer36_192
+#check Base0Q12H3EvenExtension.transfer388_1728
+#check Base0Q12H3EvenExtension.transfer964_1728
+#check Base0Q12H3EvenExtension.transfer1540_1728
+#check Base0Q12H3EvenExtension.transfer132_1728
+#check Base0Q12H3EvenExtension.transfer708_1728
+#check Base0Q12H3EvenExtension.transfer1284_1728
+#check Base0Q12H3EvenExtension.transfer64_1152
+#check Base0Q12H3EvenExtension.transfer448_1152
+#check Base0Q12H3EvenExtension.transfer832_1152
+
+#print axioms Base0Q12H3EvenExtension.transfer16_96
+#print axioms Base0Q12H3EvenExtension.transfer28_96
+#print axioms Base0Q12H3EvenExtension.transfer48_96
+#print axioms Base0Q12H3EvenExtension.transfer60_96
+#print axioms Base0Q12H3EvenExtension.transfer160_384
+#print axioms Base0Q12H3EvenExtension.transfer352_384
+#print axioms Base0Q12H3EvenExtension.transfer4_288
+#print axioms Base0Q12H3EvenExtension.transfer196_288
+#print axioms Base0Q12H3EvenExtension.transfer36_288
+#print axioms Base0Q12H3EvenExtension.transfer228_288
+#print axioms Base0Q12H3EvenExtension.transfer100_192
+#print axioms Base0Q12H3EvenExtension.transfer36_192
+#print axioms Base0Q12H3EvenExtension.transfer388_1728
+#print axioms Base0Q12H3EvenExtension.transfer964_1728
+#print axioms Base0Q12H3EvenExtension.transfer1540_1728
+#print axioms Base0Q12H3EvenExtension.transfer132_1728
+#print axioms Base0Q12H3EvenExtension.transfer708_1728
+#print axioms Base0Q12H3EvenExtension.transfer1284_1728
+#print axioms Base0Q12H3EvenExtension.transfer64_1152
+#print axioms Base0Q12H3EvenExtension.transfer448_1152
+#print axioms Base0Q12H3EvenExtension.transfer832_1152

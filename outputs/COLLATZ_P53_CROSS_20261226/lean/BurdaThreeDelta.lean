@@ -1,0 +1,71 @@
+import Forward1175DifferenceFourSelectorDelta
+import ShadowBurdaThreeBank
+
+namespace BurdaThreeDelta
+open CentralBridge CollatzCharacterBridge.CoberturaInverted
+
+def Added := ShadowBurdaThreeBank.Guard
+def Updated (i : Nat) := Forward1175DifferenceFourSelectorDelta.Updated i ∨ Added i
+def RemainingCandidateLocal := Rest Updated
+
+theorem fresh (i : Nat) (g : Added i) :
+    LiveNow i ∧ ¬Forward1175DifferenceFourSelectorDelta.Updated i := by
+  obtain ⟨live, old, p1037, p1663, p471, p1175, _⟩ := ShadowBurdaThreeBank.net i g
+  have off (u : Nat) (eq : i = Forward1175ThreeDelta.a u) : False :=
+    p1175 (by rw [eq]; exact Forward1175ThreeDelta.phase u)
+  refine ⟨live, ?_⟩
+  rintro ((((((((((((h | original1037) | original471) | dyadic) | complement) | wide471) |
+      three) | neighbor) | t24) | v146) | point) | v80) | selector)
+  · exact old h
+  · obtain ⟨t, rfl⟩ := original1037
+    exact p1037 (by omega)
+  · obtain ⟨t, rfl⟩ := original471
+    exact p471 (by unfold Forward471Delta.a; omega)
+  · rcases dyadic with ⟨v, _, _, rfl⟩ | ⟨v, _, rfl⟩
+    · exact p1037 (by omega)
+    · exact p1663 (by omega)
+  · rcases complement with ⟨v, _, _, rfl⟩ | ⟨v, _, _, rfl⟩
+    · exact p1037 (by omega)
+    · exact p1663 (by omega)
+  · obtain ⟨v, _, _, _, rfl⟩ := wide471
+    exact p471 (by unfold ForwardDyadic471Delta.a; omega)
+  · obtain ⟨u, _, eq⟩ := three
+    exact off u eq
+  · obtain ⟨u, _, eq⟩ := neighbor
+    exact off u eq
+  · obtain ⟨t, _, eq⟩ := t24
+    exact off _ eq
+  · obtain ⟨v, _, eq⟩ := v146
+    exact off _ eq
+  · exact off 19 point
+  · obtain ⟨v, _, eq⟩ := v80
+    exact off _ eq
+  · obtain ⟨w, _, _, eq⟩ := selector
+    exact off _ eq
+
+theorem paid (i : Nat) (hit : Added i) : Transfer i :=
+  (ShadowBurdaThreeBank.net i hit).2.2.2.2.2.2
+
+theorem restore (rem : RemainingCandidateLocal) :
+    Forward1175DifferenceFourSelectorDelta.RemainingCandidateLocal := by
+  intro i live prior
+  by_cases hit : Added i
+  · exact paid i hit
+  · exact rem i live (fun h => h.elim prior hit)
+
+theorem after_active : Forward1175DifferenceFourSelectorDelta.RemainingCandidateLocal ↔ RemainingCandidateLocal :=
+  ⟨fun rem i live out => rem i live (fun old => out (.inl old)), restore⟩
+
+theorem convergence_iff_remaining :
+    (∀ n : Nat, 0 < n → Converges n) ↔ RemainingCandidateLocal :=
+  Forward1175DifferenceFourSelectorDelta.convergence_iff_remaining.trans after_active
+
+theorem exact_delta_after_active (i : Nat) :
+    (LiveNow i ∧ ¬Forward1175DifferenceFourSelectorDelta.Updated i ∧ Updated i) ↔ Added i := by
+  constructor
+  · rintro ⟨_, out, old | hit⟩
+    · exact (out old).elim
+    · exact hit
+  · intro hit
+    exact ⟨(fresh i hit).1, (fresh i hit).2, .inr hit⟩
+end BurdaThreeDelta

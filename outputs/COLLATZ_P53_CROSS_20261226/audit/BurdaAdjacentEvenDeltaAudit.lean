@@ -1,0 +1,15 @@
+import BurdaAdjacentEvenDelta
+
+#check BurdaAdjacentEvenDelta.paid
+#check BurdaAdjacentEvenDelta.convergence_iff_remaining
+#check BurdaAdjacentEvenDelta.exact_delta_after_active
+#check R107Adaptive.checked523
+#print axioms BurdaAdjacentEvenDelta.fresh
+#print axioms BurdaAdjacentEvenDelta.paid
+#print axioms BurdaAdjacentEvenDelta.restore
+#print axioms BurdaAdjacentEvenDelta.after_active
+#print axioms BurdaAdjacentEvenDelta.convergence_iff_remaining
+#print axioms BurdaAdjacentEvenDelta.exact_delta_after_active
+#print axioms R107Adaptive.checked523
+#check ShadowBurdaAdjacentEvenCRTV3.families
+#print axioms ShadowBurdaAdjacentEvenCRTV3.families

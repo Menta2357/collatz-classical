@@ -1,0 +1,36 @@
+Base0Q12H4RPos.h4Guard (n : Nat) :
+  16 ∣ Base0Corte58Q12.V (Base0Q12H4RPos.z n) ∧ ¬32 ∣ Base0Corte58Q12.V (Base0Q12H4RPos.z n)
+Base0Q12H4RPos.positiveReserve (n : Nat) :
+  ∃ h c,
+    c % 2 = 1 ∧
+      TerrasClock.orbit (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H4RPos.a n)) 65 + 1 = 3 * (2 ^ (h + 1) * c)
+Base0Q12H4RPos.normalBooks (n k c : Nat) (entry : Base0Q12H4RPos.t n + 1 = 2 ^ k * c) (odd : c % 2 = 1)
+  (phase : 3 ^ k * c % 4 = 3) :
+  let L := 3 ^ k * c;
+  Base0Direct27.Book (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H4RPos.a n)) (66 + k) ((3 * L - 1) / 4)
+      (39 + k) (3 ^ (k + 1) * 5927484912834604697 + 2 ^ 64 * (3 * Base0Direct27.oddCost k + 2 ^ (k + 1))) ∧
+    Base0Direct27.Book (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H4RPos.d n)) (10 + k) ((3 * L - 1) / 4)
+      (4 + k) (3 ^ k * 275 + 2 ^ 8 * Base0Direct27.oddCost k)
+Base0Q12H4RPos.shiftedBooks (n h c : Nat) (entry : Base0Q12H4RPos.t n + 1 = 2 ^ (h + 1) * c) (positive : 0 < c)
+  (phase : 3 ^ (h + 1) * c % 4 = 1) :
+  let L := 3 ^ (h + 1) * c;
+  Base0Direct27.Book (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H4RPos.a n)) (67 + h) ((L - 1) / 4) (39 + h)
+      (3 ^ (h + 1) * 5927484912834604697 + 2 ^ 64 * Base0Direct27.oddCost (h + 1)) ∧
+    Base0Direct27.Book (CollatzCharacterBridge.CoberturaInverted.Y (Base0Q12H4RPos.f n)) (27 + h) ((L - 1) / 4) (14 + h)
+      (3 ^ (h + 1) * 33122983 + 2 ^ 24 * (6 * Base0Direct27.oddCost h + 2 ^ (h + 2)))
+Base0Q12H4RPos.transferFamily (rem : Base0Q12H4RPos.Remaining0) (n : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Q12H4RPos.a n)
+Base0Q12H4RPos.selector (rem : Base0Q12H4RPos.Remaining0) (z' : Nat) (phase : z' % 64 = 46) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (Base0Corte58Q12.aQ z')
+Base0Q12H4RPos.restore (rem : Base0Q12H4RPos.Remaining0) : Base0Q12H5H4R0.Remaining0
+Base0Q12H4RPos.fresh (n : Nat) :
+  Base0Corte58Q12.PriorFresh (Base0Q12H4RPos.a n) ∧
+    ¬Base0Corte58Q12.Removed58 (Base0Q12H4RPos.a n) ∧
+      ¬Base0Corte58Q12.RemovedQ12 (Base0Q12H4RPos.a n) ∧
+        ¬Base0Q12H5H4R0.Removed (Base0Q12H4RPos.a n) ∧ Base0Q12H4RPos.Removed (Base0Q12H4RPos.a n)
+'Base0Q12H4RPos.normalBooks' depends on axioms: [propext, Quot.sound]
+'Base0Q12H4RPos.shiftedBooks' depends on axioms: [propext, Quot.sound]
+'Base0Q12H4RPos.transferFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H4RPos.selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H4RPos.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Base0Q12H4RPos.fresh' depends on axioms: [propext, Quot.sound]

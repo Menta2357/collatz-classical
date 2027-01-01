@@ -1,0 +1,17 @@
+parent directories: 87
+CollatzResidualBase65RankOne.covered_iff (i : Nat) : Covered i ↔ i % 81 = 65 ∧ (i + 2) % 4 = 2
+CollatzResidualBase65RankOne.transferFamily (rem : CollatzResidualBase0W768Complete.Remaining0) (s : Nat) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (308 + 324 * s)
+CollatzResidualBase65RankOne.early_iff (s : Nat) : CollatzResidualK2Early.Early (index s) ↔ s % 64 = 1
+CollatzResidualBase65RankOne.odd_live_iff (s : Nat) (odd : s % 2 = 1) : LiveBefore (index s) ↔ s % 64 ≠ 1
+CollatzResidualBase65RankOne.remaining_iff (rem : CollatzResidualBase0W768Complete.Remaining0) :
+  K2VecinosS4.Remaining65 ↔ Remaining65
+CollatzResidualBase65RankOne.convergence_iff_remaining :
+  (∀ (n : Nat), 0 < n → CollatzCharacterBridge.CoberturaInverted.Converges n) ↔
+    CollatzResidualBase0W768Complete.Remaining0 ∧ Remaining65
+'CollatzResidualBase65RankOne.covered_iff' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65RankOne.transferFamily' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65RankOne.early_iff' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65RankOne.odd_live_iff' depends on axioms: [propext, Quot.sound]
+'CollatzResidualBase65RankOne.remaining_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzResidualBase65RankOne.convergence_iff_remaining' depends on axioms: [propext, Classical.choice, Quot.sound]

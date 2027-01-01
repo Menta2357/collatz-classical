@@ -1,0 +1,17 @@
+import BurdaHistorical13Delta
+
+#check BurdaHistorical13Delta.paid
+#check BurdaHistorical13Delta.convergence_iff_remaining
+#check BurdaHistorical13Delta.exact_delta_after_active
+#check R107Adaptive.checked523
+#print axioms BurdaHistorical13Delta.fresh
+#print axioms BurdaHistorical13Delta.paid
+#print axioms BurdaHistorical13Delta.restore
+#print axioms BurdaHistorical13Delta.after_active
+#print axioms BurdaHistorical13Delta.convergence_iff_remaining
+#print axioms BurdaHistorical13Delta.exact_delta_after_active
+#print axioms R107Adaptive.checked523
+#check ShadowBurdaRational13HistoricalCRTV2.families
+#print axioms ShadowBurdaRational13HistoricalCRTV2.families
+#print axioms BurdaHistorical13Delta.preserve_all_cuts
+#print axioms BurdaHistorical13Delta.restore_local

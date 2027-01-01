@@ -1,0 +1,78 @@
+def Phase13.weights : List AutoRank.Sector :=
+{ m := 2048, r := 13, w := 15553 } :: { m := 2048, r := 941, w := 3 } :: RankSeven.weights
+def Phase13.Allowed : Nat → Prop :=
+fun j => P28N19.Allowed j ∧ j % 2048 ≠ 13
+def Phase13.IH : Nat → Prop :=
+fun a =>
+  ∀ (j : Nat),
+    Phase13.Allowed j →
+      4096 * Phase13.rank j < 729 * Phase13.rank a → CollatzCharacterBridge.CoberturaInverted.Transfer j
+def Phase13.Exterior : Prop :=
+∀ (j : Nat),
+  P53Weighted.Need j →
+    ¬(CollatzResidualBase0Rank0P53SevenE199.Prior j ∨ CollatzResidualBase0Rank0P53SevenE199.Added j) →
+      j % 2048 ≠ 13 → CollatzCharacterBridge.CoberturaInverted.Transfer j
+def Phase13.Cut : Prop :=
+∀ (j : Nat), Phase13.Allowed j → CollatzCharacterBridge.CoberturaInverted.Transfer j
+P28Block.block (k : Nat) (hk : 0 < k) (p19 : CollatzCharacterBridge.CoberturaInverted.Transfer (P28Joint.first k))
+  (p21 : CollatzCharacterBridge.CoberturaInverted.Transfer (P28N21.v k))
+  (p23 : CollatzCharacterBridge.CoberturaInverted.Transfer (P28BlockBooks.v23 k))
+  (p27 : CollatzCharacterBridge.CoberturaInverted.Transfer (P28BlockBooks.v27 k)) :
+  CollatzCharacterBridge.CoberturaInverted.Converges (3 ^ 19 * P28N19.d k - 1) →
+    CollatzCharacterBridge.CoberturaInverted.Converges (3 ^ 31 * P28N19.d k - 1)
+Phase13.transferFamily (ext : Phase13.Exterior) (i : Nat) (phase : i % 2048 = 13) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+Phase13.checked252 : Phase13.rows252.all (AutoRank.check Phase13.weights) = true
+Phase13.checked : Phase13.rows.all (AutoRank.check Phase13.weights) = true
+Phase13.noCycle (i : Nat) : ¬Relation.TransGen (AutoRank.Edge Phase13.rows) i i
+Frozen31.originEq (k : Nat) (hk : 0 < k) :
+  P28Joint.origin k = 125725136747920421460999702454947064454061 + 125725136747920421460999702454947161309184 * (k - 1)
+'Frozen31.originEq' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frozen31.edges (k : Nat) (hk : 0 < k) :
+  AutoRank.Edge Phase13.rows (P28Joint.first k) (P28Joint.origin k) ∧
+    AutoRank.Edge Phase13.rows (P28N21.v k) (P28Joint.origin k) ∧
+      AutoRank.Edge Phase13.rows (P28BlockBooks.v23 k) (P28Joint.origin k) ∧
+        AutoRank.Edge Phase13.rows (P28BlockBooks.v27 k) (P28Joint.origin k)
+'Frozen31.edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frozen31.fourDown (k : Nat) (hk : 0 < k) :
+  4096 * Phase13.rank (P28Joint.first k) < 729 * Phase13.rank (P28Joint.origin k) ∧
+    4096 * Phase13.rank (P28N21.v k) < 729 * Phase13.rank (P28Joint.origin k) ∧
+      4096 * Phase13.rank (P28BlockBooks.v23 k) < 729 * Phase13.rank (P28Joint.origin k) ∧
+        4096 * Phase13.rank (P28BlockBooks.v27 k) < 729 * Phase13.rank (P28Joint.origin k)
+'Frozen31.fourDown' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frozen31.useSource {i a : Nat} (ih : Phase13.IH a) (hs : P53Three.Safe i)
+  (ph : i % 2048 = 49 ∨ i % 2048 = 1821 ∨ i % 2048 = 159 ∨ i % 2048 = 43) (e : AutoRank.Edge Phase13.rows i a) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer i
+'Frozen31.useSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frozen31.fourSources (k : Nat) (hk : 0 < k) (ih : Phase13.IH (P28Joint.origin k)) :
+  CollatzCharacterBridge.CoberturaInverted.Transfer (P28Joint.first k) ∧
+    CollatzCharacterBridge.CoberturaInverted.Transfer (P28N21.v k) ∧
+      CollatzCharacterBridge.CoberturaInverted.Transfer (P28BlockBooks.v23 k) ∧
+        CollatzCharacterBridge.CoberturaInverted.Transfer (P28BlockBooks.v27 k)
+'Frozen31.fourSources' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frozen31.step (k : Nat) (hk : 0 < k) (ih : Phase13.IH (P28Joint.origin k)) :
+  CollatzCharacterBridge.CoberturaInverted.Converges (3 ^ 19 * P28N19.d k - 1) →
+    CollatzCharacterBridge.CoberturaInverted.Converges (3 ^ 31 * P28N19.d k - 1)
+'Frozen31.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frozen31.ofStrictIH (k : Nat) (hk : 0 < k)
+  (ih :
+    ∀ (i : Nat),
+      Phase13.Allowed i →
+        Phase13.rank i < Phase13.rank (P28Joint.origin k) → CollatzCharacterBridge.CoberturaInverted.Transfer i) :
+  CollatzCharacterBridge.CoberturaInverted.Converges (3 ^ 19 * P28N19.d k - 1) →
+    CollatzCharacterBridge.CoberturaInverted.Converges (3 ^ 31 * P28N19.d k - 1)
+'Frozen31.ofStrictIH' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frozen31.simultaneous (ext : Phase13.Cut) :
+  (∀ (a : Nat), a % 2048 = 13 → CollatzCharacterBridge.CoberturaInverted.Transfer a) ∧
+    ∀ (k : Nat),
+      0 < k →
+        CollatzCharacterBridge.CoberturaInverted.Converges (3 ^ 19 * P28N19.d k - 1) →
+          CollatzCharacterBridge.CoberturaInverted.Converges (3 ^ 31 * P28N19.d k - 1)
+'Frozen31.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+Frozen31.fromExterior (ext : Phase13.Exterior) :
+  (∀ (a : Nat), a % 2048 = 13 → CollatzCharacterBridge.CoberturaInverted.Transfer a) ∧
+    ∀ (k : Nat),
+      0 < k →
+        CollatzCharacterBridge.CoberturaInverted.Converges (3 ^ 19 * P28N19.d k - 1) →
+          CollatzCharacterBridge.CoberturaInverted.Converges (3 ^ 31 * P28N19.d k - 1)
+'Frozen31.fromExterior' depends on axioms: [propext, Classical.choice, Quot.sound]
