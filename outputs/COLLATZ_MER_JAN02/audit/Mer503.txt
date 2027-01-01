@@ -1,0 +1,6 @@
+'Mer503.fifth' depends on axioms: [propext, Quot.sound]
+'Mer503.power' depends on axioms: [propext, Quot.sound]
+'Mer503.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mer503.twice' depends on axioms: [propext, Quot.sound]
+'Mer503.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mer503.package' depends on axioms: [propext, Classical.choice, Quot.sound]

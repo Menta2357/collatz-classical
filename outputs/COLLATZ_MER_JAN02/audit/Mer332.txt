@@ -1,0 +1,8 @@
+'Mer332.sameFirst' depends on axioms: [propext, Quot.sound]
+'Mer332.smallControl' does not depend on any axioms
+'Mer332.lower' depends on axioms: [propext, Quot.sound]
+'Mer332.afterLarge' depends on axioms: [propext, Quot.sound]
+'Mer332.finiteBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mer332.liftProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mer332.neighbors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mer332.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
